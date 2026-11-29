@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.2",
   "label_enums": {
     "terminology_status": ["ESTABLISHED", "ATTESTED", "UNDER STANDARDISATION", "PROPOSED", "DISPUTED"],
     "linguistic_validity": ["Strong", "Moderate", "Weak"],
@@ -10,7 +11,9 @@
     "type": "object",
     "required": ["sense_id"],
     "properties": {
-      "sense_id": {"type": "string", "pattern": "^HAT-[0-9]{3}-S[0-9]+$"}
+      "sense_id": {"type": "string", "pattern": "^HAT-[0-9]{3}-S[0-9]+$"},
+      "record_type": {"const": "term"},
+      "lang_pair": {"type": "string", "pattern": "^[a-z]{2,3}-[a-z]{2,3}$"}
     }
   },
   "sentence": {
@@ -34,8 +37,11 @@
       }
     ],
     "properties": {
+      "record_type": {"const": "sentence"},
+      "lang_pair": {"type": "string", "pattern": "^[a-z]{2,3}-[a-z]{2,3}$"},
+      "sense_id": {"type": "string", "pattern": "^HAT-[0-9]{3}-S[0-9]+$"},
       "sentence_id": {"type": "string", "minLength": 1},
-      "source_type": {"enum": ["pyq", "court", "statute", "govt_bilingual", "original"]},
+      "source_type": {"enum": ["pyq", "court", "statute", "govt_bilingual", "ncert", "govt_doc", "original"]},
       "source_tier": {"enum": ["T1", "T2", "T3", "T4"]},
       "source_ref": {"type": ["string", "null"]},
       "source_url": {"type": ["string", "null"]},
@@ -48,9 +54,12 @@
       "refinement_note": {"type": ["string", "null"]},
       "term_en": {"type": "string"},
       "term_hi_used": {"type": "string"},
+      "correct_hi": {"type": ["string", "null"]},
       "acceptable_alternatives": {"type": "array", "items": {"type": "string"}},
       "forbidden_hi": {"type": "array", "items": {"type": "string"}},
       "confusable_terms": {"type": "array", "items": {"type": "string"}},
+      "confusable_en": {"type": "array", "items": {"type": "string"}},
+      "confusable_hi": {"type": "array", "items": {"type": "string"}},
       "context_note": {"type": ["string", "null"]},
       "domain": {"type": "string"},
       "level": {"type": "string"},
