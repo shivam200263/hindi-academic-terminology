@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-009",
+  "sense_id": "HAT-009-S1",
+  "english_term": "kernel",
+  "discipline": [
+    "Computer Science",
+    "Operating Systems"
+  ],
+  "subdiscipline": [
+    "Systems Architecture",
+    "Systems Programming"
+  ],
+  "definition_english": "The privileged, memory-resident core software component of an operating system that manages hardware resources such as the processor, memory, and input-output devices and mediates access for user applications.",
+  "definition_hindi": "प्रचालन तंत्र का वह विशेषाधिकार-प्राप्त, मेमोरी में सक्रिय केंद्रीय सॉफ़्टवेयर घटक जो प्रोसेसर, मेमोरी और इनपुट-आउटपुट उपकरणों जैसे हार्डवेयर संसाधनों का प्रबंधन करता है तथा प्रयोक्ता अनुप्रयोगों के लिए उन तक पहुँच का समन्वय करता है।",
+  "preferred_hindi_equivalent": "कर्नेल",
+  "alternative_hindi_equivalents": [
+    "क्रोड",
+    "अष्टि",
+    "केंद्रक"
+  ],
+  "english_lexical_cluster": [
+    "operating system",
+    "microkernel",
+    "monolithic kernel",
+    "shell",
+    "user space",
+    "system call"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रचालन तंत्र",
+    "माइक्रोकर्नेल",
+    "मोनोलिथिक कर्नेल",
+    "शेल",
+    "प्रयोक्ता क्षेत्र",
+    "सिस्टम कॉल"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "kernel",
+      "hindi_equivalent": "कर्नेल",
+      "transliteration": "karnela",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindi technical reference usage"
+    },
+    {
+      "english_term": "kernel",
+      "hindi_equivalent": "क्रोड",
+      "transliteration": "kroḍa",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Limited"
+    },
+    {
+      "english_term": "kernel",
+      "hindi_equivalent": "अष्टि",
+      "transliteration": "aṣṭi",
+      "relationship": "Competing translation",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Limited"
+    },
+    {
+      "english_term": "kernel",
+      "hindi_equivalent": "केंद्रक",
+      "transliteration": "kendraka",
+      "relationship": "Related concept",
+      "semantic_accuracy": "Limited",
+      "usage_status": "Limited"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "कर्नेल",
+      "term_b": "क्रोड",
+      "difference": "कर्नेल प्रचालन तंत्र के विशेषाधिकार-प्राप्त सॉफ़्टवेयर नियंत्रक भाग (OS kernel) को दर्शाता है, जबकि क्रोड कंप्यूटर वास्तुकला में भौतिक प्रोसेसर इकाई (CPU core) के लिए प्रयुक्त होता है।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable noun (/ˈkɜːrnəl/), also used attributively in compounds such as kernel space and kernel module; homophonous with the military rank colonel.",
+    "hindi": "अंग्रेज़ी से आगत अकारान्त पुल्लिंग संज्ञा; देवनागरी में 'कर्नेल' वर्तनी सैन्य पद 'कर्नल' (colonel) से स्पष्ट वर्तनी-भेद स्थापित करती है और 'माइक्रोकर्नेल' तथा 'कर्नेल स्पेस' जैसे तकनीकी यौगिकों में सहजता से प्रयुक्त होती है।"
+  },
+  "grammatical_metadata": {
+    "status": "Draft",
+    "english": {
+      "lemma": "kernel",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "inflections": [
+        "kernel",
+        "kernels"
+      ]
+    },
+    "hindi": {
+      "lemma": "कर्नेल",
+      "part_of_speech": [
+        "noun"
+      ],
+      "gender": "पुल्लिंग",
+      "number": "एकवचन/बहुवचन",
+      "declension": "अकारान्त पुल्लिंग (प्रत्यक्ष एकवचन/बहुवचन: कर्नेल; तिर्यक बहुवचन: कर्नेलों)",
+      "postpositions": [
+        "का",
+        "के",
+        "में",
+        "को",
+        "द्वारा",
+        "से"
+      ]
+    }
+  },
+  "conceptual_analysis": "In systems architecture, kernel denotes the low-level software layer running in privileged mode, strictly distinct from the user-facing shell, hardware processor cores, and unrelated botanical or figurative senses of the same English word.",
+  "existing_usage": [
+    {
+      "term": "कर्नेल",
+      "source": "Hindi Wikipedia — मोनोलिथिक कर्नेल",
+      "context": "Used for operating system kernel architecture (मोनोलिथिक कर्नेल, माइक्रोकर्नेल, कर्नेल स्पेस) and module loading in Hindi.",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%A5%E0%A4%BF%E0%A4%95_%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B2"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Hindi Wikipedia Contributors",
+      "title": "मोनोलिथिक कर्नेल",
+      "year": "2020",
+      "url": "https://hi.wikipedia.org/wiki/%E0%A4%AE%E0%A5%8B%E0%A4%A8%E0%A5%8B%E0%A4%B2%E0%A4%BF%E0%A4%A5%E0%A4%BF%E0%A4%95_%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A8%E0%A5%87%E0%A4%B2",
+      "licence": "CC BY-SA 4.0",
+      "claim_supported": "Attests Hindi technical usage of 'कर्नेल', 'कर्नेल स्पेस', and 'माइक्रोकर्नेल' in operating systems."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-29",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-11-29",
+  "verification_status": "Draft"
+}
