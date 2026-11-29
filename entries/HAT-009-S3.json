@@ -1,0 +1,194 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-009",
+ "sense_id": "HAT-009-S3",
+ "english_term": "kernel",
+ "discipline": [
+  "Linguistics"
+ ],
+ "subdiscipline": [
+  "Syntax",
+  "Transformational-Generative Grammar"
+ ],
+ "definition_english": "In transformational-generative grammar, the minimal, simple, active, affirmative, and declarative base sentence (kernel sentence) composed only of obligatory constituents, from which complex or transformed sentences are derived.",
+ "definition_hindi": "रूपांतरणात्मक-प्रजनक व्याकरण में केवल अनिवार्य घटकों से निर्मित वह न्यूनतम, सरल, कर्तृवाच्य, स्वीकारात्मक और निश्चयार्थ आधारभूत वाक्य (बीज वाक्य), जिससे रचनांतरण नियमों द्वारा अन्य जटिल या परिवर्तित वाक्य व्युत्पन्न किए जाते हैं।",
+ "preferred_hindi_equivalent": "बीज वाक्य",
+ "alternative_hindi_equivalents": [
+  "मूल वाक्य",
+  "आधार वाक्य",
+  "केंद्रक वाक्य",
+  "कर्नेल वाक्य"
+ ],
+ "english_lexical_cluster": [
+  "kernel sentence",
+  "derived sentence",
+  "transformation",
+  "deep structure",
+  "surface structure",
+  "phrase structure"
+ ],
+ "hindi_lexical_cluster": [
+  "रचनांतरित वाक्य",
+  "रचनांतरण",
+  "गहन संरचना",
+  "सतही संरचना",
+  "सरल वाक्य",
+  "पदबंध संरचना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "kernel sentence",
+   "hindi_equivalent": "बीज वाक्य",
+   "transliteration": "bīja vākya",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel sentence",
+   "hindi_equivalent": "मूल वाक्य",
+   "transliteration": "mūla vākya",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel sentence",
+   "hindi_equivalent": "आधार वाक्य",
+   "transliteration": "ādhāra vākya",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "kernel sentence",
+   "hindi_equivalent": "केंद्रक वाक्य",
+   "transliteration": "kendraka vākya",
+   "relationship": "Competing translation",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "kernel sentence",
+   "hindi_equivalent": "कर्नेल वाक्य",
+   "transliteration": "karnela vākya",
+   "relationship": "Transliteration",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "बीज वाक्य (kernel sentence)",
+   "term_b": "आधार वाक्य (base sentence / premise)",
+   "difference": "बीज वाक्य रूपांतरणात्मक वाक्यविज्ञान में रचनांतरण-पूर्व न्यूनतम सरल वाक्य को स्पष्ट रूप से चिह्नित करता है और 'बीज' रूपक द्वारा 'kernel' की व्युत्पत्ति-क्षमता को सुरक्षित रखता है, जबकि आधार वाक्य का प्रयोग तर्कशास्त्र में 'premise' (आधारिका) के लिए भी होने के कारण संदिग्धता उत्पन्न हो सकती है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Attributive noun modifier (/ˈkɜːrnəl/) occurring almost exclusively in syntactic compounds such as 'kernel sentence', 'kernel clause', and 'kernel string' (plural 'kernel sentences').",
+  "hindi": "संस्कृत तत्सम कर्मधारय/तत्पुरुष संज्ञा पदबंध ('बीज वाक्य', पुल्लिंग, प्रत्यक्ष बहुवचन 'बीज वाक्य', तिर्यक बहुवचन 'बीज वाक्यों'); प्रधान शब्द 'वाक्य' के अनुसार पुल्लिंग अन्विति लेता है ('बीज वाक्य का', 'बीज वाक्यों से')।"
+ },
+ "grammatical_metadata": {
+  "status": "Preliminary",
+  "english": {
+   "lemma": "kernel",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "countability": "countable",
+   "number": "singular (attributive in compound)",
+   "inflections": [
+    "kernel sentence",
+    "kernel sentences"
+   ],
+   "collocations": [
+    "kernel sentence",
+    "kernel clause",
+    "kernel string",
+    "derived sentence"
+   ]
+  },
+  "hindi": {
+   "lemma": "बीज वाक्य",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "noun_type": "जातिवाचक संज्ञा पदबंध",
+   "gender": "पुल्लिंग",
+   "number": "एकवचन/बहुवचन",
+   "declension": "अकारान्त पुल्लिंग (प्रत्यक्ष: बीज वाक्य; तिर्यक बहुवचन: बीज वाक्यों)",
+   "postpositions": [
+    "का",
+    "की",
+    "के",
+    "से",
+    "में",
+    "पर"
+   ],
+   "collocations": [
+    "सरल बीज वाक्य",
+    "बीज वाक्य की संरचना",
+    "बीज वाक्यों से रचनांतरण",
+    "हिंदी के आठ बीज वाक्य"
+   ]
+  }
+ },
+ "conceptual_analysis": "Introduced in early transformational-generative grammar (Zellig Harris and Noam Chomsky, 1957), a kernel sentence represents an unexpanded, active, declarative clause containing only obligatory arguments and a finite verb, from which passive, negative, interrogative, causative, and complex sentences are produced by transformations. UGC e-PG Pathshala Hindi linguistics coursework formally adopts 'बीज वाक्य' (glossed through 'विस्तार रहित मूल वाक्य'), preserving the generative seed metaphor while avoiding confusion with discourse 'सार' or algebraic 'अष्टि'.",
+ "existing_usage": [
+  {
+   "term": "बीज वाक्य (Kernel sentence)",
+   "source": "UGC e-PG Pathshala (INFLIBNET), भाषाविज्ञान (hinp09), Chapter 18: वाक्य की संरचनात्मक एवं प्रकार्यात्मक कोटियाँ (Section 4.3 & Glossary)",
+   "discipline": "Linguistics",
+   "url": "https://ebooks.inflibnet.ac.in/hinp09/chapter/%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF-%E0%A4%95%E0%A5%80-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%8F%E0%A4%B5%E0%A4%82-%E0%A4%AA/",
+   "usage_type": "Postgraduate university open educational resource"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "University Grants Commission (UGC) / INFLIBNET — e-PG Pathshala",
+   "title": "भाषाविज्ञान (hinp09), अध्याय 18: वाक्य की संरचनात्मक एवं प्रकार्यात्मक कोटियाँ",
+   "year": null,
+   "url": "https://ebooks.inflibnet.ac.in/hinp09/chapter/%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF-%E0%A4%95%E0%A5%80-%E0%A4%B8%E0%A4%82%E0%A4%B0%E0%A4%9A%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A5%8D%E0%A4%AE%E0%A4%95-%E0%A4%8F%E0%A4%B5%E0%A4%82-%E0%A4%AA/",
+   "source_type": "University open educational resource",
+   "claim_supported": "Directly attests 'बीज वाक्य (Kernel sentence)' as the technical Hindi linguistics term, explained via 'विस्तार रहित मूल वाक्य', with examples of passive and causative transformations."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-29",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-29",
+ "verification_status": "Draft"
+}
