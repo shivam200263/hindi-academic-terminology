@@ -1,0 +1,205 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-009",
+ "sense_id": "HAT-009-S2",
+ "english_term": "kernel",
+ "discipline": [
+  "Mathematics"
+ ],
+ "subdiscipline": [
+  "Abstract Algebra",
+  "Linear Algebra"
+ ],
+ "definition_english": "In abstract and linear algebra, the subset of elements in the domain of a homomorphism or linear transformation that are mapped to the identity or zero element of the codomain.",
+ "definition_hindi": "अमूर्त एवं रैखिक बीजगणित में, किसी समाकारिता या रैखिक रूपांतरण के प्रांत के उन सभी अवयवों का समुच्चय जो सहप्रांत के तत्समक या शून्य अवयव पर प्रतिचित्रित होते हैं।",
+ "preferred_hindi_equivalent": "अष्टि",
+ "alternative_hindi_equivalents": [
+  "कर्नेल",
+  "शून्य समष्टि"
+ ],
+ "english_lexical_cluster": [
+  "null space",
+  "homomorphism",
+  "linear transformation",
+  "range space",
+  "cokernel",
+  "nullity"
+ ],
+ "hindi_lexical_cluster": [
+  "शून्य समष्टि",
+  "समाकारिता",
+  "रैखिक रूपांतरण",
+  "परिसर समष्टि",
+  "सह-अष्टि",
+  "शून्यता"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "अष्टि",
+   "transliteration": "aṣṭi",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "कर्नेल",
+   "transliteration": "karnela",
+   "relationship": "Transliteration",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "शून्य समष्टि",
+   "transliteration": "śūnya samaṣṭi",
+   "relationship": "Narrower equivalent (linear algebra)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "अष्टि (kernel)",
+   "term_b": "शून्य समष्टि (null space)",
+   "difference": "अष्टि किसी भी बीजगणितीय समाकारिता (समूह, वलय या रैखिक रूपांतरण) के उस समुच्चय पर लागू होती है जो तत्समक अवयव पर प्रतिचित्रित होता है, जबकि शून्य समष्टि केवल रैखिक बीजगणित और आव्यूहों तक सीमित है जहाँ तत्समक अवयव शून्य सदिश होता है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/ˈkɜːrnəl/, plural 'kernels'), abbreviated symbolically as Ker(T) or ker(f), commonly used in genitive phrases such as 'the kernel of a homomorphism' and 'the kernel of a linear map'.",
+  "hindi": "संस्कृत तत्सम इकारान्त स्त्रीलिंग संज्ञा ('अष्टि', प्रत्यक्ष बहुवचन 'अष्टियाँ', तिर्यक बहुवचन 'अष्टियों'); संबंध कारक में स्त्रीलिंग परसर्ग 'की' लेती है ('समाकारिता की अष्टि') और वर्तनी-साम्य के कारण अक्सर 'अस्थि' (हड्डी) से भ्रमित होती है।"
+ },
+ "grammatical_metadata": {
+  "status": "Preliminary",
+  "english": {
+   "lemma": "kernel",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "countability": "countable",
+   "number": "singular/plural",
+   "inflections": [
+    "kernel",
+    "kernels"
+   ],
+   "collocations": [
+    "kernel of a homomorphism",
+    "kernel of a linear transformation",
+    "trivial kernel",
+    "dimension of the kernel"
+   ]
+  },
+  "hindi": {
+   "lemma": "अष्टि",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "स्त्रीलिंग",
+   "number": "एकवचन/बहुवचन",
+   "declension": "इकारान्त स्त्रीलिंग (प्रत्यक्ष एकवचन: अष्टि; प्रत्यक्ष बहुवचन: अष्टियाँ; तिर्यक बहुवचन: अष्टियों)",
+   "postpositions": [
+    "की",
+    "में",
+    "द्वारा",
+    "से",
+    "को"
+   ],
+   "collocations": [
+    "समाकारिता की अष्टि",
+    "रैखिक रूपांतरण की अष्टि",
+    "अष्टि और परिसर समष्टि",
+    "अष्टि ज्ञात करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In algebra, the kernel measures the failure of a homomorphism or linear map to be injective: a map is one-to-one if and only if its kernel is trivial. Indian university mathematics courses (IGNOU eGyanKosh) and national examinations (UPSC Civil Services Mains 2025) consistently use 'अष्टि', occasionally pairing it with parenthetical '(कर्नेल)' for clarity, while 'शून्य समष्टि' applies specifically to vector-space null spaces.",
+ "existing_usage": [
+  {
+   "term": "अष्टि (Kernel)",
+   "source": "IGNOU eGyanKosh, Unit 5: रैखिक रूपांतरण - I (Section 5.3: अष्टि (Kernel) और परिसर समष्टि (Range Space))",
+   "discipline": "Linear Algebra",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/18237/1/Unit-5.pdf",
+   "usage_type": "University instructional material"
+  },
+  {
+   "term": "समाकारिता की अष्टि",
+   "source": "IGNOU eGyanKosh, Unit 8: समाकारिताएं (Page 2 / 277: किसी भी समाकारिता की अष्टि और प्रतिबिंब प्राप्त करना)",
+   "discipline": "Abstract Algebra",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/76826/1/Unit-8.pdf",
+   "usage_type": "University instructional material"
+  },
+  {
+   "term": "अष्टि (कर्नेल)",
+   "source": "UPSC Civil Services (Main) Examination 2025, Mathematics Paper I, Section A, Q1(b), p. 2",
+   "discipline": "Linear Algebra",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-paper-i-1-1.pdf",
+   "usage_type": "Official government examination paper"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "इकाई 5: रैखिक रूपांतरण - I (Unit 5: Linear Transformation - I)",
+   "year": null,
+   "url": "https://egyankosh.ac.in/bitstream/123456789/18237/1/Unit-5.pdf",
+   "source_type": "University open educational resource",
+   "claim_supported": "Attests 'अष्टि (Kernel)' alongside 'परिसर समष्टि (Range Space)' in Hindi linear algebra coursework."
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "इकाई 8: समाकारिताएं (Unit 8: Homomorphisms)",
+   "year": null,
+   "url": "https://egyankosh.ac.in/bitstream/123456789/76826/1/Unit-8.pdf",
+   "source_type": "University open educational resource",
+   "claim_supported": "Attests 'समाकारिता की अष्टि' and confirms feminine genitive agreement ('की अष्टि') in abstract algebra."
+  },
+  {
+   "author_or_institution": "Union Public Service Commission (UPSC)",
+   "title": "Civil Services (Main) Examination - 2025, Mathematics Paper I (SLPM-P-MTH)",
+   "year": "2025",
+   "url": "https://www.upsc.gov.in/uploads/2026/07/mathematics-paper-i-1-1.pdf",
+   "source_type": "Official government examination paper",
+   "claim_supported": "Attests 'अष्टि (कर्नेल)' as the official bilingual Hindi equivalent for 'kernel' of a linear transformation (Section A, Q1(b), p. 2)."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-29",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-29",
+ "verification_status": "Draft"
+}
