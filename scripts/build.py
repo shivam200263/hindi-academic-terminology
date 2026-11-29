@@ -2,10 +2,13 @@ import glob
 import json
 import os
 import re
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "build")
 ID_RE = re.compile(r"^HAT-\d{3}-S\d+$")
+LANG_PAIR = "en-hi"
+DEVANAGARI = re.compile(r"[\u0900-\u097F]")
 
 TERM_COLS = [
     "sense_id", "entry_id", "english_term", "discipline", "subdiscipline",
@@ -16,17 +19,27 @@ SENT_COLS = [
     "sentence_id", "source_type", "source_tier", "source_ref", "source_url",
     "hindi_source", "verbatim_verified", "licence", "source_en", "target_hi",
     "target_hi_refined", "refinement_note", "term_en", "term_hi_used",
-    "acceptable_alternatives", "forbidden_hi", "confusable_terms",
+    "correct_hi", "acceptable_alternatives", "forbidden_hi", "confusable_terms",
     "context_note", "domain", "level", "grammar_tags", "task_types",
     "correct", "verification_status", "notes",
 ]
 LIST_COLS = {
     "discipline", "subdiscipline", "alternative_hindi_equivalents",
     "acceptable_alternatives", "forbidden_hi", "confusable_terms",
-    "grammar_tags", "task_types",
+    "confusable_en", "confusable_hi", "grammar_tags", "task_types",
 }
 
 os.makedirs(OUT, exist_ok=True)
+
+
+def nfc(o):
+    if isinstance(o, str):
+        return unicodedata.normalize("NFC", o)
+    if isinstance(o, list):
+        return [nfc(x) for x in o]
+    if isinstance(o, dict):
+        return {k: nfc(v) for k, v in o.items()}
+    return o
 
 
 def pick(rec, cols):
@@ -45,8 +58,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, "entries", "*.json"))):
     if not ID_RE.match(stem):
         continue
     with open(f, encoding="utf-8") as fh:
-        rec = json.load(fh)
-    row = pick(rec, TERM_COLS)
+        rec = nfc(json.load(fh))
+    row = {"record_type": "term", "lang_pair": rec.get("lang_pair") or LANG_PAIR}
+    row.update(pick(rec, TERM_COLS))
     row["full_record"] = json.dumps(rec, ensure_ascii=False)
     terms.append(row)
 
@@ -59,8 +73,16 @@ for f in sorted(glob.glob(os.path.join(ROOT, "sentences", "original", "*.jsonl")
         for line in fh:
             if not line.strip():
                 continue
-            row = {"sense_id": stem}
-            row.update(pick(json.loads(line), SENT_COLS))
+            rec = nfc(json.loads(line))
+            conf = rec.get("confusable_terms") or []
+            row = {
+                "record_type": "sentence",
+                "lang_pair": rec.get("lang_pair") or LANG_PAIR,
+                "sense_id": stem,
+            }
+            row.update(pick(rec, SENT_COLS))
+            row["confusable_en"] = rec.get("confusable_en") or [c for c in conf if not DEVANAGARI.search(c)]
+            row["confusable_hi"] = rec.get("confusable_hi") or [c for c in conf if DEVANAGARI.search(c)]
             sents.append(row)
 
 
