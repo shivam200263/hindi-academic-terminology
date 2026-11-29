@@ -1,0 +1,228 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-009",
+ "sense_id": "HAT-009-S5",
+ "english_term": "kernel",
+ "discipline": [
+  "Botany",
+  "Agriculture",
+  "Food Science"
+ ],
+ "subdiscipline": [
+  "Seed Morphology",
+  "Agronomy",
+  "Post-Harvest Technology"
+ ],
+ "definition_english": "The inner, softer, usually edible part of a nut, seed, or fruit stone enclosed within a hard shell, or a single whole grain of a cereal crop such as wheat or maize.",
+ "definition_hindi": "किसी मेवे, बीज या फल की गुठली के कठोर आवरण के भीतर स्थित मुलायम, प्रायः खाने योग्य आंतरिक भाग (गिरी), अथवा गेहूँ या मक्का जैसे अनाज का एक पूरा दाना।",
+ "preferred_hindi_equivalent": "गिरी",
+ "alternative_hindi_equivalents": [
+  "दाना",
+  "गरी",
+  "गूदा",
+  "बीज"
+ ],
+ "english_lexical_cluster": [
+  "nutmeat",
+  "grain",
+  "seed",
+  "husk",
+  "shell",
+  "endosperm"
+ ],
+ "hindi_lexical_cluster": [
+  "दाना",
+  "गरी",
+  "गूदा",
+  "गुठली",
+  "छिलका",
+  "बीज"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "गिरी",
+   "transliteration": "girī",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "दाना",
+   "transliteration": "dānā",
+   "relationship": "Contextual equivalent (cereal grains)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "गरी",
+   "transliteration": "garī",
+   "relationship": "Orthographic/regional variant",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "गूदा",
+   "transliteration": "gūdā",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "बीज",
+   "transliteration": "bīja",
+   "relationship": "Broader concept",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "गिरी (nut/seed kernel)",
+   "term_b": "दाना (cereal kernel)",
+   "difference": "गिरी (स्त्रीलिंग) कठोर खोल या गुठली को तोड़कर निकाले जाने वाले बादाम, अखरोट, नारियल या खुबानी जैसे बीज के भीतरी खाद्य भाग के लिए प्रयुक्त होती है, जबकि दाना (पुल्लिंग) गेहूँ, मक्का या जौ जैसे अनाज के पूरे कण के लिए प्रयुक्त होता है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/ˈkɜːrnəl/, plural 'kernels'), preserving the original Old English botanical sense ('cyrnel', diminutive of 'corn') in compounds such as 'almond kernel', 'walnut kernel', 'wheat kernel', and 'maize kernel'.",
+  "hindi": "हिंदी इस अर्थ को दो पूरक शब्दों में विभाजित करती है: मेवे व गुठली के लिए ईकारान्त स्त्रीलिंग संज्ञा 'गिरी' (बहुवचन 'गिरियाँ', तिर्यक बहुवचन 'गिरियों'; रूपभेद 'गरी') तथा अनाज के लिए फ़ारसी-आगत आकारान्त पुल्लिंग संज्ञा 'दाना' (बहुवचन 'दाने', तिर्यक बहुवचन 'दानों')।"
+ },
+ "grammatical_metadata": {
+  "status": "Preliminary",
+  "english": {
+   "lemma": "kernel",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "countability": "countable",
+   "number": "singular/plural",
+   "inflections": [
+    "kernel",
+    "kernels"
+   ],
+   "collocations": [
+    "almond kernel",
+    "walnut kernel",
+    "apricot kernel",
+    "wheat kernel",
+    "maize kernel"
+   ]
+  },
+  "hindi": {
+   "lemma": "गिरी",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "स्त्रीलिंग",
+   "number": "एकवचन/बहुवचन",
+   "declension": "ईकारान्त स्त्रीलिंग (प्रत्यक्ष एकवचन: गिरी; प्रत्यक्ष बहुवचन: गिरियाँ; तिर्यक बहुवचन: गिरियों); वैकल्पिक अनाज-पर्याय 'दाना' आकारान्त पुल्लिंग है (दाने/दानों)",
+   "postpositions": [
+    "की",
+    "को",
+    "से",
+    "में",
+    "पर"
+   ],
+   "collocations": [
+    "बादाम की गिरी",
+    "अखरोट की गिरी",
+    "खुबानी की गिरी",
+    "गेहूँ का दाना",
+    "मक्का का दाना"
+   ]
+  }
+ },
+ "conceptual_analysis": "English merges two agricultural concepts—shelled nutmeat (almond, walnut, apricot) and whole cereal grains (wheat, maize)—under a single botanical lexeme 'kernel'. Standard Hindi maintains strict complementary distribution between feminine 'गिरी' (inner seed core inside a hard shell or stone) and masculine 'दाना' (whole cereal grain), while automated bilingual portals exhibit severe mistranslations (such as rendering 'kernel corn' as 'कॉर्नियल').",
+ "existing_usage": [
+  {
+   "term": "गिरी (संज्ञा, स्त्रीलिंग)",
+   "source": "Hindwi Dictionary — गिरी के हिंदी अर्थ (seed interior extracted by cracking almond, walnut, or melon seeds; cross-referenced with गरी)",
+   "discipline": "General Lexicography / Botany",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-girii",
+   "usage_type": "Monolingual Hindi dictionary listing"
+  },
+  {
+   "term": "दाना (संज्ञा, पुल्लिंग)",
+   "source": "Hindwi Dictionary — दाना के हिंदी अर्थ (single grain or seed of cereal borne in an ear or pod)",
+   "discipline": "General Lexicography / Agriculture",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-daanaa",
+   "usage_type": "Monolingual Hindi dictionary listing"
+  },
+  {
+   "term": "दाना (पु∘) / गरी (स्त्री∘) / बीज (पु∘) / गूदा (पु∘)",
+   "source": "Shabdkosh English-Hindi Dictionary (Entry: kernel)",
+   "discipline": "General Lexicography",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/kernel/kernel-meaning-in-hindi",
+   "usage_type": "Bilingual dictionary listing"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "गिरी के हिंदी अर्थ (girii meaning in Hindi)",
+   "year": null,
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-girii",
+   "source_type": "Online Hindi dictionary (factual equivalent and gender noted only)",
+   "claim_supported": "Attests 'गिरी' as a feminine noun denoting the edible inner pulp extracted from cracked nut or fruit seeds, alongside variant 'गरी'."
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "दाना के हिंदी अर्थ (daanaa meaning in Hindi)",
+   "year": null,
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-daanaa",
+   "source_type": "Online Hindi dictionary (factual equivalent and gender noted only)",
+   "claim_supported": "Attests 'दाना' as a Persian-origin masculine noun denoting a single grain or seed of a cereal crop."
+  },
+  {
+   "author_or_institution": "Shabdkosh.com",
+   "title": "kernel meaning in Hindi — English-Hindi Dictionary",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/kernel/kernel-meaning-in-hindi",
+   "source_type": "Online bilingual dictionary (factual equivalent noted only)",
+   "claim_supported": "Lists 'दाना (पु∘)', 'गरी (स्त्री∘)', 'बीज (पु∘)', and 'गूदा (पु∘)' for botanical 'kernel' (and illustrates automated MT error 'kernel corn -> कॉर्नियल')."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-29",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-29",
+ "verification_status": "Draft"
+}
