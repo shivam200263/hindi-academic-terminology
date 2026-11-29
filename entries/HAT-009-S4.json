@@ -1,0 +1,202 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-009",
+ "sense_id": "HAT-009-S4",
+ "english_term": "kernel",
+ "discipline": [
+  "Public Administration",
+  "Humanities"
+ ],
+ "subdiscipline": [
+  "Official Language Translation",
+  "Academic Discourse",
+  "Policy Analysis"
+ ],
+ "definition_english": "The central, essential, or most substantive part of a message, argument, policy proposal, or idea, stripped of peripheral details.",
+ "definition_hindi": "किसी संदेश, तर्क, नीति-प्रस्ताव या विचार का बाह्य विस्तार से पृथक किया गया सबसे आवश्यक और केंद्रीय आशय।",
+ "preferred_hindi_equivalent": "सार",
+ "alternative_hindi_equivalents": [
+  "सारतत्व",
+  "मूल तत्व",
+  "मर्म"
+ ],
+ "english_lexical_cluster": [
+  "essence",
+  "gist",
+  "crux",
+  "pith",
+  "core",
+  "summary"
+ ],
+ "hindi_lexical_cluster": [
+  "सारतत्व",
+  "मूल तत्व",
+  "मर्म",
+  "सारांश",
+  "निचोड़",
+  "केंद्रबिंदु"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "सार",
+   "transliteration": "sāra",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "सारतत्व",
+   "transliteration": "sāratatva",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "मूल तत्व",
+   "transliteration": "mūla tatva",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "kernel",
+   "hindi_equivalent": "मर्म",
+   "transliteration": "marma",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Limited"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "सार (kernel)",
+   "term_b": "सारांश (summary)",
+   "difference": "सार किसी संदेश या तर्क के भीतर निहित एकमात्र निर्णायक मूल आशय को दर्शाता है, जबकि सारांश पूरे दस्तावेज़ के सभी प्रमुख अनुभागों के संक्षिप्त विवरण को संदर्भित करता है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/ˈkɜːrnəl/), typically used in the singular genitive frame 'the kernel of [NP]' or 'a kernel of truth', representing a figurative extension from the inner seed core to the essential point of a text or claim.",
+  "hindi": "संस्कृत तत्सम अकारान्त पुल्लिंग भाववाचक संज्ञा ('सार', सामान्यतः एकवचन में प्रयुक्त); संबंध कारक में पुल्लिंग परसर्ग 'का' लेती है ('संदेश का सार', 'बहस का सार') तथा प्रशासनिक व अकादमिक प्रयुक्ति में तटस्थ स्वर बनाए रखती है।"
+ },
+ "grammatical_metadata": {
+  "status": "Preliminary",
+  "english": {
+   "lemma": "kernel",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "countability": "countable",
+   "number": "usually singular",
+   "inflections": [
+    "kernel",
+    "kernels"
+   ],
+   "collocations": [
+    "kernel of the message",
+    "kernel of truth",
+    "kernel of the argument",
+    "kernel of the debate"
+   ]
+  },
+  "hindi": {
+   "lemma": "सार",
+   "part_of_speech": [
+    "NOUN"
+   ],
+   "noun_type": "भाववाचक संज्ञा",
+   "gender": "पुल्लिंग",
+   "number": "प्रायः एकवचन",
+   "declension": "अकारान्त पुल्लिंग (सामान्यतः एकवचन में अपरिवर्तित)",
+   "postpositions": [
+    "का",
+    "की",
+    "के",
+    "में",
+    "से",
+    "को"
+   ],
+   "collocations": [
+    "संदेश का सार",
+    "बहस का सार",
+    "तर्क का सार",
+    "सार स्पष्ट करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "Figurative 'kernel' isolates the indispensable core proposition of a statement, directive, or thesis—contrasting with both superfluous detail and a broader section-by-section summary. In Hindi administrative and academic prose, 'सार' delivers neutral precision, whereas 'मर्म' adds literary or philosophical emotional weight, and cross-sense borrowings like 'कर्नेल', 'अष्टि', or 'गिरी' cause severe semantic errors.",
+ "existing_usage": [
+  {
+   "term": "सार",
+   "source": "Hindi Wiktionary: सरल प्रशासनिक अंग्रेजी-हिन्दी वाक्य कोश ('The kernel of the message is that peace process should not be disrupted.' / 'संदेश का सार यह है कि शांति प्रक्रिया को बाधित नहीं किया जाना चाहिए।')",
+   "discipline": "Public Administration",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%B0%E0%A4%B2_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A5%8B%E0%A4%B6",
+   "usage_type": "Administrative bilingual sentence glossary"
+  },
+  {
+   "term": "सार (पु∘)",
+   "source": "Shabdkosh English-Hindi Dictionary (Entry: kernel)",
+   "discipline": "General Lexicography",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/kernel/kernel-meaning-in-hindi",
+   "usage_type": "Bilingual dictionary listing"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Hindi Wiktionary Contributors",
+   "title": "विक्षनरी:सरल प्रशासनिक अंग्रेजी-हिन्दी वाक्य कोश",
+   "year": null,
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%B0%E0%A4%B2_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A5%8B%E0%A4%B6",
+   "source_type": "Open bilingual administrative sentence repository (CC BY-SA 4.0)",
+   "claim_supported": "Attests 'सार' as the Hindi administrative equivalent of 'kernel' in official message-summary discourse."
+  },
+  {
+   "author_or_institution": "Shabdkosh.com",
+   "title": "kernel meaning in Hindi — English-Hindi Dictionary",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/kernel/kernel-meaning-in-hindi",
+   "source_type": "Online bilingual dictionary (factual equivalent noted only)",
+   "claim_supported": "Lists 'सार' (masculine noun), 'तत्व', 'मूल', and 'आधार' among Hindi noun equivalents for 'kernel'."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-29",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-29",
+ "verification_status": "Draft"
+}
