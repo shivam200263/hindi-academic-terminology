@@ -3,6 +3,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 from jsonschema import Draft202012Validator
 
@@ -28,7 +29,14 @@ def walk(obj, path=""):
             yield from walk(v, f"{path}[{i}]")
 
 
+def check_nfc(obj, where):
+    s = json.dumps(obj, ensure_ascii=False)
+    if unicodedata.normalize("NFC", s) != s:
+        warnings.append(f"{where}: text is not NFC-normalised (build.py fixes the output)")
+
+
 def check_labels(obj, where):
+    check_nfc(obj, where)
     for path, key, val in walk(obj):
         if key in LABELS and isinstance(val, str) and val not in LABELS[key]:
             errors.append(f"{where} {path}: '{val}' not in {LABELS[key]}")
@@ -95,6 +103,8 @@ for f in sorted(glob.glob(os.path.join(ROOT, "sentences", "original", "*.jsonl")
             seen.add(sid)
             if isinstance(sid, str) and not sid.startswith(stem):
                 warnings.append(f"{where}: sentence_id '{sid}' does not start with {stem}")
+            if rec.get("correct") is False and not rec.get("correct_hi"):
+                warnings.append(f"{where}: negative row missing correct_hi")
             if rec.get("correct") is True:
                 tgt = rec.get("target_hi") or ""
                 for w in rec.get("forbidden_hi") or []:
