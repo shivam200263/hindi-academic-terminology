@@ -1,0 +1,236 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-010",
+ "sense_id": "HAT-010-S2",
+ "english_term": "plaintiff",
+ "discipline": [
+  "History",
+  "Literature",
+  "Humanities"
+ ],
+ "subdiscipline": [
+  "Legal History",
+  "Literary Studies",
+  "Administrative History"
+ ],
+ "definition_english": "A complainant or supplicant who presents a formal grievance, lament, or plea for justice before a sovereign, magistrate, or literary tribunal outside modern statutory civil procedure.",
+ "definition_hindi": "वह शिकायतकर्ता या याचक जो आधुनिक सांविधिक सिविल प्रक्रिया से इतर किसी शासक, दंडाधिकारी या साहित्यिक न्यायपीठ के समक्ष औपचारिक परिवाद, करुण पुकार या न्याय की गुहार प्रस्तुत करता है।",
+ "preferred_hindi_equivalent": "फ़रियादी",
+ "alternative_hindi_equivalents": [
+  "अर्थी",
+  "परिवादी",
+  "मुद्दई"
+ ],
+ "english_lexical_cluster": [
+  "complainant",
+  "supplicant",
+  "petitioner",
+  "accuser",
+  "suitor"
+ ],
+ "hindi_lexical_cluster": [
+  "फ़रियादी",
+  "अर्थी",
+  "परिवादी",
+  "मुद्दई",
+  "दादतलब"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "फ़रियादी",
+   "transliteration": "fariyādī",
+   "relationship": "Preferred (historical and literary register)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Hindi dictionaries and classical/modern Hindi drama and historical writing"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "अर्थी",
+   "transliteration": "arthī",
+   "relationship": "Alternative (Tatsama)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in bilingual dictionaries; ambiguous due to feminine homograph अर्थी (funeral bier)"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "परिवादी",
+   "transliteration": "parivādī",
+   "relationship": "Contextual alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in administrative and quasi-judicial usage for a formal complainant"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "मुद्दई",
+   "transliteration": "muddaī",
+   "relationship": "Alternative (Perso-Arabic)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Traditional court-register term for an accuser or complainant"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "फ़रियादी",
+   "term_b": "वादी",
+   "difference": "फ़रियादी denotes a supplicant or grievant appealing for justice in historical, literary, or pre-modern governance settings, whereas वादी is restricted to the technical statutory role of a civil litigant under modern procedural codes."
+  },
+  {
+   "term_a": "फ़रियादी",
+   "term_b": "अर्थी",
+   "difference": "फ़रियादी unambiguously denotes a complainant or justice-seeker, whereas masculine अर्थी ('supplicant/seeker', from अर्थ + इन्) shares an identical surface form with the common feminine noun अर्थी ('funeral bier'), creating severe WSD and comprehension risk."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable common noun (and archaic attributive adjective, variant 'plaintive') derived via Anglo-Norman 'plaintif' (complaining, aggrieved) from Old French 'plaint' (lament, grievance), tracing to Latin 'plangere' (to beat the breast in grief, lament). In historical and literary texts, it retains the broader sense of a grievant or supplicant seeking redress.",
+  "hindi": "Perso-Arabic loanword 'फ़रियादी' (fariyādī), formed from Persian 'फ़रियाद' (faryād, cry for help/complaint) + agentive/relational suffix '-ई' (-ī). Functions primarily as a masculine countable noun (ईकारान्त पुल्लिंग: direct singular/plural 'फ़रियादी', oblique plural 'फ़रियादियों') and occasionally as a relational adjective ('फ़रियाद-संबंधी')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "plaintiff",
+   "part_of_speech": [
+    "noun",
+    "adjective"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "plaintiffs",
+    "plaintiff's",
+    "plaintiffs'"
+   ],
+   "syntactic_patterns": [
+    "the plaintiff appeals for redress",
+    "plaintiff before the royal court"
+   ]
+  },
+  "hindi": {
+   "lemma": "फ़रियादी",
+   "part_of_speech": [
+    "संज्ञा",
+    "विशेषण"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "masculine (पुल्लिंग)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "ईकारान्त पुल्लिंग (direct: फ़रियादी; oblique singular: फ़रियादी; oblique plural: फ़रियादियों)",
+   "postpositions": [
+    "ने",
+    "को",
+    "का",
+    "की",
+    "के",
+    "द्वारा"
+   ]
+  }
+ },
+ "conceptual_analysis": "Before modern statutory procedure narrowed 'plaintiff' to the initiating party in a civil suit (S1), the word denoted any aggrieved complainant or supplicant lodging a formal plaint or lament before an authority or moral tribunal (S2). Translating this historical, literary, or pre-modern administrative sense requires 'फ़रियादी' rather than 'वादी' to preserve the register of supplication and grievance.",
+ "existing_usage": [
+  {
+   "term": "फ़रियादी",
+   "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+   "author": "Rekhta Foundation / Hindwi",
+   "discipline": "Lexicography / Literature",
+   "context": "Defined as 'फ़रियाद करनेवाला, नालिश करनेवाला, अपने दुःख के परिहार के लिए प्रार्थना करनेवाला'",
+   "usage_type": "Dictionary terminology",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-fariyaadii"
+  },
+  {
+   "term": "फ़रियादी",
+   "publication": "अंधेर-नगरी (Andher Nagari) by Bharatendu Harishchandra",
+   "author": "Bharatendu Harishchandra (hosted on Hindwi)",
+   "discipline": "Literature / Drama",
+   "context": "Dramatic character role ('फ़रियादी—दोहाई है महाराज दोहाई है! हमारा न्याय होय।') representing a complainant appealing to a ruler",
+   "usage_type": "Literary attestation",
+   "url": "https://www.hindwi.org/Play/andher-nagri-chaupatt-raja-take-ser-bhaji-take-ser-khaja-bharatendu-harishchandra-play"
+  },
+  {
+   "term": "अर्थी",
+   "publication": "Shabdkosh English-Hindi Dictionary",
+   "author": "Shabdkosh",
+   "discipline": "Lexicography",
+   "context": "Listed as secondary noun equivalent for 'plaintiff' alongside 'वादी', 'अभियोक्ता', and 'मुद्दई' (with 'फरियादी' listed under synonym 'complainant')",
+   "usage_type": "Dictionary terminology",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/plaintiff/plaintiff-meaning-in-hindi"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "फ़रियादी के हिंदी अर्थ | fariyaadii meaning in Hindi",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-fariyaadii",
+   "source_type": "Monolingual Hindi dictionary",
+   "claim_supported": "Definition of 'फ़रियादी' as a supplicant/complainant seeking redress of grievance",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "अंधेर-नगरी - नाटक (Bharatendu Harishchandra)",
+   "url": "https://www.hindwi.org/Play/andher-nagri-chaupatt-raja-take-ser-bhaji-take-ser-khaja-bharatendu-harishchandra-play",
+   "source_type": "Literary text archive",
+   "claim_supported": "Literary and dramatic usage of 'फ़रियादी' for a petitioner appealing for royal justice",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "अर्थी के हिंदी अर्थ | arthii meaning in Hindi",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-arthii",
+   "source_type": "Monolingual Hindi dictionary",
+   "claim_supported": "Attestation of 'अर्थी' as 'seeker/supplicant' and homograph ambiguity with 'funeral bier'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "plaintiff meaning in Hindi - Shabdkosh.com",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/plaintiff/plaintiff-meaning-in-hindi",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Attestation of 'अर्थी' and 'फरियादी' in the broader 'plaintiff/complainant' cluster",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-30",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-30",
+ "verification_status": "Draft"
+}
