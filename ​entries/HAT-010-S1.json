@@ -1,0 +1,224 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-010",
+ "sense_id": "HAT-010-S1",
+ "english_term": "plaintiff",
+ "discipline": [
+  "Law"
+ ],
+ "subdiscipline": [
+  "Civil Procedure",
+  "Litigation",
+  "Jurisprudence"
+ ],
+ "definition_english": "A person or legal entity that initiates a civil lawsuit in a court of law by filing a plaint to seek a legal or equitable remedy against a defendant.",
+ "definition_hindi": "वह व्यक्ति या विधिक इकाई जो प्रतिवादी के विरुद्ध विधिक या साम्यापूर्ण उपचार प्राप्त करने के लिए न्यायालय में वाद-पत्र प्रस्तुत कर सिविल वाद प्रारंभ करती है।",
+ "preferred_hindi_equivalent": "वादी",
+ "alternative_hindi_equivalents": [
+  "अभियोक्ता",
+  "मुद्दई",
+  "अर्थी"
+ ],
+ "english_lexical_cluster": [
+  "claimant",
+  "petitioner",
+  "complainant",
+  "suitor",
+  "litigant"
+ ],
+ "hindi_lexical_cluster": [
+  "वादी",
+  "अभियोक्ता",
+  "मुद्दई",
+  "अर्थी",
+  "याचिकाकर्ता"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "वादी",
+   "transliteration": "vādī",
+   "relationship": "Preferred (statutory and academic standard)",
+   "semantic_accuracy": "High",
+   "usage_status": "Established in Indian statutory drafting and legal glossaries"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "अभियोक्ता",
+   "transliteration": "abhiyoktā",
+   "relationship": "Alternative (Tatsama)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in bilingual dictionaries; overlaps with prosecutor/accuser"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "मुद्दई",
+   "transliteration": "muddaī",
+   "relationship": "Alternative (Perso-Arabic)",
+   "semantic_accuracy": "High",
+   "usage_status": "Traditional court-register term; less preferred in modern statutory Hindi"
+  },
+  {
+   "english_term": "plaintiff",
+   "hindi_equivalent": "अर्थी",
+   "transliteration": "arthī",
+   "relationship": "Contextual alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in dictionaries; broader sense of applicant or supplicant"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "वादी",
+   "term_b": "मुद्दई",
+   "difference": "वादी (Tatsama) is the mandatory statutory and academic standard in Indian civil procedure (paired symmetrically with प्रतिवादी), whereas मुद्दई (Perso-Arabic) reflects older colonial-era district court parlance."
+  },
+  {
+   "term_a": "वादी",
+   "term_b": "अभियोक्ता",
+   "difference": "वादी denotes strictly the party bringing a civil suit (वाद), whereas अभियोक्ता carries criminal-prosecution overtones ('accuser/prosecutor') and risks domain confusion."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable common noun derived via Anglo-Norman 'plaintif' (complaining, aggrieved) from Old French 'plaint' (complaint, lament), ultimately from Latin 'plangere' (to lament, strike the breast). Inflects regularly for plural ('plaintiffs') and possessive ('plaintiff's', 'plaintiffs'').",
+  "hindi": "Tatsama masculine noun 'वादी' (vādī), formed from Sanskrit root 'वद्' (vad, to speak/assert) + 'णिच्' + 'णिनि' (-in suffix, 'one who asserts/pleads a cause'). Ends in दीर्घ ईकारान्त (-ī), remaining invariant in direct singular and plural ('वादी') and taking oblique plural 'वादियों' before postpositions ('ने', 'को', 'का', 'द्वारा')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "plaintiff",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "plaintiffs",
+    "plaintiff's",
+    "plaintiffs'"
+   ],
+   "syntactic_patterns": [
+    "the plaintiff files a suit against the defendant",
+    "judgment for the plaintiff"
+   ]
+  },
+  "hindi": {
+   "lemma": "वादी",
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "masculine (पुल्लिंग)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "ईकारान्त पुल्लिंग (direct: वादी; oblique singular: वादी; oblique plural: वादियों)",
+   "postpositions": [
+    "ने",
+    "को",
+    "का",
+    "की",
+    "के",
+    "द्वारा"
+   ]
+  }
+ },
+ "conceptual_analysis": "In adversarial and statutory civil procedure, 'plaintiff' identifies the initiating party who files a plaint (वाद-पत्र) alleging infringement of a civil right, standing in direct procedural opposition to the 'defendant' (प्रतिवादी). It must be strictly separated from criminal complainants or prosecutors (परिवादी / अभियोजक) and constitutional writ petitioners (याचिकाकर्ता).",
+ "existing_usage": [
+  {
+   "term": "वादी",
+   "publication": "विधि शब्दावली (Legal Glossary)",
+   "author": "Legislative Department, Ministry of Law and Justice, Government of India",
+   "discipline": "Law",
+   "context": "Standard statutory equivalent for 'plaintiff'",
+   "usage_type": "Official terminology (cited via Hindi Wiktionary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80"
+  },
+  {
+   "term": "वादी",
+   "publication": "Shabdkosh English-Hindi Dictionary",
+   "author": "Shabdkosh",
+   "discipline": "Law / General",
+   "context": "Listed as primary masculine noun equivalent for 'plaintiff' alongside अर्थी, अभियोक्ता, मुद्दई",
+   "usage_type": "Dictionary terminology",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/plaintiff/plaintiff-meaning-in-hindi"
+  },
+  {
+   "term": "वादी",
+   "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+   "author": "Rekhta Foundation / Hindwi",
+   "discipline": "Law / Lexicography",
+   "context": "Defined as 'व्यवहार में किसी के प्रति कोई अभियोग चलाने वाला, मुकदमा लाने वाला, फरियादी, मुद्दई'",
+   "usage_type": "Dictionary terminology",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vaadii-1"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ESTABLISHED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Established",
+ "evidence_strength": "Strong",
+ "references": [
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice (via Hindi Wiktionary)",
+   "title": "विक्षनरी:विधि शब्दावली (Vidhi Shabdavali)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "source_type": "Official legal glossary index",
+   "claim_supported": "Official statutory mapping of 'plaintiff' to 'वादी'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "plaintiff meaning in Hindi - Shabdkosh.com",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/plaintiff/plaintiff-meaning-in-hindi",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Attestation of 'वादी' (masc.) and alternatives 'अर्थी', 'अभियोक्ता', 'मुद्दई'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "वादी के हिंदी अर्थ | vaadii meaning in Hindi",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vaadii-1",
+   "source_type": "Monolingual Hindi dictionary",
+   "claim_supported": "Grammatical gender (संज्ञा, पुल्लिंग) and civil-litigation sense of 'वादी'",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct CSTT Shabd portal (shabd.education.gov.in) entry lookup",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-11-29",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-11-29",
+ "verification_status": "Draft"
+}
