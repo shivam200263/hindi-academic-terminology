@@ -1,0 +1,201 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-011",
+ "sense_id": "HAT-011-S1",
+ "english_term": "pro-rata",
+ "discipline": [
+  "Law",
+  "Finance",
+  "Public Administration"
+ ],
+ "subdiscipline": [
+  "Contract Law",
+  "Corporate Finance",
+  "Service Rules and Payroll"
+ ],
+ "definition_english": "In proportion, or according to an exact calculable share, rate, or fraction of a whole.",
+ "definition_hindi": "नियत अनुपात में, या संपूर्ण राशि के किसी सटीक गणनीय अंश, दर अथवा भाग के अनुसार।",
+ "preferred_hindi_equivalent": "यथानुपात",
+ "alternative_hindi_equivalents": [
+  "अनुपात में",
+  "अनुपातानुसार",
+  "अनुपात से"
+ ],
+ "english_lexical_cluster": [
+  "proportionately",
+  "proportionally",
+  "ratably",
+  "in proportion",
+  "pari passu"
+ ],
+ "hindi_lexical_cluster": [
+  "यथानुपात",
+  "अनुपात में",
+  "अनुपातानुसार",
+  "समानुपात में",
+  "यथांश"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "यथानुपात",
+   "transliteration": "yathānupāta",
+   "relationship": "Preferred (attested)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "अनुपात में",
+   "transliteration": "anupāta meṃ",
+   "relationship": "Alternative (analytical)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "अनुपातानुसार",
+   "transliteration": "anupātānusāra",
+   "relationship": "Alternative (formal)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "यथानुपात (pro-rata)",
+   "term_b": "समान रूप से (equally / pari passu)",
+   "difference": "यथानुपात का अर्थ किसी पूर्वनिर्धारित अंश, अवधि या योगदान के अनुपात में वितरण करना है, जबकि समान रूप से (equally) का अर्थ योगदान या अवधि पर ध्यान दिए बिना सभी को बराबर भाग देना है।"
+  },
+  {
+   "term_a": "यथानुपात (adverbial pro-rata)",
+   "term_b": "आनुपातिक (adjectival proportional)",
+   "difference": "यथानुपात अव्ययीभाव समास होने के कारण मुख्यतः क्रिया-विशेषण (जैसे 'यथानुपात भुगतान किया जाएगा') के रूप में प्रयुक्त होता है, जबकि आनुपातिक विशेषण के रूप में संज्ञा की विशेषता बताता है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Borrowed from Medieval Latin 'pro rata (parte)' meaning 'according to the calculated share', functioning adverbially (often post-verbally or in prepositional phrases like 'on a pro-rata basis') with hyphenated ('pro-rata') and open ('pro rata') orthographic variants.",
+  "hindi": "संस्कृत तत्सम अव्ययीभाव समास 'यथानुपात' (यथा + अनुपात, अर्थात् 'अनुपात के अनुसार'), जो अविकारी (अव्यय) होने के कारण लिंग, वचन या कारक से प्रभावित नहीं होता और क्रिया की रीति को स्पष्ट करता है।"
+ },
+ "grammatical_metadata": {
+  "status": "Attested",
+  "english": {
+   "lemma": "pro-rata",
+   "orthographic_variants": [
+    "pro-rata",
+    "pro rata"
+   ],
+   "part_of_speech": [
+    "adverb"
+   ],
+   "etymology": "Medieval Latin 'pro rata (parte)' ('according to the calculated part')"
+  },
+  "hindi": {
+   "lemma": "यथानुपात",
+   "part_of_speech": [
+    "adverb",
+    "indeclinable"
+   ],
+   "compound_type": "अव्ययीभाव समास (यथा + अनुपात)",
+   "lexical_stratum": "तत्सम (Tatsama)",
+   "gender": "invariable",
+   "number": "invariable",
+   "transliteration_iso15919": "yathānupāta"
+  }
+ },
+ "conceptual_analysis": "Pro-rata allocation ensures mathematical fairness when a partial period, partial contribution, or oversubscribed pool requires scaling an entitlement or liability linearly relative to the total.",
+ "existing_usage": [
+  {
+   "term": "यथानुपात",
+   "source": "विक्षनरी: विधि शब्दावली (Hindi Wiktionary Legal Glossary)",
+   "context": "Pro rata — यथानुपात",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80"
+  },
+  {
+   "term": "यथानुपात",
+   "source": "विक्षनरी: प्रशासनिक शब्दावली (लघु) (Hindi Wiktionary Administrative Glossary)",
+   "context": "Pro rata — यथानुपात",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%B2%E0%A4%98%E0%A5%81)"
+  },
+  {
+   "term": "यथानुपात",
+   "source": "हिन्दवी शब्दकोश (Hindwi Dictionary)",
+   "context": "यथानुपात — नियत अनुपात में; अनुपात के अनुसार",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-yathaanupaat"
+  },
+  {
+   "term": "यथानुपात / अनुपात में / अनुपात से",
+   "source": "Shabdkosh English–Hindi Dictionary",
+   "context": "pro rata (adverb) — यथानुपात, अनुपात से, अनुपात में",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/pro%20rata/pro%20rata-meaning-in-hindi"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "institution_or_publisher": "Hindi Wiktionary (Wikimedia Foundation)",
+   "title": "विक्षनरी: विधि शब्दावली (Legal Glossary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "licence": "CC BY-SA 4.0",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Hindi Wiktionary (Wikimedia Foundation)",
+   "title": "विक्षनरी: प्रशासनिक शब्दावली (लघु) (Administrative Glossary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%B2%E0%A4%98%E0%A5%81)",
+   "licence": "CC BY-SA 4.0",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Rekhta Foundation (Hindwi)",
+   "title": "हिन्दवी शब्दकोश: यथानुपात",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-yathaanupaat",
+   "licence": "Proprietary (factual lexical attestation cited)",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Shabdkosh",
+   "title": "pro rata meaning in Hindi",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/pro%20rata/pro%20rata-meaning-in-hindi",
+   "licence": "Proprietary (factual lexical attestation cited)",
+   "verification_status": "Verified live"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct CSTT portal entry verification (shabd.education.gov.in)",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-01",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-01",
+ "verification_status": "Draft"
+}
