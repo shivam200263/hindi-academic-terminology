@@ -1,0 +1,209 @@
+​{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-011",
+ "sense_id": "HAT-011-S2",
+ "english_term": "pro-rata",
+ "discipline": [
+  "Law",
+  "Finance",
+  "Public Administration"
+ ],
+ "subdiscipline": [
+  "Service Rules and Pension",
+  "Corporate Finance",
+  "Taxation and Accounting"
+ ],
+ "definition_english": "Calculated, distributed, or assessed proportionally according to a fixed share, period of service, or fraction of a whole.",
+ "definition_hindi": "किसी निश्चित अंश, सेवा अवधि या संपूर्ण राशि के भाग के अनुसार आनुपातिक रूप से संगणित, वितरित या निर्धारित।",
+ "preferred_hindi_equivalent": "यथानुपात",
+ "alternative_hindi_equivalents": [
+  "आनुपातिक",
+  "अनुपात-आधारित",
+  "समानुपाती"
+ ],
+ "english_lexical_cluster": [
+  "proportional",
+  "proportionate",
+  "ratable",
+  "prorated",
+  "commensurate"
+ ],
+ "hindi_lexical_cluster": [
+  "यथानुपात",
+  "आनुपातिक",
+  "समानुपाती",
+  "अनुपाती",
+  "अनुपात-आधारित"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "यथानुपात",
+   "transliteration": "yathānupāta",
+   "relationship": "Preferred (attested)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "आनुपातिक",
+   "transliteration": "ānupātika",
+   "relationship": "Alternative (adjectival)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "pro-rata",
+   "hindi_equivalent": "अनुपात-आधारित",
+   "transliteration": "anupāta-ādhārita",
+   "relationship": "Alternative (explanatory)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "यथानुपात (attributive adjective)",
+   "term_b": "आनुपातिक (proportional)",
+   "difference": "यथानुपात प्रशासनिक और विधिक हिंदी के स्थिर पदबंधों (जैसे 'यथानुपात आधार', 'यथानुपात पेंशन', 'यथानुपात आबंटन') में प्रयुक्त होता है, जबकि आनुपातिक सामान्य वित्तीय और सांख्यिकीय संदर्भों में संज्ञा की आनुपातिक प्रकृति बताने वाला व्यापक विशेषण है।"
+  },
+  {
+   "term_a": "यथानुपात / आनुपातिक (pro-rata)",
+   "term_b": "समान (equal)",
+   "difference": "यथानुपात और आनुपातिक किसी पूर्वनिर्धारित अंश या अवधि के अनुसार भारित भाग को दर्शाते हैं, जबकि समान (equal) सभी पक्षों को बिना किसी अनुपात-गणना के बराबर हिस्सा देने का संकेत देता है।"
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Attributive classifying adjective derived from Medieval Latin 'pro rata (parte)', positioned pre-nominally before nouns of entitlement, obligation, or basis (e.g., 'pro-rata basis', 'pro-rata pension', 'pro-rata share') and non-gradable in standard legal and financial usage.",
+  "hindi": "संस्कृत तत्सम अव्ययीभाव समास 'यथानुपात' (यथा + अनुपात) जिसे हिन्दवी शब्दकोश में 'विशेषण' के रूप में भी वर्गीकृत किया गया है, तथा तद्धित प्रत्यय '-इक' से निर्मित तत्सम विशेषण 'आनुपातिक' (अनुपात + इक)। दोनों ही अविकारी विशेषण हैं और विशेष्य संज्ञा के लिंग या वचन के अनुसार परिवर्तित नहीं होते।"
+ },
+ "grammatical_metadata": {
+  "status": "Attested",
+  "english": {
+   "lemma": "pro-rata",
+   "orthographic_variants": [
+    "pro-rata",
+    "pro rata"
+   ],
+   "part_of_speech": [
+    "adjective"
+   ],
+   "gradability": "non-gradable",
+   "syntactic_position": "attributive"
+  },
+  "hindi": {
+   "lemma": "यथानुपात",
+   "part_of_speech": [
+    "adjective",
+    "indeclinable"
+   ],
+   "compound_type": "अव्ययीभाव समास (यथा + अनुपात)",
+   "lexical_stratum": "तत्सम (Tatsama)",
+   "gender": "invariable",
+   "number": "invariable",
+   "transliteration_iso15919": "yathānupāta"
+  }
+ },
+ "conceptual_analysis": "As an attributive modifier, 'pro-rata' qualifies nouns denoting rights, liabilities, distributions, or calculation bases (such as 'pro-rata basis', 'pro-rata pension', 'pro-rata allotment', and 'pro-rata dividend') to specify that the magnitude of the modified noun scales linearly with a fractional share or time period.",
+ "existing_usage": [
+  {
+   "term": "यथानुपात",
+   "source": "हिन्दवी शब्दकोश (Hindwi Dictionary)",
+   "context": "यथानुपात (शब्दभेद: विशेषण) — नियत अनुपात में; अनुपात के अनुसार",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-yathaanupaat"
+  },
+  {
+   "term": "आनुपातिक",
+   "source": "हिन्दवी शब्दकोश (Hindwi Dictionary)",
+   "context": "आनुपातिक (शब्दभेद: विशेषण) — अनुपात के विचार या दृष्टि से होने वाला; अनुपात संबंधी, अनुपात का",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aanupaatik"
+  },
+  {
+   "term": "यथानुपात",
+   "source": "विक्षनरी: विधि शब्दावली (Hindi Wiktionary Legal Glossary)",
+   "context": "Pro rata — यथानुपात",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80"
+  },
+  {
+   "term": "यथानुपात",
+   "source": "विक्षनरी: प्रशासनिक शब्दावली (लघु) (Hindi Wiktionary Administrative Glossary)",
+   "context": "Pro rata — यथानुपात",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%B2%E0%A4%98%E0%A5%81)"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "institution_or_publisher": "Rekhta Foundation (Hindwi)",
+   "title": "हिन्दवी शब्दकोश: यथानुपात",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-yathaanupaat",
+   "licence": "Proprietary (factual lexical attestation cited)",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Rekhta Foundation (Hindwi)",
+   "title": "हिन्दवी शब्दकोश: आनुपातिक",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aanupaatik",
+   "licence": "Proprietary (factual lexical attestation cited)",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Hindi Wiktionary (Wikimedia Foundation)",
+   "title": "विक्षनरी: विधि शब्दावली (Legal Glossary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "licence": "CC BY-SA 4.0",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Hindi Wiktionary (Wikimedia Foundation)",
+   "title": "विक्षनरी: प्रशासनिक शब्दावली (लघु) (Administrative Glossary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%B2%E0%A4%98%E0%A5%81)",
+   "licence": "CC BY-SA 4.0",
+   "verification_status": "Verified live"
+  },
+  {
+   "institution_or_publisher": "Shabdkosh",
+   "title": "pro rata meaning in Hindi",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/pro%20rata/pro%20rata-meaning-in-hindi",
+   "licence": "Proprietary (factual lexical attestation cited)",
+   "verification_status": "Verified live"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct CSTT portal entry verification (shabd.education.gov.in)",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-01",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-01",
+ "verification_status": "Draft"
+}
