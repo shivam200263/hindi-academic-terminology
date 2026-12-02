@@ -1,0 +1,215 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-012",
+ "sense_id": "HAT-012-S4",
+ "english_term": "proxy",
+ "discipline": [
+  "International Relations",
+  "Security Studies",
+  "Strategic Studies"
+ ],
+ "subdiscipline": [
+  "Proxy Warfare",
+  "Asymmetric Conflict",
+  "Geopolitics"
+ ],
+ "definition_english": "A state, militia, or non-state armed actor acting as an indirect agent on behalf of an external sponsor in geopolitical or military conflict, or an indirect conflict waged through such surrogates.",
+ "definition_hindi": "भू-राजनीतिक या सैन्य संघर्ष में किसी बाह्य प्रायोजक की ओर से अप्रत्यक्ष अभिकर्ता के रूप में कार्य करने वाला राज्य, मिलिशिया या गैर-राज्य सशस्त्र कर्ता, अथवा ऐसे छद्म अभिकर्ताओं के माध्यम से लड़ा जाने वाला अप्रत्यक्ष संघर्ष।",
+ "preferred_hindi_equivalent": "छद्म",
+ "alternative_hindi_equivalents": [
+  "प्रॉक्सी",
+  "छद्म अभिकर्ता",
+  "परोक्ष प्रतिनिधि"
+ ],
+ "english_lexical_cluster": [
+  "proxy war",
+  "surrogate actor",
+  "client state",
+  "asymmetric warfare",
+  "covert sponsorship",
+  "irregular militia"
+ ],
+ "hindi_lexical_cluster": [
+  "छद्म युद्ध",
+  "प्रॉक्सी वॉर",
+  "छद्म अभिकर्ता",
+  "आश्रित राज्य",
+  "परोक्ष संघर्ष",
+  "असममित युद्ध"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "छद्म",
+   "transliteration": "chadma",
+   "relationship": "Preferred (established strategic and official attributive equivalent)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रॉक्सी",
+   "transliteration": "prŏksī",
+   "relationship": "Transliterated loanword (attested in strategic discourse and countable actor references)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "छद्म अभिकर्ता",
+   "transliteration": "chadma abhikartā",
+   "relationship": "Explicit agent-focused noun phrase equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "परोक्ष प्रतिनिधि",
+   "transliteration": "parokṣa pratinidhi",
+   "relationship": "Descriptive surrogate-actor equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Limited"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "छद्म",
+   "term_b": "प्रॉक्सी",
+   "difference": "छद्म (tatsama modifier denoting covert or indirect substitution) is the established official and academic Hindi component in compounds such as छद्म युद्ध (proxy war) and छद्म संघर्ष (proxy conflict), whereas प्रॉक्सी functions both in borrowed compounds (प्रॉक्सी वॉर) and as an independent countable noun denoting a surrogate actor."
+  },
+  {
+   "term_a": "छद्म",
+   "term_b": "परोक्षी",
+   "difference": "छद्म denotes covert, indirect, or surrogate agency in warfare and geopolitics, whereas परोक्षी denotes a legally and transparently authorized human voting or meeting substitute in company and electoral law."
+  },
+  {
+   "term_a": "छद्म युद्ध",
+   "term_b": "गृहयुद्ध",
+   "difference": "छद्म युद्ध (proxy war) is an indirect conflict instigated or sustained by external rival powers through local or non-state surrogates, whereas गृहयुद्ध (civil war) is primarily an internal armed conflict between domestic factions within a single state."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: proxies) when referring to surrogate states or armed groups (e.g., 'regional proxies'), and extensively used as a noun adjunct in strategic compounds ('proxy war', 'proxy conflict', 'proxy force'); extended during the Cold War era from legal agency to geopolitical surrogacy.",
+  "hindi": "छद्म (chadma) is an invariant Sanskrit tatsama modifier (अविकारी विशेषण) occurring pre-nominally in compounds such as छद्म युद्ध (masculine singular, 'proxy war') and छद्म बलों (masculine plural oblique, 'proxy forces'); when denoting a standalone countable surrogate actor, Hindi pairs it with a head noun (छद्म अभिकर्ता) or employs the assimilated loanword प्रॉक्सी (plural oblique: प्रॉक्सियों)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "proxy",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "proxies"
+   ],
+   "syntactic_patterns": [
+    "proxy war",
+    "proxy conflict",
+    "regional proxies",
+    "act as a proxy"
+   ]
+  },
+  "hindi": {
+   "lemma": "छद्म",
+   "part_of_speech": [
+    "विशेषण",
+    "संज्ञा"
+   ],
+   "noun_type": "विशेषण-संज्ञा सामासिक पद",
+   "gender": "अविकारी विशेषण (सामासिक संज्ञा के अनुसार पुल्लिंग/स्त्रीलिंग)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "inflections": [
+    "छद्म (अविकारी विशेषण)",
+    "प्रॉक्सी / प्रॉक्सियों (आगत संज्ञा रूप)"
+   ],
+   "postpositions": [
+    "के माध्यम से",
+    "द्वारा",
+    "के खिलाफ",
+    "का",
+    "की",
+    "के"
+   ],
+   "syntactic_patterns": [
+    "छद्म युद्ध लड़ना",
+    "छद्म बलों का समर्थन करना",
+    "छद्म संघर्ष भड़काना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In international relations and security studies, proxy warfare enables rival states to project power, attrit adversaries, and contest regional influence while maintaining plausible deniability and avoiding the escalatory risks of direct conventional or nuclear confrontation.",
+ "existing_usage": [
+  {
+   "term": "छद्म युद्ध, प्रॉक्सी वॉर",
+   "source": "Press Information Bureau (PIB), Government of India — राष्ट्रीय कैडेट कोर (एनसीसी) रैली में प्रधानमंत्री के संबोधन का मूल पाठ (28 Jan 2020)",
+   "domain": "National Security",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1601042"
+  },
+  {
+   "term": "छद्म युद्ध, प्रॉक्सी युद्ध",
+   "source": "IGNOU eGyanKosh — इकाई 8: शीतयुद्ध की उत्पत्ति और उसके चरण (Origins and Phases of the Cold War, Dr. Ujjwal Ravidas)",
+   "domain": "International Relations",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/71327/1/Unit-8.pdf"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Press Information Bureau (पत्र सूचना कार्यालय), Government of India",
+   "title": "राष्ट्रीय कैडेट कोर (एनसीसी) रैली में प्रधानमंत्री के संबोधन का मूल पाठ (PRID 1601042)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1601042",
+   "claim_supported": "Attests 'छद्म युद्ध- proxy War' and 'प्रॉक्सी वॉर' in official Indian national security and counter-terrorism discourse."
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU — eGyanKosh), Dr. Ujjwal Ravidas",
+   "title": "इकाई 8: शीतयुद्ध की उत्पत्ति और उसके चरण",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/71327/1/Unit-8.pdf",
+   "claim_supported": "Attests 'छद्म युद्ध' and 'प्रॉक्सी युद्ध' in Hindi international relations coursework describing Cold War indirect conflicts."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct portal verification in CSTT Political Science and Defence Glossaries",
+  "Corpus frequency comparison between छद्म अभिकर्ता and प्रॉक्सी for standalone actor mentions",
+  "Expert strategic studies terminology review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-02",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-02",
+ "verification_status": "Draft"
+}
