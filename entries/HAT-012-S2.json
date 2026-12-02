@@ -1,0 +1,215 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-012",
+ "sense_id": "HAT-012-S2",
+ "english_term": "proxy",
+ "discipline": [
+  "Computer Science",
+  "Computer Networking",
+  "Cybersecurity"
+ ],
+ "subdiscipline": [
+  "Network Architecture",
+  "Distributed Systems",
+  "Information Security"
+ ],
+ "definition_english": "An intermediary server, gateway, or software component that intercepts and forwards network requests and responses between a client and a destination server to provide caching, traffic filtering, access control, or anonymity.",
+ "definition_hindi": "एक मध्यस्थ सर्वर, गेटवे या सॉफ़्टवेयर घटक जो कैशिंग, यातायात निस्यंदन, अभिगम नियंत्रण अथवा गुमनामी प्रदान करने के लिए क्लाइंट और गंतव्य सर्वर के बीच नेटवर्क अनुरोधों और प्रत्युत्तरों को ग्रहण तथा अग्रेषित करता है।",
+ "preferred_hindi_equivalent": "प्रॉक्सी",
+ "alternative_hindi_equivalents": [
+  "प्रॉक्सी सर्वर",
+  "मध्यस्थ सर्वर",
+  "प्रतिनिधि सर्वर"
+ ],
+ "english_lexical_cluster": [
+  "proxy server",
+  "reverse proxy",
+  "forward proxy",
+  "gateway",
+  "intermediary server",
+  "bastion host"
+ ],
+ "hindi_lexical_cluster": [
+  "प्रॉक्सी सर्वर",
+  "रिवर्स प्रॉक्सी",
+  "फ़ॉरवर्ड प्रॉक्सी",
+  "गेटवे",
+  "मध्यस्थ सर्वर",
+  "फ़ायरवॉल"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रॉक्सी",
+   "transliteration": "prŏksī",
+   "relationship": "Preferred (established computing loanword)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रॉक्सी सर्वर",
+   "transliteration": "prŏksī sarvara",
+   "relationship": "Explicit compound equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "मध्यस्थ सर्वर",
+   "transliteration": "madhyastha sarvara",
+   "relationship": "Descriptive Hindi equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रतिनिधि सर्वर",
+   "transliteration": "pratinidhi sarvara",
+   "relationship": "Literal calque equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Limited"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "प्रॉक्सी",
+   "term_b": "परोक्षी",
+   "difference": "प्रॉक्सी (transliterated English loanword) is the standard technical term in computer networking and cybersecurity for an intermediary server or software proxy, whereas परोक्षी is restricted to human legal and electoral representation and is never used for network infrastructure."
+  },
+  {
+   "term_a": "प्रॉक्सी सर्वर",
+   "term_b": "फ़ायरवॉल",
+   "difference": "प्रॉक्सी सर्वर acts as an application-level intermediary that terminates client connections and initiates separate requests to destination servers on the client's behalf, whereas फ़ायरवॉल (firewall) inspects and filters network packets or connections based on security rules without necessarily acting as an application relay."
+  },
+  {
+   "term_a": "प्रॉक्सी",
+   "term_b": "गेटवे",
+   "difference": "प्रॉक्सी mediates requests within compatible application protocols (such as HTTP/HTTPS or SOCKS) while caching or masking client traffic, whereas गेटवे (gateway) primarily bridges distinct network architectures or translates between different communication protocols."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: proxies), frequently used attributively in compounds such as 'proxy server', 'forward proxy', 'reverse proxy', and 'proxy settings'; extended metaphorically in computing (notably in 1980s distributed systems and 1990s World Wide Web architecture) from legal agency to designate a network or software intermediary acting on behalf of a client.",
+  "hindi": "प्रॉक्सी (prŏksī) is an assimilated English loanword (आगत संज्ञा, ईकारान्त) functioning as a masculine or contextually feminine noun in Hindi computing literature (e.g., प्रॉक्सी कॉन्फ़िगर करना, रिवर्स प्रॉक्सी स्थापित करना), invariant across singular and plural in the direct case and taking प्रॉक्सियों in the oblique plural before postpositions."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "proxy",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "proxies"
+   ],
+   "syntactic_patterns": [
+    "proxy server",
+    "configure a proxy",
+    "reverse proxy",
+    "behind a proxy"
+   ]
+  },
+  "hindi": {
+   "lemma": "प्रॉक्सी",
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "पुल्लिंग (प्रयोगानुसार स्त्रीलिंग भी)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "inflections": [
+    "प्रॉक्सी (एकवचन/बहुवचन प्रत्यक्ष)",
+    "प्रॉक्सियों (बहुवचन तिर्यक)"
+   ],
+   "postpositions": [
+    "के माध्यम से",
+    "द्वारा",
+    "पर",
+    "को",
+    "का",
+    "की",
+    "के"
+   ],
+   "syntactic_patterns": [
+    "प्रॉक्सी सर्वर का उपयोग करना",
+    "प्रॉक्सी कॉन्फ़िगर करना",
+    "रिवर्स प्रॉक्सी लगाना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In computer networking and distributed systems, a proxy decouples the client from the origin server by acting as a controlled relay: in forward configurations it protects and filters outbound client traffic, while in reverse configurations it shields backend servers through load balancing, TLS termination, and caching.",
+ "existing_usage": [
+  {
+   "term": "प्रॉक्सी सर्वर, प्रॉक्सी",
+   "source": "Hindi Wikipedia — प्रॉक्सी सर्वर",
+   "domain": "Computer Networking",
+   "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0"
+  },
+  {
+   "term": "प्रॉक्सी सर्वर",
+   "source": "Bharat Skills (DGT, Ministry of Skill Development & Entrepreneurship) — Computer Operator and Programming Assistant Question Bank",
+   "domain": "Computer Science",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/ATS/ComputerOperatorandProgrammingAssistantATS.pdf"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Hindi Wikipedia Contributors",
+   "title": "प्रॉक्सी सर्वर (Proxy server)",
+   "url": "https://hi.wikipedia.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%89%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A5%80_%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%B0",
+   "claim_supported": "Defines प्रॉक्सी सर्वर in computer networking as an intermediary (मध्यस्थ या बिचौलिया) between client and server for privacy, security, and performance."
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT), Ministry of Skill Development and Entrepreneurship, Government of India",
+   "title": "ATS Question Bank: Computer Operator and Programming Assistant Theory (Level-1)",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/ATS/ComputerOperatorandProgrammingAssistantATS.pdf",
+   "claim_supported": "Attests the bilingual technical equivalence 'proxy server \\ प्रॉक्सी सर्वर' in Indian vocational IT training materials."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct portal verification in CSTT Fundamental Glossary of Computer Science",
+  "Corpus frequency comparison between प्रॉक्सी and मध्यस्थ सर्वर in NCERT/IGNOU CS texts",
+  "Expert computer science terminology review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-02",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-02",
+ "verification_status": "Draft"
+}
