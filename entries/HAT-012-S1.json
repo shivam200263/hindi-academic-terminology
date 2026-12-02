@@ -1,0 +1,226 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-012",
+ "sense_id": "HAT-012-S1",
+ "english_term": "proxy",
+ "discipline": [
+  "Law",
+  "Corporate Governance",
+  "Public Administration"
+ ],
+ "subdiscipline": [
+  "Company Law",
+  "Electoral Law",
+  "Agency and Representation"
+ ],
+ "definition_english": "A person legally authorized to act or vote on behalf of another at a formal meeting or election, or the written instrument conferring such authority.",
+ "definition_hindi": "किसी औपचारिक बैठक या निर्वाचन में किसी अन्य व्यक्ति की ओर से कार्य करने या मतदान करने के लिए विधिक रूप से प्राधिकृत व्यक्ति, अथवा ऐसा प्राधिकार प्रदान करने वाला लिखित दस्तावेज़।",
+ "preferred_hindi_equivalent": "परोक्षी",
+ "alternative_hindi_equivalents": [
+  "प्रॉक्सी",
+  "प्रतिपत्री",
+  "प्रतिनिधि"
+ ],
+ "english_lexical_cluster": [
+  "representative",
+  "agent",
+  "attorney-in-fact",
+  "substitute",
+  "delegate",
+  "power of attorney"
+ ],
+ "hindi_lexical_cluster": [
+  "परोक्षी",
+  "प्रॉक्सी",
+  "प्रतिपत्री",
+  "प्रतिनिधि",
+  "अभिकर्ता",
+  "मुख्तार"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "परोक्षी",
+   "transliteration": "parokṣī",
+   "relationship": "Preferred (official legal and electoral equivalent)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रॉक्सी",
+   "transliteration": "prŏksī",
+   "relationship": "Statutory transliterated equivalent (corporate law)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रतिपत्री",
+   "transliteration": "pratipatrī",
+   "relationship": "Instrument-focused official legal equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रतिनिधि",
+   "transliteration": "pratinidhi",
+   "relationship": "Broader functional equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "परोक्षी",
+   "term_b": "प्रॉक्सी",
+   "difference": "परोक्षी is the standardized Sanskrit-derived legal and electoral term attested in the Legislative Department's Legal Glossary (विधि शब्दावली) and Election Commission of India forms, whereas प्रॉक्सी is the direct English loanword adopted in the Hindi text of Section 105 of the Companies Act, 2013."
+  },
+  {
+   "term_a": "परोक्षी",
+   "term_b": "प्रतिनिधि",
+   "difference": "परोक्षी specifically denotes a formally authorized voting or meeting substitute acting in the absence of the principal, whereas प्रतिनिधि (representative) is broader and includes elected legislators or general delegates with wider deliberative authority."
+  },
+  {
+   "term_a": "परोक्षी",
+   "term_b": "प्रतिपत्री",
+   "difference": "परोक्षी refers primarily to the authorized person (or the proxy mechanism as a whole), whereas प्रतिपत्री in विधि शब्दावली emphasizes the written instrument or proxy form itself."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: proxies), also used attributively before nouns (e.g., proxy vote, proxy form) and in the adverbial phrase 'by proxy'; derived via syncope from Middle English procuracie (authority of a procurator), ultimately from Latin procuratio.",
+  "hindi": "परोक्षी (parokṣī) is an invariant-direct tatsama noun (संज्ञा, पुल्लिंग, ईकारान्त) derived from परोक्ष + ई; in Hindi legal syntax, it remains unchanged across singular and plural in the direct case (एक परोक्षी / अनेक परोक्षी) and takes the oblique plural परोक्षियों before postpositions (परोक्षियों द्वारा). प्रॉक्सी (prŏksī) is an assimilated English loanword used alongside परोक्षी in corporate statutory prose."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "proxy",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "proxies"
+   ],
+   "syntactic_patterns": [
+    "appoint a proxy",
+    "vote by proxy",
+    "proxy form",
+    "proxy holder"
+   ]
+  },
+  "hindi": {
+   "lemma": "परोक्षी",
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक संज्ञा",
+   "gender": "पुल्लिंग (उभयलिंगी संदर्भ में प्रयुक्त)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "inflections": [
+    "परोक्षी (एकवचन/बहुवचन प्रत्यक्ष)",
+    "परोक्षियों (बहुवचन तिर्यक)"
+   ],
+   "postpositions": [
+    "के रूप में",
+    "द्वारा",
+    "को",
+    "का",
+    "की",
+    "के"
+   ],
+   "syntactic_patterns": [
+    "परोक्षी नियुक्त करना",
+    "परोक्षी द्वारा मतदान",
+    "परोक्षी प्ररूप जमा करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In law and public governance, a proxy bridges physical absence and formal participation through a bounded delegation of authority: unlike a general agent (अभिकर्ता) or elected representative (प्रतिनिधि), a proxy's mandate is narrowly restricted to attending and voting at a specified meeting or election, often without the right to speak unless governing rules explicitly permit.",
+ "existing_usage": [
+  {
+   "term": "परोक्षी, प्रतिपत्री",
+   "source": "विधि शब्दावली (Legal Glossary, Legislative Department, Govt. of India — attested via Hindi Wiktionary)",
+   "domain": "Law",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80"
+  },
+  {
+   "term": "प्रॉक्सी",
+   "source": "कंपनी अधिनियम, 2013, धारा 105 (Companies Act, 2013, Section 105 — Hindi Statutory Text)",
+   "domain": "Company Law",
+   "url": "https://www.incometaxindia.gov.in/hi/w/section-105-88"
+  },
+  {
+   "term": "परोक्षी",
+   "source": "भारत निर्वाचन आयोग — पीठासीन अधिकारी की डायरी (Election Commission of India — Presiding Officer's Diary)",
+   "domain": "Electoral Law",
+   "url": "https://hindi.eci.gov.in/files/file/3324-modification-in-presiding-officer%E2%80%99s-diary-%E2%80%93-reg/?do=download&r=7680&confirm=1&t=1&csrfKey=0398ae18b9244b1bd825fa53f53fa6cd"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India (via Hindi Wiktionary)",
+   "title": "विधि शब्दावली (Legal Glossary)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "claim_supported": "Lists 'Proxy — परोक्षी, प्रतिपत्री' in standard Indian legal terminology."
+  },
+  {
+   "author_or_institution": "Government of India (Income Tax Department / Ministry of Corporate Affairs portal)",
+   "title": "कंपनी अधिनियम, 2013 — धारा 105 (प्रॉक्सी)",
+   "url": "https://www.incometaxindia.gov.in/hi/w/section-105-88",
+   "claim_supported": "Attests 'प्रॉक्सी' as the statutory Hindi term for corporate meeting proxy appointments."
+  },
+  {
+   "author_or_institution": "Election Commission of India (भारत निर्वाचन आयोग)",
+   "title": "पीठासीन अधिकारी की डायरी में संशोधन (Modification in Presiding Officer's Diary)",
+   "url": "https://hindi.eci.gov.in/files/file/3324-modification-in-presiding-officer%E2%80%99s-diary-%E2%80%93-reg/?do=download&r=7680&confirm=1&t=1&csrfKey=0398ae18b9244b1bd825fa53f53fa6cd",
+   "claim_supported": "Attests 'परोक्षी द्वारा डाले गए मतों की संख्या' for proxy voting in Indian elections."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct portal lookup on CSTT shabd.education.gov.in",
+  "Corpus frequency comparison between परोक्षी and प्रॉक्सी in corporate filings",
+  "Expert legal lexicographer review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-02",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-02",
+ "verification_status": "Draft"
+}
