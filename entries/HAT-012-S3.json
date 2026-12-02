@@ -1,0 +1,214 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-012",
+ "sense_id": "HAT-012-S3",
+ "english_term": "proxy",
+ "discipline": [
+  "Statistics",
+  "Econometrics",
+  "Empirical Research Methodology"
+ ],
+ "subdiscipline": [
+  "Regression Analysis",
+  "Measurement Error",
+  "Quantitative Social Sciences"
+ ],
+ "definition_english": "An observable and measurable variable used in statistical or empirical analysis to stand in for an unobservable, latent, or directly unmeasurable variable with which it is strongly correlated.",
+ "definition_hindi": "सांख्यिकीय या आनुभविक विश्लेषण में एक प्रेक्षणीय और मापनीय चर, जिसका उपयोग किसी ऐसे अप्रत्यक्ष, अव्यक्त या सीधे न मापे जा सकने वाले चर के स्थान पर किया जाता है जिसके साथ इसका प्रबल सहसंबंध होता है।",
+ "preferred_hindi_equivalent": "प्रतिनिधि चर",
+ "alternative_hindi_equivalents": [
+  "परोक्ष चर",
+  "प्रॉक्सी",
+  "परोक्ष सूचक"
+ ],
+ "english_lexical_cluster": [
+  "proxy variable",
+  "indicator variable",
+  "surrogate measure",
+  "latent variable",
+  "instrumental variable",
+  "covariate"
+ ],
+ "hindi_lexical_cluster": [
+  "प्रतिनिधि चर",
+  "परोक्ष चर",
+  "प्रॉक्सी",
+  "परोक्ष सूचक",
+  "अव्यक्त चर",
+  "उपकरण चर"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रतिनिधि चर",
+   "transliteration": "pratinidhi cara",
+   "relationship": "Preferred (attested in Hindi econometrics pedagogy)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "परोक्ष चर",
+   "transliteration": "parokṣa cara",
+   "relationship": "Literal indirect-variable equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Limited"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "प्रॉक्सी",
+   "transliteration": "prŏksī",
+   "relationship": "Transliterated loanword (attested in economic bulletins)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "proxy",
+   "hindi_equivalent": "परोक्ष सूचक",
+   "transliteration": "parokṣa sūcaka",
+   "relationship": "Indicator-focused descriptive equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Limited"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "प्रतिनिधि चर",
+   "term_b": "उपकरण चर",
+   "difference": "प्रतिनिधि चर (proxy variable) substitutes directly in a regression model for an omitted or unobservable variable with which it is correlated, whereas उपकरण चर (instrumental variable) must be correlated with the endogenous explanatory variable while remaining strictly uncorrelated with the regression error term."
+  },
+  {
+   "term_a": "प्रतिनिधि चर",
+   "term_b": "अव्यक्त चर",
+   "difference": "प्रतिनिधि चर is the directly observed and measured empirical substitute, whereas अव्यक्त चर (latent variable) is the underlying theoretical construct (such as innate ability or permanent income) that cannot be observed directly."
+  },
+  {
+   "term_a": "प्रतिनिधि चर",
+   "term_b": "परोक्षी",
+   "difference": "प्रतिनिधि चर denotes a statistical or econometric substitute variable in quantitative analysis, whereas परोक्षी is restricted to a legally authorized human voting or meeting representative in law and public administration."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: proxies), frequently occurring in the compound 'proxy variable' or as a bare noun in phrases such as 'act as a proxy for' and 'use X as a proxy'; extended semantically from legal representation to quantitative modeling in 20th-century econometrics and statistics.",
+  "hindi": "प्रतिनिधि चर (pratinidhi cara) is a masculine noun phrase (पुल्लिंग संज्ञा पदबंध) formed by attributive प्रतिनिधि + चर ('variable'), taking standard masculine inflection in the oblique plural (प्रतिनिधि चरों) before postpositions; प्रॉक्सी (prŏksī) also appears in institutional economic prose alongside postpositional constructions like के लिए एक प्रॉक्सी के रूप में."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "proxy",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "proxies"
+   ],
+   "syntactic_patterns": [
+    "proxy variable",
+    "act as a proxy for",
+    "use as a proxy",
+    "proxy measure"
+   ]
+  },
+  "hindi": {
+   "lemma": "प्रतिनिधि चर",
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक संज्ञा पदबंध",
+   "gender": "पुल्लिंग",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "inflections": [
+    "प्रतिनिधि चर (एकवचन/बहुवचन प्रत्यक्ष)",
+    "प्रतिनिधि चरों (बहुवचन तिर्यक)"
+   ],
+   "postpositions": [
+    "के रूप में",
+    "के लिए",
+    "का",
+    "की",
+    "के",
+    "द्वारा"
+   ],
+   "syntactic_patterns": [
+    "के लिए प्रतिनिधि चर के रूप में उपयोग करना",
+    "प्रतिनिधि चर का चयन करना",
+    "अव्यक्त चर के स्थान पर प्रतिनिधि चर रखना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In empirical research and econometrics, a proxy operationalizes an unobservable construct (such as human capital, institutional quality, or historical temperature) through an observable correlate; however, because a proxy rarely captures the latent variable without residual noise, its inclusion introduces measurement error and potential attenuation bias.",
+ "existing_usage": [
+  {
+   "term": "प्रतिनिधि चर (proxy variable)",
+   "source": "IGNOU eGyanKosh — इकाई 12: चरों में त्रुटियाँ (Errors in Variables, Prof. Shivlal Meher)",
+   "domain": "Econometrics",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/117354/1/Unit-12.pdf"
+  },
+  {
+   "term": "प्रॉक्सी",
+   "source": "Reserve Bank of India (भारतीय रिज़र्व बैंक) — आरबीआई बुलेटिन – दिसंबर 2023 (प्रेस प्रकाशनी)",
+   "domain": "Economics",
+   "url": "https://www.rbi.org.in/hindi/Scripts/PressReleases.aspx?ID=48754"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU — eGyanKosh), Prof. Shivlal Meher",
+   "title": "इकाई 12: चरों में त्रुटियाँ (Errors in Variables)",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/117354/1/Unit-12.pdf",
+   "claim_supported": "Attests 'प्रतिनिधि चर (proxy variable)' in Hindi econometrics coursework on measurement error and regression models."
+  },
+  {
+   "author_or_institution": "Reserve Bank of India (भारतीय रिज़र्व बैंक)",
+   "title": "आरबीआई बुलेटिन – दिसंबर 2023 (प्रेस प्रकाशनी)",
+   "url": "https://www.rbi.org.in/hindi/Scripts/PressReleases.aspx?ID=48754",
+   "claim_supported": "Attests 'प्रॉक्सी' in Hindi macroeconomic empirical analysis ('प्रॉक्सी के रूप में कम सीएमआईई खपत व्यय डेटा का उपयोग')."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct portal verification in CSTT Fundamental Glossary of Statistics / Economics",
+  "Corpus frequency comparison between प्रतिनिधि चर, परोक्ष चर, and प्रॉक्सी in Indian quantitative journals",
+  "Expert econometrician terminology review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-02",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-02",
+ "verification_status": "Draft"
+}
