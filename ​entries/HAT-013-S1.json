@@ -1,0 +1,193 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-013",
+ "sense_id": "HAT-013-S1",
+ "english_term": "purport",
+ "discipline": [
+  "Law",
+  "Linguistics",
+  "Philosophy"
+ ],
+ "subdiscipline": [
+  "Statutory Interpretation",
+  "Legal Hermeneutics",
+  "Textual Semantics"
+ ],
+ "definition_english": "The general meaning, tenor, or substantive import conveyed by a document, utterance, or legal instrument, taken as a whole rather than in isolated words.",
+ "definition_hindi": "किसी दस्तावेज़, कथन या विधिक लिखत के पृथक शब्दों के बजाय समग्र रूप से व्यक्त होने वाला सामान्य अर्थ, तात्पर्य या सारभूत भाव।",
+ "preferred_hindi_equivalent": "तात्पर्य",
+ "alternative_hindi_equivalents": [
+  "अभिप्राय",
+  "आशय",
+  "मूल भाव"
+ ],
+ "english_lexical_cluster": [
+  "tenor",
+  "import",
+  "substance",
+  "gist",
+  "intent",
+  "drift"
+ ],
+ "hindi_lexical_cluster": [
+  "तात्पर्य",
+  "अभिप्राय",
+  "आशय",
+  "मर्म",
+  "सार",
+  "भावार्थ"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "purport",
+   "hindi_equivalent": "तात्पर्य",
+   "transliteration": "tātparya",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Under verification"
+  },
+  {
+   "english_term": "purport",
+   "hindi_equivalent": "अभिप्राय",
+   "transliteration": "abhiprāya",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Under verification"
+  },
+  {
+   "english_term": "purport",
+   "hindi_equivalent": "आशय",
+   "transliteration": "āśaya",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Under verification"
+  },
+  {
+   "english_term": "purport",
+   "hindi_equivalent": "मूल भाव",
+   "transliteration": "mūla bhāva",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Under verification"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "तात्पर्य",
+   "term_b": "अभिप्राय",
+   "difference": "तात्पर्य denotes the objective substantive meaning or textual tenor conveyed by a document or utterance itself, whereas अभिप्राय leans slightly toward the speaker's or author's underlying communicative intention."
+  },
+  {
+   "term_a": "तात्पर्य",
+   "term_b": "उद्देश्य",
+   "difference": "तात्पर्य captures the semantic import or tenor of a text (purport), whereas उद्देश्य denotes a goal, aim, or objective (purpose) and should not be substituted for textual purport."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "In this nominal sense, 'purport' functions primarily as an uncountable or singular abstract noun (from Anglo-Norman 'purport', literally 'what is carried forward'), typically occurring in definite genitive constructions such as 'the purport of the statute' or 'the true purport of her remarks'.",
+  "hindi": "हिंदी में 'तात्पर्य' एक तत्सम भाववाचक पुल्लिंग संज्ञा है (संस्कृत 'तत्पर' + 'ष्यञ्' प्रत्यय से व्युत्पन्न), जो सामान्यतः संबंध कारक के परसर्ग 'का/के/की' के साथ ('अधिनियम का तात्पर्य', 'कथन का तात्पर्य') एकवचन में प्रयुक्त होती है।"
+ },
+ "grammatical_metadata": {
+  "status": "Preliminary",
+  "english": {
+   "lemma": "purport",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "uncountable (occasionally singular countable)",
+   "number": "singular",
+   "inflections": [
+    "purport",
+    "purports"
+   ],
+   "derivations": [
+    "purport (verb)",
+    "purported (adjective)",
+    "purportedly (adverb)"
+   ],
+   "syntactic_patterns": [
+    "the purport of + NP",
+    "true/general/legal purport of + NP"
+   ],
+   "collocations": [
+    "general purport",
+    "true purport",
+    "legal purport",
+    "plain purport"
+   ]
+  },
+  "hindi": {
+   "lemma": "तात्पर्य",
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "भाववाचक संज्ञा",
+   "gender": "पुल्लिंग",
+   "number": "एकवचन",
+   "declension": "अकारान्त पुल्लिंग (अपरिवर्ती रूप)",
+   "postpositions": [
+    "का",
+    "के",
+    "की",
+    "से",
+    "में"
+   ],
+   "morphology": {
+    "stratum": "Tatsama",
+    "base": "तत्पर",
+    "suffix": "य (ष्यञ्)"
+   },
+   "syntactic_patterns": [
+    "NP + का तात्पर्य",
+    "NP + के वास्तविक तात्पर्य को समझना"
+   ],
+   "collocations": [
+    "वास्तविक तात्पर्य",
+    "सामान्य तात्पर्य",
+    "विधिक तात्पर्य",
+    "स्पष्ट तात्पर्य"
+   ]
+  }
+ },
+ "conceptual_analysis": "Nominal 'purport' refers to the holistic semantic thrust or substantive legal effect of a text, rule, or statement, distinguishing what a passage means in substance from literal word-by-word phrasing on one hand and from unverified claims (verbal 'purport') or teleological goals ('purpose') on the other.",
+ "existing_usage": [],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": "Draft"
+ },
+ "nlp_metadata": {
+  "status": "Draft"
+ },
+ "educational_metadata": {
+  "status": "Draft"
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-02",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-02",
+ "verification_status": "Draft"
+}
