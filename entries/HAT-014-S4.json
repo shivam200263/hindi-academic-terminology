@@ -1,0 +1,211 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-014",
+ "sense_id": "HAT-014-S4",
+ "english_term": "rebate",
+ "discipline": [
+  "Commerce",
+  "Finance"
+ ],
+ "subdiscipline": [
+  "Commercial Billing",
+  "Tax and Revenue Administration"
+ ],
+ "definition_english": "To grant a partial refund or deduct a specified sum or percentage from an amount paid or payable for goods, services, or taxes.",
+ "definition_hindi": "वस्तुओं, सेवाओं या करों के लिए भुगतान की गई अथवा देय राशि में से आंशिक धनवापसी करना या एक निर्धारित राशि अथवा प्रतिशत घटाकर छूट देना।",
+ "preferred_hindi_equivalent": "छूट देना",
+ "alternative_hindi_equivalents": [
+  "कम करना",
+  "घटाना",
+  "आंशिक राशि वापस करना"
+ ],
+ "english_lexical_cluster": [
+  "rebate",
+  "discount",
+  "refund",
+  "remit",
+  "abate",
+  "deduct"
+ ],
+ "hindi_lexical_cluster": [
+  "छूट देना",
+  "कम करना",
+  "घटाना",
+  "वापस करना",
+  "घटौती करना",
+  "परिहार करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "छूट देना",
+   "transliteration": "chūṭ dēnā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in bilingual dictionaries and commercial/administrative Hindi"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "कम करना",
+   "transliteration": "kama karanā",
+   "relationship": "Alternative (general)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh and HinKhoj for verbal rebate"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "घटाना",
+   "transliteration": "ghaṭānā",
+   "relationship": "Alternative (accounting)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in bilingual dictionaries; emphasizes arithmetic reduction"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "आंशिक राशि वापस करना",
+   "transliteration": "āṁśika rāśi vāpasa karanā",
+   "relationship": "Alternative (explanatory)",
+   "semantic_accuracy": "High",
+   "usage_status": "Used where post-payment refund action must be explicit"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "to rebate (छूट देना / आंशिक राशि वापस करना)",
+   "term_b": "to waive (माफ़ करना / अधित्याग करना)",
+   "difference": "To rebate (छूट देना) reduces or returns part of an amount paid or payable, whereas to waive (माफ़ करना / अधित्याग करना) relinquishes a fee, penalty, or legal claim in full."
+  },
+  {
+   "term_a": "छूट देना (chūṭ dēnā)",
+   "term_b": "अधिभार लगाना (adhibhāra lagānā)",
+   "difference": "छूट देना reduces or refunds part of a price, fee, or tax liability, whereas अधिभार लगाना imposes an additional surcharge on top of the base amount."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb (inflections: rebates, rebated, rebating), stressed on either the first or second syllable (/ˈriː.beɪt/ or /rɪˈbeɪt/) in verbal usage; derived from Old French rabattre ('to beat down, abate'). Takes either the refunded sum/percentage or the fee/duty being reduced as its direct object.",
+  "hindi": "छूट देना (chūṭ dēnā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) combining the feminine noun छूट with the light verb देना. Because छूट is feminine, in perfective ergative clauses (with ने) the verb agrees in feminine gender with छूट when unblocked by an overt postposition (e.g., 'बैंक ने शुल्क में छूट दी')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rebate",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "inflections": [
+    "rebate",
+    "rebates",
+    "rebated",
+    "rebating"
+   ],
+   "syntactic_patterns": [
+    "rebate X% to Y",
+    "rebate part of the price",
+    "rebate duties on X"
+   ],
+   "collocations": [
+    "rebate a portion",
+    "rebate the fee",
+    "rebate taxes",
+    "rebate the purchase price"
+   ]
+  },
+  "hindi": {
+   "lemma": "छूट देना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "conjunct_transitive",
+   "light_verb": "देना",
+   "postpositions": [
+    "पर",
+    "में",
+    "को",
+    "की"
+   ],
+   "collocations": [
+    "छूट देना",
+    "शुल्क में छूट देना",
+    "कीमत पर छूट देना",
+    "आंशिक छूट देना"
+   ]
+  }
+ },
+ "conceptual_analysis": "As a transitive verb in commerce, banking, and revenue administration, 'rebate' denotes the active granting of a partial refund or rate reduction by a seller, lender, or taxing authority. In Hindi, English denominal verbs of this type map systematically to conjunct verb constructions (छूट देना, घटौती करना) rather than bare nouns (छूट, रिबेट), making part-of-speech alignment essential in translation.",
+ "existing_usage": [
+  {
+   "term": "छूट देना, कम करना, घटाना",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rebate/rebate-meaning-in-hindi",
+   "context": "Lists verbal equivalents छूट देना, कम करना, and घटाना for transitive verb 'rebate'"
+  },
+  {
+   "term": "छूट देना",
+   "source": "HinKhoj English-Hindi Dictionary",
+   "url": "https://dict.hinkhoj.com/rebate-meaning-in-hindi.words",
+   "context": "Documents transitive verb usage ('He rebated ten rupees to me' -> 'उसने मुझे दस रुपये की छूट दी')"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "Rebate Meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rebate/rebate-meaning-in-hindi",
+   "claim_supported": "Documents verbal equivalents छूट देना, कम करना, and घटाना for 'rebate'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "HinKhoj InfoLabs",
+   "title": "Rebate Meaning in Hindi — HinKhoj English-Hindi Dictionary",
+   "url": "https://dict.hinkhoj.com/rebate-meaning-in-hindi.words",
+   "claim_supported": "Attests transitive verbal usage छूट देना in commercial/financial Hindi",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Government of India (Hosted by Indian Academy of Sciences)",
+   "title": "Prashasanik Shabdavali (प्रशासनिक शब्दावली — Administrative Glossary)",
+   "url": "https://www.ias.ac.in/public/glossories/Administrative_Glossary-1.pdf",
+   "claim_supported": "Attests administrative root mapping of rebate to घटौती and छूट",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification for verbal forms",
+  "Corpus frequency of छूट देना vs. आंशिक राशि वापस करना in commercial agreements",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-04",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-04",
+ "verification_status": "Draft"
+}
