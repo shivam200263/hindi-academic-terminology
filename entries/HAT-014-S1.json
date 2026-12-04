@@ -1,0 +1,214 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-014",
+ "sense_id": "HAT-014-S1",
+ "english_term": "rebate",
+ "discipline": [
+  "Commerce",
+  "Economics"
+ ],
+ "subdiscipline": [
+  "Retail Pricing",
+  "Commercial Transactions"
+ ],
+ "definition_english": "A partial refund or reduction returned to a buyer from the full price paid for goods or services, typically granted after purchase or upon fulfilling promotional or bulk-purchase conditions.",
+ "definition_hindi": "वस्तुओं या सेवाओं के लिए भुगतान किए गए पूर्ण मूल्य में से क्रेता को वापस की जाने वाली आंशिक धनवापसी या कटौती, जो सामान्यतः क्रय के पश्चात अथवा प्रचार या थोक-क्रय की शर्तें पूरी करने पर दी जाती है।",
+ "preferred_hindi_equivalent": "छूट",
+ "alternative_hindi_equivalents": [
+  "बट्टा",
+  "घटौती",
+  "कटौती",
+  "आंशिक धनवापसी"
+ ],
+ "english_lexical_cluster": [
+  "rebate",
+  "discount",
+  "refund",
+  "cashback",
+  "allowance",
+  "concession"
+ ],
+ "hindi_lexical_cluster": [
+  "छूट",
+  "बट्टा",
+  "घटौती",
+  "कटौती",
+  "धनवापसी",
+  "रियायत"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "छूट",
+   "transliteration": "chūṭ",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in general, commercial, and administrative dictionaries"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "बट्टा",
+   "transliteration": "baṭṭā",
+   "relationship": "Alternative (commercial)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in commercial usage; overlaps with upfront discount"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "घटौती",
+   "transliteration": "ghaṭautī",
+   "relationship": "Alternative (administrative)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in administrative and legal glossaries"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "कटौती",
+   "transliteration": "kaṭautī",
+   "relationship": "Alternative (contextual)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Broad term; risks confusion with gross deduction"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "rebate (छूट / आंशिक धनवापसी)",
+   "term_b": "discount (बट्टा / प्रारंभिक छूट)",
+   "difference": "A discount is deducted upfront from the listed price before payment, whereas a rebate is typically returned or credited retroactively after the full purchase price has been paid and qualifying conditions are verified."
+  },
+  {
+   "term_a": "छूट (chūṭ)",
+   "term_b": "कटौती (kaṭautī)",
+   "difference": "छूट denotes a price concession or partial return granted to a buyer or payer, whereas कटौती broadly denotes any deduction or withholding from salary, taxable income, or billed amounts."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: rebates), stressed on the first syllable (/ˈriː.beɪt/) in contemporary nominal usage; derived via Anglo-Norman and Old French rabat ('recess, deduction') from rabattre ('to beat down, abate'). Frequently occurs in commercial collocations such as 'cash rebate', 'manufacturer's rebate', 'volume rebate', and 'claim a rebate'.",
+  "hindi": "छूट (chūṭ) is a feminine tadbhava abstract noun ending in a consonant (अकारान्त स्त्रीलिंग संज्ञा), invariant in direct singular and plural forms (छूट), taking oblique plural छूटों when followed by postpositions (e.g., छूटों पर). It commonly collocates with verbs like देना (to grant), मिलना (to receive), and का दावा करना (to claim), governing the locative postposition पर on the purchased item (वस्तु पर छूट)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rebate",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": "singular/plural",
+   "inflections": [
+    "rebate",
+    "rebates"
+   ],
+   "syntactic_patterns": [
+    "offer a rebate on X",
+    "claim a rebate for X",
+    "X% rebate"
+   ],
+   "collocations": [
+    "cash rebate",
+    "volume rebate",
+    "promotional rebate",
+    "rebate claim"
+   ]
+  },
+  "hindi": {
+   "lemma": "छूट",
+   "part_of_speech": [
+    "noun"
+   ],
+   "gender": "feminine",
+   "number": "singular/plural",
+   "inflectional_class": "consonant_stem_feminine",
+   "postpositions": [
+    "पर",
+    "में",
+    "का",
+    "की",
+    "के"
+   ],
+   "collocations": [
+    "नकद छूट",
+    "थोक छूट",
+    "विशेष छूट",
+    "छूट देना",
+    "छूट का दावा करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In commercial and retail pricing, a rebate functions as a conditional, post-transaction price adjustment: the buyer initially pays the gross invoice price and subsequently receives a partial refund or credit upon submitting proof of purchase or meeting volume thresholds. In Hindi commercial practice, छूट serves as the standard accessible equivalent, though translators must distinguish post-purchase rebates from upfront point-of-sale discounts (बट्टा) and gross-to-net payroll or billing deductions (कटौती).",
+ "existing_usage": [
+  {
+   "term": "छूट, घटौती",
+   "source": "Hindi Wiktionary — विधि शब्दावली (Legal & Administrative Glossary Compilation)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "context": "Glossary entry mapping English 'rebate' to घटौती and छूट"
+  },
+  {
+   "term": "छूट, कटौती, बट्टा",
+   "source": "HinKhoj English-Hindi Dictionary",
+   "url": "https://hinkhojdictionary.com/english-hindi/rebate-meaning-in-hindi",
+   "context": "Commercial and retail nominal equivalents for 'rebate'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Central Translation Bureau, Department of Official Language, Ministry of Home Affairs, Government of India",
+   "title": "Saral Prashasanik Shabdavali (सरल प्रशासनिक शब्दावली)",
+   "url": "https://nift.ac.in/sites/default/files/2026-08/Administrative-Glossary.pdf",
+   "claim_supported": "Documents administrative Hindi usage of छूट and कटौती in official financial/abatement contexts",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (Legal & Administrative Glossary Compilation)",
+   "title": "विक्षनरी: विधि शब्दावली (Rebate)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "claim_supported": "Attests घटौती and छूट as standard Hindi equivalents for 'rebate'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "HinKhoj InfoLabs",
+   "title": "Rebate Meaning in Hindi — HinKhoj English-Hindi Dictionary",
+   "url": "https://hinkhojdictionary.com/english-hindi/rebate-meaning-in-hindi",
+   "claim_supported": "Documents retail and commercial equivalents छूट, कटौती, and बट्टा",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification for commerce sub-glossary",
+  "Corpus frequency comparison between छूट and बट्टा in Indian commercial contracts",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-04",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-04",
+ "verification_status": "Draft"
+}
