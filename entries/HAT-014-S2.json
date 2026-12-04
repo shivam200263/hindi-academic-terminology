@@ -1,0 +1,218 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-014",
+ "sense_id": "HAT-014-S2",
+ "english_term": "rebate",
+ "discipline": [
+  "Law",
+  "Economics"
+ ],
+ "subdiscipline": [
+  "Taxation Law",
+  "Public Finance"
+ ],
+ "definition_english": "A statutory remission or reduction deducted directly from a taxpayer's computed total tax liability rather than from gross taxable income.",
+ "definition_hindi": "सकल कर-योग्य आय के स्थान पर करदाता की कुल संगणित कर देयता में से सीधे घटाई जाने वाली सांविधिक छूट या कटौती।",
+ "preferred_hindi_equivalent": "रिबेट",
+ "alternative_hindi_equivalents": [
+  "छूट",
+  "कर-छूट",
+  "घटौती"
+ ],
+ "english_lexical_cluster": [
+  "rebate",
+  "tax relief",
+  "tax credit",
+  "remission",
+  "abatement",
+  "drawback"
+ ],
+ "hindi_lexical_cluster": [
+  "रिबेट",
+  "कर-छूट",
+  "छूट",
+  "राहत",
+  "घटौती",
+  "प्रतिदाय"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "रिबेट",
+   "transliteration": "ribēṭa",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Income-tax Act, 1961 Hindi provisions (e.g., विकास रिबेट) and fiscal publications"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "छूट",
+   "transliteration": "chūṭ",
+   "relationship": "Alternative (statutory)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in CBDT Hindi text of Chapter VIII (छूट और राहत) and Section 87A"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "कर-छूट",
+   "transliteration": "kara-chūṭ",
+   "relationship": "Alternative (compound)",
+   "semantic_accuracy": "High",
+   "usage_status": "Widely attested in Union Budget and public finance Hindi"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "घटौती",
+   "transliteration": "ghaṭautī",
+   "relationship": "Alternative (legal glossary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Vidhi Shabdavali / legal glossaries"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "tax rebate (रिबेट / कर-छूट)",
+   "term_b": "tax deduction (कर कटौती)",
+   "difference": "A tax deduction (कटौती, e.g., under Chapter VI-A) is subtracted from gross total income before tax rates are applied, whereas a tax rebate (रिबेट / छूट, e.g., under Section 87A) is subtracted directly from the final computed tax liability."
+  },
+  {
+   "term_a": "tax rebate (रिबेट / कर-छूट)",
+   "term_b": "tax exemption (कर-विमुक्ति / कर-मुक्ति)",
+   "difference": "An exemption excludes specified income from the taxable base altogether at the threshold, whereas a rebate applies to taxable income after tax has been computed."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: rebates) used in statutory fiscal collocations such as 'tax rebate', 'rebate under Section 87A', 'development rebate', and 'duty rebate'. In public finance, it is strictly distinguished from 'deduction' and 'exemption'.",
+  "hindi": "रिबेट (ribēṭa) is an assimilated English loanword functioning as an invariant feminine noun (स्त्रीलिंग संज्ञा) in Indian fiscal and legal Hindi (e.g., 'नई रिबेट अधिसूचित की', 'रिबेट मिलती है'), taking oblique plural रिबेटों when governed by postpositions. Retaining रिबेट alongside CBDT's statutory छूट prevents ambiguity with general concessions or exemptions."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rebate",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": "singular/plural",
+   "inflections": [
+    "rebate",
+    "rebates"
+   ],
+   "syntactic_patterns": [
+    "rebate under Section X",
+    "qualify for a rebate",
+    "rebate on tax liability"
+   ],
+   "collocations": [
+    "tax rebate",
+    "income-tax rebate",
+    "development rebate",
+    "duty rebate"
+   ]
+  },
+  "hindi": {
+   "lemma": "रिबेट",
+   "part_of_speech": [
+    "noun"
+   ],
+   "gender": "feminine",
+   "number": "singular/plural",
+   "inflectional_class": "consonant_stem_feminine",
+   "postpositions": [
+    "पर",
+    "में",
+    "का",
+    "की",
+    "के"
+   ],
+   "collocations": [
+    "कर रिबेट",
+    "आयकर रिबेट",
+    "विकास रिबेट",
+    "रिबेट का दावा करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In Indian taxation and public finance law, a rebate operates at the final stage of tax computation: after gross income is reduced by allowable deductions (कटौती) and gross tax is calculated at slab rates, a statutory rebate (रिबेट / छूट, such as under Section 87A of the Income-tax Act, 1961) directly offsets the tax payable. Translators must also distinguish it from बचत (saving, the downstream financial outcome retained by the taxpayer) and अधिभार (surcharge, an additional tax levy).",
+ "existing_usage": [
+  {
+   "term": "छूट (अध्याय VIII - छूट और राहत; धारा 87क के तहत छूट)",
+   "source": "Income Tax Department, Government of India — Income-tax Act, 1961 & Taxpayer FAQs (Hindi)",
+   "url": "https://www.incometaxindia.gov.in/hi/w/what-is-rebate-under-section-87a-for-f.y-2025-26-and-who-can-claim-it-",
+   "context": "Official Hindi rendering of 'Rebate under Section 87A' and Chapter VIII ('REBATES AND RELIEFS')"
+  },
+  {
+   "term": "विकास रिबेट",
+   "source": "Income Tax Department, Government of India — Income-tax Act, 1961, Section 34 (Hindi)",
+   "url": "https://www.incometaxindia.gov.in/hi/w/section-34-20",
+   "context": "Official statutory Hindi rendering of 'development rebate' in Section 34"
+  },
+  {
+   "term": "छूट, घटौती",
+   "source": "Hindi Wiktionary — विधि शब्दावली (Legal Glossary Compilation)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "context": "Legal glossary equivalents for English 'rebate'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Income Tax Department, Ministry of Finance, Government of India",
+   "title": "Section 87 & Section 87A — Chapter VIII: Rebates and Reliefs (अध्याय VIII - छूट और राहत), Income-tax Act, 1961",
+   "url": "https://www.incometaxindia.gov.in/hi/w/section-87-42",
+   "claim_supported": "Attests statutory Hindi usage of छूट for income-tax rebate in Chapter VIII and Section 87/87A",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Income Tax Department, Ministry of Finance, Government of India",
+   "title": "Section 34 — Conditions for depreciation allowance and development rebate (अवक्षयण मोक और विकास रिबेट के लिए शर्तें), Income-tax Act, 1961",
+   "url": "https://www.incometaxindia.gov.in/hi/w/section-34-20",
+   "claim_supported": "Attests statutory Hindi usage of रिबेट in 'विकास रिबेट' (development rebate)",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (Legal Glossary Compilation)",
+   "title": "विक्षनरी: विधि शब्दावली (Rebate)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "claim_supported": "Documents कानूनी/प्रशासनिक equivalents छूट and घटौती for 'rebate'",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification for Public Finance / Taxation glossary",
+  "Corpus frequency of रिबेट vs. कर-छूट in Union Budget Hindi speeches and Finance Bills",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-04",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-04",
+ "verification_status": "Draft"
+}
