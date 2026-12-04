@@ -1,0 +1,210 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-014",
+ "sense_id": "HAT-014-S3",
+ "english_term": "rebate",
+ "discipline": [
+  "Civil Engineering",
+  "Architecture"
+ ],
+ "subdiscipline": [
+  "Carpentry and Joinery",
+  "Building Construction"
+ ],
+ "definition_english": "A continuous step-shaped rectangular recess or groove cut along the edge or face of a piece of timber, stone, or masonry to receive and seat another fitting member such as a door leaf, window casement, or glass pane.",
+ "definition_hindi": "दरवाज़े के पल्ले, खिड़की के पल्ले या काँच की पट्टी जैसे दूसरे हिस्से को बैठाने और जोड़ने के लिए लकड़ी, पत्थर या चिनाई के किनारे या फलक पर काटा गया सीढ़ीनुमा आयताकार खाँचा या नाली।",
+ "preferred_hindi_equivalent": "खाँचा",
+ "alternative_hindi_equivalents": [
+  "पताम",
+  "रबेट",
+  "दंदाना"
+ ],
+ "english_lexical_cluster": [
+  "rebate",
+  "rabbet",
+  "groove",
+  "dado",
+  "mortise",
+  "recess"
+ ],
+ "hindi_lexical_cluster": [
+  "खाँचा",
+  "पताम",
+  "रबेट",
+  "नाली",
+  "चूल",
+  "झिरी"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "खाँचा",
+   "transliteration": "khām̐cā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in technical manuals (DGT/NIMI Wood Work Technician) and bilingual dictionaries"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "पताम",
+   "transliteration": "patāma",
+   "relationship": "Alternative (workshop/trade)",
+   "semantic_accuracy": "High",
+   "usage_status": "Widely used in North Indian carpentry and door/window frame joinery"
+  },
+  {
+   "english_term": "rebate",
+   "hindi_equivalent": "रबेट",
+   "transliteration": "rabēṭa",
+   "relationship": "Alternative (transliterated loanword)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in DGT/NIMI NSQF carpentry training manuals (e.g., रबेट बट जॉइंट)"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "rebate / rabbet (खाँचा / पताम)",
+   "term_b": "groove / dado (नाली / झिरी)",
+   "difference": "A rebate (खाँचा / पताम) is an open-sided L-shaped recess cut along the outer edge of a workpiece, whereas a groove or dado (नाली / झिरी) is a three-sided channel cut within the interior face away from the edge."
+  },
+  {
+   "term_a": "खाँचा (khām̐cā)",
+   "term_b": "पताम (patāma)",
+   "difference": "खाँचा is the standard pan-Hindi technical noun across carpentry, masonry, and mechanical engineering, whereas पताम is the specialized traditional carpentry term specifically denoting the recessed step in a door or window frame (चौखट)."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (plural: rebates), also spelled 'rabbet' (/ˈræb.ɪt/) in woodworking and North American joinery, while British and Indian civil engineering maintain 'rebate' (/ˈriː.beɪt/ or /ˈrɛb.ɪt/). Derived from Old French rabat ('recess, beating back') from rabattre ('to beat down, recess').",
+  "hindi": "खाँचा (khām̐cā) is a masculine ā-stem noun (आकारान्त पुल्लिंग संज्ञा), inflecting to खाँचे in direct plural and oblique singular (खाँचे में, खाँचे का) and खाँचों in oblique plural (खाँचों में). Unlike commercial/tax equivalents (छूट, रिबेट), which are feminine, खाँचा governs masculine agreement (गहरा खाँचा काटा)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rebate",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": "singular/plural",
+   "inflections": [
+    "rebate",
+    "rebates"
+   ],
+   "syntactic_patterns": [
+    "cut a rebate in/along X",
+    "fit into a rebate",
+    "rebate joint"
+   ],
+   "collocations": [
+    "rebate joint",
+    "rebate plane",
+    "door frame rebate",
+    "glazing rebate"
+   ]
+  },
+  "hindi": {
+   "lemma": "खाँचा",
+   "part_of_speech": [
+    "noun"
+   ],
+   "gender": "masculine",
+   "number": "singular/plural",
+   "inflectional_class": "a_stem_masculine",
+   "postpositions": [
+    "में",
+    "पर",
+    "का",
+    "की",
+    "के"
+   ],
+   "collocations": [
+    "खाँचा काटना",
+    "खाँचा बनाना",
+    "चौखट का खाँचा",
+    "खाँचे में बैठाना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In building construction, architectural joinery, and stone masonry, a rebate is an L-shaped edge notch designed to receive a matching edge of another member—such as stopping a door leaf against a jamb, seating glass in a window sash, or interlocking precast concrete pipes. Because commercial and fiscal senses of 'rebate' map to feminine nouns (छूट, रिबेट), technical translators must enforce both lexical and grammatical gender shifts to masculine खाँचा (or workshop synonym पताम) in engineering contexts.",
+ "existing_usage": [
+  {
+   "term": "खाँचा, रबेट (रबेट बट जॉइंट)",
+   "source": "Directorate General of Training (DGT) / NIMI, Ministry of Skill Development and Entrepreneurship — Wood Work Technician (NSQF Hindi Manual)",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/54/Hindi/TP/WWT%20-%201st%20Year%20-%20TP%20-%20NSQF%202022%20-%20HINDI.pdf",
+   "context": "Technical vocational textbook using खाँचा and रबेट for woodworking edge-recess joints"
+  },
+  {
+   "term": "खाँचा",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rebate/rebate-meaning-in-hindi",
+   "context": "Maps English nominal sense 'a rectangular groove made to hold two pieces together / rabbet' to masculine noun खाँचा"
+  },
+  {
+   "term": "खाँचा",
+   "source": "HinKhoj English-Hindi Dictionary",
+   "url": "https://dict.hinkhoj.com/rebate-meaning-in-hindi.words",
+   "context": "Documents nominal equivalent खाँचा for the joinery/carpentry sense of 'rebate'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Directorate General of Training (DGT) & National Instructional Media Institute (NIMI), Government of India",
+   "title": "Wood Work Technician — Trade Practical (NSQF Level 4, Hindi)",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/54/Hindi/TP/WWT%20-%201st%20Year%20-%20TP%20-%20NSQF%202022%20-%20HINDI.pdf",
+   "claim_supported": "Attests खाँचा and रबेट in Indian vocational carpentry and joinery instruction",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Delhi Subordinate Services Selection Board (DSSSB)",
+   "title": "Assistant Architect Recruitment Examination Paper (Post Code 39/12)",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/asst_architect_39-12.pdf",
+   "claim_supported": "Attests खाँचा बनाना as standard architectural/carpentry joinery terminology in government examination Hindi",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "Rebate Meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rebate/rebate-meaning-in-hindi",
+   "claim_supported": "Documents masculine noun खाँचा for the rectangular joinery recess sense of 'rebate'",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Civil Engineering Glossary direct portal verification on shabd.education.gov.in",
+  "Standardization preference between खाँचा and पताम in CPWD Hindi specifications",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-04",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-04",
+ "verification_status": "Draft"
+}
