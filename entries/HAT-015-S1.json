@@ -1,0 +1,186 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-015",
+ "sense_id": "HAT-015-S1",
+ "english_term": "recapitulate",
+ "discipline": [
+  "Linguistics",
+  "Education",
+  "Law"
+ ],
+ "subdiscipline": [
+  "Rhetoric and Academic Discourse",
+  "Pedagogy",
+  "Legal Argumentation"
+ ],
+ "definition_english": "To summarize and state again the main points, arguments, or findings of a preceding speech, lesson, or text in concise form.",
+ "definition_hindi": "पूर्ववर्ती भाषण, पाठ या तर्क के मुख्य बिंदुओं, दलीलों या निष्कर्षों को संक्षिप्त रूप में पुनः प्रस्तुत करना या दोहराना।",
+ "preferred_hindi_equivalent": "संक्षेप में दोहराना",
+ "alternative_hindi_equivalents": [
+  "सार प्रस्तुत करना",
+  "सारांश प्रस्तुत करना",
+  "पुनरावलोकन करना"
+ ],
+ "english_lexical_cluster": [
+  "summarize",
+  "sum up",
+  "restate",
+  "reiterate",
+  "recap"
+ ],
+ "hindi_lexical_cluster": [
+  "सारांश देना",
+  "संक्षेपण करना",
+  "पुनः कथन करना",
+  "दोहराना",
+  "सार बताना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "संक्षेप में दोहराना",
+   "transliteration": "saṅkṣepa meṃ doharānā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "सार प्रस्तुत करना",
+   "transliteration": "sāra prastuta karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "सारांश प्रस्तुत करना",
+   "transliteration": "sārāṃśa prastuta karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनरावलोकन करना",
+   "transliteration": "punarāvalokana karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "संक्षेप में दोहराना",
+   "term_b": "पुनरावर्तन करना",
+   "difference": "संक्षेप में दोहराना denotes concise verbal or textual restatement of main points in discourse, whereas पुनरावर्तन करना denotes structural or developmental repetition of evolutionary stages in biology (HAT-015-S2)."
+  },
+  {
+   "term_a": "संक्षेप में दोहराना",
+   "term_b": "दोहराना",
+   "difference": "दोहराना denotes simple verbatim or general repetition, whereas संक्षेप में दोहराना explicitly captures the condensation and summation of key points inherent in recapitulate."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive and intransitive verb derived from Late Latin recapitulare ('to go over the main points again', from re- 'again' + capitulum 'heading, chapter'). Inflects regularly: recapitulates, recapitulated, recapitulating. Occurs in formal academic, legal, and pedagogical registers, taking direct objects of discourse (arguments, findings, main points) or occurring intransitively ('To recapitulate, ...').",
+  "hindi": "The preferred Hindi equivalent संक्षेप में दोहराना is a transitive phrasal verb construction combining the adverbial prepositional phrase संक्षेप में ('in brief') with the transitive verb दोहराना ('to repeat'). In ergative perfective clauses with ने, दोहराना agrees in gender and number with its direct object (e.g., मुख्य बिंदुओं को संक्षेप में दोहराया; मुख्य बातें संक्षेप में दोहराईं)."
+ },
+ "grammatical_metadata": {
+  "status": null,
+  "english": {
+   "lemma": "recapitulate",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": [
+    "transitive",
+    "intransitive"
+   ],
+   "inflections": [
+    "recapitulates",
+    "recapitulated",
+    "recapitulating"
+   ],
+   "derivations": [
+    "recapitulation",
+    "recapitulative",
+    "recapitulatory",
+    "recap"
+   ]
+  },
+  "hindi": {
+   "lemma": "संक्षेप में दोहराना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "postpositions": [
+    "को",
+    "का",
+    "के",
+    "की"
+   ],
+   "ergative_ne_behavior": "takes_ne"
+  }
+ },
+ "conceptual_analysis": "In rhetoric, pedagogy, and legal argumentation, recapitulate bridges mere repetition and synthesis: it signals a structured return to previously established core propositions in condensed form to reinforce comprehension or transition to a conclusion.",
+ "existing_usage": [],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recapitulate - Meaning in Hindi",
+   "year": null,
+   "page_or_section": "English-Hindi Dictionary entry for recapitulate",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recapitulate/recapitulate-meaning-in-hindi",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Attests 'संक्षेप में दोहराना' and 'संक्षेप में दुहराना' for the verbal sense 'summarize briefly'."
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU)",
+   "title": "MANI-001 Anthropology Project Work Manual, Block 6: Recapitulation of Blocks 1-5",
+   "year": null,
+   "page_or_section": "Section 1.2, p. 46",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/41394/1/Block-6.pdf",
+   "source_type": "University open educational resource (eGyanKosh)",
+   "claim_supported": "Demonstrates formal academic English usage of 'recapitulate' in Indian higher education instructional materials."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-05",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-05",
+ "verification_status": "Draft"
+}
