@@ -1,0 +1,185 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-015",
+ "sense_id": "HAT-015-S2",
+ "english_term": "recapitulate",
+ "discipline": [
+  "Biology",
+  "Evolutionary Biology",
+  "Developmental Biology"
+ ],
+ "subdiscipline": [
+  "Embryology",
+  "Phylogenetics",
+  "Biomedical Modelling"
+ ],
+ "definition_english": "In evolutionary and developmental biology, to repeat or pass through stages resembling the ancestral evolutionary development of a species during an organism's embryonic growth, or to reproduce key features of a biological process in a model.",
+ "definition_hindi": "विकासात्मक एवं भ्रूणीय जीवविज्ञान में, किसी जीव के भ्रूणीय परिवर्धन के दौरान उसकी प्रजाति के पूर्वज विकासवादी चरणों को दोहराना, अथवा किसी प्रायोगिक प्रतिमान में जैविक प्रक्रिया के प्रमुख लक्षणों का पुनरावर्तन करना।",
+ "preferred_hindi_equivalent": "पुनरावर्तन करना",
+ "alternative_hindi_equivalents": [
+  "पुनरावृत्ति करना",
+  "दोहराना",
+  "प्रतिरूपित करना"
+ ],
+ "english_lexical_cluster": [
+  "repeat",
+  "reproduce",
+  "mirror",
+  "replicate",
+  "retrace"
+ ],
+ "hindi_lexical_cluster": [
+  "पुनरावर्तन करना",
+  "पुनरावृत्ति करना",
+  "दोहराना",
+  "प्रतिरूपित करना",
+  "अनुकरण करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनरावर्तन करना",
+   "transliteration": "punarāvartana karanā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनरावृत्ति करना",
+   "transliteration": "punarāvr̥tti karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "दोहराना",
+   "transliteration": "doharānā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "प्रतिरूपित करना",
+   "transliteration": "pratirūpita karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "पुनरावर्तन करना",
+   "term_b": "संक्षेप में दोहराना",
+   "difference": "पुनरावर्तन करना denotes repeating ancestral developmental stages or reproducing biological phenotypes in biology (HAT-015-S2), whereas संक्षेप में दोहराना denotes summarizing key points of a speech or text (HAT-015-S1)."
+  },
+  {
+   "term_a": "पुनरावर्तन करना",
+   "term_b": "पुनरावृत्ति करना",
+   "difference": "Both are established in Indian biology curricula (पुनरावर्तन सिद्धांत / पुनरावृत्ति सिद्धांत); पुनरावर्तन करना is the primary Sanskrit technical form in evolutionary embryology, while पुनरावृत्ति करना also refers more broadly to general recurrence or experimental replication."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb derived from Late Latin recapitulare ('to go over the main stages again'), specialized in 19th-century evolutionary embryology (Ernst Haeckel's biogenetic law: 'ontogeny recapitulates phylogeny') and extended in contemporary biomedical research to experimental models reproducing disease or tissue phenotypes.",
+  "hindi": "पुनरावर्तन करना is a Sanskrit-derived conjunct verb (नामिक क्रिया) combining the masculine tatsama abstract noun पुनरावर्तन (punar 'again' + āvartana 'turning, cycling') with करना. In transitive clauses, the object typically takes the genitive postposition का/की/के (e.g., संरचनाओं का पुनरावर्तन करना) or, when ergative ने is used in perfective aspect, करना agrees in gender and number with पुनरावर्तन (masculine singular: पुनरावर्तन किया)."
+ },
+ "grammatical_metadata": {
+  "status": null,
+  "english": {
+   "lemma": "recapitulate",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": [
+    "transitive"
+   ],
+   "inflections": [
+    "recapitulates",
+    "recapitulated",
+    "recapitulating"
+   ],
+   "derivations": [
+    "recapitulation",
+    "recapitulationism",
+    "recapitulative"
+   ]
+  },
+  "hindi": {
+   "lemma": "पुनरावर्तन करना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "nominal_component_gender": "masculine",
+   "postpositions": [
+    "का",
+    "की",
+    "के",
+    "को"
+   ],
+   "ergative_ne_behavior": "takes_ne_with_masculine_singular_agreement_on_punaravartan"
+  }
+ },
+ "conceptual_analysis": "In evolutionary and developmental biology, recapitulate links ontogenetic development and experimental modelling to ancestral or in vivo reference states: an embryo passes through conserved morphological stages of its evolutionary lineage, or an organoid/animal model reproduces the structural and pathological features of a human biological system.",
+ "existing_usage": [],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "UP Board Biology Curriculum Solutions",
+   "title": "Class 12 Biology Chapter 7: Evolution (जैव विकास)",
+   "year": "2025",
+   "page_or_section": "Section on Recapitulation Theory",
+   "url": "https://www.upboardsolutions.com/class-12-biology-chapter-7/",
+   "source_type": "Educational textbook resource",
+   "claim_supported": "Attests 'पुनरावर्तन के सिद्धान्त' and 'पुनरावृत्ति सिद्धांत' for 'recapitulation theory' in Indian biology instruction."
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recapitulate - Meaning in Hindi",
+   "year": null,
+   "page_or_section": "English-Hindi Dictionary entry for recapitulate",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recapitulate/recapitulate-meaning-in-hindi",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Documents the biological sense 'repeat stages of evolutionary development during the embryonic phase of life' for recapitulate."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-05",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-05",
+ "verification_status": "Draft"
+}
