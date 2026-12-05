@@ -1,0 +1,182 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-015",
+ "sense_id": "HAT-015-S3",
+ "english_term": "recapitulate",
+ "discipline": [
+  "Music",
+  "Performing Arts"
+ ],
+ "subdiscipline": [
+  "Music Theory",
+  "Musical Form and Analysis",
+  "Western Classical Composition"
+ ],
+ "definition_english": "In music theory, to restate earlier musical themes or subjects of a composition, especially in the tonic key during the final section of sonata form.",
+ "definition_hindi": "संगीत सिद्धांत में, किसी रचना के पूर्ववर्ती सांगीतिक विषयों या धुनों को विशेष रूप से सोनाटा रूप के अंतिम खंड में मूल स्वर-ग्राम (टॉनिक) में पुनः प्रस्तुत करना।",
+ "preferred_hindi_equivalent": "पुनः प्रस्तुत करना",
+ "alternative_hindi_equivalents": [
+  "पुनरावृत्ति करना",
+  "पुनः प्रस्तुति देना",
+  "दोहराना"
+ ],
+ "english_lexical_cluster": [
+  "reprise",
+  "restate",
+  "repeat",
+  "return",
+  "echo"
+ ],
+ "hindi_lexical_cluster": [
+  "पुनः प्रस्तुत करना",
+  "पुनरावृत्ति करना",
+  "पुनः प्रस्तुति देना",
+  "दोहराना",
+  "पुनर्कथन करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनः प्रस्तुत करना",
+   "transliteration": "punaḥ prastuta karanā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनरावृत्ति करना",
+   "transliteration": "punarāvr̥tti karanā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "पुनः प्रस्तुति देना",
+   "transliteration": "punaḥ prastuti denā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  },
+  {
+   "english_term": "recapitulate",
+   "hindi_equivalent": "दोहराना",
+   "transliteration": "doharānā",
+   "relationship": "Alternative",
+   "semantic_accuracy": null,
+   "usage_status": null
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "पुनः प्रस्तुत करना",
+   "term_b": "संक्षेप में दोहराना",
+   "difference": "पुनः प्रस्तुत करना denotes full structural restatement of earlier musical themes in composition (HAT-015-S3), whereas संक्षेप में दोहराना denotes condensing and summarizing main points in spoken or written discourse (HAT-015-S1)."
+  },
+  {
+   "term_a": "पुनः प्रस्तुत करना",
+   "term_b": "पुनरावर्तन करना",
+   "difference": "पुनः प्रस्तुत करना refers to thematic return and tonal resolution in music theory (HAT-015-S3), whereas पुनरावर्तन करना is the technical term for repeating ancestral evolutionary stages in biology (HAT-015-S2)."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb derived from Late Latin recapitulare ('to go over the main heads again'), specialized in Western music theory to denote the restatement of exposition themes in the tonic key following the development section in sonata-allegro form (corresponding to the nominal section 'recapitulation'). Inflects regularly: recapitulates, recapitulated, recapitulating.",
+  "hindi": "पुनः प्रस्तुत करना is a formal Sanskrit-based conjunct verb combining the indeclinable adverb पुनः ('again') and past participle adjective प्रस्तुत ('presented') with the light verb करना. In ergative perfective clauses with ने, करना agrees with the direct object when unmarked by को (e.g., धुन पुनः प्रस्तुत की) or defaults to masculine singular when the object takes को (e.g., प्रारंभिक विषय को पुनः प्रस्तुत किया)."
+ },
+ "grammatical_metadata": {
+  "status": null,
+  "english": {
+   "lemma": "recapitulate",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": [
+    "transitive"
+   ],
+   "inflections": [
+    "recapitulates",
+    "recapitulated",
+    "recapitulating"
+   ],
+   "derivations": [
+    "recapitulation"
+   ]
+  },
+  "hindi": {
+   "lemma": "पुनः प्रस्तुत करना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "postpositions": [
+    "को",
+    "में",
+    "का",
+    "की",
+    "के"
+   ],
+   "ergative_ne_behavior": "takes_ne"
+  }
+ },
+ "conceptual_analysis": "In musical form and analysis, recapitulate does not mean abridging or summarizing a piece; rather, it denotes the architectonic return of primary and secondary thematic subjects—typically reconciled in the tonic (home) key—to achieve tonal closure after harmonic development.",
+ "existing_usage": [],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recapitulate - Meaning in Hindi",
+   "year": null,
+   "page_or_section": "English-Hindi Dictionary entry for recapitulate",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recapitulate/recapitulate-meaning-in-hindi",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Documents the musical sense 'repeat an earlier theme of a composition' and lists 'पुनरावृत्ति करना' as a Hindi verbal equivalent."
+  },
+  {
+   "author_or_institution": "HinKhoj InfoLabs",
+   "title": "Recapitulate meaning in Hindi - ShabdKhoj",
+   "year": null,
+   "page_or_section": "English-Hindi Dictionary entry for recapitulate",
+   "url": "https://dict.hinkhoj.com/recapitulate-meaning-in-hindi.words",
+   "source_type": "Bilingual online dictionary",
+   "claim_supported": "Documents the musical definition 'repeat an earlier theme of a composition' alongside 'पुनरावृत्ति करना'."
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-05",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-05",
+ "verification_status": "Draft"
+}
