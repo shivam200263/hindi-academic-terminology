@@ -1,0 +1,220 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-016",
+ "sense_id": "HAT-016-S1",
+ "english_term": "rejoinder",
+ "discipline": [
+  "Law",
+  "Public Administration"
+ ],
+ "subdiscipline": [
+  "Civil Procedure",
+  "Administrative Adjudication"
+ ],
+ "definition_english": "A formal written reply submitted by a party in judicial or administrative proceedings to answer the opposing party's counter-affidavit, written statement, or replication.",
+ "definition_hindi": "न्यायिक या प्रशासनिक कार्यवाही में किसी पक्षकार द्वारा विरोधी पक्ष के प्रति-शपथपत्र, लिखित कथन या उत्तर के जवाब में प्रस्तुत किया जाने वाला औपचारिक लिखित उत्तर।",
+ "preferred_hindi_equivalent": "प्रत्युत्तर",
+ "alternative_hindi_equivalents": [
+  "पुनरुत्तर",
+  "प्रतिउत्तर",
+  "प्रतिवाद-पत्र"
+ ],
+ "english_lexical_cluster": [
+  "replication",
+  "counter-affidavit",
+  "surrejoinder",
+  "written statement",
+  "pleading",
+  "reply"
+ ],
+ "hindi_lexical_cluster": [
+  "पुनरुत्तर",
+  "प्रतिउत्तर",
+  "प्रतिवाद-पत्र",
+  "प्रति-शपथपत्र",
+  "अभिवचन",
+  "जवाबी हलफ़नामा"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "प्रत्युत्तर",
+   "transliteration": "pratyuttar",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "पुनरुत्तर",
+   "transliteration": "punaruttar",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "प्रतिवाद-पत्र",
+   "transliteration": "prativād-patra",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "प्रत्युत्तर",
+   "term_b": "पुनरुत्तर",
+   "difference": "प्रत्युत्तर is the standard, widely attested term in Indian courts, ministries, and tribunals for a party's formal reply to a counter-affidavit or response, whereas पुनरुत्तर emphasizes a subsequent or second-round reply in classical pleading sequence."
+  },
+  {
+   "term_a": "प्रत्युत्तर",
+   "term_b": "प्रति-शपथपत्र",
+   "difference": "प्रत्युत्तर denotes the petitioner's or applicant's rejoinder answering the respondent's reply, whereas प्रति-शपथपत्र denotes the respondent's initial counter-affidavit answering the main petition."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun derived via Anglo-Norman from Old French rejoindre ('to rejoin/reply'), used in legal and administrative English with prepositions such as 'to' (rejoinder to a counter-affidavit) and frequent collocations like 'file a rejoinder' and 'rejoinder affidavit'.",
+  "hindi": "Tatsama masculine noun formed through yan-sandhi from Sanskrit prefix प्रति (prati, 'in return/against') + उत्तर (uttara, 'answer'), functioning in legal Hindi with light verbs like 'दाख़िल करना' (to file) and 'प्रस्तुत करना' (to submit) and postpositions 'का' or 'में'."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rejoinder",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "rejoinders"
+   ],
+   "collocations": [
+    "file a rejoinder",
+    "rejoinder affidavit",
+    "rejoinder thereto"
+   ]
+  },
+  "hindi": {
+   "lemma": "प्रत्युत्तर",
+   "part_of_speech": [
+    "noun"
+   ],
+   "noun_type": "भाववाचक / जातिवाचक संज्ञा",
+   "gender": "masculine",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "declension": "invariable consonant-ending masculine",
+   "postpositions": [
+    "का",
+    "के",
+    "की",
+    "में",
+    "पर"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "prefix": "प्रति",
+    "root": "उत्तर",
+    "sandhi": "यण संधि (प्रति + उत्तर = प्रत्युत्तर)"
+   }
+  }
+ },
+ "conceptual_analysis": "In classical common-law pleading, a rejoinder is the defendant's formal answer to the plaintiff's replication; in contemporary Indian judicial, writ, and administrative tribunal practice, it denotes the petitioner's or applicant's formal written reply (often a rejoinder affidavit) addressing new facts raised in the respondent's counter-affidavit.",
+ "existing_usage": [
+  {
+   "term": "प्रत्युत्तर (Rejoinder)",
+   "source": "National Commission for Scheduled Tribes (NCST), Government of India — Hearing Proceeding",
+   "year": "2026",
+   "discipline": "Administrative Adjudication",
+   "url": "https://ncst.gov.in/uploads-dev/hearing/b48c0b30ccc6363a4bd82a5077523991.pdf"
+  },
+  {
+   "term": "प्रत्युत्तर / पुनरुत्तर (Rejoinder)",
+   "source": "National Commission for Scheduled Tribes (NCST), Government of India — Hearing Proceeding",
+   "year": "2026",
+   "discipline": "Administrative Adjudication",
+   "url": "https://ncst.gov.in/uploads-dev/hearing/4d08cb9b119018b715db522fafd1a937.pdf"
+  },
+  {
+   "term": "प्रत्युत्तर",
+   "source": "Ministry of Labour and Employment, Government of India — Gazette Notification No. 310",
+   "year": "2026",
+   "discipline": "Law",
+   "url": "https://www.labour.gov.in/static/uploads/2026/05/49aa9b62c2125499c37399b90e969d67.pdf"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "National Commission for Scheduled Tribes (NCST), Government of India",
+   "title": "Hearing Notice / Proceeding Record",
+   "year": "2026",
+   "url": "https://ncst.gov.in/uploads-dev/hearing/b48c0b30ccc6363a4bd82a5077523991.pdf",
+   "claim_supported": "Official Indian quasi-judicial usage of प्रत्युत्तर as equivalent for Rejoinder"
+  },
+  {
+   "author_or_institution": "Ministry of Labour and Employment, Government of India",
+   "title": "Gazette Notification No. 310 (Diglot English-Hindi)",
+   "year": "2026",
+   "url": "https://www.labour.gov.in/static/uploads/2026/05/49aa9b62c2125499c37399b90e969d67.pdf",
+   "claim_supported": "Official statutory/administrative rendering of 'reply or rejoinder' using प्रत्युत्तर"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "rejoinder meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-rejoinder",
+   "claim_supported": "Lexicographic attestation of (क़ानून) प्रत्युत्तर, पुनरुत्तर"
+  },
+  {
+   "author_or_institution": "Shabdkosh English-Hindi Dictionary",
+   "title": "rejoinder - Meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi",
+   "claim_supported": "Lexicographic attestation of प्रत्युत्तर (masculine) for legal pleading sense"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Shabdavali portal exact headword verification",
+  "Vidhi Sahitya Prakashan Legal Glossary print edition page verification",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-06",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-06",
+ "verification_status": "Draft"
+}
