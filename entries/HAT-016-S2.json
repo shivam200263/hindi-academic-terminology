@@ -1,0 +1,211 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-016",
+ "sense_id": "HAT-016-S2",
+ "english_term": "rejoinder",
+ "discipline": [
+  "Linguistics",
+  "Literature",
+  "Communication Studies"
+ ],
+ "subdiscipline": [
+  "Rhetoric and Stylistics",
+  "Pragmatics and Discourse Analysis",
+  "Literary Criticism"
+ ],
+ "definition_english": "A quick, sharp, or witty reply made in response to a remark, question, argument, or criticism in spoken or written discourse.",
+ "definition_hindi": "मौखिक या लिखित संवाद में किसी टिप्पणी, प्रश्न, तर्क या आलोचना के उत्तर में दिया जाने वाला त्वरित, तीखा या वाक्पटु जवाब।",
+ "preferred_hindi_equivalent": "प्रत्युत्तर",
+ "alternative_hindi_equivalents": [
+  "तीखा जवाब",
+  "चुटीला जवाब",
+  "मुँहतोड़ जवाब"
+ ],
+ "english_lexical_cluster": [
+  "retort",
+  "riposte",
+  "comeback",
+  "repartee",
+  "counter",
+  "quip"
+ ],
+ "hindi_lexical_cluster": [
+  "प्रत्युत्तर",
+  "तीखा जवाब",
+  "चुटीला जवाब",
+  "मुँहतोड़ जवाब",
+  "वाक्चातुर्यपूर्ण उत्तर",
+  "पलटवार"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "प्रत्युत्तर",
+   "transliteration": "pratyuttar",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "तीखा जवाब",
+   "transliteration": "tīkhā javāb",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "चुटीला जवाब",
+   "transliteration": "cuṭīlā javāb",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "rejoinder",
+   "hindi_equivalent": "मुँहतोड़ जवाब",
+   "transliteration": "muṃhtoṛ javāb",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "प्रत्युत्तर",
+   "term_b": "तीखा जवाब",
+   "difference": "प्रत्युत्तर serves as the formal, register-neutral academic and literary term for a prompt counter-reply, whereas तीखा जवाब explicitly foregrounds sharpness, bite, or critical edge."
+  },
+  {
+   "term_a": "प्रत्युत्तर",
+   "term_b": "पुनरुत्तर",
+   "difference": "In rhetorical and literary discourse (HAT-016-S2), प्रत्युत्तर denotes a swift or witty verbal/written reply, whereas पुनरुत्तर is restricted to formal second-round legal pleadings (HAT-016-S1)."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun extended from legal Anglo-Norman 'rejoinder' into general educated and literary English to denote an immediate, pointed, or witty verbal or written reply, frequently modified by evaluative adjectives such as 'sharp', 'witty', 'swift', 'pointed', or 'caustic'.",
+  "hindi": "Tatsama masculine noun 'प्रत्युत्तर' (प्रति + उत्तर) is used in formal literary, academic, and parliamentary Hindi for a prompt counter-response, while idiomatic Perso-Arabic noun phrases such as 'तीखा जवाब' and 'चुटीला जवाब' (masculine singular, with feminine 'जवाबी' in adjectival compounds) capture sharp or witty rhetorical nuances."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rejoinder",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "rejoinders"
+   ],
+   "collocations": [
+    "sharp rejoinder",
+    "witty rejoinder",
+    "swift rejoinder",
+    "pointed rejoinder",
+    "rejoinder to a critic"
+   ]
+  },
+  "hindi": {
+   "lemma": "प्रत्युत्तर",
+   "part_of_speech": [
+    "noun"
+   ],
+   "noun_type": "भाववाचक / जातिवाचक संज्ञा",
+   "gender": "masculine",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "declension": "invariable consonant-ending masculine",
+   "postpositions": [
+    "का",
+    "के",
+    "की",
+    "पर",
+    "में"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "prefix": "प्रति",
+    "root": "उत्तर",
+    "sandhi": "यण संधि (प्रति + उत्तर = प्रत्युत्तर)"
+   }
+  }
+ },
+ "conceptual_analysis": "In rhetoric, pragmatics, and literary discourse, a rejoinder is a reactive conversational or textual move that turns an interlocutor's remark, criticism, or question back upon itself with speed, precision, or wit, differing from an ordinary answer by its dialectical sharpness and immediacy.",
+ "existing_usage": [
+  {
+   "term": "प्रत्युत्तर (rejoinder)",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "year": "2026",
+   "discipline": "Rhetoric and Stylistics",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi"
+  },
+  {
+   "term": "जवाब, उत्तर (rejoinder)",
+   "source": "Hindwi Dictionary (Rekhta Foundation)",
+   "year": "2026",
+   "discipline": "Lexicography",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-rejoinder"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh English-Hindi Dictionary",
+   "title": "rejoinder - Meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi",
+   "claim_supported": "Defines sense 'a quick reply to a question or remark (especially a witty or critical one)' with Hindi equivalent प्रत्युत्तर and example 'it brought a sharp rejoinder from the teacher'"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "rejoinder meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-rejoinder",
+   "claim_supported": "Attests general discourse equivalents 'जवाब, उत्तर' alongside 'प्रत्युत्तर'"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Shabdavali portal exact headword verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-06",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-06",
+ "verification_status": "Draft"
+}
