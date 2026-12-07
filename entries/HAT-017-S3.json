@@ -1,0 +1,200 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-017",
+ "sense_id": "HAT-017-S3",
+ "english_term": "repugnant",
+ "discipline": [
+  "Logic",
+  "Philosophy"
+ ],
+ "subdiscipline": [
+  "Formal Logic",
+  "Epistemology",
+  "Metaphysics"
+ ],
+ "definition_english": "Logically contradictory or mutually incompatible, such that two propositions, attributes, or principles cannot both be true or coexist.",
+ "definition_hindi": "तार्किक रूप से व्याघाती या परस्पर असंगत, जिसके परिणामस्वरूप दो प्रतिज्ञप्तियाँ, गुण या सिद्धांत एक साथ सत्य अथवा सह-अस्तित्व में नहीं रह सकते।",
+ "preferred_hindi_equivalent": "परस्पर विरोधी",
+ "alternative_hindi_equivalents": [
+  "अंतर्विरोधी",
+  "व्याघाती",
+  "विरोधी"
+ ],
+ "english_lexical_cluster": [
+  "contradictory",
+  "incompatible",
+  "inconsistent",
+  "mutually exclusive",
+  "antithetical",
+  "repugnancy"
+ ],
+ "hindi_lexical_cluster": [
+  "परस्पर विरोधी",
+  "अंतर्विरोधी",
+  "व्याघाती",
+  "असंगत",
+  "विरोधी",
+  "परस्पर अपवर्जी"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "परस्पर विरोधी",
+   "transliteration": "paraspar virodhī",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": null
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "अंतर्विरोधी",
+   "transliteration": "antarvirodhī",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": null
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "व्याघाती",
+   "transliteration": "vyāghātī",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": null
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "विरोधी",
+   "transliteration": "virodhī",
+   "relationship": "Broader equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": null
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "परस्पर विरोधी",
+   "term_b": "व्याघाती",
+   "difference": "परस्पर विरोधी denotes mutual logical incompatibility between two propositions or principles ('mutually repugnant'), whereas व्याघाती specifically denotes strict formal contradiction ('contradictory') in classical Indian and Western logic."
+  },
+  {
+   "term_a": "परस्पर विरोधी",
+   "term_b": "घृणास्पद",
+   "difference": "परस्पर विरोधी denotes abstract logical or philosophical incompatibility (Sense 3), whereas घृणास्पद denotes moral or sensory disgust (Sense 2) and must never be applied to propositions or axioms."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Non-gradable predicative or postpositive adjective derived via Old French from Latin repugnans ('fighting back, opposing'), used in formal philosophy and classical logic to describe propositions, attributes, or axioms that stand in logical contradiction ('logically repugnant', 'mutually repugnant', 'repugnant to reason').",
+  "hindi": "Tatsama compound adjective formed from Sanskrit indeclinable परस्पर (paraspara, 'mutually/reciprocally') + विरोधी (virodhī, 'opposing/contrary'), remaining invariable across gender and number in Hindi and governing genitive 'के' ('एक-दूसरे के परस्पर विरोधी', 'अव्याघात नियम के परस्पर विरोधी')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "repugnant",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "gradability": "non-gradable in formal logic sense",
+   "syntactic_patterns": [
+    "NP + be + logically/mutually repugnant",
+    "NP + be + repugnant to + NP"
+   ],
+   "collocations": [
+    "logically repugnant",
+    "mutually repugnant",
+    "repugnant to reason",
+    "repugnant to the essence"
+   ]
+  },
+  "hindi": {
+   "lemma": "परस्पर विरोधी",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "adjective_type": "गुणवाचक विशेषण",
+   "gender": "invariable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "के"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "first_member": "परस्पर",
+    "second_member": "विरोधी (वि + रुध् + णिनि)"
+   }
+  }
+ },
+ "conceptual_analysis": "In classical and modern logic, metaphysics, and rationalist epistemology, 'repugnant' characterizes pairs of propositions, predicates, or axioms whose joint affirmation entails a formal contradiction, distinguishing strict logical impossibility from mere empirical falsehood or moral distaste.",
+ "existing_usage": [
+  {
+   "term": "विरोधी / असंगत / प्रतिकूल (repugnant)",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "year": "2026",
+   "discipline": "Lexicography",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/repugnant/repugnant-meaning-in-hindi"
+  },
+  {
+   "term": "विरोधी / असंगत (repugnant)",
+   "source": "HinKhoj ShabdKhoj English-Hindi Dictionary",
+   "year": "2026",
+   "discipline": "Lexicography",
+   "url": "https://dict.hinkhoj.com/repugnant-meaning-in-hindi.words"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh English-Hindi Dictionary",
+   "title": "repugnant - Meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/repugnant/repugnant-meaning-in-hindi",
+   "claim_supported": "Lexicographic attestation of विरोधी, असंगत, and प्रतिकूल for incompatibility and opposition senses of repugnant"
+  },
+  {
+   "author_or_institution": "HinKhoj ShabdKhoj Dictionary",
+   "title": "Repugnant meaning in Hindi",
+   "year": "2026",
+   "url": "https://dict.hinkhoj.com/repugnant-meaning-in-hindi.words",
+   "claim_supported": "Lexicographic attestation of विरोधी and असंगत for repugnant"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Darshan/Tarkashastra Shabdavali exact headword verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-06",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-06",
+ "verification_status": "Draft"
+}
