@@ -1,0 +1,212 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-017",
+ "sense_id": "HAT-017-S1",
+ "english_term": "repugnant",
+ "discipline": [
+  "Law",
+  "Political Science"
+ ],
+ "subdiscipline": [
+  "Constitutional Law",
+  "Statutory Interpretation"
+ ],
+ "definition_english": "Inconsistent with, contrary to, or incompatible with a superior law, constitutional provision, or textual context.",
+ "definition_hindi": "किसी उच्चतर विधि, सांविधानिक उपबंध या शाब्दिक संदर्भ के विपरीत, विरुद्ध अथवा उससे असंगत।",
+ "preferred_hindi_equivalent": "असंगत",
+ "alternative_hindi_equivalents": [
+  "प्रतिकूल",
+  "विरुद्ध",
+  "विरोधी"
+ ],
+ "english_lexical_cluster": [
+  "inconsistent",
+  "contrary",
+  "incompatible",
+  "conflicting",
+  "ultra vires",
+  "repugnancy"
+ ],
+ "hindi_lexical_cluster": [
+  "प्रतिकूल",
+  "विरुद्ध",
+  "विरोधी",
+  "विसंगत",
+  "अधिकारातीत",
+  "विरोध"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "असंगत",
+   "transliteration": "asaṅgat",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "प्रतिकूल",
+   "transliteration": "pratikūl",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "विरुद्ध",
+   "transliteration": "viruddha",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "असंगत",
+   "term_b": "प्रतिकूल",
+   "difference": "असंगत highlights structural or textual incompatibility between two legal provisions or contexts ('inconsistent with'), whereas प्रतिकूल emphasizes an adverse or opposing effect ('contrary/adverse to')."
+  },
+  {
+   "term_a": "असंगत",
+   "term_b": "घृणास्पद",
+   "difference": "असंगत denotes formal legal or logical inconsistency (Sense 1), whereas घृणास्पद denotes intense moral or sensory disgust (Sense 2) and must never be used in statutory or judicial contexts."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Predicative or postpositive adjective derived via Old French from Latin repugnans ('fighting back, opposing'), almost always governing the preposition 'to' in legal formulas such as 'repugnant to the Constitution' or 'unless repugnant to the context'.",
+  "hindi": "Tatsama invariable adjective formed with negative prefix अ- (a-) + संगत (saṅgata, 'harmonious/consistent'), functioning predicatively in legal Hindi with the ablative postposition 'से' ('विधि से असंगत') or genitive 'के' ('संदर्भ के प्रतिकूल')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "repugnant",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "gradability": "non-gradable in legal sense",
+   "syntactic_patterns": [
+    "NP + be + repugnant to + NP",
+    "unless repugnant to the context"
+   ],
+   "collocations": [
+    "repugnant to the Constitution",
+    "repugnant to the context",
+    "repugnant to the provisions"
+   ]
+  },
+  "hindi": {
+   "lemma": "असंगत",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "adjective_type": "गुणवाचक विशेषण",
+   "gender": "invariable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "से",
+    "के"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "prefix": "अ-",
+    "root": "संगत (सम् + गम् + क्त)"
+   }
+  }
+ },
+ "conceptual_analysis": "In Indian constitutional and statutory jurisprudence (notably Articles 13 and 254 of the Constitution of India and standard interpretation clauses), repugnancy denotes a direct collision or irreconcilable inconsistency between a subordinate or State provision and a paramount norm or contextual definition, rendering the repugnant provision void to the extent of the inconsistency.",
+ "existing_usage": [
+  {
+   "term": "असंगत (repugnant to the context or meaning thereof)",
+   "source": "National Highways Authority of India (NHAI), Government of India — Bilingual Project Agreement",
+   "year": "2024",
+   "discipline": "Law",
+   "url": "https://nhai.gov.in/nhai/sites/default/files/project_agreement/N0801701001BR.pdf"
+  },
+  {
+   "term": "असंगत (repugnant to the context or meaning thereof)",
+   "source": "Ministry of Housing and Urban Affairs (MoHUA), Government of India — Gazette Notification / Agreement for Sale Rules",
+   "year": "2016",
+   "discipline": "Law",
+   "url": "http://upload.indiacode.nic.in/showfile?actid=AC_CEN_17_19_00033_201616_1517807328405&type=rule&filename=4Chandigarh_Agreement_for_Sale_2016.pdf"
+  },
+  {
+   "term": "विरुद्ध / असंगति (repugnant / repugnancy — Articles 13 & 254)",
+   "source": "Legislative Department, Ministry of Law and Justice, Government of India — Constitution of India (Bilingual Edition)",
+   "year": "2024",
+   "discipline": "Constitutional Law",
+   "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "National Highways Authority of India (NHAI), Government of India",
+   "title": "Bilingual Concession / Project Agreement",
+   "year": "2024",
+   "url": "https://nhai.gov.in/nhai/sites/default/files/project_agreement/N0801701001BR.pdf",
+   "claim_supported": "Official Government of India bilingual rendering of 'repugnant to the context or meaning thereof' as 'संदर्भ अथवा अर्थ से असंगत'"
+  },
+  {
+   "author_or_institution": "Ministry of Housing and Urban Affairs (MoHUA), Government of India",
+   "title": "Gazette of India Extraordinary — Agreement for Sale Rules (India Code)",
+   "year": "2016",
+   "url": "http://upload.indiacode.nic.in/showfile?actid=AC_CEN_17_19_00033_201616_1517807328405&type=rule&filename=4Chandigarh_Agreement_for_Sale_2016.pdf",
+   "claim_supported": "Statutory rule usage rendering 'repugnant to the context or meaning thereof' with 'असंगत'"
+  },
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+   "title": "The Constitution of India (Diglot English-Hindi Edition)",
+   "year": "2024",
+   "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf",
+   "claim_supported": "Authoritative constitutional text for Articles 13 and 254 on inconsistency/repugnancy (असंगति / विरुद्ध)"
+  },
+  {
+   "author_or_institution": "Shabdkosh English-Hindi Dictionary",
+   "title": "repugnant - Meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/repugnant/repugnant-meaning-in-hindi",
+   "claim_supported": "Lexicographic attestation of असंगत, प्रतिकूल, and विरुद्ध for repugnant"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Shabdavali portal exact headword verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-06",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-06",
+ "verification_status": "Draft"
+}
