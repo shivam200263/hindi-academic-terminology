@@ -1,0 +1,214 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-017",
+ "sense_id": "HAT-017-S2",
+ "english_term": "repugnant",
+ "discipline": [
+  "Ethics",
+  "Psychology",
+  "Sociology"
+ ],
+ "subdiscipline": [
+  "Moral Philosophy",
+  "Affective Psychology",
+  "Social Discourse"
+ ],
+ "definition_english": "Arousing intense distaste, disgust, or moral revulsion; deeply offensive to one's conscience, sensibilities, or aesthetic taste.",
+ "definition_hindi": "तीव्र अरुचि, घृणा या नैतिक जुगुप्सा उत्पन्न करने वाला; किसी के अंतःकरण, संवेदनशीलता या सौंदर्य-बोध के लिए अत्यंत अप्रिय या आपत्तिजनक।",
+ "preferred_hindi_equivalent": "घृणास्पद",
+ "alternative_hindi_equivalents": [
+  "घृणित",
+  "अरुचिकर",
+  "जुगुप्साजनक"
+ ],
+ "english_lexical_cluster": [
+  "abhorrent",
+  "repulsive",
+  "loathsome",
+  "odious",
+  "detestable",
+  "revolting"
+ ],
+ "hindi_lexical_cluster": [
+  "घृणास्पद",
+  "घृणित",
+  "अरुचिकर",
+  "जुगुप्साजनक",
+  "वीभत्स",
+  "अप्रिय"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "घृणास्पद",
+   "transliteration": "ghr̥ṇāspad",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "घृणित",
+   "transliteration": "ghr̥ṇit",
+   "relationship": "Near equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "अरुचिकर",
+   "transliteration": "arucikar",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested"
+  },
+  {
+   "english_term": "repugnant",
+   "hindi_equivalent": "जुगुप्साजनक",
+   "transliteration": "jugupsājanak",
+   "relationship": "Contextual equivalent",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "घृणास्पद",
+   "term_b": "घृणित",
+   "difference": "घृणास्पद ('arousing or deserving disgust/abhorrence', घृणा + आस्पद) is the formal academic and ethical standard for practices or doctrines that provoke moral revulsion, whereas घृणित ('despised/detested') carries stronger emphasis on active social condemnation."
+  },
+  {
+   "term_a": "घृणास्पद",
+   "term_b": "असंगत",
+   "difference": "घृणास्पद expresses intense moral, emotional, or sensory disgust in ethics and general discourse (Sense 2), whereas असंगत denotes formal legal or constitutional inconsistency (Sense 1) and must never be conflated with moral revulsion."
+  },
+  {
+   "term_a": "घृणास्पद",
+   "term_b": "अरुचिकर",
+   "difference": "घृणास्पद conveys acute moral abhorrence or visceral disgust, whereas अरुचिकर denotes milder distaste, unpleasantness, or unpalatability."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Gradable predicative and attributive adjective derived via Old French from Latin repugnans ('fighting back, opposing'), extended from physical or logical opposition to intense moral or sensory aversion; frequently modified by degree adverbs ('morally repugnant', 'deeply repugnant') and governing 'to' ('repugnant to human dignity').",
+  "hindi": "Tatsama invariable adjective formed from घृणा (ghr̥ṇā, 'disgust/aversion') + आस्पद (āspada, 'abode/object of'), functioning both attributively ('घृणास्पद प्रथा') and predicatively with the postposition 'के लिए' ('अंतःकरण के लिए घृणास्पद') without gender or number inflection."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "repugnant",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "gradability": "gradable",
+   "syntactic_patterns": [
+    "NP + be + repugnant to + NP",
+    "adv + repugnant + NP"
+   ],
+   "collocations": [
+    "morally repugnant",
+    "deeply repugnant",
+    "repugnant to human dignity",
+    "repugnant to conscience"
+   ]
+  },
+  "hindi": {
+   "lemma": "घृणास्पद",
+   "part_of_speech": [
+    "adjective"
+   ],
+   "adjective_type": "गुणवाचक विशेषण",
+   "gender": "invariable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "के लिए",
+    "के प्रति"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "base": "घृणा",
+    "second_member": "आस्पद"
+   }
+  }
+ },
+ "conceptual_analysis": "In moral philosophy, bioethics, and affective psychology, 'repugnant' marks an acute threshold of normative or visceral rejection—often examined in bioethics under the 'wisdom of repugnance' or moral revulsion—where an act, practice, or spectacle offends fundamental human dignity, conscience, or aesthetic sensibility.",
+ "existing_usage": [
+  {
+   "term": "घृणास्पद / घृणित / अरुचिकर (repugnant)",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "year": "2026",
+   "discipline": "Lexicography",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/repugnant/repugnant-meaning-in-hindi"
+  },
+  {
+   "term": "घृणास्पद (repugnant)",
+   "source": "HinKhoj ShabdKhoj English-Hindi Dictionary",
+   "year": "2026",
+   "discipline": "Lexicography",
+   "url": "https://dict.hinkhoj.com/repugnant-meaning-in-hindi.words"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Shabdkosh English-Hindi Dictionary",
+   "title": "repugnant - Meaning in Hindi",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/repugnant/repugnant-meaning-in-hindi",
+   "claim_supported": "Defines sense 'offensive to the mind; abhorrent, detestable, repulsive' with Hindi equivalents घृणास्पद, घृणित, and अरुचिकर"
+  },
+  {
+   "author_or_institution": "HinKhoj ShabdKhoj Dictionary",
+   "title": "Repugnant meaning in Hindi",
+   "year": "2026",
+   "url": "https://dict.hinkhoj.com/repugnant-meaning-in-hindi.words",
+   "claim_supported": "Lexicographic attestation of घृणास्पद for moral and behavioral repugnance"
+  },
+  {
+   "author_or_institution": "Vocab24 Dictionary",
+   "title": "Repugnant Meaning in Hindi",
+   "year": "2025",
+   "url": "https://vocab24.com/dictionary/repugnant",
+   "claim_supported": "Competitive-exam attestation of घृणित and अरुचिकर for moral and sensory distaste"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT Shabdavali portal exact headword verification",
+  "Academic corpus frequency",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-06",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-06",
+ "verification_status": "Draft"
+}
