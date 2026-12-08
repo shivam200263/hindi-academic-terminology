@@ -1,0 +1,225 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-018",
+ "sense_id": "HAT-018-S3",
+ "english_term": "rescind",
+ "discipline": [
+  "Law",
+  "Political Science"
+ ],
+ "subdiscipline": [
+  "Legislative Procedure",
+  "Statutory Interpretation and Judicial Review"
+ ],
+ "definition_english": "To formally annul, vacate, or repeal a prior legislative resolution, statutory rule, bye-law, or judicial order so that it ceases to have legal force.",
+ "definition_hindi": "किसी पूर्ववर्ती विधायी संकल्प, सांविधिक नियम, उपविधि अथवा न्यायिक आदेश को औपचारिक रूप से निरसित करना, विखंडित करना या अपास्त करना, जिससे उसका विधिक प्रभाव समाप्त हो जाए।",
+ "preferred_hindi_equivalent": "निरसन करना",
+ "alternative_hindi_equivalents": [
+  "निरसित करना",
+  "विखंडित करना",
+  "अपास्त करना"
+ ],
+ "english_lexical_cluster": [
+  "rescind",
+  "repeal",
+  "vacate",
+  "quash",
+  "annul",
+  "set aside"
+ ],
+ "hindi_lexical_cluster": [
+  "निरसन करना",
+  "निरसित करना",
+  "विखंडित करना",
+  "अपास्त करना",
+  "रद्द करना",
+  "शून्य घोषित करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "निरसन करना",
+   "transliteration": "nirasana karanā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in General Clauses Act Section 21 judicial/statutory Hindi ('परिवर्तन या निरसन की शक्ति')"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "निरसित करना",
+   "transliteration": "nirasita karanā",
+   "relationship": "Alternative (statutory)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Indian legislative and statutory drafting for rules, bye-laws, and resolutions"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "विखंडित करना",
+   "transliteration": "vikhaṇḍita karanā",
+   "relationship": "Alternative (official-glossary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Legislative Department Legal Glossary ('vary or rescind order' -> 'आदेश में फेरफार या उसका विखंडन करना')"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "अपास्त करना",
+   "transliteration": "apāsta karanā",
+   "relationship": "Alternative (judicial)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Legislative Department Legal Glossary and High Court judgments for setting aside/vacating orders"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "to rescind (निरसन करना / निरसित करना)",
+   "term_b": "to amend (संशोधन करना)",
+   "difference": "To rescind (निरसन करना) annuls and removes a legislative resolution, statutory rule, or bye-law in its entirety, whereas to amend (संशोधन करना) alters, inserts, or substitutes specific provisions while keeping the parent instrument operative."
+  },
+  {
+   "term_a": "to rescind a judicial order (अपास्त करना / विखंडित करना)",
+   "term_b": "to stay an order (स्थगन करना / स्थगित करना)",
+   "difference": "To rescind a judicial order (अपास्त करना / विखंडित करना) permanently vacates and sets aside the order as null, whereas to stay an order (स्थगित करना) only suspends its execution temporarily pending further judicial proceedings."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb (/rɪˈsɪnd/; inflections: rescinds, rescinded, rescinding) used in parliamentary procedure and public law with institutional resolutions, motions, statutory rules, bye-laws, or judicial orders as its direct object.",
+  "hindi": "निरसन करना (nirasana karanā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) pairing the tatsama masculine action noun निरसन ('repeal, annulment', from निस् + √अस्) with करना, taking genitive marking on the object (संकल्प का निरसन करना). Its participial counterpart निरसित करना / अपास्त करना / विखंडित करना governs direct or को-marked objects (आदेश को अपास्त किया) and agrees with unmarked objects in ergative perfective clauses."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rescind",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "inflections": [
+    "rescind",
+    "rescinds",
+    "rescinded",
+    "rescinding"
+   ],
+   "syntactic_patterns": [
+    "rescind a resolution",
+    "rescind a rule or bye-law",
+    "rescind an earlier order"
+   ],
+   "collocations": [
+    "rescind a resolution",
+    "rescind a motion",
+    "rescind a rule",
+    "rescind an order"
+   ]
+  },
+  "hindi": {
+   "lemma": "निरसन करना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "conjunct_transitive",
+   "light_verb": "करना",
+   "postpositions": [
+    "का",
+    "की",
+    "के",
+    "को",
+    "द्वारा"
+   ],
+   "collocations": [
+    "संकल्प का निरसन करना",
+    "नियम को निरसित करना",
+    "आदेश को अपास्त करना",
+    "आदेश का विखंडन करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In parliamentary procedure and Indian statutory/judicial law (notably Section 21 of the General Clauses Act, 1897, empowering an authority to 'add to, amend, vary or rescind' rules, orders, or bye-laws, and appellate power to recall or vacate orders), rescind denotes the formal undoing of a prior legislative or judicial act by the enacting body or a competent court. Official Hindi differentiates this register through निरसन करना / निरसित करना (for legislative rules, bye-laws, and resolutions) and अपास्त करना / विखंडित करना (for judicial orders).",
+ "existing_usage": [
+  {
+   "term": "आदेश में फेरफार या उसका विखंडन करना",
+   "source": "Legal Glossary (Part I: English-Hindi), Legislative Department, Ministry of Law and Justice, Government of India",
+   "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021755-1.pdf",
+   "context": "Translates 'vary or rescind order [s. 250(5), Companies Act]' using विखंडन करना"
+  },
+  {
+   "term": "अपास्त किया जाता है",
+   "source": "Legal Glossary (Part I: English-Hindi), Legislative Department, Ministry of Law and Justice, Government of India",
+   "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf",
+   "context": "Maps 'add to, amend, vary or rescind [s. 21, General Clauses Act]' to अपास्त किया जाता है in official legal glossary usage"
+  },
+  {
+   "term": "परिवर्तन या निरसन की शक्ति",
+   "source": "Allahabad High Court Translated Judgment (2009:AHC:53390-DB) — General Clauses Act, 1897, Section 21",
+   "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=43591",
+   "context": "Renders Section 21 power to vary or rescind statutory instruments as 'परिवर्तन या निरसन की शक्ति'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+   "title": "Legal Glossary (Part I: English-Hindi) — Entry: vary or rescind order",
+   "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021755-1.pdf",
+   "claim_supported": "Attests विखंडन करना for 'rescind order' in statutory legal lexicography",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+   "title": "Legal Glossary (Part I: English-Hindi) — Entry: add to, amend, vary or rescind",
+   "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf",
+   "claim_supported": "Attests अपास्त करना under Section 21 of the General Clauses Act, 1897",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "High Court of Judicature at Allahabad (eLegalix)",
+   "title": "Translated Division Bench Judgment (2009:AHC:53390-DB) citing Section 21, General Clauses Act, 1897",
+   "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=43591",
+   "claim_supported": "Attests निरसन as the judicial Hindi rendering for statutory rescission under Section 21",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "निरसन के हिंदी अर्थ (nirsan meaning in Hindi)",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nirsan",
+   "claim_supported": "Verifies monolingual Hindi lexicographic semantics of निरसन (annulment, repeal, setting aside)",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification",
+  "Sansad Parliamentary Bulletin corpus frequency of निरसन करना vs. रद्द करना for motion to rescind a resolution",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-08",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-08",
+ "verification_status": "Draft"
+}
