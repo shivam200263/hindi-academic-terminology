@@ -1,0 +1,222 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-018",
+ "sense_id": "HAT-018-S1",
+ "english_term": "rescind",
+ "discipline": [
+  "Law"
+ ],
+ "subdiscipline": [
+  "Contract Law",
+  "Specific Relief and Equitable Remedies"
+ ],
+ "definition_english": "To unmake, abrogate, or set aside a voidable or unperformed contract or bilateral agreement from its inception by mutual consent or judicial decree, restoring the parties to their pre-contractual position.",
+ "definition_hindi": "पारस्परिक सहमति अथवा न्यायिक डिक्री द्वारा किसी शून्यकरणीय या अपालित संविदा अथवा द्विपक्षीय करार को प्रारंभ से ही समाप्त करना या अकृत करना, जिससे पक्षकार अपनी संविदा-पूर्व स्थिति में प्रत्यावर्तित हो सकें।",
+ "preferred_hindi_equivalent": "विखंडित करना",
+ "alternative_hindi_equivalents": [
+  "विखंडन करना",
+  "निरस्त करना",
+  "रद्द करना"
+ ],
+ "english_lexical_cluster": [
+  "rescind",
+  "abrogate",
+  "annul",
+  "void",
+  "set aside",
+  "revoke"
+ ],
+ "hindi_lexical_cluster": [
+  "विखंडित करना",
+  "विखंडन करना",
+  "निरस्त करना",
+  "रद्द करना",
+  "बातिल करना",
+  "अकृत करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "विखंडित करना",
+   "transliteration": "vikhaṇḍita karanā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Specific Relief Act, 1963 (Sections 27-30) and Indian Contract Act, 1872 (Section 75)"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "विखंडन करना",
+   "transliteration": "vikhaṇḍana karanā",
+   "relationship": "Alternative (statutory)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Ministry of Law and Justice Legal Glossary (1988)"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "निरस्त करना",
+   "transliteration": "nirasta karanā",
+   "relationship": "Alternative (general-legal)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in general legal and administrative Hindi; broader than contractual rescission"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "रद्द करना",
+   "transliteration": "radda karanā",
+   "relationship": "Alternative (general)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in general usage; Specific Relief Act Section 29 distinguishes रद्द करना (cancel) from विखंडित करना (rescind)"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "to rescind (विखंडित करना)",
+   "term_b": "to repeal (निरसन करना)",
+   "difference": "To rescind (विखंडित करना) unmakes a contract or bilateral agreement ab initio and restores the parties to their pre-contractual position, whereas to repeal (निरसन करना) abrogates an enacted statute or legislative rule by a subsequent legislative act."
+  },
+  {
+   "term_a": "to rescind (विखंडित करना)",
+   "term_b": "to terminate (पर्यवसान करना)",
+   "difference": "To rescind (विखंडित करना) treats a contract as undone from its inception (ab initio) due to a vitiating factor or fundamental default, whereas to terminate (पर्यवसान करना) ends future contractual obligations prospectively without undoing accrued rights."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb (/rɪˈsɪnd/; inflections: rescinds, rescinded, rescinding) derived from Latin rescindere ('to cut back, tear apart, annul', from re- 'back' + scindere 'to cut, split'). Takes a contract, bilateral agreement, deed, or conveyance as its direct object.",
+  "hindi": "विखंडित करना (vikhaṇḍita karanā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) combining the tatsama past passive participle adjective विखंडित ('broken apart, rescinded') with the light verb करना. In perfective ergative clauses with ने, करना agrees in gender and number with an unmarked object (न्यायालय ने संविदा विखंडित की) or takes default masculine singular when the object is marked by को (न्यायालय ने संविदा को विखंडित किया)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rescind",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "inflections": [
+    "rescind",
+    "rescinds",
+    "rescinded",
+    "rescinding"
+   ],
+   "syntactic_patterns": [
+    "rescind a contract",
+    "sue to have a contract rescinded",
+    "rescind an agreement for fraud"
+   ],
+   "collocations": [
+    "rescind a contract",
+    "rescind an agreement",
+    "rescind a conveyance",
+    "rescind a policy"
+   ]
+  },
+  "hindi": {
+   "lemma": "विखंडित करना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "conjunct_transitive",
+   "light_verb": "करना",
+   "postpositions": [
+    "को",
+    "का",
+    "की",
+    "के"
+   ],
+   "collocations": [
+    "संविदा विखंडित करना",
+    "करार को विखंडित करना",
+    "विखंडित कराने के लिए वाद"
+   ]
+  }
+ },
+ "conceptual_analysis": "In Indian contract law and equitable jurisprudence (Indian Contract Act, 1872 Section 75 and Specific Relief Act, 1963 Sections 27-30), rescission (विखंडन) is a specialized remedy that unwinds a voidable or unperformed contract from its inception (ab initio) and restores benefits received (restitutio in integrum). Official Hindi statutory drafting preserves this conceptual boundary by using विखंडित करना for contracts, distinct from रद्द करना (cancellation of instruments), निरसन करना (legislative repeal), and पर्यवसान करना (prospective termination).",
+ "existing_usage": [
+  {
+   "term": "विखंडित करना, विखंडित कराना",
+   "source": "The Specific Relief Act, 1963 (Sections 27-30) — Official Bilingual Statutory Text",
+   "url": "https://www.indianemployees.com/handbook/article/1829-when-rescission-may-be-adjudged-or-refused",
+   "context": "Uses विखंडित कराने के लिए वाद (Section 27) and संविदा विखंडित कर दी गई हो (Section 28) for judicial rescission of contracts"
+  },
+  {
+   "term": "विखंडित करना",
+   "source": "The Indian Contract Act, 1872 (Section 75) — Official Bilingual Statutory Text",
+   "url": "https://www.indianemployees.com/handbook/article/1054-party-rightfully-rescinding-contract-entitled-to-compensation",
+   "context": "Uses संविदा को अधिकारपूर्वक विखंडित करने वाला पक्षकार for 'Party rightfully rescinding contract'"
+  },
+  {
+   "term": "विखंडन करना, विखंडित करना",
+   "source": "Vidhi Shabdavali / Legal Glossary (Ministry of Law and Justice, Government of India, 1988)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "context": "Official legal glossary mapping 'rescind' to विखंडन करना / विखंडित करना"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Parliament of India / Legislative Department",
+   "title": "The Specific Relief Act, 1963 (Sections 27-30) — Bilingual Hindi-English Text",
+   "url": "https://www.indianemployees.com/handbook/article/1829-when-rescission-may-be-adjudged-or-refused",
+   "claim_supported": "Attests विखंडित करना and विखंडित कराना as the statutory Hindi equivalents for judicial rescission of contracts",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Parliament of India / Legislative Department",
+   "title": "The Indian Contract Act, 1872 (Section 75) — Bilingual Hindi-English Text",
+   "url": "https://www.indianemployees.com/handbook/article/1054-party-rightfully-rescinding-contract-entitled-to-compensation",
+   "claim_supported": "Attests विखंडित करना for 'rescinding contract' in Indian statutory contract law",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Ministry of Law and Justice, Government of India",
+   "title": "Legal Glossary (Vidhi Shabdavali, 1988)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "claim_supported": "Attests विखंडन करना as the official legal glossary equivalent of 'rescind'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "Rescind Meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/rescind/rescind-meaning-in-hindi",
+   "claim_supported": "Documents bilingual dictionary coverage and reveals the erroneous crowd-glossary artifact 'संविदा फिर से चालू करें' for 'rescind contract'",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification",
+  "Corpus frequency of विखंडित करना vs. विखंडन करना in Indian judicial judgments",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-08",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-08",
+ "verification_status": "Draft"
+}
