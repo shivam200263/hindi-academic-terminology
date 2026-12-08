@@ -1,0 +1,225 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-018",
+ "sense_id": "HAT-018-S2",
+ "english_term": "rescind",
+ "discipline": [
+  "Public Administration",
+  "Governance"
+ ],
+ "subdiscipline": [
+  "Administrative Procedure",
+  "Executive Orders and Policy Governance"
+ ],
+ "definition_english": "To officially revoke, cancel, or withdraw an administrative order, notification, circular, policy directive, or formal offer so that it ceases to have operative effect.",
+ "definition_hindi": "किसी प्रशासनिक आदेश, अधिसूचना, परिपत्र, नीतिगत निदेश अथवा औपचारिक प्रस्ताव को आधिकारिक रूप से रद्द करना, निरस्त करना या वापस लेना, जिससे उसका प्रवर्तनीय प्रभाव समाप्त हो जाए।",
+ "preferred_hindi_equivalent": "रद्द करना",
+ "alternative_hindi_equivalents": [
+  "निरस्त करना",
+  "वापस लेना",
+  "प्रतिसंहृत करना"
+ ],
+ "english_lexical_cluster": [
+  "rescind",
+  "revoke",
+  "cancel",
+  "withdraw",
+  "countermand",
+  "annul"
+ ],
+ "hindi_lexical_cluster": [
+  "रद्द करना",
+  "निरस्त करना",
+  "वापस लेना",
+  "प्रतिसंहृत करना",
+  "समाप्त करना",
+  "अमान्य करना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "रद्द करना",
+   "transliteration": "radda karanā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in The Gazette of India, Legislative Department Glossaries, and Shabdkosh ('rescinding order')"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "निरस्त करना",
+   "transliteration": "nirasta karanā",
+   "relationship": "Alternative (official-gazette)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in The Gazette of India bilingual notifications ('अधिसूचना को निरस्त किया जाता है')"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "वापस लेना",
+   "transliteration": "vāpasa lenā",
+   "relationship": "Alternative (contextual)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in administrative and institutional usage for withdrawing offers, policies, or circulars"
+  },
+  {
+   "english_term": "rescind",
+   "hindi_equivalent": "प्रतिसंहृत करना",
+   "transliteration": "pratisaṃhr̥ta karanā",
+   "relationship": "Alternative (formal-statutory)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Formal Sanskritic equivalent used where rescind overlaps with formal administrative revocation"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "to rescind (रद्द करना / निरस्त करना)",
+   "term_b": "to suspend (निलंबित करना)",
+   "difference": "To rescind (रद्द करना / निरस्त करना) permanently revokes and cancels an administrative order, notification, or circular so it ceases to exist in force, whereas to suspend (निलंबित करना) temporarily pauses or holds its operation in abeyance pending review or inquiry."
+  },
+  {
+   "term_a": "to rescind (रद्द करना / निरस्त करना)",
+   "term_b": "to repeal (निरसन करना)",
+   "difference": "To rescind (रद्द करना / निरस्त करना) revokes an executive order, administrative notification, circular, or institutional offer by administrative authority, whereas to repeal (निरसन करना) abrogates an enacted primary statute or legislative rule through formal legislative enactment."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb (/rɪˈsɪnd/; inflections: rescinds, rescinded, rescinding) taking an executive, institutional, or regulatory instrument (order, notification, circular, directive, permit, or formal offer) as its direct object.",
+  "hindi": "रद्द करना (radda karanā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) combining the indeclinable Perso-Arabic predicate adjective रद्द ('cancelled, revoked') with the transitive light verb करना. Because रद्द does not inflect for gender or number, all grammatical agreement is carried by करना (e.g., मंत्रालय ने आदेश रद्द किया with masculine object आदेश vs. मंत्रालय ने अधिसूचना रद्द की with feminine object अधिसूचना, or default masculine singular when marked by को)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "rescind",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "inflections": [
+    "rescind",
+    "rescinds",
+    "rescinded",
+    "rescinding"
+   ],
+   "syntactic_patterns": [
+    "rescind an order",
+    "rescind a notification with immediate effect",
+    "rescind an offer"
+   ],
+   "collocations": [
+    "rescind an order",
+    "rescind a notification",
+    "rescind a circular",
+    "rescind an offer"
+   ]
+  },
+  "hindi": {
+   "lemma": "रद्द करना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "conjunct_transitive",
+   "light_verb": "करना",
+   "postpositions": [
+    "को",
+    "का",
+    "की",
+    "के",
+    "से"
+   ],
+   "collocations": [
+    "आदेश रद्द करना",
+    "अधिसूचना को निरस्त करना",
+    "प्रस्ताव वापस लेना",
+    "तत्काल प्रभाव से निरस्त करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In Indian public administration and institutional governance, executive authorities routinely cancel or withdraw prior notifications, transfer orders, circulars, permits, or admission/employment offers. Official Hindi drafting avoids the contract-specific term विखंडित करना here and standardizes on रद्द करना (for orders, permits, and offers) and निरस्त करना (especially in Gazette notifications), while reserving वापस लेना for policy or offer withdrawals.",
+ "existing_usage": [
+  {
+   "term": "निरस्त किया जाता है",
+   "source": "The Gazette of India (Part I, Section 1) — Ministry of Textiles Notification dated 6 May 2003",
+   "url": "https://egazette.gov.in/WriteReadData/2003/E_116_2011_029.pdf",
+   "context": "Translates 'The Notification No. 1/59/2002-Exports-I dated 9-7-2002 is rescinded with immediate effect' as 'अधिसूचना ... को, तत्काल प्रभाव से निरस्त किया जाता है'"
+  },
+  {
+   "term": "रद्द करना",
+   "source": "The Gazette of India (Extraordinary, Part IV) — Official Notification (2026)",
+   "url": "https://egazette.gov.in/WriteReadData/2026/274859.pdf",
+   "context": "Pairs 'is hereby rescinded' with 'रद्द करना' in official regulatory notifications"
+  },
+  {
+   "term": "रद्द करने का आदेश",
+   "source": "Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rescind/rescind-meaning-in-hindi",
+   "context": "Attests 'rescinding order' -> 'रद्द करने का आदेश'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Ministry of Textiles, Government of India",
+   "title": "The Gazette of India, Part I, Section 1 — Notification No. 1/59/2002-Exports-I (6 May 2003)",
+   "url": "https://egazette.gov.in/WriteReadData/2003/E_116_2011_029.pdf",
+   "claim_supported": "Attests 'निरस्त किया जाता है' as the official Gazette Hindi equivalent for 'is rescinded with immediate effect'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Government of India / eGazette",
+   "title": "The Gazette of India, Extraordinary, Part IV — Regulatory Notification (2026)",
+   "url": "https://egazette.gov.in/WriteReadData/2026/274859.pdf",
+   "claim_supported": "Attests 'रद्द करना' alongside 'is hereby rescinded' in official government notifications",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "Rescind Meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/rescind/rescind-meaning-in-hindi",
+   "claim_supported": "Attests 'रद्द करने का आदेश' for 'rescinding order'",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "HinKhoj",
+   "title": "Rescind Meaning in Hindi — HinKhoj Dictionary",
+   "url": "https://dict.hinkhoj.com/rescind-meaning-in-hindi.words",
+   "claim_supported": "Documents 'रद्द करना' and 'निरस्त करना' while exposing crowd-sourced false-friend noise such as 'उठा लेना'",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "CSTT shabd.education.gov.in direct portal verification",
+  "Corpus frequency of रद्द करना vs. निरस्त करना across Central Secretariat Manual of Office Procedure (CSMOP) editions",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-08",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-08",
+ "verification_status": "Draft"
+}
