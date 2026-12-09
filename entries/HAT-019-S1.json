@@ -1,0 +1,310 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-019",
+  "sense_id": "HAT-019-S1",
+  "english_term": "sojourn",
+  "discipline": [
+    "Public Administration",
+    "Law",
+    "Academic Discourse"
+  ],
+  "subdiscipline": [
+    "Diplomatic and Official Protocol",
+    "Cultural and Literary Studies",
+    "Statutory and Administrative Drafting"
+  ],
+  "definition_english": "A temporary stay or brief period of residence in a place away from one's permanent home or usual abode.",
+  "definition_hindi": "अपने स्थायी घर या सामान्य आवास से दूर किसी स्थान पर अस्थायी रूप से ठहरने या कुछ समय तक रहने की अवधि।",
+  "preferred_hindi_equivalent": "प्रवास",
+  "alternative_hindi_equivalents": [
+    "अवस्थान",
+    "अल्पवास",
+    "अस्थायी निवास"
+  ],
+  "english_lexical_cluster": [
+    "stay",
+    "visit",
+    "stopover",
+    "temporary residence",
+    "abode",
+    "interlude"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रवास",
+    "अवस्थान",
+    "अल्पवास",
+    "अस्थायी निवास",
+    "ठहराव",
+    "विराम"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "प्रवास",
+      "transliteration": "pravāsa",
+      "relationship": "Preferred (official, diplomatic, and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Government of India diglot treaties, PMINDIA, Sahitya Akademi, and literary/academic prose"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "अवस्थान",
+      "transliteration": "avasthāna",
+      "relationship": "Official glossary equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Ministry of Law and Justice's Vidhi Shabdavali and administrative glossaries"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "अल्पवास",
+      "transliteration": "alpavāsa",
+      "relationship": "Lexicographic alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in bilingual dictionaries and administrative terminology compilations for brief stays"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "अस्थायी निवास",
+      "transliteration": "asthāyī nivāsa",
+      "relationship": "Analytical alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in bilingual dictionaries to disambiguate temporary residence from permanent domicile"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रवास",
+      "term_b": "अवस्थान",
+      "difference": "प्रवास is the idiomatic standard in Government of India diplomatic, cultural, and academic texts for a temporary stay away from home (e.g., ग्रीष्मकालीन प्रवास, केवड़िया प्रवास), whereas अवस्थान is the formal statutory glossary equivalent recorded in Vidhi Shabdavali (alongside विराम) and also denotes physical location or situs."
+    },
+    {
+      "term_a": "प्रवास",
+      "term_b": "अल्पवास",
+      "difference": "प्रवास covers any temporary residence away from one's home or country without strictly specifying brevity, whereas अल्पवास (अल्प + वास) explicitly highlights the short duration of the stay."
+    },
+    {
+      "term_a": "प्रवास",
+      "term_b": "अधिवास",
+      "difference": "प्रवास denotes a temporary stay with an intention to return (sojourn), whereas अधिवास (domicile) denotes a permanent legal home and fixed intention to reside indefinitely."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this nominal sense, 'sojourn' is a countable noun (from Old French 'sojorn', derived from 'sojorner' and Vulgar Latin '*subdiurnāre', meaning 'to spend a day/stay for a time'), typically modified by duration or purpose adjectives ('brief sojourn', 'summer sojourn', 'educational sojourn') and governed by spatial prepositions ('in', 'at', 'to', 'abroad').",
+    "hindi": "हिंदी में 'प्रवास' एक तत्सम भाववाचक/जातिवाचक पुल्लिंग संज्ञा है, जो संस्कृत उपसर्ग 'प्र' और '√वस्' धातु में 'घञ्' प्रत्यय के योग से निर्मित है। यह सामान्यतः स्थानवाचक अधिकरण परसर्ग 'में' ('हिमाचल प्रदेश में प्रवास'), कालवाचक परसर्ग 'के दौरान' या 'के पश्चात्', तथा समास-रचना ('ग्रीष्मकालीन प्रवास', 'लंका-प्रवास') में प्रयुक्त होती है।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "sojourn",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "inflections": [
+        "sojourn",
+        "sojourns"
+      ],
+      "derivations": [
+        "sojourn (verb)",
+        "sojourner (noun)"
+      ],
+      "syntactic_patterns": [
+        "Adj + sojourn + in/at/to + NP",
+        "during/after + Possessive + sojourn + in + NP"
+      ],
+      "collocations": [
+        "brief sojourn",
+        "summer sojourn",
+        "educational sojourn",
+        "sojourn abroad",
+        "prolongation of sojourn"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रवास",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "पुल्लिंग",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "inflections": [
+        "प्रवास",
+        "प्रवासों"
+      ],
+      "postpositions": [
+        "में",
+        "का",
+        "के",
+        "की",
+        "के दौरान",
+        "के पश्चात्"
+      ],
+      "morphology": {
+        "stratum": "Tatsama",
+        "prefix": "प्र",
+        "root": "वस्",
+        "suffix": "घञ्"
+      },
+      "syntactic_patterns": [
+        "NP + में + प्रवास",
+        "NP + के प्रवास के दौरान",
+        "Adj + प्रवास + की अवधि"
+      ],
+      "collocations": [
+        "ग्रीष्मकालीन प्रवास",
+        "शैक्षणिक प्रवास",
+        "प्रवास की अवधि",
+        "विदेश प्रवास"
+      ]
+    }
+  },
+  "conceptual_analysis": "Nominal 'sojourn' conceptualizes an intermediate mode of presence—more sustained and residential than a fleeting transit or excursion, yet explicitly bounded and temporary in contrast to permanent domicile or migration—requiring Hindi translators to balance formal statutory glosses (अवस्थान, विराम) against established diplomatic and scholarly usage (प्रवास, अल्पवास).",
+  "existing_usage": [
+    {
+      "term": "अवस्थान ; विराम",
+      "publication": "विधि शब्दावली (Vidhi Shabdavali / Legal Glossary)",
+      "author": "Legislative Department, Ministry of Law and Justice",
+      "discipline": "Law",
+      "context": "sojourn : अवस्थान ; विराम",
+      "usage_type": "Official legal glossary",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508252033094657.pdf"
+    },
+    {
+      "term": "प्रवास",
+      "publication": "Cultural Exchange Programme between the Government of the Republic of India and the Government of the Republic of Bulgaria",
+      "author": "Ministry of Culture, Government of India",
+      "discipline": "Public Administration",
+      "context": "the prolongation of their sojourn — अथवा उनके प्रवास की अवधि बढ़ने पर",
+      "usage_type": "Official diglot treaty",
+      "url": "https://culture.gov.in/files/cultural_exchange_programme_document/CEP_20Bulgaria_202018_2020.pdf"
+    },
+    {
+      "term": "प्रवास",
+      "publication": "नागार्जुन (Nagarjun Bilingual Fellowship Monograph)",
+      "author": "Sahitya Akademi",
+      "discipline": "Academic Discourse",
+      "context": "After his Sinhalese sojourn — अपने लंका-प्रवास के पश्चात्",
+      "usage_type": "Academic publication",
+      "url": "https://sahitya-akademi.gov.in/library/fellowship_pdf/Nagarjun.pdf"
+    },
+    {
+      "term": "प्रवास",
+      "publication": "PM's Address at Concluding Session of 80th All India Presiding Officers' Conference",
+      "author": "Prime Minister's Office (PMINDIA)",
+      "discipline": "Public Administration",
+      "context": "During the Kevadia sojourn — केवड़िया प्रवास के दौरान",
+      "usage_type": "Official bilingual release",
+      "url": "https://www.pmindia.gov.in/en/news_updates/pms-address-at-concluding-session-of-80th-all-india-presiding-officers-conference/"
+    },
+    {
+      "term": "प्रवास",
+      "publication": "DD News Bilingual Dispatch on Presidential Summer Sojourn",
+      "author": "Doordarshan News (Prasar Bharati)",
+      "discipline": "Public Administration",
+      "context": "Summer Sojourn | ग्रीष्मकालीन प्रवास",
+      "usage_type": "Official media usage",
+      "url": "https://ddnews.gov.in/president-murmu-will-be-on-a-visit-to-himachal-pradesh-from-april-27-to-may-1/"
+    },
+    {
+      "term": "अवस्थान",
+      "publication": "हिन्दवी शब्दकोश (Hindwi Dictionary)",
+      "author": "Rekhta Foundation",
+      "discipline": "Lexicography",
+      "context": "अवस्थान [संज्ञा, पुल्लिंग, स्रोत: संस्कृत] — वास, निवासस्थान",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-avasthaan"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Vidhi Shabdavali / Legal Glossary)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508252033094657.pdf",
+      "source_type": "Official legal glossary",
+      "claim_supported": "Attests 'sojourn : अवस्थान ; विराम'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Ministry of Culture, Government of India",
+      "title": "Cultural Exchange Programme between India and Bulgaria (Diglot PDF)",
+      "url": "https://culture.gov.in/files/cultural_exchange_programme_document/CEP_20Bulgaria_202018_2020.pdf",
+      "source_type": "Official bilingual government document",
+      "claim_supported": "Attests 'प्रवास' for 'sojourn' in diplomatic/cultural protocol",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Sahitya Akademi",
+      "title": "नागार्जुन (Nagarjun Bilingual Fellowship Monograph)",
+      "url": "https://sahitya-akademi.gov.in/library/fellowship_pdf/Nagarjun.pdf",
+      "source_type": "National literary academy publication",
+      "claim_supported": "Attests 'लंका-प्रवास' for 'Sinhalese sojourn'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Prime Minister's Office (PMINDIA)",
+      "title": "PM's Address at Concluding Session of 80th All India Presiding Officers' Conference",
+      "url": "https://www.pmindia.gov.in/en/news_updates/pms-address-at-concluding-session-of-80th-all-india-presiding-officers-conference/",
+      "source_type": "Official government press release",
+      "claim_supported": "Attests 'केवड़िया प्रवास' for 'Kevadia sojourn'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation",
+      "title": "अवस्थान के हिंदी अर्थ | Hindwi Dictionary",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-avasthaan",
+      "source_type": "Authoritative Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit etymology, noun POS, and masculine gender of 'अवस्थान'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "sojourn meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/sojourn/sojourn-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'अस्थायी निवास' and 'अल्पावास' while exhibiting crowd-sourced noise ('साजन')",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Draft"
+  },
+  "nlp_metadata": {
+    "status": "Draft"
+  },
+  "educational_metadata": {
+    "status": "Draft"
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) static entry verification",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-09",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-09",
+  "verification_status": "Draft"
+}
