@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-019",
+  "sense_id": "HAT-019-S2",
+  "english_term": "sojourn",
+  "discipline": [
+    "Academic Discourse",
+    "Literature and History",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Historical and Biographical Narrative",
+    "Cultural and Literary Studies",
+    "Diplomatic and Travel Writing"
+  ],
+  "definition_english": "To stay or reside temporarily in a place away from one's permanent home or usual place of residence.",
+  "definition_hindi": "अपने स्थायी घर या सामान्य निवास स्थान से दूर किसी स्थान पर अस्थायी रूप से ठहरना या कुछ समय तक रहना।",
+  "preferred_hindi_equivalent": "प्रवास करना",
+  "alternative_hindi_equivalents": [
+    "अवस्थान करना",
+    "अस्थायी रूप से ठहरना",
+    "कुछ समय तक रहना"
+  ],
+  "english_lexical_cluster": [
+    "stay",
+    "reside temporarily",
+    "lodge",
+    "stop over",
+    "visit",
+    "tarry"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रवास करना",
+    "अवस्थान करना",
+    "अस्थायी रूप से ठहरना",
+    "कुछ समय तक रहना",
+    "ठहरना",
+    "टिकना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "प्रवास करना",
+      "transliteration": "pravāsa karnā",
+      "relationship": "Preferred (academic, literary, and formal standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindi dictionaries (Hindwi) and scholarly/literary translations"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "अवस्थान करना",
+      "transliteration": "avasthāna karnā",
+      "relationship": "Formal verbal equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Formed from Vidhi Shabdavali noun 'अवस्थान' + light verb 'करना'; attested in formal/philosophical Hindi"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "अस्थायी रूप से ठहरना",
+      "transliteration": "asthāyī rūpa se ṭhaharnā",
+      "relationship": "Analytical alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in bilingual dictionaries to express temporary lodging transparently"
+    },
+    {
+      "english_term": "sojourn",
+      "hindi_equivalent": "कुछ समय तक रहना",
+      "transliteration": "kucha samaya taka rahanā",
+      "relationship": "General register alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in bilingual dictionaries for accessible narrative prose"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रवास करना",
+      "term_b": "अवस्थान करना",
+      "difference": "प्रवास करना is the natural, idiomatic conjunct verb in literary, historical, and academic Hindi for residing temporarily away from one's home, whereas अवस्थान करना is a highly formal Sanskritic verb aligning with Vidhi Shabdavali's nominal entry 'अवस्थान'."
+    },
+    {
+      "term_a": "प्रवास करना",
+      "term_b": "पलायन करना",
+      "difference": "प्रवास करना denotes a temporary, peaceful stay with an intention to return (sojourn), whereas पलायन करना denotes fleeing or migrating away due to distress, danger, or permanent relocation."
+    },
+    {
+      "term_a": "प्रवास करना",
+      "term_b": "अधिवास करना",
+      "difference": "प्रवास करना denotes temporary residence away from home without legal change of domicile, whereas अधिवास करना (to domicile) denotes establishing a permanent legal home."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this verbal sense, 'sojourn' is an intransitive verb (from Old French 'sojorner' and Vulgar Latin '*subdiurnāre', meaning 'to spend a day/stay for a while'), occurring primarily in formal, literary, or historical prose with locative prepositional phrases ('sojourn in/at + place') and durational adverbials ('for a month').",
+    "hindi": "हिंदी में 'प्रवास करना' एक नामिक संयुक्त क्रिया (conjunct verb) है, जो तत्सम पुल्लिंग संज्ञा 'प्रवास' (प्र + √वस् + घञ्) और सहायक क्रिया 'करना' के योग से बनी है। यद्यपि अंग्रेजी क्रिया 'sojourn' अकर्मक (intransitive) है, तथापि हिंदी में 'करना' के कारण पूर्ण भूतकालिक कर्तृवाच्य में कर्ता के साथ परसर्ग 'ने' प्रयुक्त होता है ('यात्री ने वाराणसी में प्रवास किया')।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "sojourn",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "intransitive",
+      "inflections": [
+        "sojourn",
+        "sojourns",
+        "sojourned",
+        "sojourning"
+      ],
+      "derivations": [
+        "sojourn (noun)",
+        "sojourner (noun)"
+      ],
+      "syntactic_patterns": [
+        "NP + sojourn(s/ed) + in/at + NP (+ for + Duration)",
+        "After/While + sojourning + in/at + NP"
+      ],
+      "collocations": [
+        "sojourn in a city",
+        "sojourn at an ashram",
+        "sojourn abroad",
+        "sojourn for a time"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रवास करना",
+      "part_of_speech": [
+        "क्रिया"
+      ],
+      "transitivity": "अकर्मक (संयुक्त क्रिया)",
+      "verb_forms": [
+        "प्रवास करता है",
+        "प्रवास करती है",
+        "प्रवास करते हैं",
+        "प्रवास किया",
+        "प्रवास कर रहा है",
+        "प्रवास करेगा",
+        "प्रवास करने"
+      ],
+      "tense": [
+        "वर्तमान काल",
+        "भूतकाल",
+        "भविष्यत् काल"
+      ],
+      "aspect": [
+        "सामान्य",
+        "अपूर्ण",
+        "पूर्ण"
+      ],
+      "voice": [
+        "कर्तृवाच्य"
+      ],
+      "postpositions": [
+        "ने",
+        "में",
+        "पर",
+        "तक",
+        "के दौरान",
+        "के बाद"
+      ],
+      "morphology": {
+        "stratum": "Tatsama + Tadbhava auxiliary",
+        "nominal_base": "प्रवास",
+        "auxiliary": "करना"
+      },
+      "syntactic_patterns": [
+        "NP + (ने) + NP + में + Duration + तक + प्रवास करना",
+        "NP + में + प्रवास करने के बाद"
+      ],
+      "collocations": [
+        "विदेश में प्रवास करना",
+        "कुछ समय तक प्रवास करना",
+        "प्रवास करने के बाद"
+      ]
+    }
+  },
+  "conceptual_analysis": "Verbal 'sojourn' encodes a bounded, non-permanent act of dwelling in a location away from one's established home, requiring Hindi translation to preserve both the temporariness of the stay (excluding permanent settlement or migration) and the formal-literary register (favouring 'प्रवास करना' or 'अवस्थान करना' over colloquial 'ठहरना').",
+  "existing_usage": [
+    {
+      "term": "प्रवास करना",
+      "publication": "हिन्दवी शब्दकोश (Hindwi Dictionary)",
+      "author": "Rekhta Foundation",
+      "discipline": "Lexicography",
+      "context": "अउलगना का हिंदी अर्थ — प्रवास करना, यात्रा करना",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aulagnaa"
+    },
+    {
+      "term": "प्रवास किया",
+      "publication": "आत्मा: उसका बन्धन और मुक्ति — खंड 2 (Vivekananda Archive Bilingual Edition)",
+      "author": "Ramakrishna Math / Vivekananda Archive",
+      "discipline": "Philosophy and Literature",
+      "context": "The human soul has sojourned in lower and higher forms — मानव आत्मा ने निम्न और उच्च रूपों में प्रवास किया",
+      "usage_type": "Published bilingual translation",
+      "url": "https://vivekanandaarchive.com/hi/works/volume-2-the-atman-its-bondage-and-freedom/"
+    },
+    {
+      "term": "अवस्थान करो",
+      "publication": "हिन्दवी उद्धरण कोश (Hindwi Quotes Archive)",
+      "author": "Rekhta Foundation",
+      "discipline": "Literature and Philosophy",
+      "context": "तुम सत्य में अवस्थान करो",
+      "usage_type": "Literary attestation",
+      "url": "https://www.hindwi.org/quotes/tum-satya-mein-awasthan-karo-anyay-sri-srithakur-anukulchandra-quotes"
+    },
+    {
+      "term": "थोड़े समय के लिये कहीं पर ठहरना",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Listed under verb meanings of 'sojourn' ('spend a certain length of time; reside temporarily')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/sojourn/sojourn-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Rekhta Foundation",
+      "title": "अउलगना के हिंदी अर्थ | Hindwi Dictionary",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aulagnaa",
+      "source_type": "Authoritative Hindi dictionary",
+      "claim_supported": "Attests conjunct verb 'प्रवास करना' in Hindi lexicography",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Vivekananda Archive (Ramakrishna Math)",
+      "title": "आत्मा: उसका बन्धन और मुक्ति — खंड 2 (The Atman: Its Bondage and Freedom)",
+      "url": "https://vivekanandaarchive.com/hi/works/volume-2-the-atman-its-bondage-and-freedom/",
+      "source_type": "Bilingual scholarly/philosophical text",
+      "claim_supported": "Attests 'प्रवास किया' as the Hindi translation of 'has sojourned'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "sojourn meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/sojourn/sojourn-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests verbal definitions ('reside temporarily') and paraphrases ('थोड़े समय के लिये कहीं पर ठहरना') while misclassifying bare nouns ('अवस्थान', 'विराम') under the verb header",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Vidhi Shabdavali / Legal Glossary)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508252033094657.pdf",
+      "source_type": "Official legal glossary",
+      "claim_supported": "Records nominal 'sojourn : अवस्थान ; विराम', motivating the conjunct verb 'अवस्थान करना' in formal prose",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Draft"
+  },
+  "nlp_metadata": {
+    "status": "Draft"
+  },
+  "educational_metadata": {
+    "status": "Draft"
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) static verbal entry verification",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-09",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-09",
+  "verification_status": "Draft"
+}
