@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-020",
+  "sense_id": "HAT-020-S3",
+  "english_term": "stage",
+  "discipline": [
+    "Education",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Education Policy (NEP 2020)",
+    "Curriculum and Pedagogy",
+    "Postal Administration"
+  ],
+  "definition_english": "A formally demarcated structural tier, institutional grade, or functional stratum within an educational system, multi-level taxonomy, or administrative hierarchy.",
+  "definition_hindi": "शैक्षणिक प्रणाली, बहु-स्तरीय वर्गीकरण या प्रशासनिक पदानुक्रम के भीतर औपचारिक रूप से सीमांकित एक संरचनात्मक स्तर, संस्थागत वर्ग या प्रकार्यात्मक सोपान।",
+  "preferred_hindi_equivalent": "स्तर",
+  "alternative_hindi_equivalents": [
+    "सोपान",
+    "श्रेणी",
+    "पद",
+    "स्टेज"
+  ],
+  "english_lexical_cluster": [
+    "tier",
+    "level",
+    "grade",
+    "stratum",
+    "echelon",
+    "step"
+  ],
+  "hindi_lexical_cluster": [
+    "सोपान",
+    "श्रेणी",
+    "पद",
+    "वर्ग",
+    "कोटि",
+    "उप-स्तर"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "स्तर",
+      "transliteration": "star",
+      "relationship": "Preferred equivalent (institutional, curricular, or administrative tier)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in NCERT NEP 2020 syllabi, teacher handbooks, and GoI administrative terminology"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "सोपान",
+      "transliteration": "sopān",
+      "relationship": "Near-synonym (graded pedagogical or organizational step)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindi educational prose as a stylistic variant"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "श्रेणी",
+      "transliteration": "śreṇī",
+      "relationship": "Related concept (classificatory grade or category)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in general taxonomy; broader than institutional stage"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "स्टेज",
+      "transliteration": "sṭej",
+      "relationship": "Transliterated loanword",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and informal bilingual policy discussions; avoided in formal NCERT prose"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "स्तर",
+      "term_b": "चरण",
+      "difference": "स्तर designates a graded structural or curricular tier within an institutional architecture (such as NEP 2020's आधारभूत स्तर, मध्य स्तर, and माध्यमिक स्तर or postal डाँक स्तर), whereas चरण designates a chronological or developmental phase along a temporal sequence (HAT-020-S2)."
+    },
+    {
+      "term_a": "स्तर",
+      "term_b": "अवस्था",
+      "difference": "स्तर denotes an administrative, curricular, or structural grade (HAT-020-S3), whereas अवस्था denotes a qualitative biological, physiological, or psychological state (HAT-020-S2); NCERT separates अवस्था मॉडल (stage model) from स्तर (levels of processing)."
+    },
+    {
+      "term_a": "स्तर",
+      "term_b": "पद",
+      "difference": "स्तर refers to an institutional or curricular tier encompassing learners or operational units, whereas पद refers to an official rank, post, or individual designation."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this sense, 'stage' operates as a countable institutional or structural noun ('the foundational stage', 'the secondary stage', 'stages') typically premodified by taxonomic adjectives ('foundational', 'preparatory', 'middle', 'secondary', 'dak'). Extending from the late-14th-century sense of a step or degree in a graded series, it aligns closely with 'tier' and 'level' in educational and administrative taxonomy.",
+    "hindi": "स्तर (star) is a masculine tatsama consonant-stem noun (from Sanskrit स्तर stara, 'layer, stratum, level'). It remains invariant in direct singular and plural (आधारभूत स्तर, चार स्तर) and takes -ओं in the oblique plural before postpositions (सभी स्तरों पर, स्तरों में), pairing productively with tatsama adjectival modifiers such as आधारभूत, प्रारंभिक, मध्य, and माध्यमिक."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from NCERT NEP 2020 syllabi, teacher handbooks, and GoI administrative glossary",
+    "english": {
+      "lemma": "stage",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural (stages)"
+      ],
+      "collocational_modifiers": [
+        "foundational stage",
+        "preparatory stage",
+        "middle stage",
+        "secondary stage",
+        "dak stage"
+      ]
+    },
+    "hindi": {
+      "lemma": "स्तर",
+      "transliteration": "star",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "abstract / structural tier (भाववाचक / संरचनात्मक इकाई)",
+      "gender": "masculine (पुल्लिंग)",
+      "number": {
+        "direct_singular": "स्तर",
+        "oblique_singular": "स्तर",
+        "direct_plural": "स्तर",
+        "oblique_plural": "स्तरों"
+      },
+      "postpositions": [
+        "पर (इस स्तर पर, सभी स्तरों पर)",
+        "में (स्तरों में)",
+        "तक (माध्यमिक स्तर तक)",
+        "का/की/के (निम्न स्तर का)",
+        "के लिए (मध्य स्तर के लिए)"
+      ],
+      "compound_patterns": [
+        "आधारभूत स्तर",
+        "मध्य स्तर",
+        "माध्यमिक स्तर",
+        "डाँक स्तर"
+      ]
+    }
+  },
+  "conceptual_analysis": "English 'stage' (HAT-020-S3) conceptualizes a formally bounded tier within a multi-layered institutional or operational structure, such as India's NEP 2020 5+3+3+4 school architecture or postal sorting divisions. Hindi maps this structural tier sense directly onto स्तर (star), separating graded institutional strata from sequential developmental phases (चरण/अवस्था, HAT-020-S2) and physical platforms (मंच, HAT-020-S1).",
+  "existing_usage": [
+    {
+      "term": "आधारभूत स्तर / मध्य स्तर / माध्यमिक स्तर",
+      "publication": "NCERT Secondary Stage Phase I Grade 9 Part 1 Languages Syllabus (NEP 2020)",
+      "domain": "Education Policy / Curriculum",
+      "context": "Standardized NEP 2020 equivalents for Foundational Stage, Middle Stage, and Secondary Stage.",
+      "url": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_1_Languages.pdf"
+    },
+    {
+      "term": "आधारभूत स्तर",
+      "publication": "NCERT Shikshak Sandarshika Class 1-2 (Teacher Handbook)",
+      "domain": "Pedagogy / Elementary Education",
+      "context": "Used consistently for the Foundational Stage of school education.",
+      "url": "https://ncert.nic.in/dee/pdf/Shikshak_Sandarshika_Class_1-2.pdf"
+    },
+    {
+      "term": "डाँक स्तर",
+      "publication": "Government of India Fundamental Administrative Terminology (English–Nepali, prepared with CSTT, 2015)",
+      "domain": "Public / Postal Administration",
+      "context": "Renders 'dak stage' as डाँक स्तर (Hindi) alongside हुलाक स्तर (Nepali).",
+      "url": "https://www.scribd.com/document/937872291/%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A4%AD%E0%A5%82%E0%A4%A4-%E0%A4%AA-%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%B6%E0%A4%AC-%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80-%E0%A4%85%E0%A4%82%E0%A4%97-%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80-Fundamental-Administrative-Terminology-English-Nepali-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0-Government-of-India-2015"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Syllabus Secondary Stage Phase I Grade 9 Part 1 Languages (NEP 2020)",
+      "url": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_1_Languages.pdf"
+    },
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "DEK Specification Documents (Hindi)",
+      "url": "https://www.ncert.nic.in/division/dek/specification_documents.php?ln=hi"
+    },
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Shikshak Sandarshika Class 1-2",
+      "url": "https://ncert.nic.in/dee/pdf/Shikshak_Sandarshika_Class_1-2.pdf"
+    },
+    {
+      "institution": "Government of India / Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Nepali, 2015) (attests डाँक स्तर for dak stage)",
+      "url": "https://www.scribd.com/document/937872291/%E0%A4%AE%E0%A5%82%E0%A4%B2%E0%A4%AD%E0%A5%82%E0%A4%A4-%E0%A4%AA-%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%B6%E0%A4%AC-%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80-%E0%A4%85%E0%A4%82%E0%A4%97-%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A5%80-Fundamental-Administrative-Terminology-English-Nepali-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%B8%E0%A4%B0%E0%A4%95%E0%A4%BE%E0%A4%B0-Government-of-India-2015"
+    },
+    {
+      "institution": "Vikram Sarabhai Space Centre (VSSC / ISRO)",
+      "title": "GAGAN Bulletin Issue 62 (Oct 2025–Mar 2026) (retains English '(second stage)' for rocket propulsion stage)",
+      "url": "https://www.vssc.gov.in/media-vssc/images/gagan/GAGAN62_oct_mar26.pdf"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "STAGE meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Standardized Hindi equivalents for aerospace rocket propulsion 'stage' (left in English parentheses as '(second stage)' in VSSC's 2026 GAGAN bulletin), geological 'stage', and river-level 'stage'",
+    "Standalone headword verification for 'stage' in CSTT printed Education and Admin-revised glossaries",
+    "Monolingual entry verification in Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi not opened)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-10",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-10",
+  "verification_status": "Draft"
+}
