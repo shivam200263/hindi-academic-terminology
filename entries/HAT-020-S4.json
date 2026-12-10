@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-020",
+  "sense_id": "HAT-020-S4",
+  "english_term": "stage",
+  "discipline": [
+    "Transport History",
+    "Literature",
+    "Cultural Studies"
+  ],
+  "subdiscipline": [
+    "Historical Travel and Postal Routes",
+    "Travelogue and Narrative",
+    "Public Discourse Metaphor"
+  ],
+  "definition_english": "A bounded segment of a travel route, a designated roadside halting station where travelers rest or relay horses, or historically a horse-drawn passenger coach operating across fixed route divisions.",
+  "definition_hindi": "यात्रा मार्ग का एक निर्धारित खंड, राहगीरों के विश्राम या घोड़े बदलने का तय ठहराव स्थल, अथवा ऐतिहासिक रूप से निश्चित मार्ग खंडों पर चलने वाली यात्री बग्घी।",
+  "preferred_hindi_equivalent": "पड़ाव",
+  "alternative_hindi_equivalents": [
+    "मंज़िल",
+    "विश्राम स्थल",
+    "सराय",
+    "बग्घी"
+  ],
+  "english_lexical_cluster": [
+    "leg",
+    "halt",
+    "waystation",
+    "stopping place",
+    "stagecoach",
+    "milestone"
+  ],
+  "hindi_lexical_cluster": [
+    "मंज़िल",
+    "विश्राम स्थल",
+    "सराय",
+    "चट्टी",
+    "टिकान",
+    "बग्घी"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "पड़ाव",
+      "transliteration": "paḍāv",
+      "relationship": "Preferred equivalent (halting station, route leg, or journey milestone)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi, Shabdkosh, KVS educational material, and PMINDIA discourse"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "मंज़िल",
+      "transliteration": "mañzil",
+      "relationship": "Near-synonym (route division, destination halt, or statutory stage-carriage leg)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and statutory legal glossary mirrors (spelled मंजिल)"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "सराय",
+      "transliteration": "sarāy",
+      "relationship": "Narrower cultural equivalent (traditional roadside inn / caravansary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "बग्घी",
+      "transliteration": "bagghī",
+      "relationship": "Historical metonymic equivalent (shortened form of stagecoach)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and Etymonline (1670s shortening)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "पड़ाव",
+      "term_b": "मंज़िल",
+      "difference": "पड़ाव emphasizes an intermediate halting camp or resting station along a route (चट्टी, टिकान) as well as a notable milestone in a journey (ऐतिहासिक पड़ाव), whereas मंज़िल emphasizes a delimited route leg or terminal destination (and appears in statutory stage-carriage terminology)."
+    },
+    {
+      "term_a": "पड़ाव",
+      "term_b": "सराय",
+      "difference": "पड़ाव refers broadly to any designated stopping point or encampment along a travel route, whereas सराय specifically denotes a built roadside inn or caravansary providing lodging."
+    },
+    {
+      "term_a": "पड़ाव",
+      "term_b": "चरण",
+      "difference": "पड़ाव renders spatial journey halts and physical route segments (HAT-020-S4), whereas चरण renders abstract chronological, cognitive, or procedural steps (HAT-020-S2)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this sense, 'stage' functions as a countable concrete noun ('the next stage', 'three stages') denoting either a spatial leg/halting station on a journey or, by 1670s clipping of 'stagecoach' (1650s), the horse-drawn vehicle itself. Etymologically, it developed around 1600 from the late-14th-century sense of a 'single step in a sequence or stage of a journey' to designate a roadside stopping place where travelers rested or horses were changed.",
+    "hindi": "पड़ाव (paḍāv) is a masculine tadbhava consonant-stem noun derived from the verbal root पड़- (paḍ-, 'to fall, camp, halt') with the nominalizing suffix -आव (-āv). It remains invariant in direct singular and plural (अगला पड़ाव, तीन पड़ाव), inflects to पड़ावों in the oblique plural before postpositions (पड़ावों पर), and governs masculine modifiers (ऐतिहासिक पड़ाव). By contrast, मंज़िल (mañzil, Perso-Arabic), सराय (sarāy, Perso-Arabic), and बग्घी (bagghī, tadbhava/deshaja) are feminine nouns."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Hindwi, Shabdkosh, KVS educational text, and PMINDIA discourse",
+    "english": {
+      "lemma": "stage",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural (stages)"
+      ],
+      "historical_clipping": "shortened form of 'stagecoach' (1670s)"
+    },
+    "hindi": {
+      "lemma": "पड़ाव",
+      "transliteration": "paḍāv",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "common (spatial halting station / journey milestone)",
+      "gender": "masculine (पुल्लिंग); alternatives मंज़िल, सराय, बग्घी are feminine (स्त्रीलिंग)",
+      "number": {
+        "direct_singular": "पड़ाव",
+        "oblique_singular": "पड़ाव",
+        "direct_plural": "पड़ाव",
+        "oblique_plural": "पड़ावों"
+      },
+      "postpositions": [
+        "पर (पड़ाव पर, पड़ावों पर)",
+        "में (पड़ाव में)",
+        "तक (अगले पड़ाव तक)",
+        "से (पड़ाव से)",
+        "का/की/के (यात्रा का पड़ाव)"
+      ],
+      "collocational_patterns": [
+        "ऐतिहासिक पड़ाव",
+        "अगला पड़ाव",
+        "अंतिम पड़ाव",
+        "पड़ाव पर विश्राम करना"
+      ]
+    }
+  },
+  "conceptual_analysis": "English 'stage' (HAT-020-S4) bridges physical travel infrastructure—a measured route segment, a roadside relay station, or the stagecoach traversing them—and figurative milestones along an extended journey. Hindi maps the halting-station and milestone core onto पड़ाव (paḍāv), reserving मंज़िल (mañzil) for route-leg/destination framing, सराय (sarāy) for built inns, and बग्घी (bagghī) for the historical coach.",
+  "existing_usage": [
+    {
+      "term": "पड़ाव",
+      "publication": "Hindwi Hindi Dictionary (Rekhta Foundation)",
+      "domain": "General / Travel Lexicography",
+      "context": "Defined as a designated halting place for travelers (चट्टी, टिकान).",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-padaav"
+    },
+    {
+      "term": "पड़ाव पर विश्राम करेंगे",
+      "publication": "Kendriya Vidyalaya Sangathan (KVS) Class IX Support Material (2024–25)",
+      "domain": "Literature / School Pedagogy",
+      "context": "Used in literary prose for resting at a journey's halting place.",
+      "url": "https://kvd1library.wordpress.com/portfolio/class-ix-kvs-latest-support-material-2024-25/"
+    },
+    {
+      "term": "ऐतिहासिक पड़ाव",
+      "publication": "PMINDIA Mann Ki Baat (Official Hindi Transcript Archive)",
+      "domain": "Public Discourse / Cultural Metaphor",
+      "context": "Used figuratively for a historic milestone in a national or cultural journey.",
+      "url": "https://www.narendramodi.in/hi/mann-ki-baat"
+    },
+    {
+      "term": "पड़ाव / मंज़िल / सराय / बग्घी",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "domain": "Bilingual Lexicography",
+      "context": "Attests halting-place, inn, and stagecoach equivalents under the STAGE headword.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "पड़ाव (padaav) — Hindi Dictionary Entry",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-padaav"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "STAGE meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary",
+      "title": "stage & stagecoach",
+      "url": "https://www.etymonline.com/word/stagecoach"
+    },
+    {
+      "institution": "Kendriya Vidyalaya Sangathan (KVS)",
+      "title": "Class IX KVS Latest Support Material (2024–25)",
+      "url": "https://kvd1library.wordpress.com/portfolio/class-ix-kvs-latest-support-material-2024-25/"
+    },
+    {
+      "institution": "Prime Minister's Office (PMINDIA)",
+      "title": "Mann Ki Baat Hindi Archive",
+      "url": "https://www.narendramodi.in/hi/mann-ki-baat"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "CSTT Terminology Search Portal & Shabd Portal (checked for standalone 'stage' headword; none displayed)",
+      "url": "https://www.cstt.education.gov.in/terminology-search"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Standalone headword verification for 'stage' in CSTT printed glossaries (live portals cstt.education.gov.in and shabd.education.gov.in returned no standalone entry)",
+    "Monolingual entry verification for पड़ाव and मंज़िल in Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi not opened)",
+    "Primary statutory verification of मंजिल vs. पड़ाव for 'stage carriage' in the Motor Vehicles Act Hindi text (attested only via secondary Wiktionary legal glossary mirror)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-10",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-10",
+  "verification_status": "Draft"
+}
