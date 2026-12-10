@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-020",
+  "sense_id": "HAT-020-S5",
+  "english_term": "stage",
+  "discipline": [
+    "Performing Arts",
+    "Media Studies",
+    "Political Science",
+    "Event Management"
+  ],
+  "subdiscipline": [
+    "Theatre Production",
+    "Dramatics",
+    "Public Protest and Collective Action",
+    "Event Orchestration"
+  ],
+  "definition_english": "To rehearse, organize, and present a dramatic work before an audience, or by extension to plan and carry out a public event, demonstration, or strategic action.",
+  "definition_hindi": "दर्शकों के समक्ष किसी नाट्य कृति का पूर्वाभ्यास, संयोजन एवं प्रस्तुतीकरण करना, अथवा विस्तार से किसी सार्वजनिक आयोजन, विरोध-प्रदर्शन या रणनीतिक गतिविधि की योजना बनाकर उसे कार्यान्वित करना।",
+  "preferred_hindi_equivalent": "रंगमंच पर लाना",
+  "alternative_hindi_equivalents": [
+    "मंचन करना",
+    "प्रस्तुत करना",
+    "प्रदर्शन करना",
+    "आयोजित करना"
+  ],
+  "english_lexical_cluster": [
+    "produce",
+    "present",
+    "mount",
+    "perform",
+    "orchestrate",
+    "organize"
+  ],
+  "hindi_lexical_cluster": [
+    "मंचन करना",
+    "प्रस्तुत करना",
+    "प्रदर्शन करना",
+    "आयोजित करना",
+    "रंगमंच पर उतारना",
+    "अभिनय करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "रंगमंच पर लाना",
+      "transliteration": "raṅgamañc par lānā",
+      "relationship": "Preferred equivalent (theatrical production and public presentation)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and academic theatre criticism"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "मंचन करना",
+      "transliteration": "mañcan karnā",
+      "relationship": "Primary academic/critical synonym (dramatic staging)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and IGNOU eGyanKosh dramatics units (मंचन किया गया)"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "प्रस्तुत करना",
+      "transliteration": "prastut karnā",
+      "relationship": "General formal equivalent (presenting a play or program)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and IGNOU eGyanKosh (मंच पर प्रस्तुत करते हैं)"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "आयोजित करना",
+      "transliteration": "āyojit karnā",
+      "relationship": "Contextual equivalent (staging a public event, protest, or rally)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh (नाटकीय ढंग से आयोजित करना) and Hindi political/event prose"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रंगमंच पर लाना",
+      "term_b": "मंचन करना",
+      "difference": "रंगमंच पर लाना emphasizes bringing a written script onto the physical stage before an audience, whereas मंचन करना is a compact tatsama conjunct verb favored in academic theatre criticism and reviews (नाटक का सफल मंचन किया गया); both apply strictly to dramatic/artistic performances rather than political protests."
+    },
+    {
+      "term_a": "मंचन करना",
+      "term_b": "आयोजित करना",
+      "difference": "मंचन करना is restricted to staging plays, operas, or dramatic productions, whereas आयोजित करना renders the extended sense of organizing or staging a public event, exhibition, or peaceful demonstration."
+    },
+    {
+      "term_a": "प्रस्तुत करना",
+      "term_b": "अभिनय करना",
+      "difference": "प्रस्तुत करना covers the directorial and institutional production of an entire dramatic work ('to stage a play'), whereas अभिनय करना refers specifically to an individual performer's acting in a role."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this sense, 'stage' operates as a transitive verb ('stage a play', 'stage a protest', 'staged', 'staging') taking an artistic production, public event, or strategic action as its direct object. Etymologically, it developed around 1600 from the theatrical noun with the sense 'put into or represent (a person) in a play or on stage', narrowed by 1879 to 'put (a play) on the stage', and broadened by 1924 to 'mount' an organized public action, demonstration, or comeback.",
+    "hindi": "Hindi derives no direct denominal verb (*मंचना) from the noun मंच (HAT-020-S1). Instead, transitive verbal 'stage' is realized through analytical phrasal or conjunct verbs: रंगमंच पर लाना (locative noun phrase + transitive verb लाना), मंचन करना (tatsama verbal noun मंचन, √मञ्च् + ल्युट्, + light verb करना), प्रस्तुत करना, or आयोजित करना. In past perfective transitive clauses, the agent takes the ergative postposition ने, with verb agreement controlled either by the unmarked direct object (नाटक प्रस्तुत किया / नाटक रंगमंच पर लाया) or by the masculine singular nominal host मंचन (नाटक का मंचन किया)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Hindwi, Shabdkosh, Etymonline, and IGNOU eGyanKosh",
+    "english": {
+      "lemma": "stage",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "stage",
+        "stages",
+        "staged",
+        "staging"
+      ],
+      "collocations": [
+        "stage a play",
+        "stage a drama",
+        "stage a protest",
+        "stage a festival",
+        "stage a comeback"
+      ]
+    },
+    "hindi": {
+      "lemma": "रंगमंच पर लाना",
+      "transliteration": "raṅgamañc par lānā",
+      "part_of_speech": [
+        "क्रिया (संयुक्त / वाक्यांशात्मक क्रिया)"
+      ],
+      "transitivity": "सकर्मक (transitive)",
+      "verb_forms": [
+        "रंगमंच पर लाता है",
+        "रंगमंच पर लाएगा",
+        "रंगमंच पर लाया",
+        "मंचन करता है",
+        "मंचन किया",
+        "प्रस्तुत करता है",
+        "प्रस्तुत किया",
+        "आयोजित करता है"
+      ],
+      "postpositions": [
+        "ने (ergative agent marker in past transitive)",
+        "को (definite/animate object marker)",
+        "का/की/के (genitive linker before मंचन: नाटक का मंचन करना)",
+        "में (locative)"
+      ],
+      "morphological_notes": "No direct denominal verb from मंच exists; requires conjunct/phrasal verb constructions."
+    }
+  },
+  "conceptual_analysis": "English verbal 'stage' (HAT-020-S5) bridges dramatic production—transforming a written script into a live theatrical performance—and the broader orchestration of public events, demonstrations, or strategic actions. Hindi divides this action space according to domain: रंगमंच पर लाना and मंचन करना encode theatrical staging, प्रस्तुत करना covers general artistic or formal presentation, and आयोजित करना / प्रदर्शन करना encode public event or protest orchestration.",
+  "existing_usage": [
+    {
+      "term": "मंचन / मंचन करना",
+      "publication": "Hindwi Hindi Dictionary (Rekhta Foundation)",
+      "domain": "Theatre / Lexicography",
+      "context": "Defines मंचन as 'मंच पर प्रस्तुत करने या होने की क्रिया; मञ्चपर नाटक आदिक अभिनयादि प्रदर्शन' and lists मंचन करना.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-manchan"
+    },
+    {
+      "term": "मंचन किया गया / मंच पर प्रस्तुत करते हैं",
+      "publication": "IGNOU eGyanKosh Modern Hindi Prose & Theatre Adaptation Units (Unit-11 & Unit-12)",
+      "domain": "Dramatics / Literary Criticism",
+      "context": "Used in academic Hindi prose for staging plays ('जिसका सफल मंचन किया गया' and 'नाटक को मंच पर प्रस्तुत करते हैं').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/66384/1/Unit11.pdf"
+    },
+    {
+      "term": "रंगमंच पर लाना / प्रस्तुत करना / प्रदर्शन करना / नाटकीय ढंग से आयोजित करना",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "domain": "Bilingual Lexicography",
+      "context": "Attests verbal equivalents for 'stage' across theatrical production and dramatic event organization.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "मंचन (manchan) & मंचन करना (manchan karnaa) — Hindi Dictionary Entries",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-manchan"
+    },
+    {
+      "institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "eGyanKosh नाट्य साहित्य और रंगमंच (Unit-11) & रंगमंच के लिए रूपांतरण (Unit-12)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/66384/1/Unit11.pdf"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "STAGE meaning in Hindi (verb equivalents)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary",
+      "title": "stage & staged",
+      "url": "https://www.etymonline.com/word/staged"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "CSTT Terminology Search Portal & Shabd Portal (checked for standalone verbal 'stage' entry; none displayed)",
+      "url": "https://www.cstt.education.gov.in/terminology-search"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Whether CSTT formally standardizes मंचन (mañcan) or मंचन करना for verbal 'stage' in its printed Dramatics-Film-Television or Theater glossaries (live portals cstt.education.gov.in and shabd.education.gov.in returned no standalone entry)",
+    "Monolingual entry verification for मंचन in Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi not opened)",
+    "Corpus distribution of रंगमंच पर लाना vs. मंचन करना vs. प्रस्तुत करना across Hindi drama criticism and journalism",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-10",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-10",
+  "verification_status": "Draft"
+    }
+    
