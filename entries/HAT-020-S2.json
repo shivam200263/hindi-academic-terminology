@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-020",
+  "sense_id": "HAT-020-S2",
+  "english_term": "stage",
+  "discipline": [
+    "Psychology",
+    "Biology",
+    "Agriculture",
+    "Computer Science",
+    "Public Policy"
+  ],
+  "subdiscipline": [
+    "Developmental Psychology",
+    "Cognitive Psychology",
+    "Cell Biology",
+    "Agronomy",
+    "Natural Language Processing"
+  ],
+  "definition_english": "A discrete, identifiable phase or interval within a chronological sequence, biological lifecycle, psychological development model, policy workflow, or computational pipeline.",
+  "definition_hindi": "कालानुक्रमिक अनुक्रम, जैविक जीवन-चक्र, मनोवैज्ञानिक विकास प्रतिरूप, नीतिगत कार्यप्रवाह या संगणकीय प्रक्रमण श्रृंखला के भीतर एक पृथक् एवं अभिज्ञेय चरण या अंतराल।",
+  "preferred_hindi_equivalent": "चरण",
+  "alternative_hindi_equivalents": [
+    "अवस्था",
+    "उप-चरण",
+    "प्रक्रम",
+    "स्टेज"
+  ],
+  "english_lexical_cluster": [
+    "phase",
+    "step",
+    "period",
+    "degree",
+    "point",
+    "interval"
+  ],
+  "hindi_lexical_cluster": [
+    "अवस्था",
+    "उप-चरण",
+    "सोपान",
+    "दशा",
+    "प्रक्रम",
+    "अंतराल"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "चरण",
+      "transliteration": "caraṇ",
+      "relationship": "Preferred equivalent (ordered sequential or procedural phase)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in NCERT textbooks, IGNOU eGyanKosh units, and Hindi NLP literature"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "अवस्था",
+      "transliteration": "avasthā",
+      "relationship": "Primary co-equivalent (qualitative developmental, biological, or cognitive state)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in NCERT Psychology, IGNOU Human Growth units, and CSTT agriculture/science publications"
+    },
+    {
+      "english_term": "sub-stage",
+      "hindi_equivalent": "उप-चरण",
+      "transliteration": "up-caraṇ",
+      "relationship": "Narrower derivative equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in IGNOU eGyanKosh Cognitive and Moral Development unit"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "प्रक्रम",
+      "transliteration": "prakram",
+      "relationship": "Competing / confusable legacy equivalent (denotes 'process' in standard science)",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed in secondary Wiktionary legal/administrative mirrors; collides with 'process' in psychology and physics"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "स्टेज",
+      "transliteration": "sṭej",
+      "relationship": "Transliterated loanword",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested occasionally in IGNOU headings (प्रीऑपरेशनल स्टेज, स्टेज VI)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "चरण",
+      "term_b": "अवस्था",
+      "difference": "चरण isolates an ordered step or segment along a sequential trajectory (such as Piaget's cognitive stages, Kohlberg's moral stages, NLP pre-processing steps, or policy implementation phases), whereas अवस्था emphasizes an enduring qualitative biological, physiological, or psychological state (such as मौखिक अवस्था, S अवस्था, कल्ले फूटने की अवस्था, or अवस्था मॉडल) and overlaps slightly with English 'state'."
+    },
+    {
+      "term_a": "चरण",
+      "term_b": "स्तर",
+      "difference": "चरण denotes a chronological or developmental phase (HAT-020-S2), whereas स्तर denotes a graded structural or hierarchical tier (HAT-020-S3); NCERT separates अवस्था मॉडल (stage model) from स्तर (levels of processing), and IGNOU nests six moral चरण within three moral स्तर."
+    },
+    {
+      "term_a": "चरण",
+      "term_b": "प्रक्रम",
+      "difference": "चरण denotes a single bounded phase within a sequence, whereas प्रक्रम denotes an entire ongoing process in standard psychology and physics (समूह प्रक्रम, रुद्धोष्म प्रक्रम); using प्रक्रम for 'stage' blurs the distinction between stage and process."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this sense, 'stage' functions as a countable abstract noun ('the first stage', 'stages') modified by ordinals or disciplinary nouns ('tillering stage', 'pre-processing stage', 'sensory stage'). Attested by the late 14th century for a single step in a sequence or gradual process, it derives the participial adjective 'staged' ('proceeding in stages', 1960) and the prefixed compound 'sub-stage'.",
+    "hindi": "चरण (caraṇ) is a masculine tatsama consonant-stem noun (from Sanskrit चरण caraṇa, 'foot, step, quarter/phase') that remains invariant in direct singular and plural (पहला चरण, चार चरण) and inflects to चरणों in the oblique plural before postpositions (चरणों में, चरणों ने). Its qualitative developmental counterpart अवस्था (avasthā) is an ā-ending feminine tatsama noun (prefix ava- + root sthā) taking feminine ordinals (पहली अवस्था, चतुर्थ अवस्था), direct plural अवस्थाएं/अवस्थाएँ, and oblique plural अवस्थाओं."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from NCERT, IGNOU eGyanKosh, and CSTT print publications",
+    "english": {
+      "lemma": "stage",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural (stages)"
+      ],
+      "derivations": [
+        "staged",
+        "sub-stage"
+      ],
+      "compound_patterns": [
+        "stage model",
+        "tillering stage",
+        "primordial stage",
+        "pre-processing stage",
+        "S stage"
+      ]
+    },
+    "hindi": {
+      "lemma": "चरण",
+      "transliteration": "caraṇ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "abstract / sequential unit (भाववाचक / गणनावाचक इकाई)",
+      "gender": "masculine (पुल्लिंग); co-equivalent अवस्था is feminine (स्त्रीलिंग)",
+      "number": {
+        "direct_singular": "चरण",
+        "oblique_singular": "चरण",
+        "direct_plural": "चरण",
+        "oblique_plural": "चरणों"
+      },
+      "postpositions": [
+        "में (इस चरण में, चरणों में)",
+        "पर (इस चरण पर)",
+        "को (चरण को)",
+        "के दौरान (चरण के दौरान)",
+        "ने (चरणों ने)"
+      ],
+      "morphological_variants": [
+        "उप-चरण (sub-stage)",
+        "अवस्था (qualitative state/phase; obl. pl. अवस्थाओं)"
+      ]
+    }
+  },
+  "conceptual_analysis": "English 'stage' (HAT-020-S2) denotes a bounded segment within a developmental, biological, procedural, or computational progression. Hindi divides this conceptual space cleanly between dynamic sequential progression (चरण, caraṇ) and qualitative developmental or physiological condition (अवस्था, avasthā), while keeping both distinct from structural hierarchy (स्तर, HAT-020-S3) and holistic ongoing processes (प्रक्रम).",
+  "existing_usage": [
+    {
+      "term": "चरण / उप-चरण",
+      "publication": "IGNOU eGyanKosh Cognitive and Moral Development Unit (Unit-9)",
+      "domain": "Developmental Psychology",
+      "context": "Used consistently for Piaget's cognitive stages and Kohlberg's six moral stages and sub-stages, contrasted with तीन स्तर (three levels).",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/61492/1/Unit-9.pdf"
+    },
+    {
+      "term": "अवस्था मॉडल / अवस्था",
+      "publication": "NCERT Class XI Psychology Textbook (Chapter 6, khpy106)",
+      "domain": "Cognitive Psychology",
+      "context": "Renders Atkinson and Shiffrin's Stage Model of Memory as अवस्था मॉडल, contrasted with स्तर (levels of processing).",
+      "url": "https://ncert.nic.in/textbook/pdf/khpy106.pdf"
+    },
+    {
+      "term": "मनोकामुक अवस्था / आठ मनोसामाजिक अवस्थाएं",
+      "publication": "IGNOU eGyanKosh Human Growth and Development Unit (Unit-10)",
+      "domain": "Developmental Psychology",
+      "context": "Renders Freudian psychosexual and Eriksonian psychosocial developmental stages.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/29960/1/Unit-10.pdf"
+    },
+    {
+      "term": "आद्य अवस्था",
+      "publication": "CSTT Fundamental Glossary: Agriculture (English–Hindi–Dogri)",
+      "domain": "Agriculture / Botany",
+      "context": "Standardized CSTT compound equivalent for 'primordial stage'.",
+      "url": "https://www.scribd.com/document/905328166/Fundamental-Glossary-Agriculture-Eng-Hin-Dogri"
+    },
+    {
+      "term": "कल्ले फूटने की अवस्था",
+      "publication": "CSTT Vigyan Garima Sindhu (2018)",
+      "domain": "Agriculture / Agronomy",
+      "context": "Standardized CSTT scientific journal equivalent for 'tillering stage'.",
+      "url": "https://www.scribd.com/document/505987868/Vigyan-Garima-Sindhu-2018"
+    },
+    {
+      "term": "पूर्व संसाधन चरण",
+      "publication": "Nirvachan Hindi Computational Linguistics Blog",
+      "domain": "Natural Language Processing",
+      "context": "Used for 'pre-processing stage' in computational text-processing workflows.",
+      "url": "http://nirvachan.blogspot.com/"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Class XI Psychology Textbook (Chapter 6: Human Memory, khpy106.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/khpy106.pdf"
+    },
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Class XII Psychology Textbook (Chapter 7: Social Influence and Group Processes, lhpy107.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/lhpy107.pdf"
+    },
+    {
+      "institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "eGyanKosh Cognitive and Moral Development Unit (Unit-9.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/61492/1/Unit-9.pdf"
+    },
+    {
+      "institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "eGyanKosh Human Growth and Development Unit (Unit-10.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/29960/1/Unit-10.pdf"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Glossary: Agriculture (English–Hindi–Dogri) (attests आद्य अवस्था for primordial stage)",
+      "url": "https://www.scribd.com/document/905328166/Fundamental-Glossary-Agriculture-Eng-Hin-Dogri"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Vigyan Garima Sindhu (2018) (attests कल्ले फूटने की अवस्था for tillering stage)",
+      "url": "https://www.scribd.com/document/505987868/Vigyan-Garima-Sindhu-2018"
+    },
+    {
+      "institution": "Nirvachan (Hindi Computational Linguistics Resource)",
+      "title": "Computational Linguistics Terminology Notes (attests पूर्व संसाधन चरण)",
+      "url": "http://nirvachan.blogspot.com/"
+    },
+    {
+      "institution": "Online Etymology Dictionary",
+      "title": "stage, staged",
+      "url": "https://www.etymonline.com/word/stage"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Standalone headword verification for 'stage' in CSTT printed Psychology, CS/IT, and Admin-revised glossaries (live portals cstt.education.gov.in and shabd.education.gov.in returned no standalone entry)",
+    "Monolingual entry verification in Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi not opened)",
+    "Unreadable legacy font encoding in Ministry of Home Affairs Prashasnik Sabdawali (2024) PDF",
+    "Quantitative corpus frequency distribution between चरण and अवस्था across Hindi STEM and social-science textbooks",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-10",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-10",
+  "verification_status": "Draft"
+}
