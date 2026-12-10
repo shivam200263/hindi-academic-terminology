@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-020",
+  "sense_id": "HAT-020-S1",
+  "english_term": "stage",
+  "discipline": [
+    "Performing Arts",
+    "Media Studies",
+    "Life Sciences"
+  ],
+  "subdiscipline": [
+    "Theatre and Dramatics",
+    "Public Discourse",
+    "Microscopy"
+  ],
+  "definition_english": "A raised physical platform or designated architectural space for theatrical performances and public speeches, extending metonymically to dramatic art, communicative forums, and a specimen-mounting plate in microscopy.",
+  "definition_hindi": "नाट्य प्रस्तुतियों और सार्वजनिक भाषणों के लिए निर्मित एक ऊँचा भौतिक चबूतरा या निर्धारित वास्तुशिल्प स्थान, जिसका लक्ष्यार्थ नाट्य कला, अभिव्यक्ति के मंचों तथा सूक्ष्मदर्शिकी में नमूना रखने की पट्टिका तक विस्तृत है।",
+  "preferred_hindi_equivalent": "मंच",
+  "alternative_hindi_equivalents": [
+    "रंगमंच",
+    "प्रदर्शन मंच",
+    "स्टेज"
+  ],
+  "english_lexical_cluster": [
+    "platform",
+    "theatre",
+    "podium",
+    "dais",
+    "arena",
+    "proscenium"
+  ],
+  "hindi_lexical_cluster": [
+    "रंगमंच",
+    "प्रदर्शन मंच",
+    "चबूतरा",
+    "रंगशाला",
+    "नाट्यमंच",
+    "अभिनय स्थल"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "मंच",
+      "transliteration": "mañc",
+      "relationship": "Preferred equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi, NCERT, IGNOU eGyanKosh, and CSTT humanities compounds"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "रंगमंच",
+      "transliteration": "raṅgamañc",
+      "relationship": "Near-synonym (dramatic/theatrical arena)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi, IGNOU eGyanKosh, and Shabdkosh"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "प्रदर्शन मंच",
+      "transliteration": "pradarśan mañc",
+      "relationship": "Descriptive compound equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh"
+    },
+    {
+      "english_term": "stage",
+      "hindi_equivalent": "स्टेज",
+      "transliteration": "sṭej",
+      "relationship": "Transliterated loanword",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and hybrid theatrical calques"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "मंच",
+      "term_b": "रंगमंच",
+      "difference": "मंच functions as the unmarked headword for physical speaking platforms, media or expressive forums (विभिन्न मंचों), and technical compounds (मंच सूक्ष्ममापी), whereas रंगमंच specifically designates the dramatic acting space and theatrical art."
+    },
+    {
+      "term_a": "मंच",
+      "term_b": "चबूतरा",
+      "difference": "चबूतरा denotes a general outdoor masonry plinth or courtyard platform without inherent oratorical or theatrical framing, whereas मंच carries performance, speaking, or institutional forum semantics."
+    },
+    {
+      "term_a": "मंच",
+      "term_b": "चरण",
+      "difference": "मंच renders the spatial platform or theatrical arena sense (HAT-020-S1), whereas चरण renders a sequential temporal or developmental phase (HAT-020-S2); substituting चरण in theatrical compounds produces machine-translation errors such as चरण बाहर for stage exit."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In this sense, 'stage' functions primarily as a countable concrete noun ('a stage', 'the main stage') denoting a raised performance platform or microscope specimen plate, and as an institutional collective noun ('the stage') referring to the dramatic profession; it also serves as an attributive noun modifier in compounds such as 'stage direction', 'stagehand', and 'stage micrometer'. Attested in Middle English by the early-to-mid 14th century ('staging', 'stagen') for a temporary scaffold or structure, specializing into a theatrical acting platform around 1600.",
+    "hindi": "मंच (mañc) is a masculine tatsama noun derived from Sanskrit मञ्च (mañca, 'raised platform, dais'), ending in an inherent consonant stem. It operates both as an independent head noun and as a productive first member in tatpuruṣa compounds such as मंच कर्मी (stage crew), मंच निर्देश (stage direction), and मंच सूक्ष्ममापी (stage micrometer), while combining with रंग (raṅga) in रंगमंच (raṅgamañc) for theatrical performance spaces."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Hindwi, NCERT, IGNOU eGyanKosh, and Shabdkosh attestations",
+    "english": {
+      "lemma": "stage",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable (platform/plate); singular collective ('the stage')",
+      "number": [
+        "singular",
+        "plural (stages)"
+      ],
+      "compound_patterns": [
+        "stage direction",
+        "stagehand",
+        "stage manager",
+        "stage right",
+        "stage left",
+        "stage micrometer"
+      ]
+    },
+    "hindi": {
+      "lemma": "मंच",
+      "transliteration": "mañc",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "common (concrete platform and institutional forum)",
+      "gender": "masculine (पुल्लिंग)",
+      "number": {
+        "direct_singular": "मंच",
+        "oblique_singular": "मंच",
+        "direct_plural": "मंच",
+        "oblique_plural": "मंचों"
+      },
+      "postpositions": [
+        "पर (मंच पर)",
+        "से (मंच से)",
+        "का/की/के (मंच की बायी ओर)",
+        "को (मंच को)"
+      ],
+      "compound_productivity": [
+        "मंच कर्मी",
+        "मंच निर्देश",
+        "मंच प्रबंधक",
+        "मंच सूक्ष्ममापी",
+        "रंगमंच"
+      ]
+    }
+  },
+  "conceptual_analysis": "English 'stage' (HAT-020-S1) links physical elevation (a raised platform for actors, speakers, or microscope slides) with metonymic institutional and communicative arenas ('the stage', public platforms). Hindi divides this conceptual space cleanly: मंच serves as the general unmarked term for speaking platforms, media forums, and scientific apparatus stages, whereas रंगमंच specializes in dramatic performance spaces and theatrical art, preventing confusion with temporal phases (चरण/अवस्था) or structural grades (स्तर).",
+  "existing_usage": [
+    {
+      "term": "मंच कर्मी",
+      "publication": "बृहत् पारिभाषिक शब्द-संग्रह : मानविकी और सामाजिक विज्ञान (CSTT Humanities & Social Sciences Glossary)",
+      "domain": "Theatre / Performing Arts",
+      "context": "Standardized compound for 'stage hand, stage crew' in CSTT's humanities terminology compilation.",
+      "url": "https://ia801008.us.archive.org/6/items/in.ernet.dli.2015.117406/2015.117406.Brahda-Paribhasik-Shabdh-sangrahe.pdf"
+    },
+    {
+      "term": "विभिन्न मंचों",
+      "publication": "NCERT Secondary Stage Grade 9 Part 1 Languages Syllabus (NEP 2020)",
+      "domain": "Education / Media & Communication",
+      "context": "Oblique plural usage of मंच denoting communicative and media platforms.",
+      "url": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_1_Languages.pdf"
+    },
+    {
+      "term": "मंच निर्देश",
+      "publication": "IGNOU eGyanKosh Scriptwriting Unit (Unit-1)",
+      "domain": "Performing Arts / Scriptwriting",
+      "context": "Attested academic compound equivalent for 'stage direction'.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/92128/3/Unit-1.pdf"
+    },
+    {
+      "term": "रंगमंच",
+      "publication": "IGNOU eGyanKosh Performing Arts Unit (Unit-6)",
+      "domain": "Theatre / Performing Arts",
+      "context": "Used for the theatrical stage and dramatic acting space.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/97342/1/Unit-6.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "CSTT Terminology Search Portal & Shabd Portal (checked for standalone 'stage' headword; none displayed)",
+      "url": "https://www.cstt.education.gov.in/terminology-search"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "बृहत् पारिभाषिक शब्द-संग्रह : मानविकी और सामाजिक विज्ञान (attests मंच कर्मी for stage hand/crew)",
+      "url": "https://ia801008.us.archive.org/6/items/in.ernet.dli.2015.117406/2015.117406.Brahda-Paribhasik-Shabdh-sangrahe.pdf"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "मंच (manch) — Hindi Dictionary Entry",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-manch-2"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "रंगमंच (rangmanch) — Hindi Dictionary Entry",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-rangmanch"
+    },
+    {
+      "institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Syllabus Secondary Stage Phase I Grade 9 Part 1 Languages",
+      "url": "https://ncert.nic.in/pdf/announcement/Syllabus_Secondary_Stage_Phase_I_Grade_9_Part_1_Languages.pdf"
+    },
+    {
+      "institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "eGyanKosh Unit-1 (Scriptwriting) & Unit-6 (Performing Arts)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/92128/3/Unit-1.pdf"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "STAGE & stage micrometer entries",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/STAGE/STAGE-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary",
+      "title": "stage, staged, staging",
+      "url": "https://www.etymonline.com/word/stage"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Standalone headword verification for 'stage' in CSTT printed Dramatics-Film-Television and Theater glossaries (live portals cstt.education.gov.in and shabd.education.gov.in returned no standalone entry)",
+    "Monolingual entry verification in Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi not opened)",
+    "Pre-14th-century Old French and Latin etymological header truncated on Etymonline",
+    "Academic corpus frequency across Hindi theatre criticism and microscopy textbooks",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-09",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-09",
+  "verification_status": "Draft"
+}
