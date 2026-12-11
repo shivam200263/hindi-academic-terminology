@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S3",
+  "english_term": "suit",
+  "discipline": [
+    "Sociology",
+    "Business and Management",
+    "Media and Communication Studies"
+  ],
+  "subdiscipline": [
+    "Corporate Culture",
+    "Organizational Discourse",
+    "Colloquial Lexicology"
+  ],
+  "definition_english": "An informal, often mildly critical metonymic label for a corporate executive, senior manager, or bureaucrat who wears formal business attire.",
+  "definition_hindi": "औपचारिक व्यावसायिक सूट पहनने वाले किसी कॉर्पोरेट कार्यकारी, वरिष्ठ प्रबंधक अथवा नौकरशाह के लिए प्रयुक्त एक अनौपचारिक और प्रायः किंचित् आलोचनात्मक लाक्षणिक पद।",
+  "preferred_hindi_equivalent": "कॉर्पोरेट अधिकारी",
+  "alternative_hindi_equivalents": [
+    "सूटधारी अधिकारी",
+    "सूट-बूट वाला अधिकारी",
+    "उच्चाधिकारी",
+    "प्रबंधक"
+  ],
+  "english_lexical_cluster": [
+    "executive",
+    "bureaucrat",
+    "manager",
+    "corporate official",
+    "white-collar worker",
+    "higher-up"
+  ],
+  "hindi_lexical_cluster": [
+    "कॉर्पोरेट अधिकारी",
+    "सूटधारी अधिकारी",
+    "सूट-बूट वाले",
+    "उच्चाधिकारी",
+    "प्रबंधक",
+    "नौकरशाह"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "कॉर्पोरेट अधिकारी",
+      "transliteration": "kŏrporeṭ adhikārī",
+      "relationship": "Proposed descriptive equivalent (neutral functional paraphrase)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "No standalone dictionary or CSTT equivalent attested; functional translation for formal and journalistic Hindi"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सूटधारी अधिकारी",
+      "transliteration": "sūṭdhārī adhikārī",
+      "relationship": "Proposed descriptive equivalent (retaining sartorial metonymy)",
+      "semantic_accuracy": "High",
+      "usage_status": "Productive compound capturing both formal attire and managerial/bureaucratic status"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सूट-बूट वाला अधिकारी",
+      "transliteration": "sūṭ-būṭ vālā adhikārī",
+      "relationship": "Colloquial / critical paraphrase",
+      "semantic_accuracy": "High",
+      "usage_status": "Parallels colloquial political and media Hindi usage 'सूट-बूट वाले' attested in Lok Sabha debates"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "प्रबंधक",
+      "transliteration": "prabandhak",
+      "relationship": "Hypernymic functional alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Neutral organizational term lacking the mildly derisive metonymic tone of English 'suit'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "कॉर्पोरेट अधिकारी",
+      "term_b": "सूट",
+      "difference": "कॉर्पोरेट अधिकारी (or सूटधारी अधिकारी) translates the animate metonymic slang sense (S3) referring to executives or bureaucrats, whereas translating 'suits' literally as inanimate सूट (S2, garments) produces a cross-sense error in Hindi."
+    },
+    {
+      "term_a": "कॉर्पोरेट अधिकारी",
+      "term_b": "सूट-बूट वाले",
+      "difference": "कॉर्पोरेट अधिकारी is a neutral descriptive rendering suited to formal prose and news translation, whereas सूट-बूट वाले is a colloquial, mildly ironic Hindi expression matching the critical register of English 'the suits'."
+    },
+    {
+      "term_a": "suit",
+      "term_b": "suite",
+      "difference": "Both descend from Old French 'suite', but slang 'suit' (S3) denotes a business executive or bureaucrat, whereas 'suite' (Hindi स्वीट in Shabdkosh) denotes connected rooms, matching furniture, musical movements, or an entourage."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun formed by metonymy (synecdoche: garment for wearer) from apparel sense 'suit' (S2). Attested in the Online Etymology Dictionary from 1979 as a derisive term for a businessman, and frequently used in the definite plural ('the suits') to refer collectively to corporate executives or bureaucrats.",
+    "hindi": "Hindi has no single lexicalized slang headword mirroring English metonymic 'suit'. Translation relies on descriptive noun phrases headed by masculine ईकारान्त Tatsama 'अधिकारी' (adhikārī: अधि + कृ + णिनि; direct singular/plural: अधिकारी; oblique singular: अधिकारी; oblique plural: अधिकारियों) modified by loanword 'कॉर्पोरेट' or compound 'सूटधारी', or colloquial plural 'सूट-बूट वाले'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "the suits (from headquarters / upstairs / on the board)",
+        "a suit from + NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "कॉर्पोरेट अधिकारी",
+      "part_of_speech": [
+        "संज्ञा पदबंध"
+      ],
+      "noun_type": "जातिवाचक संज्ञा पदबंध",
+      "gender": "masculine (पुल्लिंग; head noun 'अधिकारी')",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "ईकारान्त पुल्लिंग शीर्ष संज्ञा (direct singular & plural: कॉर्पोरेट अधिकारी; oblique singular: कॉर्पोरेट अधिकारी; oblique plural: कॉर्पोरेट अधिकारियों)",
+      "postpositions": [
+        "ने",
+        "को",
+        "का",
+        "की",
+        "के",
+        "से",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "English corporate slang 'suit' exemplifies sartorial metonymy, reducing executives, studio heads, or bureaucrats to their formal office uniform to imply bureaucratic detachment, risk aversion, or preoccupation with profit margins ('the bottom line'). Because Hindi does not lexicalize 'सूट' alone as an animate person, translators must explicitly supply an animate head noun ('कॉर्पोरेट अधिकारी', 'सूटधारी अधिकारी', 'प्रबंधक') or use the colloquial collective 'सूट-बूट वाले' when preserving the satirical or critical register.",
+  "existing_usage": [
+    {
+      "term": "(no Hindi equivalent attested)",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / Colloquial English",
+      "context": "Defines slang sense as 'a businessman dressed in a business suit' with example 'all the suits care about is the bottom line', without listing a Hindi equivalent",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "सूट-बूट वाले",
+      "publication": "Lok Sabha Debates (Indian Kanoon)",
+      "author": "Parliament of India (archived on Indian Kanoon)",
+      "discipline": "Political and Parliamentary Discourse",
+      "context": "Attests colloquial Hindi metonymic usage linking formal Western attire to corporate actors ('सूट-बूट वाले हैं, जो कॉरपोरेट वाले हैं')",
+      "usage_type": "Parliamentary prose usage",
+      "url": "https://indiankanoon.org/doc/60819796/"
+    },
+    {
+      "term": "सूट-बूट",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Attests the base attire compound 'सूट-बूट' ('सलीकेदार कपड़े और जूते; {ला-अ.} किसी व्यक्ति की सज-धज') underlying colloquial 'सूट-बूट वाले'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-suuta-buut"
+    }
+  ],
+  "proposed_terminology": {
+    "term": "कॉर्पोरेट अधिकारी",
+    "proposal_status": "Descriptive equivalent proposed; no standalone CSTT or dictionary equivalent is attested for this English metonymic slang sense"
+  },
+  "terminology_status": "PROPOSED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests English slang sense ('a businessman dressed in a business suit') and confirms absence of a standalone Hindi gloss",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates the derisive 'businessman' slang sense of 'suit' to 1979",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Collins English Dictionary",
+      "title": "SUIT definition and meaning",
+      "url": "https://www.collinsdictionary.com/dictionary/english/suit",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Defines slang 'suit' as a business executive or bureaucrat, usually a term of mild derision",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Parliament of India (via Indian Kanoon)",
+      "title": "Lok Sabha Debates (Document 60819796)",
+      "url": "https://indiankanoon.org/doc/60819796/",
+      "source_type": "Parliamentary debate record",
+      "claim_supported": "Attests colloquial Hindi metonymic expression 'सूट-बूट वाले' for corporate actors",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "सूट-बूट के हिंदी अर्थ | suuTa-buuT meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-suuta-buut",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Lexicographic attestation of base compound 'सूट-बूट' with figurative sense of formal attire",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "वैज्ञानिक तथा तकनीकी शब्दावली आयोग (Official Hindi Portal)",
+      "url": "https://www.cstt.education.gov.in/hi",
+      "source_type": "Official terminology portal",
+      "claim_supported": "No standalone CSTT entry retrieved for 'suit' in general or slang senses",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone Hindi equivalent is attested in CSTT, Shabdkosh, Hindwi, or Hindi Shabdsagar for English corporate slang 'suit'",
+    "Choice between neutral descriptive 'कॉर्पोरेट अधिकारी' and colloquial critical 'सूट-बूट वाले' depends on target register",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
