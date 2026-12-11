@@ -1,0 +1,300 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S4",
+  "english_term": "suit",
+  "discipline": [
+    "Recreation and Games",
+    "Mathematics"
+  ],
+  "subdiscipline": [
+    "Card Games",
+    "Probability Theory",
+    "Combinatorics"
+  ],
+  "definition_english": "Any of the four sets of thirteen playing cards in a standard fifty-two-card deck distinguished by a common emblem and color (spades, hearts, diamonds, or clubs).",
+  "definition_hindi": "बावन पत्तों की मानक ताश की गड्डी में समान चिह्न और रंग से पहचाने जाने वाले तेरह-तेरह पत्तों के चार समूहों (हुकुम, पान, ईंट या चिड़ी) में से कोई एक।",
+  "preferred_hindi_equivalent": "ताश का रंग",
+  "alternative_hindi_equivalents": [
+    "रंग",
+    "श्रेणी",
+    "समूह",
+    "वर्ग"
+  ],
+  "english_lexical_cluster": [
+    "pack",
+    "deck",
+    "trump",
+    "flush",
+    "rank"
+  ],
+  "hindi_lexical_cluster": [
+    "ताश का रंग",
+    "रंग",
+    "श्रेणी",
+    "समूह",
+    "वर्ग",
+    "तुरुप"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "ताश का रंग",
+      "transliteration": "tāś kā raṅg",
+      "relationship": "Preferred (idiomatic and lexicographic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested across Hindi Shabdsagar, Hindwi, and Shabdkosh for playing-card suits"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "रंग",
+      "transliteration": "raṅg",
+      "relationship": "Contextual short form",
+      "semantic_accuracy": "High",
+      "usage_status": "Standard in card-game contexts once the playing-card domain is established; can collide with red/black color in probability textbooks"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "श्रेणी",
+      "transliteration": "śreṇī",
+      "relationship": "Alternative (Tatsama)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; formal categorical rendering avoiding color ambiguity"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "समूह",
+      "transliteration": "samūh",
+      "relationship": "Academic / pedagogical alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in NCERT Class X Mathematics (प्रायिकता) to distinguish the four card suits from red and black colors"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "वर्ग",
+      "transliteration": "varg",
+      "relationship": "Academic / pedagogical alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in NCERT Class XI Mathematics Exemplar (प्रायिकता) for the four divisions of a 52-card deck"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ताश का रंग",
+      "term_b": "रंग",
+      "difference": "ताश का रंग explicitly disambiguates the four emblem-based card suits (हुकुम, पान, ईंट, चिड़ी), whereas bare रंग can refer either to one of the four suits in gameplay or to the two physical ink colors (लाल रंग and काला रंग) in probability word problems."
+    },
+    {
+      "term_a": "ताश का रंग",
+      "term_b": "समूह / वर्ग",
+      "difference": "ताश का रंग is the traditional idiomatic and dictionary term in Hindi Shabdsagar, Hindwi, and Shabdkosh, whereas NCERT Mathematics textbooks prefer समूह (Class X) or वर्ग (Class XI) so that learners do not confuse the four suits with the two colors (लाल/काला रंग)."
+    },
+    {
+      "term_a": "suit",
+      "term_b": "suite",
+      "difference": "Both originate from Old French 'suite', but card-game 'suit' (S4) denotes a thirteen-card emblem group (ताश का रंग / श्रेणी), whereas 'suite' (Hindi स्वीट in Shabdkosh) denotes connected rooms, matching furniture, or musical movements."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived via Old French 'suite, sieute' (attendance, matching livery) from Latin 'secutus', past participle of 'sequi' (to follow; PIE root '*sekw-'). The playing-card sense ('class of playing cards bearing the same symbol') is attested from the 1520s, generating the idiom 'to follow suit' in the 1670s.",
+    "hindi": "Genitive noun phrase 'ताश का रंग' (tāś kā raṅg), combining the Persian/Arabic-origin card noun 'ताश' (tāś) + masculine genitive postposition 'का' + masculine अकारान्त head noun 'रंग' (raṅg, Sanskrit रङ्ग). The phrase inflects via 'का → के' in oblique singular/plural ('ताश के रंग का', 'ताश के चार रंगों में'). Feminine alternative 'श्रेणी' (śreṇī, ईकारान्त स्त्रीलिंग) takes plural 'श्रेणियाँ' and oblique plural 'श्रेणियों'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "four suits (spades, hearts, diamonds, clubs)",
+        "trump suit / led suit / strong suit",
+        "to follow suit"
+      ]
+    },
+    "hindi": {
+      "lemma": "ताश का रंग",
+      "part_of_speech": [
+        "संज्ञा पदबंध"
+      ],
+      "noun_type": "जातिवाचक संज्ञा पदबंध",
+      "gender": "masculine (पुल्लिंग; head noun 'रंग'; alternative 'श्रेणी' is feminine स्त्रीलिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग शीर्ष संज्ञा 'रंग' (direct sg.: ताश का रंग; oblique sg.: ताश के रंग; direct pl.: ताश के रंग; oblique pl.: ताश के रंगों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "में",
+        "से",
+        "को"
+      ]
+    }
+  },
+  "conceptual_analysis": "In playing-card classification and elementary probability theory, 'suit' partitions a standard 52-card French-suited deck into four orthogonal 13-card equivalence classes—spades (हुकुम), hearts (पान), diamonds (ईंट), and clubs (चिड़ी)—each distinct from card rank (इक्का से बादशाह) and from binary ink color (लाल vs. काला). Because Hindi traditionally uses 'रंग' (ताश का रंग) for each of the four suits, academic mathematics curricula such as NCERT frequently substitute 'समूह' or 'वर्ग' to prevent lexical ambiguity between the four suits and the two visual colors.",
+  "existing_usage": [
+    {
+      "term": "ताश का एक रंग",
+      "publication": "हिंदी शब्दसागर, भाग ३ (पृष्ठ ४४८)",
+      "author": "नागरीप्रचारिणी सभा, काशी (archived on Hindi Wikisource)",
+      "discipline": "Lexicography / Card Games",
+      "context": "Defines 'चिड़ी' as 'ताश का एक रंग जिसमें तीन गोल पंखड़ियों की बूटी बनी...'",
+      "usage_type": "Classical dictionary terminology",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AA%E0%A5%AA%E0%A5%AE"
+    },
+    {
+      "term": "ताश का रंग / चार रंगों",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography / Card Games",
+      "context": "Defines 'चिड़ी' as 'ताश का एक रंग' and 'तुरुप' via 'ताश का एक खेल जिसमें चार रंगों में से वह रंग जिसे प्रधान मान लिया जाता है'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-turup-2"
+    },
+    {
+      "term": "ताश का रंग / रंग / श्रेणी",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Card Games / General",
+      "context": "Lists 'ताश का रंग', 'रंग', and feminine 'श्रेणी' for the playing-card sense of 'suit'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "समूह (4 समूहों में)",
+      "publication": "गणित कक्षा 10 — अध्याय 14: प्रायिकता",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Mathematics / Probability Theory",
+      "context": "Textbook exposition of a 52-card deck: 'इसमें 52 पत्ते (cards) होते हैं, जो 4 समूहों में बँटे होते हैं... हुकुम (spades), पान (hearts), ईंट (diamonds) और चिड़ी (clubs)'",
+      "usage_type": "Academic textbook usage",
+      "url": "https://ncert.nic.in/textbook/pdf/jhmh114.pdf"
+    },
+    {
+      "term": "वर्ग (चार वर्गों में)",
+      "publication": "प्रश्न प्रदर्शिका गणित कक्षा XI — अध्याय 16: प्रायिकता",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Mathematics / Probability Theory",
+      "context": "Exemplar problem: 'एक सामान्य ताश की गड्डी में 52 पत्ते चार वर्गों में विभाजित होते हैं। ईंट तथा पान के पत्ते लाल रंग के होते हैं और चिड़ी तथा हुकुम के पत्ते काले रंग के होते हैं।'",
+      "usage_type": "Academic textbook usage",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/mathematics(hindi)/khep216.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'ताश का रंग', 'रंग', and feminine 'श्रेणी' for the card-game sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "नागरीप्रचारिणी सभा (via Hindi Wikisource)",
+      "title": "हिंदी शब्दसागर भाग ३, पृष्ठ ४४८ (चिड़ी)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AA%E0%A5%AA%E0%A5%AE",
+      "source_type": "Authoritative historical Hindi dictionary",
+      "claim_supported": "Classical lexicographic attestation of 'ताश का एक रंग' for a playing-card suit",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "तुरुप के हिंदी अर्थ | turup meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-turup-2",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attests plural 'चार रंगों' and trump-suit gameplay terminology in Hindi",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "चिड़ी के हिंदी अर्थ | chiDii meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-chidii",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attests 'ताश का एक रंग' for the clubs suit",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "गणित कक्षा 10 — अध्याय 14: प्रायिकता",
+      "url": "https://ncert.nic.in/textbook/pdf/jhmh114.pdf",
+      "source_type": "Official school curriculum textbook",
+      "claim_supported": "Attests academic probability rendering '4 समूहों' alongside 'हुकुम, पान, ईंट, चिड़ी'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "प्रश्न प्रदर्शिका गणित कक्षा XI — अध्याय 16: प्रायिकता",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/mathematics(hindi)/khep216.pdf",
+      "source_type": "Official school curriculum exemplar",
+      "claim_supported": "Attests academic probability rendering 'चार वर्गों' distinct from 'लाल रंग / काले रंग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates the playing-card sense of 'suit' to the 1520s and 'follow suit' to the 1670s",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "ऑनलाइन कोश (Shabd Portal)",
+      "url": "https://shabd.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "No standalone CSTT glossary entry retrieved for playing-card 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary entry exists on shabd.education.gov.in for playing-card 'suit'",
+    "No direct dictionary entry verified for the figurative idiom 'follow suit' in opened sources",
+    "Academic corpus frequency of 'ताश का रंग' vs. NCERT's 'समूह / वर्ग' and informal loanword 'सूट'",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
