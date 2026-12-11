@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S6",
+  "english_term": "suit",
+  "discipline": [
+    "Literature",
+    "Sociology",
+    "Anthropology"
+  ],
+  "subdiscipline": [
+    "Historical Fiction and Drama",
+    "Kinship and Marriage Studies",
+    "Developmental Psychology"
+  ],
+  "definition_english": "An earnest, formal romantic pursuit directed toward winning a partner's affection and consent to marriage.",
+  "definition_hindi": "किसी जीवनसाथी का स्नेह और विवाह के लिए उसकी सहमति प्राप्त करने के उद्देश्य से किया जाने वाला गंभीर, औपचारिक प्रेम-प्रयास या प्रणय-निवेदन।",
+  "preferred_hindi_equivalent": "प्रणय-निवेदन",
+  "alternative_hindi_equivalents": [
+    "विवाह-प्रस्ताव",
+    "प्रेम-निवेदन",
+    "विवाहार्थ स्त्री-उपासना"
+  ],
+  "english_lexical_cluster": [
+    "courtship",
+    "wooing",
+    "courting",
+    "suitor",
+    "proposal",
+    "betrothal"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रणय-निवेदन",
+    "विवाह-प्रस्ताव",
+    "प्रेम-निवेदन",
+    "प्रणयार्थी",
+    "प्रणय-याचना",
+    "सगाई"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "प्रणय-निवेदन",
+      "transliteration": "praṇay-nivedan",
+      "relationship": "Preferred (literary and lexicographic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh for 'suit' (courtship sense), Hindwi, and IGNOU literary and psychology courseware"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "विवाह-प्रस्ताव",
+      "transliteration": "vivāh-prastāv",
+      "relationship": "Alternative (Tatsama compound)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and Hindwi; emphasizes the explicit proposal of marriage rather than prolonged wooing"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "प्रेम-निवेदन",
+      "transliteration": "prem-nivedan",
+      "relationship": "Alternative (literary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in IGNOU literary criticism; focuses on declaration of love without necessarily entailing marriage"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "विवाहार्थ स्त्री-उपासना",
+      "transliteration": "vivāhārtha strī-upāsanā",
+      "relationship": "Explanatory dictionary gloss (archaic / Sanskritized)",
+      "semantic_accuracy": "Limited",
+      "usage_status": "Attested in Shabdkosh as a descriptive gloss for traditional courtship; rarely used as a natural running-text equivalent"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रणय-निवेदन",
+      "term_b": "विवाह-प्रस्ताव",
+      "difference": "प्रणय-निवेदन encompasses the earnest romantic pursuit, wooing, and declaration of affection directed at winning a beloved's heart, whereas विवाह-प्रस्ताव refers specifically to the formal proposal of marriage put before an individual or family."
+    },
+    {
+      "term_a": "प्रणय-निवेदन",
+      "term_b": "निवेदन",
+      "difference": "प्रणय-निवेदन (S6) narrows the compound strictly to romantic courtship and wooing, whereas unprefixed निवेदन (S5) denotes a deferential petition, plea, or formal appeal made to a person of superior rank or authority."
+    },
+    {
+      "term_a": "प्रणय-निवेदन",
+      "term_b": "अनुरंजन",
+      "difference": "प्रणय-निवेदन applies to human romantic courtship in literature, history, and social psychology, whereas CSTT's Agriculture glossary uses अनुरंजन specifically for biological/ethological animal courtship behavior."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived via Old French 'suite, sieute' (pursuit, following) from Latin 'secutus', past participle of 'sequi' (to follow; PIE root '*sekw-'). The Online Etymology Dictionary dates the sense 'the wooing of a woman' to the late 15th century, parallel to the agentive noun 'suitor'.",
+    "hindi": "Tatsama masculine tatpurusha compound 'प्रणय-निवेदन' (praṇay-nivedan), combining 'प्रणय' (praṇaya: प्र + नी + अच्, love/affection/courtship) + 'निवेदन' (nivedana: नि + विद् + ल्युट्, formal presentation/plea). Inflects as अकारान्त पुल्लिंग (direct singular and plural: प्रणय-निवेदन; oblique singular: प्रणय-निवेदन; oblique plural: प्रणय-निवेदनों). Alternative 'विवाह-प्रस्ताव' is likewise अकारान्त पुल्लिंग."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "to press/urge/advance one's suit",
+        "to accept/reject/decline a suit",
+        "suit for someone's hand in marriage"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रणय-निवेदन",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: प्रणय-निवेदन; oblique singular: प्रणय-निवेदन; oblique plural: प्रणय-निवेदनों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "से",
+        "में"
+      ]
+    }
+  },
+  "conceptual_analysis": "Rooted in the same late-medieval metaphor of 'pursuing' a claim or favor that produced civil lawsuits (S1) and courtly petitions (S5), courtship 'suit' (प्रणय-निवेदन) denotes the formal, sustained pursuit of romantic affection and marriage consent—predominant in historical fiction, Renaissance and Victorian literature, and kinship studies. In Hindi, 'प्रणय-निवेदन' preserves both the elevated literary register and the deferential courtship nuance, distinguishing human wooing from official petitions ('निवेदन' / 'विनय-पत्र', S5) and ethological animal courtship ('अनुरंजन').",
+  "existing_usage": [
+    {
+      "term": "प्रणय निवेदन / विवाह-प्रस्ताव / विवाहार्थ स्त्री-उपासना",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / Literature",
+      "context": "Lists 'प्रणय निवेदन', 'विवाह-प्रस्ताव', and 'विवाहार्थ स्त्री-उपासना' under the courtship sense of 'suit'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "प्रणय निवेदन",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'प्रणय निवेदन' as 'शब्दभेद : संज्ञा पुल्लिंग' and defines it as 'प्रेम हेतु की गई प्रार्थना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pranay-nivedan"
+    },
+    {
+      "term": "विवाह प्रस्ताव",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'विवाह प्रस्ताव' as 'स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग' and defines it as 'विवाह करने के लिए किसी के या किसी के परिवार के सामने रखा जाने वाला सुझाव'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vivaah-prastaav"
+    },
+    {
+      "term": "प्रणय निवेदन",
+      "publication": "व्यक्तित्व के सिद्धान्त (Unit-22)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Developmental Psychology",
+      "context": "Uses 'प्रणय निवेदन' for courtship in Erikson's young-adulthood stage ('जब व्यक्ति प्रणय निवेदन, विवाह एवं प्रारम्भिक पारिवारिक जीवन में सम्मिलित होता है')",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/29044/1/Unit-22.pdf"
+    },
+    {
+      "term": "प्रणय निवेदन",
+      "publication": "इकाई 6: गद्य साहित्य — परम्परा और बाणभट्ट (Unit-6)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Classical Indian Literature",
+      "context": "Literary prose attestation of verbal collocation ('ब्राह्मण युवक उसके पास आकर प्रणय निवेदन करने लगा')",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/84566/1/Unit-6.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'प्रणय निवेदन', 'विवाह-प्रस्ताव', and 'विवाहार्थ स्त्री-उपासना' for the courtship sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्रणय निवेदन के हिंदी अर्थ | pra.nay nivedan meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pranay-nivedan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender (संज्ञा, पुल्लिंग) and courtship definition ('प्रेम हेतु की गई प्रार्थना') of 'प्रणय निवेदन'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "विवाह प्रस्ताव के हिंदी अर्थ | vivaah prastaav meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vivaah-prastaav",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender (संज्ञा, पुल्लिंग), and marriage-proposal definition of 'विवाह प्रस्ताव'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "व्यक्तित्व के सिद्धान्त (Unit-22)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/29044/1/Unit-22.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'प्रणय निवेदन' in academic Hindi developmental psychology alongside 'विवाह'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 6: गद्य साहित्य — परम्परा और बाणभट्ट (Unit-6)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/84566/1/Unit-6.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'प्रणय निवेदन करना' in classical Hindi literary analysis",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "महादेवी वर्मा की प्रतीक योजना (Unit-10)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/23448/5/Unit-10.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests both 'प्रणय निवेदन' and alternative 'प्रेम निवेदन' in Hindi literary criticism",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates the courtship sense ('the wooing of a woman') of 'suit' to the late 15th century",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "बृहत् पारिभाषिक शब्द-संग्रह: कृषि (खंड XVII) / Comprehensive Glossary of Agriculture Vol. XVII",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Documents biological/ethological 'courtship — अनुरंजन' while confirming no standalone CSTT entry for human courtship 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary entry exists on shabd.education.gov.in for courtship 'suit'",
+    "Orthographic variation between hyphenated 'प्रणय-निवेदन' and open 'प्रणय निवेदन' across dictionaries and university texts",
+    "Direct bilingual parallel-corpus frequency mapping English 'suit' (S6) to 'प्रणय-निवेदन' vs. 'विवाह-प्रस्ताव'",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
