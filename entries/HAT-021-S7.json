@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S7",
+  "english_term": "suit",
+  "discipline": [
+    "Public Administration",
+    "General Academic Discourse",
+    "Education and Pedagogy"
+  ],
+  "subdiscipline": [
+    "Administrative Correspondence",
+    "Curriculum Design",
+    "Functional Pragmatics"
+  ],
+  "definition_english": "To align acceptably with a person's requirements, schedule, standards, or circumstances; to be appropriate, convenient, or fitting.",
+  "definition_hindi": "किसी व्यक्ति की आवश्यकताओं, समय-सारणी, मानकों या परिस्थितियों के अनुरूप तथा उचित, सुविधाजनक अथवा योग्य होना।",
+  "preferred_hindi_equivalent": "उपयुक्त होना",
+  "alternative_hindi_equivalents": [
+    "अनुकूल होना",
+    "योग्य होना",
+    "सुविधाजनक होना",
+    "ठीक होना"
+  ],
+  "english_lexical_cluster": [
+    "fit",
+    "befit",
+    "accommodate",
+    "match",
+    "comport",
+    "satisfy"
+  ],
+  "hindi_lexical_cluster": [
+    "उपयुक्त होना",
+    "अनुकूल होना",
+    "योग्य होना",
+    "सुविधाजनक होना",
+    "ठीक होना",
+    "मुआफ़िक़ होना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "उपयुक्त होना",
+      "transliteration": "upayukt honā",
+      "relationship": "Preferred (administrative and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh, Hindwi (under 'उपयुक्त'), CHTI Pragya Pathmala-2, and IGNOU eGyanKosh courseware"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "अनुकूल होना",
+      "transliteration": "anukūl honā",
+      "relationship": "Alternative (Tatsama conjunct verb)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and Hindwi; emphasizes compatibility, favorable alignment, or convenience"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सुविधाजनक होना",
+      "transliteration": "suvidhājanak honā",
+      "relationship": "Contextual alternative (convenience)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; specifically fits scheduling or logistical convenience ('suits your timetable')"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "योग्य होना",
+      "transliteration": "yogya honā",
+      "relationship": "Contextual alternative (fitness/merit)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; emphasizes worthiness or capability rather than situational convenience"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "ठीक होना",
+      "transliteration": "ṭhīk honā",
+      "relationship": "General colloquial alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh ('के लिये ठीक होना'); common in everyday spoken Hindi"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "उपयुक्त होना",
+      "term_b": "अनुकूल होना",
+      "difference": "उपयुक्त होना expresses objective fitness, propriety, or administrative/pedagogical adequacy for a purpose or standard, whereas अनुकूल होना emphasizes favorable compatibility or convenience relative to a person's needs, taste, or environmental conditions."
+    },
+    {
+      "term_a": "उपयुक्त होना",
+      "term_b": "फबना / जँचना",
+      "difference": "उपयुक्त होना (S7) expresses functional, logistical, or normative suitability (e.g., a schedule, policy, or method suiting a requirement), whereas फबना and जँचना (S8) express visual becomingness or aesthetic attractiveness on a wearer."
+    },
+    {
+      "term_a": "उपयुक्त",
+      "term_b": "उपर्युक्त",
+      "difference": "उपयुक्त (Sanskrit उप + युज् + क्त) means suitable, appropriate, or fitting and forms the verbal predicate उपयुक्त होना, whereas उपर्युक्त (Sanskrit उपरि + उक्त) is a frequent orthographic confusable in official Hindi meaning 'above-mentioned' or 'aforesaid'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Regular verb ('suit', 'suits', 'suited', 'suiting') derived from the noun 'suit' (Old French 'suite', Latin 'secutus' / 'sequi', PIE '*sekw-'). According to the Online Etymology Dictionary, the verb acquired the sense 'make agreeable or convenient' in the 1590s and 'be fitted or adapted to, answer to the requirements of' around 1600, typically taking a direct personal or abstract object ('suits my schedule', 'suits the purpose').",
+    "hindi": "Analytical conjunct verb (संयुक्त क्रिया) 'उपयुक्त होना' (upayukt honā), combining invariant Tatsama adjective 'उपयुक्त' (Sanskrit prefix 'उप-' + root 'युज्' [to join/fit] + past participial suffix '-क्त') with copular verb 'होना' (honā). Because 'उपयुक्त' is invariant across gender and number, all tense, aspect, gender, and number marking attaches to 'होना' ('उपयुक्त होता है', 'उपयुक्त होगी', 'उपयुक्त रहा'). Unlike transitive English 'suit', Hindi maps the English direct object into a postpositional phrase governed by 'के लिए' ('X, Y के लिए उपयुक्त है') or dative 'को'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive (also intransitive in fixed idioms such as 'suit yourself')",
+      "inflections": [
+        "suits",
+        "suited",
+        "suiting"
+      ],
+      "syntactic_patterns": [
+        "NP + suits + NP (person / needs / schedule / requirements)",
+        "to be suited to/for + NP",
+        "if it suits you"
+      ]
+    },
+    "hindi": {
+      "lemma": "उपयुक्त होना",
+      "part_of_speech": [
+        "संयुक्त क्रिया (विशेषण + क्रिया)"
+      ],
+      "transitivity": "अकर्मक / संयोजक क्रिया (intransitive / copular conjunct verb)",
+      "inflection": "अविकारी विशेषण 'उपयुक्त' + विकारी क्रिया 'होना' (होता है, होती है, होते हैं, रहा, होगा)",
+      "postpositions": [
+        "के लिए",
+        "को",
+        "के"
+      ]
+    }
+  },
+  "conceptual_analysis": "Verbal 'suit' (S7) expresses functional congruence between an entity, arrangement, or schedule and an agent's practical requirements or institutional standards. In English-to-Hindi translation and NLP alignment, two systematic pitfalls arise: (1) English expresses suitability as a direct transitive verb ('the time suits me'), whereas Hindi requires a copular conjunct verb with a postpositional beneficiary ('समय मेरे लिए उपयुक्त है' / 'मेरे अनुकूल है'); and (2) translators frequently confuse the Tatsama adjective 'उपयुक्त' (suitable) with the visually similar officialese term 'उपर्युक्त' (above-mentioned), or bleed into the aesthetic verb sense 'फबना / जँचना' (S8).",
+  "existing_usage": [
+    {
+      "term": "उपयुक्त होना / अनुकूल होना / सुविधाजनक होना",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / General",
+      "context": "Lists 'उपयुक्त होना', 'अनुकूल होना', 'सुविधाजनक होना', 'योग्य होना', and 'ठीक होना' under the verbal senses of 'suit'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "उपयुक्त",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'उपयुक्त' as 'स्रोत : संस्कृत; शब्दभेद : विशेषण' and defines it as 'योग्य, ठीक; उचित, वाजिब, मुनासिब'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-upyukt"
+    },
+    {
+      "term": "अनुकूल होना",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'अनुकूल होना' as 'शब्दभेद : क्रिया' and defines it as 'किसी के अनुरूप होना; मान जाना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anukuula-hona"
+    },
+    {
+      "term": "उपयुक्त (उपयुक्त हाशिया)",
+      "publication": "पत्राचार और मसौदा लेखन (प्रज्ञा पाठमाला-2)",
+      "author": "केंद्रीय हिंदी प्रशिक्षण संस्थान (Central Hindi Training Institute, Department of Official Language)",
+      "discipline": "Public Administration / Official Correspondence",
+      "context": "Official drafting manual using 'उपयुक्त' for appropriate/suitable margin ('मसौदा बनाते समय उपयुक्त हाशिया छोड़ा जाना चाहिए')",
+      "usage_type": "Official government training usage",
+      "url": "https://chti.rajbhasha.gov.in/pdf/pragya_pathmala2.pdf"
+    },
+    {
+      "term": "के लिए उपयुक्त होता है",
+      "publication": "विकासात्मक रूप से उपयुक्त प्रथाएँ — इकाई 4: प्रारंभिक बाल्यावस्था (Block-2)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Education and Pedagogy",
+      "context": "Attests exact academic verbal frame: 'और यह उन बच्चों के लिए उपयुक्त होता है, जो निर्देशों को पढ़ और उनका पालन कर सकते हैं'",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/126527/1/Block-2.pdf"
+    },
+    {
+      "term": "के लिए उपयुक्त होता है / अनुकूल परिस्थिति",
+      "publication": "इकाई 19: अग्नि नियंत्रण (Unit-19)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Environmental and Forestry Studies",
+      "context": "Co-attests 'अनुकूल परिस्थिति होती है' and 'आग लगने के लिए उपयुक्त होता है' in academic technical prose",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/40370/1/Unit-19.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit - सूट का अर्थ, मतलब, अनुवाद, उच्चारण - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests verbal equivalents 'उपयुक्त होना', 'अनुकूल होना', 'संतुष्ट करना', and related suitability glosses",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "सुविधाजनक होना का अंग्रेजी अर्थ - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%B8%E0%A5%81%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%9C%E0%A4%A8%E0%A4%95%20%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE/%E0%A4%B8%E0%A5%81%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%9C%E0%A4%A8%E0%A4%95%20%E0%A4%B9%E0%A5%8B%E0%A4%A8%E0%A4%BE-meaning-in-english",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies reverse mapping of 'सुविधाजनक होना' to English verb 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "उपयुक्त के हिंदी अर्थ | upyukt meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-upyukt",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, adjectival POS (विशेषण), and suitability meanings of 'उपयुक्त'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अनुकूल होना के हिंदी अर्थ | anukuula hona meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anukuula-hona",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies verbal POS (क्रिया) and compatibility meaning of competing equivalent 'अनुकूल होना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "केंद्रीय हिंदी प्रशिक्षण संस्थान (Department of Official Language, Govt. of India)",
+      "title": "पत्राचार और मसौदा लेखन (प्रज्ञा पाठमाला-2)",
+      "url": "https://chti.rajbhasha.gov.in/pdf/pragya_pathmala2.pdf",
+      "source_type": "Official government training manual",
+      "claim_supported": "Attests administrative Hindi usage of 'उपयुक्त' ('उपयुक्त हाशिया')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "विकासात्मक रूप से उपयुक्त प्रथाएँ — इकाई 4: प्रारंभिक बाल्यावस्था (Block-2)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/126527/1/Block-2.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests postpositional verbal frame 'के लिए उपयुक्त होता है' in academic Hindi",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 19: अग्नि नियंत्रण (Unit-19)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/40370/1/Unit-19.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'के लिए उपयुक्त होता है' alongside 'अनुकूल परिस्थिति होती है' in technical prose",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates verbal 'suit' ('make agreeable or convenient' 1590s; 'be fitted or adapted to' c. 1600)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "ऑनलाइन कोश (Shabd Portal)",
+      "url": "https://shabd.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT headword entry retrieved for verbal 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT headword entry retrieved on shabd.education.gov.in for verbal 'suit' (S7)",
+    "Issuing agency and edition of the Kruti Dev 010 administrative glossary excerpt in the project notebook attesting 'उपयुक्त होना' remain unrecorded",
+    "Academic corpus frequency of 'के लिए उपयुक्त होना' vs. 'के अनुकूल होना' in English-to-Hindi parallel translations",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
