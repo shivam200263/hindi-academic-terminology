@@ -1,0 +1,294 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S1",
+  "english_term": "suit",
+  "discipline": [
+    "Law"
+  ],
+  "subdiscipline": [
+    "Civil Procedure",
+    "Litigation",
+    "Jurisprudence"
+  ],
+  "definition_english": "A formal civil action or judicial proceeding initiated in a court of law by a party seeking enforcement of a right, adjudication of a dispute, or a legal or equitable remedy.",
+  "definition_hindi": "किसी अधिकार के प्रवर्तन, विवाद के न्यायनिर्णयन अथवा विधिक या साम्यापूर्ण उपचार की प्राप्ति के लिए किसी पक्षकार द्वारा न्यायालय में प्रारंभ की जाने वाली औपचारिक सिविल कार्यवाही या न्यायिक वाद।",
+  "preferred_hindi_equivalent": "वाद",
+  "alternative_hindi_equivalents": [
+    "मुकदमा",
+    "मुक़दमा",
+    "दावा",
+    "अभियोग"
+  ],
+  "english_lexical_cluster": [
+    "lawsuit",
+    "action",
+    "case",
+    "cause",
+    "litigation",
+    "proceeding"
+  ],
+  "hindi_lexical_cluster": [
+    "वाद",
+    "मुकदमा",
+    "मुक़दमा",
+    "दावा",
+    "अभियोग",
+    "नालिश"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "वाद",
+      "transliteration": "vād",
+      "relationship": "Preferred (statutory and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in Indian statutory drafting (Code of Civil Procedure, 1908; Naval and Aircraft Prize Act, 1971) and Vidhi Shabdavali"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "मुकदमा",
+      "transliteration": "mukdamā",
+      "relationship": "Alternative (Perso-Arabic, standard dictionary spelling)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindi Shabdsagar (Pt. 5, p. 477), Hindwi, and IGNOU law courseware; spans both civil and criminal trials"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "मुक़दमा",
+      "transliteration": "muqadmā",
+      "relationship": "Alternative (Perso-Arabic, nukta orthographic variant)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and Shabdkosh alongside un-dotted मुकदमा"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "दावा",
+      "transliteration": "dāvā",
+      "relationship": "Contextual alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Paired with मुकदमा and वाद in the project notebook's Kruti Dev administrative glossary; statutory Hindi reserves दावे for substantive claims"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "अभियोग",
+      "transliteration": "abhiyog",
+      "relationship": "Contextual alternative (Tatsama)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; carries criminal-accusation overlap and is avoided for purely civil actions"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "वाद",
+      "term_b": "मुकदमा",
+      "difference": "वाद (Tatsama) is the strict statutory term in the Code of Civil Procedure (1908) and Vidhi Shabdavali pairing symmetrically with वादी and प्रतिवादी, whereas मुकदमा (Arabic origin) spans both civil disputes and criminal prosecutions in Hindi Shabdsagar and general judicial usage."
+    },
+    {
+      "term_a": "वाद",
+      "term_b": "दावा",
+      "difference": "Although grouped together in the notebook's Kruti Dev administrative glossary, the Naval and Aircraft Prize Act, 1971 assigns वाद to the formal civil proceeding (वादों का संस्थित किया जाना) while reserving दावे for substantive claims (दावे करना)."
+    },
+    {
+      "term_a": "वाद",
+      "term_b": "याचिका",
+      "difference": "वाद denotes an ordinary civil proceeding instituted by presenting a plaint (वाद-पत्र) in a court of original civil jurisdiction, whereas याचिका denotes a formal application or constitutional/statutory petition (e.g., writ petition)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun attested from around 1300 via Old French 'suite, sieute' (act of following, attendance) and reconstructed '*sequitus' from Latin 'secutus', past participle of 'sequi' (to follow; PIE root '*sekw-', cognate with Sanskrit 'sacate'). The legal-proceeding sense developed in the mid-14th century from pursuing a claim in court; omits articles in idioms such as 'brought suit against'.",
+    "hindi": "Tatsama masculine noun 'वाद' (vād), tagged 'स्रोत : संस्कृत' in Hindwi and derived from Sanskrit root 'वद्' (vad, to speak/assert/plead) + 'घञ्' nominalizing suffix. Inflects as अकारान्त पुल्लिंग (direct singular & plural: वाद; oblique singular: वाद as in 'किसी वाद'; oblique plural: वादों as in 'वादों का संस्थित किया जाना'). Competing Perso-Arabic 'मुकदमा / मुक़दमा' inflects as आकारान्त पुल्लिंग (obl. sg. मुकदमे, dir. pl. variant मुकदमें in IGNOU texts, obl. pl. मुकदमों)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "to institute/file/bring a suit against NP",
+        "no suit shall lie against NP",
+        "suit for + NP (damages/partition/specific performance)"
+      ]
+    },
+    "hindi": {
+      "lemma": "वाद",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: वाद; oblique singular: वाद; oblique plural: वादों)",
+      "postpositions": [
+        "ने",
+        "को",
+        "का",
+        "की",
+        "के",
+        "में",
+        "पर",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "In Indian civil jurisprudence, 'suit' (वाद) designates a formal civil proceeding commenced by presenting a plaint (वाद-पत्र) under Section 26 of the Code of Civil Procedure, 1908, forming the morphological nucleus of statutory compounds such as 'वादी' (plaintiff), 'प्रतिवादी' (defendant), 'वाद-व्यय' (costs of suit), 'वाद-मूल' (cause of action), and 'वाद-सूची' (cause list). While statutory Acts strictly separate 'वाद' (proceeding) from 'दावे' (substantive claims) and criminal 'अभियोजन' (prosecution), university textbooks and district-court parlance frequently pair 'वाद' with 'मुकदमा' ('वाद या मुकदमें') for accessibility.",
+  "existing_usage": [
+    {
+      "term": "वाद / वादों का संस्थित किया जाना",
+      "publication": "नौसैनिक और वायुयान प्राइज अधिनियम, 1971 (Naval and Aircraft Prize Act, 1971)",
+      "author": "Government of India (India Code Diglot PDF)",
+      "discipline": "Law",
+      "context": "Statutory usage distinguishing civil proceedings ('सिविल प्रक्रिया संहिता ... के अधीन वाद का विचारण'; 'वादों का संस्थित किया जाना') from substantive claims ('दावे करना')",
+      "usage_type": "Statutory attestation",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/1606/2/hH1971-59.pdf"
+    },
+    {
+      "term": "वाद-सूची",
+      "publication": "प्रशासनिक शब्दावली (Administrative Glossary)",
+      "author": "Visva-Bharati University",
+      "discipline": "Law / Public Administration",
+      "context": "Attests institutional compound 'वाद-सूची' (cause list)",
+      "usage_type": "University administrative glossary",
+      "url": "https://www.visvabharati.ac.in/files/224110523prashahnik.pdf"
+    },
+    {
+      "term": "मुकदमा",
+      "publication": "हिंदी शब्दसागर, भाग ५ (पृष्ठ ४७७)",
+      "author": "नागरीप्रचारिणी सभा, काशी (archived on Hindi Wikisource)",
+      "discipline": "Law / Lexicography",
+      "context": "Full dictionary entry for masculine Arabic-origin 'मुकदमा' covering civil rights/property disputes and criminal cases ('धन, अधिकार... अथवा किसी अपराध का मामला')",
+      "usage_type": "Classical dictionary terminology",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%AB.pdf/%E0%A5%AA%E0%A5%AD%E0%A5%AD"
+    },
+    {
+      "term": "वाद या मुकदमें / किसी वाद",
+      "publication": "इकाई 9: न्यायपालिका — संरचना (Unit-9) & अनुबंधों के सामान्य सिद्धांत (Unit-5)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Law / Political Science",
+      "context": "Attests university legal Hindi alternating 'वाद' and 'मुकदमा' ('वाद या मुकदमें', 'किसी वाद', 'मुकदमा कर सकता है')",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/54045/1/B-3U-9.pdf"
+    },
+    {
+      "term": "वाद / मुक़दमा / अभियोग / नालिश",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Law / Lexicography",
+      "context": "Lists masculine 'वाद' alongside 'मुक़दमा', 'अभियोग', 'नालिश', and 'दीवानी मुकदमा' for 'civil suit'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Government of India (India Code)",
+      "title": "नौसैनिक और वायुयान प्राइज अधिनियम, 1971 (Naval and Aircraft Prize Act, 1971)",
+      "url": "https://www.indiacode.nic.in/bitstream/123456789/1606/2/hH1971-59.pdf",
+      "source_type": "Statutory Act PDF",
+      "claim_supported": "Primary statutory attestation of 'वाद', 'वाद का विचारण', and oblique plural 'वादों का संस्थित किया जाना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Visva-Bharati University",
+      "title": "प्रशासनिक शब्दावली (Administrative Glossary)",
+      "url": "https://www.visvabharati.ac.in/files/224110523prashahnik.pdf",
+      "source_type": "University glossary PDF",
+      "claim_supported": "Attests administrative legal compound 'वाद-सूची'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "नागरीप्रचारिणी सभा (via Hindi Wikisource)",
+      "title": "हिंदी शब्दसागर भाग ५, पृष्ठ ४७७ (मुकदमा)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%AB.pdf/%E0%A5%AA%E0%A5%AD%E0%A5%AD",
+      "source_type": "Authoritative historical Hindi dictionary",
+      "claim_supported": "Lexicographic attestation of masculine 'मुकदमा' covering civil and criminal litigation",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 9: न्यायपालिका — संरचना (Unit-9)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/54045/1/B-3U-9.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests university legal Hindi usage 'वाद या मुकदमें' and 'किसी वाद'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "वाद-व्यय के हिंदी अर्थ | vaada-vyay meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vaada-vyay",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attests masculine Sanskrit-derived 'वाद' in legal litigation collocation 'वाद-व्यय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'वाद' (masc.), 'मुक़दमा', 'अभियोग', 'नालिश', and 'दीवानी मुकदमा'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "वैज्ञानिक तथा तकनीकी शब्दावली आयोग (Official Portal)",
+      "url": "https://cstt.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT headword entry retrieved for legal 'suit' on accessed pages",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No exact headword entry for 'suit' retrieved on accessed CSTT pages (cstt.education.gov.in / shabd.education.gov.in), and legislative.gov.in/legal-glossary/ stalled at a cookie-consent prompt",
+    "Title, issuing agency, and edition of the Kruti Dev 010 administrative glossary excerpt in the project notebook (mapping 'suit' to 'दावा, मुकदमा, वाद') remain unrecorded",
+    "Direct Hindi Shabdsagar headword page for 'वाद' was not opened",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record synchronized with Suit (HAT-021) report"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
