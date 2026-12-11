@@ -1,0 +1,305 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S8",
+  "english_term": "suit",
+  "discipline": [
+    "Aesthetics",
+    "Fashion and Dress Studies",
+    "General Discourse"
+  ],
+  "subdiscipline": [
+    "Personal Appearance and Styling",
+    "Costume Design",
+    "Literary Description"
+  ],
+  "definition_english": "To look visually becoming on a wearer or harmonize attractively with someone's complexion, features, posture, or personal style.",
+  "definition_hindi": "किसी पहनने वाले व्यक्ति पर देखने में सुंदर लगना अथवा उसके रूप-रंग, मुखाकृति, मुद्रा या व्यक्तिगत शैली के साथ आकर्षक ढंग से शोभित होना।",
+  "preferred_hindi_equivalent": "फबना",
+  "alternative_hindi_equivalents": [
+    "जँचना",
+    "शोभना",
+    "अच्छा लगना",
+    "मिलना"
+  ],
+  "english_lexical_cluster": [
+    "become",
+    "flatter",
+    "befit",
+    "beseem",
+    "complement",
+    "enhance"
+  ],
+  "hindi_lexical_cluster": [
+    "फबना",
+    "जँचना",
+    "शोभना",
+    "खिलना",
+    "अच्छा लगना",
+    "मिलना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "फबना",
+      "transliteration": "phabnā",
+      "relationship": "Preferred (idiomatic and literary aesthetic equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh, Hindwi, and IGNOU Hindi literature and education texts"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "जँचना",
+      "transliteration": "jañcnā",
+      "relationship": "Primary close alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and Hindwi; spans both aesthetic becomingness on a wearer and appealing to one's judgment/taste"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "शोभना",
+      "transliteration": "śobhnā",
+      "relationship": "Alternative (elevated / literary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and Shabdkosh as a synonym of फबना and जँचना; carries a more elevated or poetic tone"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "अच्छा लगना",
+      "transliteration": "acchā lagnā",
+      "relationship": "General everyday paraphrase",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and Hindwi; semantically broader than aesthetic becomingness"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "मिलना",
+      "transliteration": "milnā",
+      "relationship": "Contextual alternative (visual harmony)",
+      "semantic_accuracy": "Limited",
+      "usage_status": "Attested in Shabdkosh under 'suit'; primarily denotes matching or harmonizing between colors/items rather than flattering a wearer"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "फबना",
+      "term_b": "जँचना",
+      "difference": "फबना specializes narrowly in visual becomingness, grace, or sartorial attractiveness on a person or object ('यह कोट मुझ पर फबता है'), whereas जँचना covers both visual appeal ('यह कपड़ा जँचता है') and intellectual/taste approval ('उसकी बात जँच गई')."
+    },
+    {
+      "term_a": "फबना",
+      "term_b": "उपयुक्त होना",
+      "difference": "फबना (S8) marks aesthetic or stylistic attractiveness on a wearer, whereas उपयुक्त होना (S7) expresses objective functional, logistical, or administrative suitability for a purpose or schedule."
+    },
+    {
+      "term_a": "जँचना",
+      "term_b": "जाँचना",
+      "difference": "जँचना (short vowel 'अ', intransitive) means to pass scrutiny and therefore look becoming or appealing ('suit'), whereas जाँचना (long vowel 'आ', transitive) means to examine, test, or inspect—a frequent orthographic and morphological trap."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Regular transitive verb ('suit', 'suits', 'suited', 'suiting') derived from the noun 'suit' (Old French 'suite', Latin 'secutus' / 'sequi', PIE '*sekw-'). According to the Online Etymology Dictionary, mid-14th-century 'suten' ('be becoming') is the earliest attested verbal sense of 'suit', taking the wearer or aesthetic target as a direct object ('this color suits you').",
+    "hindi": "Intransitive simple verb (अकर्मक क्रिया) 'फबना' (phabnā; stem 'फब-' + infinitive suffix '-ना'; tagged 'स्रोत : संस्कृत' in Hindwi and dialectally variant as 'फाबना'). Unlike transitive English 'suit', Hindi reverses valency: the garment, color, or style serves as the grammatical subject controlling verb gender/number agreement ('यह कोट फबता है', 'यह पगड़ी फबती है', 'कुर्ते फबते हैं'), while the wearer is marked by the locative postposition 'पर' ('मुझ पर', 'उनके बदन पर'). Competing intransitive verb 'जँचना' (jañcnā, stem 'जँच-') follows the same subject-agreement pattern and takes 'पर' or dative 'को'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "suits",
+        "suited",
+        "suiting"
+      ],
+      "syntactic_patterns": [
+        "NP (color/garment/hairstyle) + suits + NP (person/face/complexion)",
+        "NP + suits + NP + well"
+      ]
+    },
+    "hindi": {
+      "lemma": "फबना",
+      "part_of_speech": [
+        "क्रिया"
+      ],
+      "transitivity": "अकर्मक क्रिया (intransitive verb)",
+      "verb_forms": [
+        "फबता है",
+        "फबती है",
+        "फबते हैं",
+        "फबा",
+        "फबी",
+        "फबे",
+        "फबेगा"
+      ],
+      "agreement": "Agrees in gender and number with the grammatical subject (garment, color, or style), never taking ergative 'ने'",
+      "postpositions": [
+        "पर",
+        "में"
+      ]
+    }
+  },
+  "conceptual_analysis": "Aesthetic 'suit' (S8, फबना / जँचना) evaluates visual harmony and personal becomingness—how a garment, hue, hairstyle, or accessory enhances a wearer's outward appearance—rather than practical or procedural utility (S7, उपयुक्त होना). Syntactically, English encodes the wearer as a direct object of a transitive verb ('that coat suits me'), whereas Hindi encodes the wearer as a locative site governed by 'पर' ('वह कोट मुझ पर फबता है'), with the garment controlling intransitive verb agreement.",
+  "existing_usage": [
+    {
+      "term": "फबना / मिलना",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / General",
+      "context": "Lists 'फबना' and 'मिलना' under the verbal senses of 'suit', and links 'जँचना' to 'suit' in the Hindi-English entry",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "फबना",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'फबना' as 'स्रोत : संस्कृत; शब्दभेद : अकर्मक क्रिया' and defines it as 'शोभा देना, सुंदर या भला जान पड़ना, खिलना, सोहना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-phabnaa"
+    },
+    {
+      "term": "जँचना",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'जँचना' as 'स्रोत : हिंदी; शब्दभेद : अकर्मक क्रिया' with garment illustration 'हमें तो उसके सामने यह कपड़ा नहीं जँचता'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-janchanaa"
+    },
+    {
+      "term": "मुझ पर फबता है",
+      "publication": "वर्तमान परीक्षा-प्रणाली से संबंधित मुद्दे (Unit-15)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Education / General Academic Prose",
+      "context": "Illustrates everyday aesthetic evaluation with the exact postpositional frame: 'यह कोट मुझ पर फबता है या नहीं?'",
+      "usage_type": "University academic prose",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/46102/1/Unit-15.pdf"
+    },
+    {
+      "term": "उनके बदन पर ... पोशाक अधिक फबती",
+      "publication": "इकाई 11: ये हैं प्रोफेसर शशांक — आचार्य विष्णुकान्त शास्त्री (Unit-11)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Hindi Literature / Literary Essays",
+      "context": "Attests literary prose usage of feminine agreement and locative 'पर' for attire suiting a wearer ('उनके बदन पर दोनों में से कौन-सी पोशाक अधिक फबती...')",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89831/1/Unit-11.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'फबना' and 'मिलना' under verbal 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "फबना - phabanaa का अर्थ, मतलब, अनुवाद - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%AB%E0%A4%AC%E0%A4%A8%E0%A4%BE/%E0%A4%AB%E0%A4%AC%E0%A4%A8%E0%A4%BE-meaning-in-english",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Confirms synonym cluster ('अच्छा लगना, खिलना, जँचना, जमना, शोभना') for 'फबना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "जँचना (jancana) - Meaning in English - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%9C%E0%A4%81%E0%A4%9A%E0%A4%A8%E0%A4%BE/%E0%A4%9C%E0%A4%81%E0%A4%9A%E0%A4%A8%E0%A4%BE-meaning-in-english",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies reverse mapping of intransitive 'जँचना' to English verb 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "फबना के हिंदी अर्थ | phabnaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-phabnaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies intransitive verbal POS (अकर्मक क्रिया) and aesthetic becomingness definitions of 'फबना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "जँचना के हिंदी अर्थ | ja.nchanaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-janchanaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies intransitive verbal POS (अकर्मक क्रिया) and apparel example for 'जँचना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "वर्तमान परीक्षा-प्रणाली से संबंधित मुद्दे (Unit-15)",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/46102/1/Unit-15.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests exact postpositional frame 'यह कोट मुझ पर फबता है या नहीं?' in academic Hindi",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 11: ये हैं प्रोफेसर शशांक — आचार्य विष्णुकान्त शास्त्री (Unit-11)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89831/1/Unit-11.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests literary prose usage of 'पर ... फबती' with attire ('पोशाक')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates mid-14c. verb 'suten' ('be becoming') as the earliest verbal sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "ऑनलाइन कोश (Shabd Portal)",
+      "url": "https://shabd.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT entry retrieved for aesthetic verb 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary entry exists on shabd.education.gov.in for aesthetic verb 'suit' (S8)",
+    "Direct Hindi Shabdsagar headword page for 'फबना' (Vol. 7) was not directly opened, though cross-references from 'फावना' and 'छाकना' confirm its inclusion",
+    "Academic corpus frequency of 'फबना' vs. 'जँचना' and colloquial loan-verb 'सूट करना' in contemporary Hindi fashion and media writing",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
