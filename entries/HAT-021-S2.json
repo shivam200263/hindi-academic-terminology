@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S2",
+  "english_term": "suit",
+  "discipline": [
+    "Material Culture",
+    "Design and Applied Arts",
+    "Sociology"
+  ],
+  "subdiscipline": [
+    "Textiles and Apparel",
+    "Sartorial Studies",
+    "Dress and Etiquette"
+  ],
+  "definition_english": "A coordinated set of outer garments—typically a jacket with matching trousers or a skirt—tailored from uniform fabric and color for formal, business, or ceremonial attire.",
+  "definition_hindi": "औपचारिक, व्यावसायिक या समारोहगत पहनावे के लिए एक ही प्रकार के कपड़े और रंग से सिले गए बाहरी वस्त्रों का समन्वित समूह—विशेषतः मिलान करती पतलून या स्कर्ट के साथ कोट या जैकेट।",
+  "preferred_hindi_equivalent": "सूट",
+  "alternative_hindi_equivalents": [
+    "सेट",
+    "कपड़ा",
+    "पोशाक",
+    "परिधान"
+  ],
+  "english_lexical_cluster": [
+    "suit of clothes",
+    "business suit",
+    "lounge suit",
+    "skirt suit",
+    "pantsuit",
+    "suiting"
+  ],
+  "hindi_lexical_cluster": [
+    "सूट",
+    "सूटिंग",
+    "सूट का कपड़ा",
+    "सूट वस्त्र",
+    "सेट",
+    "कपड़ा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सूट",
+      "transliteration": "sūṭ",
+      "relationship": "Preferred (standard commercial and general Hindi)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established across Shabdkosh, Hindwi, and general/commercial Hindi usage"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सेट",
+      "transliteration": "seṭ",
+      "relationship": "Alternative (loanword)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; emphasizes a matched multi-piece ensemble"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "कपड़ा",
+      "transliteration": "kapṛā",
+      "relationship": "Contextual alternative (Tadbhava)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; broad term for cloth or garment (cf. सूट का कपड़ा / सूट वस्त्र for suiting)"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "पोशाक",
+      "transliteration": "pośāk",
+      "relationship": "Contextual alternative (Perso-Arabic)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Feminine noun denoting outfit, dress, or attire more broadly"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सूट",
+      "term_b": "पोशाक",
+      "difference": "सूट (masculine English loanword) specifically denotes a matched set of garments tailored from uniform fabric (coat and trousers/skirt, safari suit, salwar suit), whereas पोशाक (feminine Perso-Arabic noun) denotes any outfit, costume, or dress more broadly."
+    },
+    {
+      "term_a": "सूट",
+      "term_b": "सूट का कपड़ा / सूट वस्त्र",
+      "difference": "सूट refers to the finished tailored multi-piece garment ('suit'), whereas सूट का कपड़ा and सूट वस्त्र (attested in Shabdkosh under 'suiting') refer to the unsewn worsted or woven textile yardage used to tailor a suit."
+    },
+    {
+      "term_a": "suit",
+      "term_b": "suite",
+      "difference": "Both descend from Old French 'suite', but apparel 'suit' (S2, सूट) denotes matched outer garments, whereas the 1670s borrowing 'suite' (Hindi स्वीट in Shabdkosh) denotes connected rooms, matching furniture, musical movements, or a retinue."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived via Old French 'suite, sieute' (a following, matching livery worn by followers) from Latin 'secutus', past participle of 'sequi' (to follow; PIE root '*sekw-'). The matching-garments sense branched from uniform livery worn by a lord's retainers; inflects regularly for plural ('suits') and possessive ('suit's', 'suits'').",
+    "hindi": "Assimilated Modern English loanword (आगत संज्ञा) 'सूट' (sūṭ), grammaticalized as an अकारान्त / व्यंजनान्त masculine noun (संज्ञा, पुल्लिंग). Remains invariant in direct singular and plural ('सूट', as in 'अनौपचारिक सूट ... पहने जाते हैं') and takes oblique plural 'सूटों' before postpositions ('का', 'के', 'की', 'को', 'में')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "to wear/tailor/stitch a suit",
+        "business suit / lounge suit / skirt suit / three-piece suit"
+      ]
+    },
+    "hindi": {
+      "lemma": "सूट",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "व्यंजनान्त पुल्लिंग आगत संज्ञा (direct singular & plural: सूट; oblique singular: सूट; oblique plural: सूटों)",
+      "postpositions": [
+        "ने",
+        "को",
+        "का",
+        "की",
+        "के",
+        "में",
+        "पर",
+        "से"
+      ]
+    }
+  },
+  "conceptual_analysis": "In textiles, tailoring, and dress etiquette, 'suit' (सूट) denotes a coordinated multi-piece outfit cut from matching cloth—spanning Western formalwear (lounge suit, business suit, skirt suit, tuxedo) as well as South Asian adapted ensembles (safari suit, salwar suit). In Hindi, 'सूट' functions as an established masculine loanword distinct from unsewn 'सूटिंग / सूट का कपड़ा' (suiting), civil-law 'वाद' (S1), and homophonous 'स्वीट' (suite).",
+  "existing_usage": [
+    {
+      "term": "सूट / सेट / कपड़ा",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Textiles and Apparel / Lexicography",
+      "context": "Lists masculine 'सूट', 'सेट', and 'कपड़ा' under the garment sense of 'suit', and 'सूट का कपड़ा / सूट वस्त्र' under 'suiting'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "सूट",
+      "publication": "Shabdkosh Hindi-English Dictionary (सूट Meaning in English)",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Confirms masculine noun gender (पु०) and garment sense for Hindi headword 'सूट'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%B8%E0%A5%82%E0%A4%9F/%E0%A4%B8%E0%A5%82%E0%A4%9F-meaning-in-english"
+    },
+    {
+      "term": "सफ़ारी सूट",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Apparel and Material Culture",
+      "context": "Defines 'सफ़ारी सूट' as 'एक विशेष परिधान या सूट जिसमें एक ही कपड़े का बुशशर्ट और उसी कपड़े का पैंट बनाकर पहना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-safaarii-suut"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'सूट' (masc.), 'सेट', and 'कपड़ा' for the coordinated garment sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suiting meaning in Hindi | suiting translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suiting/suiting-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Distinguishes 'सूट का कपड़ा' and 'सूट वस्त्र' (suiting fabric) from tailored 'सूट'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suites meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suites/suites-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Confirms transliteration 'स्वीट' for 'suite' in contrast to apparel 'सूट'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "सफ़ारी सूट के हिंदी अर्थ | safaarii suuT meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-safaarii-suut",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Lexicographic attestation of 'सूट' as a coordinated single-fabric garment set",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Traces apparel 'suit' from Old French 'suite' (matching livery worn by followers)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "वैज्ञानिक तथा तकनीकी शब्दावली आयोग (Official Portal)",
+      "url": "https://cstt.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT headword entry retrieved for general apparel 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT headword entry retrieved for general apparel 'suit' on cstt.education.gov.in or shabd.education.gov.in",
+    "Standalone Hindi Shabdsagar and Hindwi headword entries for 'सूट' were not directly opened",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record synchronized with Suit (HAT-021) report"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
