@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S9",
+  "english_term": "suit",
+  "discipline": [
+    "Textiles and Apparel",
+    "Performing Arts",
+    "Occupational Safety"
+  ],
+  "subdiscipline": [
+    "Costume and Wardrobe Management",
+    "Personal Care and Child Rearing",
+    "Protective Gear Outfitting"
+  ],
+  "definition_english": "To outfit, clothe, or dress someone—or oneself—in coordinated garments, ceremonial attire, or specialized protective gear.",
+  "definition_hindi": "किसी व्यक्ति को—अथवा स्वयं को—समन्वित वस्त्रों, औपचारिक परिधान या विशेष सुरक्षात्मक पोशाक से सज्जित करना या कपड़ा पहनाना।",
+  "preferred_hindi_equivalent": "कपड़ा पहनाना",
+  "alternative_hindi_equivalents": [
+    "कपड़े पहनाना",
+    "वस्त्र पहनाना",
+    "पोशाक पहनाना",
+    "सज्जित करना"
+  ],
+  "english_lexical_cluster": [
+    "clothe",
+    "outfit",
+    "attire",
+    "dress",
+    "equip",
+    "suit up"
+  ],
+  "hindi_lexical_cluster": [
+    "कपड़ा पहनाना",
+    "कपड़े पहनाना",
+    "वस्त्र पहनाना",
+    "पोशाक पहनाना",
+    "सज्जित करना",
+    "सूट पहनना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "कपड़ा पहनाना",
+      "transliteration": "kapṛā pahnānā",
+      "relationship": "Preferred (lexicographic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh directly under verbal 'suit' and supported by Hindwi ('पहनाना')"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "कपड़े पहनाना",
+      "transliteration": "kapṛe pahnānā",
+      "relationship": "Primary morphological variant (plural object)",
+      "semantic_accuracy": "High",
+      "usage_status": "Standard in everyday and educational Hindi prose (attested in IGNOU eGyanKosh)"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "वस्त्र पहनाना",
+      "transliteration": "vastra pahnānā",
+      "relationship": "Alternative (formal / literary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and Hindwi; elevated Tatsama-headed collocation for ceremonial or literary contexts"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "सज्जित करना",
+      "transliteration": "sajjit karnā",
+      "relationship": "Contextual alternative (outfitting / equipping)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi; fits outfitting personnel in protective equipment, uniforms, or ceremonial regalia"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "कपड़ा पहनाना",
+      "term_b": "कपड़े पहनना",
+      "difference": "कपड़ा पहनाना (causative stem पहना-) is transitive/ditransitive and denotes dressing or outfitting another person ('suit someone in'), whereas कपड़े पहनना (simple stem पहन-) is reflexive/agentive and denotes putting clothes on oneself ('suit up' intransitively)."
+    },
+    {
+      "term_a": "कपड़ा पहनाना",
+      "term_b": "सज्जित करना",
+      "difference": "कपड़ा पहनाना specifically denotes dressing a person in garments or attire, whereas सज्जित करना (Tatsama conjunct verb) is broader and preferred when outfitting personnel with specialized protective gear, flight suits, or ceremonial regalia."
+    },
+    {
+      "term_a": "कपड़ा पहनाना",
+      "term_b": "फबना",
+      "difference": "कपड़ा पहनाना (S9) is an active causative verb denoting the action of clothing or outfitting someone, whereas फबना (S8) is an intransitive aesthetic verb meaning that a garment or color looks becoming on a wearer."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Regular transitive verb ('suit', 'suits', 'suited', 'suiting') derived denominal-wise from the apparel/livery noun 'suit' (Old French 'suite', Latin 'secutus' / 'sequi', PIE '*sekw-'). According to the Online Etymology Dictionary, the sense 'provide with clothes' is attested from the 1570s, and the modern phrasal compound 'suit up' ('put on a suit or protective gear') is attested by 1945.",
+    "hindi": "Analytical causative verb phrase 'कपड़ा पहनाना' (kapṛā pahnānā), formed from Tadbhava masculine noun 'कपड़ा' (kapṛā; plural 'कपड़े') + causative transitive verb 'पहनाना' (pahnānā, derived from root 'पहन-' [to wear] + first causative suffix '-आ-' + infinitive '-ना'). In perfective tenses, the agent takes ergative 'ने', the person being dressed takes dative 'को', and the verb agrees in gender and number with the unmarked garment noun ('कपड़ा पहनाया', 'कपड़े पहनाए', 'पोशाक पहनाई')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive (also intransitive in phrasal 'suit up')",
+      "inflections": [
+        "suits",
+        "suited",
+        "suiting"
+      ],
+      "syntactic_patterns": [
+        "to suit + NP (person) + in + NP (garments / gear)",
+        "to suit up (for + NP / in + NP)"
+      ]
+    },
+    "hindi": {
+      "lemma": "कपड़ा पहनाना",
+      "part_of_speech": [
+        "संयुक्त क्रिया (संज्ञा + प्रेरणार्थक सकर्मक क्रिया)"
+      ],
+      "transitivity": "सकर्मक / द्विकर्मक प्रेरणार्थक क्रिया (causative transitive verb)",
+      "verb_forms": [
+        "कपड़ा पहनाता है",
+        "कपड़ा पहनाती है",
+        "कपड़े पहनाते हैं",
+        "कपड़ा पहनाया",
+        "कपड़े पहनाए",
+        "पोशाक पहनाई"
+      ],
+      "postpositions": [
+        "ने",
+        "को",
+        "में",
+        "से"
+      ]
+    }
+  },
+  "conceptual_analysis": "Denominal attiring 'suit' (S9, कपड़ा पहनाना / सज्जित करना) encodes the physical act of clothing, dressing, or outfitting a person in coordinated garments or protective equipment—extending from everyday caregiving and theatrical wardrobe management to aerospace and industrial 'suiting up'. In Hindi, translators must preserve the morphological distinction between non-causative 'पहनना' (putting garments on oneself) and first-causative 'पहनाना' (dressing another person), and avoid confusing active attiring (S9) with aesthetic becomingness (S8, 'फबना').",
+  "existing_usage": [
+    {
+      "term": "कपड़ा पहनाना",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / General",
+      "context": "Lists 'कपड़ा पहनाना' directly under the verbal senses of 'suit' (and 'कपड़ा पहनाना / वस्त्र पहनाना' under 'dress up')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "पहनाना",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'पहनाना' as 'स्रोत : हिंदी; शब्दभेद : सकर्मक क्रिया' and defines it as 'दूसरे को अपने हाथों से कपड़े, गहने आदि धारण कराना। जैसे-कोट या जूता पहनाना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pahnaana"
+    },
+    {
+      "term": "सज्जित करना",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'सज्जित करना' as 'शब्दभेद : क्रिया' and defines 'सज्जित' as 'आवश्यक वस्तुओं से युक्त, तैयार... परिधानयुक्त, वस्त्र आदि धारण किए हुए'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sajjit-karnaa"
+    },
+    {
+      "term": "कपड़े पहनाएँ",
+      "publication": "इकाई 11: प्रसवकालीन और प्रसवोत्तर अवधि में स्वास्थ्य (Unit-11)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Health and Child Care",
+      "context": "Attests ditransitive recipient + garment frame: 'बच्चे को मौसम के अनुसार ही कपड़े पहनाएँ'",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/74855/1/Unit-11.pdf"
+    },
+    {
+      "term": "कपड़े पहना दें",
+      "publication": "इकाई 10: गर्मी और ठंड की चरम स्थितियों का प्रबंधन (Unit-10)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Disaster and Emergency Management",
+      "context": "Attests emergency-care usage of clothing a patient: 'सूखे कपड़े पहना दें'",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/87268/1/Unit-10.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'कपड़ा पहनाना' for the attiring/clothing verb sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "dress up meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/dress%20up/dress%20up-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Confirms synonym cluster 'कपड़ा पहनाना, वस्त्र पहनाना' for dressing someone",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "पहनाना के हिंदी अर्थ | pahnaana meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pahnaana",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies transitive causative POS (सकर्मक क्रिया) and garment-dressing definition of 'पहनाना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "सज्जित करना के हिंदी अर्थ | sajjit karnaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sajjit-karnaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies verbal POS and outfitting/attiring semantics of competing equivalent 'सज्जित करना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 11: प्रसवकालीन और प्रसवोत्तर अवधि में स्वास्थ्य (Unit-11)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/74855/1/Unit-11.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests academic Hindi ditransitive frame 'बच्चे को ... कपड़े पहनाएँ'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 10: गर्मी और ठंड की चरम स्थितियों का प्रबंधन (Unit-10)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/87268/1/Unit-10.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests emergency-response usage 'सूखे कपड़े पहना दें'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Dates verbal 'provide with clothes' to the 1570s and phrasal 'suit up' to 1945",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "ऑनलाइन कोश (Shabd Portal)",
+      "url": "https://shabd.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT headword entry retrieved for attiring verb 'suit' or 'suit up'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary entry exists on shabd.education.gov.in for attiring verb 'suit' or phrasal 'suit up'",
+    "Bilingual parallel-corpus distribution between 'कपड़ा/कपड़े पहनाना' and 'सज्जित करना' across technical protective-gear manuals vs. literary/wardrobe prose",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
