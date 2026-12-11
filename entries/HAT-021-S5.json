@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-021",
+  "sense_id": "HAT-021-S5",
+  "english_term": "suit",
+  "discipline": [
+    "Public Administration",
+    "History",
+    "Literature"
+  ],
+  "subdiscipline": [
+    "Diplomatic and Courtly Discourse",
+    "Administrative Correspondence",
+    "Historical Lexicography"
+  ],
+  "definition_english": "A deferential plea, formal entreaty, or written appeal addressed to a sovereign, patron, or person of superior rank or authority.",
+  "definition_hindi": "किसी शासक, संरक्षक अथवा उच्च पद या प्राधिकार वाले व्यक्ति के समक्ष प्रस्तुत किया गया विनम्र अनुरोध, औपचारिक विनती अथवा लिखित निवेदन।",
+  "preferred_hindi_equivalent": "निवेदन",
+  "alternative_hindi_equivalents": [
+    "प्रार्थना",
+    "विनती",
+    "विनय-पत्र"
+  ],
+  "english_lexical_cluster": [
+    "petition",
+    "entreaty",
+    "supplication",
+    "appeal",
+    "plea",
+    "solicitation"
+  ],
+  "hindi_lexical_cluster": [
+    "निवेदन",
+    "प्रार्थना",
+    "विनती",
+    "विनय-पत्र",
+    "अभ्यर्थना",
+    "याचना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "निवेदन",
+      "transliteration": "nivedan",
+      "relationship": "Preferred (lexicographic and administrative standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh for 'suit' (petition sense), Hindwi, Central Hindi Training Institute (Pragya Pathmala-2), and IGNOU academic prose"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "प्रार्थना",
+      "transliteration": "prārthanā",
+      "relationship": "Alternative (Tatsama)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and Hindwi; widely understood but also carries religious/devotional prayer semantics"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "विनती",
+      "transliteration": "vintī",
+      "relationship": "Alternative (Tadbhava / Sanskrit-derived)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and Hindwi (under 'विनति'); expresses humble personal entreaty rather than an official written appeal"
+    },
+    {
+      "english_term": "suit",
+      "hindi_equivalent": "विनय-पत्र",
+      "transliteration": "vinay-patra",
+      "relationship": "Contextual alternative (written document)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and Hindwi (under 'दरखास'); specifically denotes a written petition or formal memorial submitted to authority"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "निवेदन",
+      "term_b": "प्रार्थना",
+      "difference": "निवेदन (masculine Tatsama) denotes a formal, deferential submission or appeal addressed to a superior authority or institution, whereas प्रार्थना (feminine Tatsama) encompasses both secular entreaties and devotional prayer to a deity."
+    },
+    {
+      "term_a": "निवेदन",
+      "term_b": "प्रणय-निवेदन",
+      "difference": "निवेदन (S5) denotes a formal petition or appeal directed to a person of higher rank for favor, mercy, or redress, whereas प्रणय-निवेदन (S6) restricts the compound exclusively to romantic courtship and marriage proposals."
+    },
+    {
+      "term_a": "निवेदन",
+      "term_b": "वाद",
+      "difference": "निवेदन (S5) is a deferential extrajudicial or courtly entreaty relying on a superior's discretion or grace, whereas वाद (S1) is a formal civil judicial proceeding instituted in a court of law to enforce a legal right."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived via Anglo-French 'suit' and Old French 'suite, sieute' (pursuit, act of following, attendance at court) from Vulgar Latin '*sequita' and Latin 'secutus', past participle of 'sequi' (to follow; PIE root '*sekw-'). The formal petition sense evolved from pressing or pursuing a plea before a monarch, court, or patron.",
+    "hindi": "Tatsama masculine noun 'निवेदन' (nivedan), formed from Sanskrit prefix 'नि-' (ni-) + causative stem of root 'विद्' (vid, to know/make known) + nominalizing suffix '-अन' (ल्युट्). Inflects as अकारान्त पुल्लिंग (direct singular and plural: निवेदन; oblique singular: निवेदन; oblique plural: निवेदनों). Competing alternatives vary in gender: 'प्रार्थना' (आकारान्त स्त्रीलिंग, pl. प्रार्थनाएँ) and 'विनती' (ईकारान्त स्त्रीलिंग, pl. विनतियाँ) are feminine, while 'विनय-पत्र' is अकारान्त पुल्लिंग."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "suit",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "suits",
+        "suit's",
+        "suits'"
+      ],
+      "syntactic_patterns": [
+        "to present/press/make a suit to NP",
+        "to grant/hear/reject someone's suit",
+        "a humble/formal suit for + NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "निवेदन",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग; alternatives 'प्रार्थना' and 'विनती' are feminine स्त्रीलिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: निवेदन; oblique singular: निवेदन; oblique plural: निवेदनों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "से",
+        "पर",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "Historically situated between feudal attendance at court and modern administrative petitioning, 'suit' (निवेदन) denotes an asymmetric appeal directed upward to a sovereign, patron, or high official where relief depends on authority or clemency rather than an adversarial civil trial (S1, वाद). In Hindi, 'निवेदन' captures the formal, respectful register of both oral entreaties and official correspondence, while 'विनय-पत्र' specifies a written petition document and 'प्रणय-निवेदन' (S6) must be kept strictly separate for romantic courtship.",
+  "existing_usage": [
+    {
+      "term": "निवेदन / प्रार्थना / विनती / विनय-पत्र",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / General",
+      "context": "Defines S5 as 'a petition or appeal made to a person of superior status or rank' and lists masculine 'निवेदन' alongside 'प्रार्थना', 'विनती', and 'विनय पत्र'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi"
+    },
+    {
+      "term": "निवेदन",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'निवेदन' as 'स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग' and defines it as 'विनय, विनती; प्रार्थना; समर्पण'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nivedan"
+    },
+    {
+      "term": "अनुरोध / निवेदन",
+      "publication": "पत्राचार और मसौदा लेखन (प्रज्ञा पाठमाला-2)",
+      "author": "केंद्रीय हिंदी प्रशिक्षण संस्थान (Central Hindi Training Institute, Department of Official Language)",
+      "discipline": "Public Administration / Official Correspondence",
+      "context": "Official government Hindi training manual mapping formal 'request' to 'अनुरोध / निवेदन' in administrative drafting",
+      "usage_type": "Official government training usage",
+      "url": "https://chti.rajbhasha.gov.in/pdf/pragya_pathmala2.pdf"
+    },
+    {
+      "term": "निवेदन (हृदय से निवेदन / निवेदन का उद्देश्य)",
+      "publication": "इकाई 6: लक्ष्य और उद्देश्य — सत्याग्रह की अवधारणा",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Political Philosophy / Humanities",
+      "context": "Academic prose attesting postpositional frames of 'निवेदन' as earnest moral appeal ('विरोधी के हृदय से निवेदन करता था'; 'उससे निवेदन का उद्देश्य')",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/78452/3/Unit-6.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "suit meaning in Hindi | suit translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/suit/suit-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'निवेदन (masc.)', 'प्रार्थना', 'विनती', and 'विनय-पत्र' for the formal petition sense of 'suit'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "निवेदन के हिंदी अर्थ | nivedan meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nivedan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender (संज्ञा, पुल्लिंग), and core entreaty/petition definitions of 'निवेदन'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्रार्थना के हिंदी अर्थ | praarthanaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-praarthanaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and feminine gender (संज्ञा, स्त्रीलिंग) of competing equivalent 'प्रार्थना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "विनति के हिंदी अर्थ | vinati meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vintii",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies feminine gender (संज्ञा, स्त्रीलिंग) and humble entreaty sense of 'विनति / विनती'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "केंद्रीय हिंदी प्रशिक्षण संस्थान (Department of Official Language, Govt. of India)",
+      "title": "पत्राचार और मसौदा लेखन (प्रज्ञा पाठमाला-2)",
+      "url": "https://chti.rajbhasha.gov.in/pdf/pragya_pathmala2.pdf",
+      "source_type": "Official government training manual",
+      "claim_supported": "Attests 'निवेदन' in official administrative Hindi correspondence",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 6: लक्ष्य और उद्देश्य — सत्याग्रह की अवधारणा",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/78452/3/Unit-6.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests academic Hindi postpositional usage of 'निवेदन' ('से निवेदन', 'निवेदन का उद्देश्य')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Vocabulary.com",
+      "title": "Suit - Definition, Meaning & Synonyms",
+      "url": "https://www.vocabulary.com/dictionary/suit",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms English sense definition ('a petition or appeal made to a person of superior status or rank')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Suit - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/suit",
+      "source_type": "Etymological reference",
+      "claim_supported": "Documents Anglo-French/Old French 'suite, sieute' and Latin 'secutus / sequi' etymology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "ऑनलाइन कोश (Shabd Portal)",
+      "url": "https://shabd.education.gov.in/",
+      "source_type": "Official terminology portal",
+      "claim_supported": "Confirms no standalone CSTT entry retrieved for the formal-petition sense of 'suit'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary entry retrieved on shabd.education.gov.in for the formal-petition sense of 'suit'",
+    "Direct bilingual parallel-corpus attestations mapping English 'suit' (S5) specifically to 'निवेदन' vs. 'अभ्यर्थना' or 'विनय-पत्र' in historical and literary translations require further verification",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-11",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-11",
+  "verification_status": "Draft"
+}
