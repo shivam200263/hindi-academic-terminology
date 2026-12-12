@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-022",
+  "sense_id": "HAT-022-S5",
+  "english_term": "token",
+  "discipline": [
+    "Psychology",
+    "Behavioral Sciences",
+    "Special Education"
+  ],
+  "subdiscipline": [
+    "Behavior Modification",
+    "Operant Conditioning",
+    "Clinical Rehabilitation"
+  ],
+  "definition_english": "A conditional symbolic reward item awarded or withdrawn in structured behavior-modification programs and later exchanged for primary privileges or tangible rewards.",
+  "definition_hindi": "व्यवहार-चिकित्सा कार्यक्रम में वांछित आचरण के पुनर्बलन हेतु दिया जाने वाला और बाद में सार्थक सुविधा या पुरस्कार के बदले विनिमय योग्य सांकेतिक पुरस्कार।",
+  "preferred_hindi_equivalent": "टोकन",
+  "alternative_hindi_equivalents": [
+    "टोकन पुरस्कार",
+    "सांकेतिक पुरस्कार",
+    "चिह्न"
+  ],
+  "english_lexical_cluster": [
+    "token economy",
+    "token reward",
+    "secondary reinforcer",
+    "conditioned reinforcer",
+    "reward chip",
+    "point voucher"
+  ],
+  "hindi_lexical_cluster": [
+    "टोकन",
+    "टोकन अर्थव्यवस्था",
+    "टोकन पुरस्कार",
+    "सांकेतिक पुरस्कार",
+    "पुनर्बलन",
+    "चिह्न"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "token",
+      "hindi_equivalent": "टोकन",
+      "transliteration": "ṭokan",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "टोकन पुरस्कार",
+      "transliteration": "ṭokan puraskār",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "सांकेतिक पुरस्कार",
+      "transliteration": "sāṅketik puraskār",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Contextual",
+      "usage_status": null
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "चिह्न",
+      "transliteration": "cihn",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Partial",
+      "usage_status": "Attested"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "टोकन",
+      "term_b": "टोकन पुरस्कार",
+      "difference": "व्यवहार चिकित्सा और उपबोधन मनोविज्ञान (IGNOU) में 'टोकन' वह मूल गणनीय पुनर्बलन-इकाई है जिसे अर्जित या घटाया जाता है ('टोकनों के बदले में'), जबकि 'टोकन पुरस्कार' विशेष रूप से पुरस्कार-रूप में दिए जाने वाले टोकन को स्पष्ट करता है।"
+    },
+    {
+      "term_a": "टोकन",
+      "term_b": "प्राथमिक पुनर्बलक",
+      "difference": "टोकन एक अनुकूलित (द्वितीयक) सांकेतिक पुनर्बलक है जिसका मूल्य बाद में अन्य सुविधाओं के विनिमय से प्राप्त होता है, जबकि प्राथमिक पुनर्बलक (जैसे भोजन या विश्राम) सीधे जैविक या मौलिक आवश्यकता को संतुष्ट करता है।"
+    },
+    {
+      "term_a": "टोकन",
+      "term_b": "प्रतीक / संकेत",
+      "difference": "मनोवैज्ञानिक व्यवहार-परिवर्तन कार्यक्रमों में मानक अकादमिक हिंदी लिप्यंतरित 'टोकन' का उपयोग करती है; 'प्रतीक' या 'संकेत' (HAT-022-S2) रखने से अर्जित विनिमय-योग्य पुरस्कार और अमूर्त चिह्न के बीच अर्थ-भ्रम उत्पन्न होता है।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived from Old English tācn / tācen ('sign, mark, symbol', Proto-Germanic *taikną), specialized in operant conditioning and clinical behavior therapy (1960s onward, Ayllon & Azrin) to denote a conditioned symbolic reinforcer exchangeable for backup privileges, also occurring attributively in 'token economy' and 'token reward'.",
+    "hindi": "अंग्रेज़ी 'token' का ध्वन्यात्मक लिप्यंतरित विदेशज रूप 'टोकन' (ṭokan) है, जिसे CSTT के शब्दावली-निर्माण सिद्धांतों के अनुरूप अकारान्त पुल्लिंग जातिवाचक संज्ञा के रूप में अपनाया गया है; यह प्रत्यक्ष एकवचन, प्रत्यक्ष बहुवचन तथा तिर्यक एकवचन में अपरिवर्तित रहता है, तिर्यक बहुवचन में 'टोकनों' रूप बनाता है ('टोकनों के बदले में'), तथा 'टोकन अर्थव्यवस्था', 'टोकन इकॉनॉमी' और 'टोकन पुरस्कार' जैसे समस्तपदों में पूर्वपद का कार्य करता है।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "pos": "noun",
+      "subcat": "countable_common_noun",
+      "number": {
+        "singular": "token",
+        "plural": "tokens"
+      },
+      "attributive_use": "Forms psychological compounds such as 'token economy', 'token reward', 'token reinforcement', and 'token system'."
+    },
+    "hindi": {
+      "pos": "संज्ञा",
+      "subcat": "जातिवाचक संज्ञा (विदेशज)",
+      "gender": "पुल्लिंग",
+      "stem_ending": "अकारान्त",
+      "inflection": {
+        "direct_singular": "टोकन",
+        "direct_plural": "टोकन",
+        "oblique_singular": "टोकन",
+        "oblique_plural": "टोकनों"
+      },
+      "attested_postpositions": [
+        "के बदले में",
+        "के बदले",
+        "को",
+        "से",
+        "पर"
+      ],
+      "agreement_pattern": "पुल्लिंग विशेषण एवं क्रिया अन्विति (जैसे—'एक टोकन दिया', 'अर्जित टोकनों के बदले')।"
+    }
+  },
+  "conceptual_analysis": "In behavioral psychology and clinical rehabilitation (HAT-022-S5), 'token' operationalizes a conditioned (secondary) reinforcer: an immediately deliverable physical or charted item whose value derives from its scheduled exchangeability for backup primary reinforcers such as privileges, activities, or tangible goods. University psychology courseware in Hindi (IGNOU eGyanKosh) adopts the masculine transliteration 'टोकन' ('टोकन अर्थव्यवस्था', 'टोकनों के बदले में', 'टोकन पुरस्कार'), keeping clinical reinforcement units distinct from commercial receipts ('रसीद') and abstract cultural symbols ('प्रतीक').",
+  "existing_usage": [
+    {
+      "source": "IGNOU eGyanKosh — Counseling Psychology Courseware (Unit-8: इकाई 8 उपबोधन के तकनीक)",
+      "hindi_text": "टोकन इकॉनॉमी; टोकन अर्थव्यवस्था; टोकनों के बदले में; टोकन पुरस्कार",
+      "english_gloss": "Attests 'टोकन', oblique plural 'टोकनों के बदले में' ('in exchange for tokens'), and disciplinary compounds 'टोकन अर्थव्यवस्था' and 'टोकन पुरस्कार' in behavior-modification instruction.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/46389/1/Unit-8.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "IGNOU eGyanKosh — Unit-8: इकाई 8 उपबोधन के तकनीक (Counseling Techniques / Token Economy)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/46389/1/Unit-8.pdf",
+      "type": "University Courseware"
+    },
+    {
+      "title": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi",
+      "type": "Bilingual Dictionary"
+    },
+    {
+      "title": "CSTT Comprehensive Glossary of Engineering (Vol. XV) — Checked; no standalone headword entry",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+      "type": "Official Terminology Glossary"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone headword entry for 'token' or 'token economy' verified on CSTT Shabd portal (shabd.education.gov.in) or CSTT printed Psychology glossary",
+    "Whether NCERT Class XI–XII Psychology textbooks standardize 'टोकन अर्थव्यवस्था' or a native tatsama compound for token economy",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-12",
+  "verification_status": "Draft"
+}
