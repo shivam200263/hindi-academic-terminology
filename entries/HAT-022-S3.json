@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-022",
+  "sense_id": "HAT-022-S3",
+  "english_term": "token",
+  "discipline": [
+    "Computer Science and Information Technology",
+    "Digital Finance and Fintech",
+    "Telecommunications"
+  ],
+  "subdiscipline": [
+    "Cybersecurity and Identity Management",
+    "Payment Card Tokenisation",
+    "Blockchain and Network Protocols"
+  ],
+  "definition_english": "A structured digital string, security credential, blockchain unit, or control signal that authorizes access, substitutes for sensitive underlying data, or regulates network transmission.",
+  "definition_hindi": "संगणक, दूरसंचार नेटवर्क या डिजिटल भुगतान तंत्र में प्रमाणीकरण करने, संवेदनशील मूल विवरण का स्थान लेने अथवा डिजिटल मूल्य या संचरण-अधिकार दर्शाने वाला विशिष्ट कूट।",
+  "preferred_hindi_equivalent": "टोकन",
+  "alternative_hindi_equivalents": [
+    "वैकल्पिक कोड",
+    "कूट",
+    "डिजिटल कोड"
+  ],
+  "english_lexical_cluster": [
+    "security token",
+    "cryptographic code",
+    "credential",
+    "tokenization",
+    "token ring",
+    "digital asset"
+  ],
+  "hindi_lexical_cluster": [
+    "टोकन",
+    "वैकल्पिक कोड",
+    "टोकनाइजेशन",
+    "टोकनकरण",
+    "डी-टोकनाइजेशन",
+    "टोकनयुक्त"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "token",
+      "hindi_equivalent": "टोकन",
+      "transliteration": "ṭokan",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "वैकल्पिक कोड",
+      "transliteration": "vaikalpik koḍ",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Contextual",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "कूट",
+      "transliteration": "kūṭ",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "डिजिटल कोड",
+      "transliteration": "ḍijiṭal koḍ",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "टोकन",
+      "term_b": "वैकल्पिक कोड",
+      "difference": "टोकन (पुल्लिंग) डिजिटल भुगतान, एपीआई प्रमाणीकरण, ब्लॉकचेन परिसंपत्ति और नेटवर्क नियंत्रण (जैसे टोकन रिंग) के लिए मानक पारिभाषिक शब्द है, जबकि 'वैकल्पिक कोड' आरबीआई के टोकनाइजेशन दिशानिर्देशों में वास्तविक कार्ड संख्या का स्थान लेने वाले टोकन की व्याख्यात्मक परिभाषा है।"
+    },
+    {
+      "term_a": "टोकनाइजेशन",
+      "term_b": "टोकनकरण",
+      "difference": "दोनों रूप आरबीआई के डिवाइस-आधारित टोकनाइजेशन दिशानिर्देशों में संवेदनशील कार्ड विवरण को टोकन से प्रतिस्थापित करने की प्रक्रिया के लिए प्रमाणित हैं; 'टोकनाइजेशन' सीधा ध्वन्यात्मक लिप्यंतरण है, जबकि 'टोकनकरण' अंग्रेज़ी आधार और संस्कृत '-करण' प्रत्यय से निर्मित संकर रूप है।"
+    },
+    {
+      "term_a": "टोकन",
+      "term_b": "संकेत / प्रतीक",
+      "difference": "संगणक सुरक्षा, भुगतान गेटवे और क्रिप्टोकरेंसी में मानक संस्थागत हिंदी लिप्यंतरित 'टोकन' का उपयोग करती है; 'संकेत' या 'प्रतीक' (HAT-022-S2) रखने से प्रमाणीकरण कूट और सामान्य चिह्न के बीच अर्थ-भ्रम उत्पन्न होता है।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived from Old English tācn / tācen ('sign, mark, indicator', Proto-Germanic *taikną), extended in computer networking (IEEE 802.5 token ring), cybersecurity (authentication and session tokens), payment card tokenization, and distributed ledgers (crypto tokens) to denote a structured digital code, credential, or unit of digital value.",
+    "hindi": "अंग्रेज़ी 'token' का ध्वन्यात्मक लिप्यंतरित विदेशज रूप 'टोकन' (ṭokan) है, जिसे वैज्ञानिक तथा तकनीकी शब्दावली आयोग (CSTT) के शब्दावली-निर्माण सिद्धांतों के अनुरूप अकारान्त पुल्लिंग संज्ञा के रूप में अपनाया गया है; डिजिटल भुगतान और सूचना सुरक्षा में इससे 'टोकनाइजेशन', संकर रूप 'टोकनकरण' ('टोकन' + '-करण'), विलोम प्रक्रिया 'डी-टोकनाइजेशन' तथा विशेषण 'टोकनयुक्त' ('टोकन' + '-युक्त') व्युत्पन्न होते हैं।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "pos": "noun",
+      "subcat": "countable_common_noun",
+      "number": {
+        "singular": "token",
+        "plural": "tokens"
+      },
+      "attributive_use": "Forms technical compounds such as 'security token', 'access token', 'payment token', 'token ring', and 'crypto token'."
+    },
+    "hindi": {
+      "pos": "संज्ञा",
+      "subcat": "जातिवाचक संज्ञा (विदेशज)",
+      "gender": "पुल्लिंग",
+      "stem_ending": "अकारान्त",
+      "inflection": {
+        "direct_singular": "टोकन",
+        "direct_plural": "टोकन",
+        "oblique_singular": "टोकन",
+        "oblique_plural": "टोकनों"
+      },
+      "attested_postpositions": [
+        "को",
+        "में",
+        "के लिए",
+        "के माध्यम से",
+        "का"
+      ],
+      "agreement_pattern": "पुल्लिंग विशेषण एवं क्रिया अन्विति (जैसे—'संबंधित टोकन', 'किसी भी टोकन को', 'सैकड़ों टोकन उपलब्ध हैं')।"
+    }
+  },
+  "conceptual_analysis": "In computing, digital payments, and telecommunications (HAT-022-S3), 'token' denotes an abstract, machine-verifiable surrogate—whether a payment card token shielding primary account numbers, an ephemeral OAuth/API session credential, a blockchain asset unit, or a network transmission permit. Indian financial regulation (RBI) and university finance curricula (IGNOU) standardize the masculine transliteration 'टोकन' and its morphological derivatives ('टोकनाइजेशन', 'टोकनकरण', 'टोकनयुक्त') to maintain unambiguous technical precision.",
+  "existing_usage": [
+    {
+      "source": "Reserve Bank of India (RBI) — Device-Based Tokenisation FAQ (ID=103, updated 11 May 2023)",
+      "hindi_text": "टोकनाइजेशन से तात्पर्य वास्तविक कार्ड विवरण को 'टोकन' नामक एक वैकल्पिक कोड से बदलने से है; एक टोकनयुक्त कार्ड लेनदेन; टोकन को वापस वास्तविक कार्ड विवरण में बदलने को डी-टोकनाइजेशन कहा जाता है।",
+      "english_gloss": "Defines 'टोकन' as an alternative code ('एक वैकल्पिक कोड') and attests 'टोकनाइजेशन', 'डी-टोकनाइजेशन', 'टोकनकरण', and 'टोकनयुक्त'.",
+      "url": "https://m.rbi.org.in/hindi/scripts/Faqs.aspx?ID=103"
+    },
+    {
+      "source": "Reserve Bank of India (RBI) — Notification (Id=6190)",
+      "hindi_text": "किसी भी टोकन",
+      "english_gloss": "Attests masculine oblique singular 'टोकन' in payment tokenization regulatory instructions.",
+      "url": "https://www.rbi.org.in/hindi/Scripts/Notifications.aspx?Id=6190&Mode=0"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Digital Finance Courseware (Unit-1)",
+      "hindi_text": "क्रिप्टोकरेंसी के सैकड़ों टोकन उपलब्ध हैं।",
+      "english_gloss": "Attests direct plural 'टोकन' for blockchain/cryptocurrency tokens in university digital-finance prose.",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/110781/1/Unit-1.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Reserve Bank of India — Frequently Asked Questions on Device-Based Tokenisation (ID=103)",
+      "url": "https://m.rbi.org.in/hindi/scripts/Faqs.aspx?ID=103",
+      "type": "Government / Regulatory"
+    },
+    {
+      "title": "Reserve Bank of India — Regulatory Notification on Card Tokenisation (Id=6190)",
+      "url": "https://www.rbi.org.in/hindi/Scripts/Notifications.aspx?Id=6190&Mode=0",
+      "type": "Government / Regulatory"
+    },
+    {
+      "title": "IGNOU eGyanKosh — Unit-1: Digital Finance & Cryptocurrency",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/110781/1/Unit-1.pdf",
+      "type": "University Courseware"
+    },
+    {
+      "title": "CSTT Comprehensive Glossary of Engineering (Vol. XV) — Checked; no standalone headword entry",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+      "type": "Official Terminology Glossary"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone headword entry for 'token' or 'tokenization' verified on CSTT Shabd portal (shabd.education.gov.in) or CSTT IT/AI glossaries",
+    "Unicode verification of legacy Kruti Dev CSTT Electronics Glossary string ('Vksdu oy; usVodZ') for 'token ring network'",
+    "Internal RBI orthographic standardization between 'टोकनाइजेशन' and 'टोकनकरण'"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-12",
+  "verification_status": "Draft"
+}
