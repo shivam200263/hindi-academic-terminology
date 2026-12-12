@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-022",
+  "sense_id": "HAT-022-S6",
+  "english_term": "token",
+  "discipline": [
+    "Parliamentary Procedure and Public Finance",
+    "Public Administration and Policy",
+    "General Discourse"
+  ],
+  "subdiscipline": [
+    "Budgetary Grants and Cut Motions",
+    "Regulatory Compliance",
+    "Symbolic Policy Action"
+  ],
+  "definition_english": "Deliberately minimal, nominal, or formal in scale, undertaken solely to satisfy procedural requirements or register symbolic intent rather than to achieve substantive effect.",
+  "definition_hindi": "परिमाण या प्रयास की दृष्टि से नाममात्र का या अत्यंत अल्प, जिसे पूर्ण व्यावहारिक प्रभाव के बजाय केवल प्रक्रियात्मक या प्रतीकात्मक आशय दर्शाने के लिए किया जाए।",
+  "preferred_hindi_equivalent": "सांकेतिक",
+  "alternative_hindi_equivalents": [
+    "नाममात्र का",
+    "प्रतीकात्मक",
+    "टोकन"
+  ],
+  "english_lexical_cluster": [
+    "nominal",
+    "symbolic",
+    "minimal",
+    "perfunctory",
+    "gestural",
+    "tokenish"
+  ],
+  "hindi_lexical_cluster": [
+    "सांकेतिक",
+    "नाममात्र का",
+    "प्रतीकात्मक",
+    "अत्यल्प",
+    "औपचारिक",
+    "टोकन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "token",
+      "hindi_equivalent": "सांकेतिक",
+      "transliteration": "sāṅketik",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "नाममात्र का",
+      "transliteration": "nāmmātra kā",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "प्रतीकात्मक",
+      "transliteration": "pratīkātmak",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "टोकन",
+      "transliteration": "ṭokan",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Contextual",
+      "usage_status": "Attested"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सांकेतिक",
+      "term_b": "नाममात्र का",
+      "difference": "'सांकेतिक' (अविकारी विशेषण) किसी कार्य, अनुदान या विरोध के प्रतीकात्मक अथवा प्रक्रियात्मक आशय को रेखांकित करता है (जैसे—सांकेतिक हड़ताल, सांकेतिक कटौती), जबकि 'नाममात्र का' (विकारी पदबंध—का/की/के) राशि या परिमाण की अत्यल्पता पर बल देता है (जैसे—नाममात्र का शुल्क)।"
+    },
+    {
+      "term_a": "सांकेतिक अनुदान",
+      "term_b": "टोकन अनुदान",
+      "difference": "दोनों पद संसदीय बजट प्रक्रिया में एक रुपये के सांकेतिक अनुदान (token grant) के लिए प्रयुक्त होते हैं; 'सांकेतिक अनुदान' शुद्ध तत्सम संसदीय प्रयुक्ति बनाए रखता है, जबकि 'टोकन अनुदान' (जैसे CSIR एवं राजभाषा दस्तावेज़ों में) अंग्रेज़ी आगत पूर्वपद को सुरक्षित रखता है।"
+    },
+    {
+      "term_a": "सांकेतिक",
+      "term_b": "संकेत / प्रतीक",
+      "difference": "'सांकेतिक' विशेषण है जो संज्ञा के पूर्व लगकर अल्प या प्रतीकात्मक होने की विशेषता बताता है (HAT-022-S6), जबकि 'संकेत' और 'प्रतीक' पुल्लिंग संज्ञाएँ हैं जो चिह्न या स्मृति-वस्तु को दर्शाती हैं (HAT-022-S2)।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Attributive adjective use of 'token' (derived from Old English tācn / tācen, attested in the nominal/minimal sense from 1915), occurring pre-nominally in institutional and general collocations such as 'token grant', 'token cut', 'token fine', 'token fee', and 'token gesture', alongside informal derived 'tokenish'.",
+    "hindi": "इस विशेषण अर्थ में मानक हिंदी मुख्यतः संस्कृत तत्सम संज्ञा 'संकेत' से '-इक' प्रत्यय तथा आदि-वृद्धि ('स' → 'सा') द्वारा निर्मित अविकारी संबंधवाचक विशेषण 'सांकेतिक' (sāṅketik) का प्रयोग करती है; इसके अतिरिक्त परिमाण की अल्पता दर्शाने के लिए विकारी संबंधवाचक पदबंध 'नाममात्र का/की/के', तत्सम विशेषण 'प्रतीकात्मक' तथा प्रशासनिक-बजटीय समस्तपदों ('टोकन अनुदान', 'टोकन कटौती', 'टोकन वित्तीय सहायता') में अविकारी पूर्वपद 'टोकन' भी प्रमाणित है।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "pos": "adjective",
+      "subcat": "attributive_adjective",
+      "gradability": "non-gradable",
+      "collocations": [
+        "token grant",
+        "token cut",
+        "token fine",
+        "token fee",
+        "token strike",
+        "token gesture"
+      ]
+    },
+    "hindi": {
+      "pos": "विशेषण",
+      "subcat": "संबंधवाचक तद्धित विशेषण (तत्सम)",
+      "gender": "अविकारी (उभयलिंगी)",
+      "inflection": {
+        "masculine_singular": "सांकेतिक",
+        "masculine_plural": "सांकेतिक",
+        "feminine_singular": "सांकेतिक",
+        "feminine_plural": "सांकेतिक"
+      },
+      "agreement_pattern": "तत्सम '-इक' विशेषण होने के कारण 'सांकेतिक' और 'प्रतीकात्मक' सभी लिंगों एवं वचनों में अपरिवर्तित रहते हैं (जैसे—'सांकेतिक अनुदान', 'सांकेतिक कटौती'), जबकि विकल्प 'नाममात्र का/की/के' विशेष्य संज्ञा के लिंग, वचन और कारक के अनुसार रूपांतरित होता है।"
+    }
+  },
+  "conceptual_analysis": "In its adjectival sense (HAT-022-S6), 'token' qualifies an action, financial sum, or concession whose deliberately minimal scale serves to register symbolic intent, open a budgetary head of account, or satisfy formal compliance without producing substantive material impact. Hindi differentiates the two facets of this concept by assigning symbolic or procedural intent to the invariant tatsama adjective 'सांकेतिक' (and administrative loan modifier 'टोकन' in compounds) while assigning negligible quantitative magnitude to the inflecting phrase 'नाममात्र का/की/के'.",
+  "existing_usage": [
+    {
+      "source": "Shabdkosh English–Hindi Dictionary — Entries for 'token' and 'token grant'",
+      "hindi_text": "नाममात्र का (Adjective); सांकेतिक अनुदान / टोकन अनुदान",
+      "english_gloss": "Attests adjectival 'नाममात्र का' ('nominal/insignificantly small') and parliamentary compound 'सांकेतिक अनुदान' / 'टोकन अनुदान'.",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi"
+    },
+    {
+      "source": "Council of Scientific and Industrial Research (CSIR) — Bilingual Question Paper (Jan 2024)",
+      "hindi_text": "टोकन अनुदान (Token Grant)",
+      "english_gloss": "Pairs English 'Token Grant' with 'टोकन अनुदान' in official bilingual recruitment examination usage.",
+      "url": "https://www.csir.res.in/sites/default/files/2024-01/SO%20Question%20Paper%20II.pdf"
+    },
+    {
+      "source": "Committee of Parliament on Official Language — President's Order",
+      "hindi_text": "टोकन वित्तीय सहायता",
+      "english_gloss": "Attests invariant pre-nominal 'टोकन' modifying 'वित्तीय सहायता' ('token financial assistance') in official administrative Hindi.",
+      "url": "https://samiti.rajbhasha.gov.in/pdf/president-order.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Public Administration Unit-5 (बजट की अवधारणा)",
+      "hindi_text": "टोकन कटौती",
+      "english_gloss": "Attests 'टोकन कटौती' ('token cut') in university public-administration and parliamentary-budget coursework.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/77694/1/Unit-5.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi",
+      "type": "Bilingual Dictionary"
+    },
+    {
+      "title": "Shabdkosh English–Hindi Dictionary — Entry for 'token grant'",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/token%20grant/token%20grant-meaning-in-hindi",
+      "type": "Bilingual Dictionary"
+    },
+    {
+      "title": "CSIR Bilingual Exam Paper (January 2024) — Token Grant / टोकन अनुदान",
+      "url": "https://www.csir.res.in/sites/default/files/2024-01/SO%20Question%20Paper%20II.pdf",
+      "type": "Government / Institutional"
+    },
+    {
+      "title": "Committee of Parliament on Official Language — President's Order (टोकन वित्तीय सहायता)",
+      "url": "https://samiti.rajbhasha.gov.in/pdf/president-order.pdf",
+      "type": "Government / Official Language"
+    },
+    {
+      "title": "IGNOU eGyanKosh — Unit-5: बजट की अवधारणा (Concept of Budget — टोकन कटौती)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/77694/1/Unit-5.pdf",
+      "type": "University Courseware"
+    },
+    {
+      "title": "CSTT Comprehensive Glossary of Engineering (Vol. XV) — Checked; no standalone headword entry",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+      "type": "Official Terminology Glossary"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone headword entry for 'token' verified on CSTT Shabd portal (shabd.education.gov.in)",
+    "Primary Lok Sabha / Rajya Sabha Secretariat glossary verification comparing 'सांकेतिक अनुदान' and 'टोकन अनुदान'",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-12",
+  "verification_status": "Draft"
+}
