@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-022",
+  "sense_id": "HAT-022-S4",
+  "english_term": "token",
+  "discipline": [
+    "Linguistics",
+    "Computational Linguistics and NLP",
+    "Corpus Linguistics"
+  ],
+  "subdiscipline": [
+    "Lexicology and Type-Token Analysis",
+    "Tokenization and Text Segmentation",
+    "Quantitative Stylistics"
+  ],
+  "definition_english": "A single, concrete, countable occurrence of a character, word, or segmented unit within a specific text or string, contrasted with its abstract class (type).",
+  "definition_hindi": "किसी विशिष्ट पाठ या भाषिक शृंखला में किसी अमूर्त वर्ण या शब्द-प्रकार (type) की एक पृथक, गणनीय मूर्त आवृत्ति अथवा प्रसंस्करण-इकाई।",
+  "preferred_hindi_equivalent": "टोकन",
+  "alternative_hindi_equivalents": [
+    "शब्द-इकाई",
+    "भाषिक इकाई"
+  ],
+  "english_lexical_cluster": [
+    "occurrence",
+    "instance",
+    "word token",
+    "subword unit",
+    "lexical item",
+    "type"
+  ],
+  "hindi_lexical_cluster": [
+    "टोकन",
+    "शब्द-टोकन",
+    "प्रकार",
+    "शब्द-इकाई",
+    "भाषिक इकाई",
+    "टोकनाइज़र"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "token",
+      "hindi_equivalent": "टोकन",
+      "transliteration": "ṭokan",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "शब्द-इकाई",
+      "transliteration": "śabda-ikāī",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": null
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "भाषिक इकाई",
+      "transliteration": "bhāṣik ikāī",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Broader concept",
+      "usage_status": null
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "टोकन",
+      "term_b": "प्रकार",
+      "difference": "भाषाविज्ञान और कॉर्पस विश्लेषण में 'प्रकार' (type) किसी अमूर्त शब्द या वर्ण-वर्ग को दर्शाता है, जबकि 'टोकन' (token) किसी विशिष्ट पाठ में उस प्रकार की प्रत्येक पृथक, गणनीय मूर्त आवृत्ति को दर्शाता है।"
+    },
+    {
+      "term_a": "टोकन",
+      "term_b": "संकेत / प्रतीक",
+      "difference": "अभिकलनात्मक भाषाविज्ञान में 'टोकन' पाठ-खंडन से प्राप्त गणनीय भाषिक इकाई है; इसके स्थान पर सामान्य लाक्षणिक अर्थ (HAT-022-S2) वाले 'संकेत' या 'प्रतीक' का प्रयोग करने से औपचारिक टाइप–टोकन भेद धुँधला हो जाता है।"
+    },
+    {
+      "term_a": "टोकन (भाषिक इकाई)",
+      "term_b": "टोकन (डिजिटल कूट)",
+      "difference": "समान लिप्यंतरित रूप 'टोकन' होने पर भी भाषिक संदर्भ (HAT-022-S4) में यह पाठ की गणनीय शाब्दिक या उप-शाब्दिक इकाई है, जबकि साइबर सुरक्षा और डिजिटल भुगतान (HAT-022-S3) में यह प्रमाणीकरण कूट या वैकल्पिक कोड का द्योतक है।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived from Old English tācn / tācen ('sign, mark, symbol', Proto-Germanic *taikną), formalized in philosophy of language and corpus/computational linguistics as the concrete, countable textual occurrence contrasted with abstract 'type' (e.g., 'three tokens of the letter r').",
+    "hindi": "अंग्रेज़ी 'token' का ध्वन्यात्मक लिप्यंतरित विदेशज रूप 'टोकन' (ṭokan) है, जिसे CSTT के शब्दावली-निर्माण सिद्धांतों के अनुरूप अकारान्त पुल्लिंग जातिवाचक संज्ञा के रूप में अपनाया गया है; यह प्रत्यक्ष एकवचन, प्रत्यक्ष बहुवचन तथा तिर्यक एकवचन में अपरिवर्तित रहता है और तिर्यक बहुवचन में 'टोकनों' रूप बनाता है, जबकि विश्लेषणात्मक व्याख्या में तत्सम समस्तपद 'शब्द-इकाई' और 'भाषिक इकाई' सहायक पर्याय के रूप में प्रयुक्त होते हैं।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "pos": "noun",
+      "subcat": "countable_common_noun",
+      "number": {
+        "singular": "token",
+        "plural": "tokens"
+      },
+      "syntactic_frames": "Frequently contrasted with 'type' (e.g., 'type-token ratio', 'three tokens of a word') or modified by unit nouns ('word token', 'subword token')."
+    },
+    "hindi": {
+      "pos": "संज्ञा",
+      "subcat": "जातिवाचक संज्ञा (विदेशज)",
+      "gender": "पुल्लिंग",
+      "stem_ending": "अकारान्त",
+      "inflection": {
+        "direct_singular": "टोकन",
+        "direct_plural": "टोकन",
+        "oblique_singular": "टोकन",
+        "oblique_plural": "टोकनों"
+      },
+      "attested_postpositions": [
+        "की",
+        "के",
+        "को",
+        "में",
+        "से"
+      ],
+      "agreement_pattern": "पुल्लिंग विशेषण एवं क्रिया अन्विति (जैसे—'प्रत्येक शब्द टोकन', 'पृथक टोकनों में'); विवरणात्मक विकल्प 'शब्द-इकाई' और 'भाषिक इकाई' ईकारान्त स्त्रीलिंग संज्ञाएँ हैं।"
+    }
+  },
+  "conceptual_analysis": "In linguistics and natural language processing (HAT-022-S4), 'token' operationalizes the Peircean type–token distinction: every individual occurrence of a character, word, or subword segment in a running text is counted as a separate token even when multiple tokens instantiate the same abstract type. Retaining the masculine transliteration 'टोकन' preserves this formal analytical boundary in Hindi, whereas substituting semiotic nouns such as 'संकेत' or 'प्रतीक' conflates computational segmentation units with symbolic signs.",
+  "existing_usage": [
+    {
+      "source": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "hindi_text": "टोकन (पु∘) — corpus type-token usage ('three tokens of \"r\"')",
+      "english_gloss": "Documents masculine noun 'टोकन' and illustrates the formal linguistic count of occurrences ('tokens') of a character type.",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi",
+      "type": "Bilingual Dictionary"
+    },
+    {
+      "title": "CSTT Comprehensive Glossary of Engineering (Vol. XV) — Checked; no standalone headword entry",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+      "type": "Official Terminology Glossary"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone headword entry for 'token' verified on CSTT Shabd portal (shabd.education.gov.in) or CSTT Fundamental Glossary of Information Technology / AI & ML Glossary",
+    "Empirical corpus frequency in Hindi computational linguistics textbooks and NLP papers comparing 'टोकन' against native tatsama compounds",
+    "Standardization of Hindi morphological derivatives for 'tokenization' and 'tokenizer' in Hindi NLP literature"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-12",
+  "verification_status": "Draft"
+}
