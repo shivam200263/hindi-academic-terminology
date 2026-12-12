@@ -1,4 +1,4 @@
-# Hindi Academic Terminology (Draft)
+# Hindi Academic Terminology 
 
 An English-Hindi academic terminology resource with equivalents, lexical clusters, grammar notes, usage evidence and example sentences.
 
