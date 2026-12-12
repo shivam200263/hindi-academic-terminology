@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-022",
+  "sense_id": "HAT-022-S2",
+  "english_term": "token",
+  "discipline": [
+    "Semiotics",
+    "Sociology and Cultural Studies",
+    "General Discourse"
+  ],
+  "subdiscipline": [
+    "Symbolic Representation",
+    "Social Etiquette and Commemoration",
+    "Political Sociology"
+  ],
+  "definition_english": "A tangible item, gesture, or keepsake treated as outward evidence of, or a symbolic stand-in for, an abstract feeling, event, or representative status.",
+  "definition_hindi": "किसी अमूर्त भाव, घटना या प्रतिनिधित्व का बाह्य प्रमाण अथवा प्रतीकात्मक चिह्न मानकर प्रयुक्त की जाने वाली वस्तु, इशारा या स्मृति-चिह्न।",
+  "preferred_hindi_equivalent": "संकेत",
+  "alternative_hindi_equivalents": [
+    "प्रतीक",
+    "चिह्न",
+    "निशानी",
+    "अवशेष"
+  ],
+  "english_lexical_cluster": [
+    "sign",
+    "symbol",
+    "emblem",
+    "keepsake",
+    "memento",
+    "souvenir"
+  ],
+  "hindi_lexical_cluster": [
+    "संकेत",
+    "प्रतीक",
+    "चिह्न",
+    "निशानी",
+    "अवशेष",
+    "इशारा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "token",
+      "hindi_equivalent": "संकेत",
+      "transliteration": "saṅket",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "प्रतीक",
+      "transliteration": "pratīk",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "चिह्न",
+      "transliteration": "cihn",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Near-equivalent",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "निशानी",
+      "transliteration": "niśānī",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Contextual",
+      "usage_status": "Attested"
+    },
+    {
+      "english_term": "token",
+      "hindi_equivalent": "अवशेष",
+      "transliteration": "avśeṣ",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Partial",
+      "usage_status": "Attested"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "संकेत",
+      "term_b": "प्रतीक",
+      "difference": "संकेत किसी अमूर्त भाव, आशय या पहचान के द्योतक बाह्य चिह्न या इशारे को दर्शाता है, जबकि प्रतीक किसी आदर्श, संस्था या मूल्य का प्रतिनिधित्व करने वाला गहन सांस्कृतिक या वैचारिक चिह्न होता है।"
+    },
+    {
+      "term_a": "निशानी",
+      "term_b": "अवशेष",
+      "difference": "निशानी (स्त्रीलिंग) स्नेह, भेंट या स्मृति के रूप में सँभाल कर रखी गई व्यक्तिगत वस्तु है, जबकि अवशेष (पुल्लिंग) किसी घटना या ऐतिहासिक काल का बचा हुआ भौतिक अंश होता है।"
+    },
+    {
+      "term_a": "संकेत / प्रतीक",
+      "term_b": "टोकन",
+      "difference": "अमूर्त भाव, भेंट या स्मृति-चिह्न के अर्थ में मानक हिंदी संकेत, प्रतीक या निशानी का प्रयोग करती है (यद्यपि समाजशास्त्रीय 'टोकनिज़्म' संदर्भ में 'एक टोकन के रूप में' भी प्रयुक्त होता है), जबकि काउंटर पर्ची (S1) या डिजिटल कोड (S3) के लिए टोकन प्रयुक्त होता है।"
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun preserving the core Germanic sense of Old English tācn / tācen ('sign, mark, portent, outward evidence'), used in contemporary English both for physical keepsakes or commemorative gifts and in the prepositional frame 'as a token of + abstract noun' (such as gratitude, respect, or inclusion).",
+    "hindi": "इस अर्थ में मानक हिंदी मुख्यतः संस्कृत तत्सम पुल्लिंग संज्ञाओं 'संकेत' (सम् + √कित् + घञ्, जिसे हिन्दवी के अर्थ-2 में स्पष्ट रूप से 'टोकन' से व्याख्यायित किया गया है), 'प्रतीक' (प्रति + √इ + कन्), 'चिह्न' तथा 'अवशेष' और फ़ारसी-अरबी आगत स्त्रीलिंग संज्ञा 'निशानी' का प्रयोग करती है; समाजशास्त्रीय विमर्श में प्रतिनिधित्व-मात्र ('tokenism') के लिए लिप्यंतरित 'टोकन' ('एक टोकन के रूप में') भी प्रमाणित है।"
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "pos": "noun",
+      "subcat": "countable_common_noun",
+      "number": {
+        "singular": "token",
+        "plural": "tokens"
+      },
+      "syntactic_frames": "Frequently occurs in 'as a token of + abstract noun' (e.g., 'as a token of gratitude') or 'a token of + abstract noun'."
+    },
+    "hindi": {
+      "pos": "संज्ञा",
+      "subcat": "जातिवाचक एवं भाववाचक संज्ञा (तत्सम)",
+      "gender": "पुल्लिंग",
+      "stem_ending": "अकारान्त",
+      "inflection": {
+        "direct_singular": "संकेत",
+        "direct_plural": "संकेत",
+        "oblique_singular": "संकेत",
+        "oblique_plural": "संकेतों"
+      },
+      "attested_postpositions": [
+        "के रूप में",
+        "का",
+        "के",
+        "की",
+        "से"
+      ],
+      "agreement_pattern": "संकेत, प्रतीक, चिह्न और अवशेष पुल्लिंग संज्ञाएँ हैं और पुल्लिंग अन्विति लेती हैं (जैसे—'कृतज्ञता का संकेत', 'सद्भावना के प्रतीक'), जबकि विकल्प 'निशानी' ईकारान्त स्त्रीलिंग संज्ञा है (जैसे—'मित्रता की निशानी')।"
+    }
+  },
+  "conceptual_analysis": "In its semiotic and social-gesture sense (HAT-022-S2), 'token' bridges material objects and abstract social meanings: a modest physical item (a flower, plaque, medallion, or representative appointee) serves as a publicly legible signifier of an internal sentiment, historical event, or symbolic inclusion. Hindi resolves this conceptual span by routing emotional and diplomatic signs to Sanskrit tatsama 'संकेत' and 'प्रतीक', personal keepsakes to Perso-Arabic 'निशानी', and sociological tokenism to the loanword 'टोकन', avoiding commercial counter terms like 'रसीद' or 'वाउचर'.",
+  "existing_usage": [
+    {
+      "source": "Hindwi Dictionary — Entry for 'संकेत'",
+      "hindi_text": "संकेत (संज्ञा, पुल्लिंग, संस्कृत) — अर्थ 2: चिह्न; निशान; (टोकन)।",
+      "english_gloss": "Explicitly glosses sense 2 of Sanskrit-derived masculine noun 'संकेत' as '(टोकन)'.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sanket"
+    },
+    {
+      "source": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "hindi_text": "संकेत (पु∘), चिह्न (पु∘), प्रतीक (पु∘), निशानी (स्त्री∘), अवशेष",
+      "english_gloss": "Lists gender-marked semiotic and keepsake equivalents for 'token'.",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Sociology / Gender Studies (Block-3)",
+      "hindi_text": "एक टोकन के रूप में उजागर रहने",
+      "english_gloss": "Attests 'एक टोकन के रूप में' ('as a token') in sociological discourse on symbolic representation.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/52415/1/Block-3.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Hindwi Hindi Dictionary — Meaning of 'संकेत' (sanket)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sanket",
+      "type": "Monolingual Hindi Dictionary"
+    },
+    {
+      "title": "Hindwi Hindi Dictionary — Meaning of 'प्रतीक' (pratiik)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pratiik",
+      "type": "Monolingual Hindi Dictionary"
+    },
+    {
+      "title": "Shabdkosh English–Hindi Dictionary — Entry for 'token'",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/token/token-meaning-in-hindi",
+      "type": "Bilingual Dictionary"
+    },
+    {
+      "title": "IGNOU eGyanKosh — Block-3 Course Material",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/52415/1/Block-3.pdf",
+      "type": "University Courseware"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone headword entry for 'token' verified on CSTT Shabd portal (shabd.education.gov.in)",
+    "Full headword inspection of 'संकेत', 'प्रतीक', and 'चिह्न' in Hindi Shabdsagar (Nagari Pracharini Sabha)"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-12",
+  "verification_status": "Draft"
+}
