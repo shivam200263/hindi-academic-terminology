@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-023",
+  "sense_id": "HAT-023-S1",
+  "english_term": "forfeiture",
+  "discipline": [
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Criminal Law",
+    "Constitutional Law",
+    "Statutory Interpretation",
+    "Revenue and Customs Enforcement"
+  ],
+  "definition_english": "The compulsory divestiture or loss of property, money, or legal rights to the State without compensation as a statutory penalty for a crime, offence, or regulatory contravention.",
+  "definition_hindi": "किसी अपराध, विधि-उल्लंघन या विनियामक अवज्ञा के सांविधिक दंडस्वरूप बिना प्रतिकर के संपत्ति, धन या विधिक अधिकारों का राज्य के पक्ष में अनिवार्यतः छिन जाना।",
+  "preferred_hindi_equivalent": "समपहरण",
+  "alternative_hindi_equivalents": [
+    "जब्ती",
+    "ज़ब्ती",
+    "स्वत्वहरण"
+  ],
+  "english_lexical_cluster": [
+    "forfeiture",
+    "confiscation",
+    "seizure",
+    "escheat",
+    "divestiture",
+    "expropriation"
+  ],
+  "hindi_lexical_cluster": [
+    "समपहरण",
+    "जब्ती",
+    "ज़ब्ती",
+    "अधिहरण",
+    "अभिग्रहण",
+    "राजसात्करण"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "समपहरण",
+      "transliteration": "samapaharaṇa",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Established in Indian statutory drafting and Vidhi Shabdavali"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "जब्ती",
+      "transliteration": "jabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in CSTT Vol. XVII and Ministry of Finance administrative guidance"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "ज़ब्ती",
+      "transliteration": "zabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested nukta orthographic variant in bilingual dictionaries"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "स्वत्वहरण",
+      "transliteration": "svatvahāraṇa",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in CSTT Comprehensive Glossary Vol. XVII"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "अधिहरण (confiscation)",
+      "difference": "समपहरण denotes the statutory loss of title, property, or rights triggered by an offence or breach of a legal condition, whereas अधिहरण denotes executive or customs appropriation of contraband or private property into the public treasury."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "अभिग्रहण (seizure)",
+      "difference": "समपहरण permanently extinguishes ownership title in favour of the State, whereas अभिग्रहण is the physical taking of possession or custody of goods or documents during investigation without necessarily extinguishing title."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "पुरोबंध (foreclosure)",
+      "difference": "समपहरण is a statutory or penal divestiture of property or rights upon an offence or breach, whereas पुरोबंध is a civil judicial remedy under mortgage law (Section 67, Transfer of Property Act, 1882) barring a mortgagor's right of redemption."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived via Anglo-Norman and Old French 'forfaiture' ('transgression, penalty, loss of right'), from Old French 'forfait' ('crime, fine'), from Medieval Latin 'forisfactum' ('trespass, offence'), compounded from Latin 'foris' ('outside, beyond') and 'factum' ('deed', past participle of 'facere' 'to do').",
+    "hindi": "समपहरण (samapaharaṇa) is a Sanskrit tatsama abstract noun formed with prefixes सम्- (sam-, 'completely') + अप- (apa-, 'away') + हरण (haraṇa, 'taking/seizing', from root √हृ hr̥ + lyuṭ suffix -ana), yielding past participle समपहृत (samapahr̥ta, 'forfeited') and gerundive adjective समपहरणीय (samapaharaṇīya, 'liable to forfeiture'). जब्ती / ज़ब्ती (jabtī / zabtī) is a Perso-Arabic loanword from Arabic ḍabṭ ('restraint, seizure') + Hindi feminine suffix -ई (-ī); Shabdkosh's crowd-curated entry contains a typographical corruption ('समहिरण') that must be avoided."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable_and_uncountable",
+      "number": "singular_and_plural",
+      "plural_form": "forfeitures",
+      "related_forms": [
+        "forfeit (verb, noun, adjective)",
+        "forfeited (participial_adjective)"
+      ],
+      "typical_collocations": [
+        "forfeiture of property",
+        "criminal forfeiture",
+        "civil asset forfeiture",
+        "liable to forfeiture",
+        "fine in lieu of forfeiture"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "noun",
+      "noun_type": "bhavavachak_sangya",
+      "morphological_origin": "tatsama",
+      "gender": "masculine",
+      "ending": "akaranta",
+      "number": "singular_dominant",
+      "direct_plural": "समपहरण",
+      "oblique_plural": "समपहरणों",
+      "derived_forms": [
+        "समपहृत (past_participle_adjective)",
+        "समपहरणीय (gerundive_adjective)",
+        "समपहरण करना (conjunct_verb_transitive)",
+        "समपहरण होना (conjunct_verb_intransitive)"
+      ],
+      "governing_postpositions": [
+        "का",
+        "के",
+        "की",
+        "के अधीन",
+        "के बदले"
+      ],
+      "register": "formal_statutory_judicial"
+    }
+  },
+  "conceptual_analysis": "In Indian public and penal law, sovereign forfeiture (समपहरण) operates as an extinction of private proprietary title in favour of the State without compensation upon conviction or statutory contravention (such as Section 4 of the Bharatiya Nyaya Sanhita, 2023, customs legislation, or anti-narcotics statutes). Unlike provisional custody (अभिग्रहण, seizure) or mortgage foreclosure (पुरोबंध), statutory समपहरण transfers clean title to the government as a direct legal consequence of an offence or unlawful acquisition.",
+  "existing_usage": [
+    {
+      "source": "Legislative Department, Ministry of Law and Justice — Legal Glossary / विधि शब्दावली (2026)",
+      "term_used": "समपहरण",
+      "context": "Standardized statutory Hindi equivalent for 'forfeiture' (alongside समपहरणीय for 'liable to forfeiture') across central legislation.",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "source": "Legislative Department, Ministry of Law and Justice — Constitution of India (भारत का संविधान), Article 34",
+      "term_used": "समपहरण",
+      "context": "Constitutional text rendering 'forfeiture ordered' as 'समपहरण या किए गए अन्य कार्य को विधिमान्य करना'.",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf"
+    },
+    {
+      "source": "Commission for Scientific and Technical Terminology (CSTT) — Comprehensive Glossary: Vol. XVII (Agriculture Science, 2018)",
+      "term_used": "जब्ती, स्वत्वहरण",
+      "context": "Official CSTT glossary entry mapping 'forfeiture' to 'जब्ती, स्वत्वहरण'.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf"
+    },
+    {
+      "source": "Department of Revenue, Ministry of Finance — NDPS Act Property Guidance (Hindi)",
+      "term_used": "समपहरण",
+      "context": "Government administrative guidance on seizure, freezing, and forfeiture of illicitly acquired property under the NDPS Act.",
+      "url": "https://dor.gov.in/hi/seizure-freezing-and-forfeiture-property-under-ndps-act"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "title": "Legal Glossary / विधि शब्दावली (Legislative Department, Ministry of Law & Justice, 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "title": "Tri-Lingual Legal Glossary (Legislative Department, Ministry of Law & Justice, 2025)",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/06/fe9fbab04f30640ba7ad085a99bd4eae.pdf"
+    },
+    {
+      "title": "Constitution of India / भारत का संविधान (Legislative Department, Ministry of Law & Justice, 2025)",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf"
+    },
+    {
+      "title": "Comprehensive Glossary: Volume-XVII (Agriculture Science) (CSTT, 2018)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf"
+    },
+    {
+      "title": "Seizure, Freezing and Forfeiture of Property under NDPS Act (Department of Revenue, Ministry of Finance)",
+      "url": "https://dor.gov.in/hi/seizure-freezing-and-forfeiture-property-under-ndps-act"
+    },
+    {
+      "title": "Shabdkosh English–Hindi Dictionary: forfeiture",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/forfeiture/forfeiture-meaning-in-hindi"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for legal translation and Rajbhasha training"
+  },
+  "unresolved_questions": [
+    "Direct programmatic lookup of 'forfeiture' inside CSTT Shabd portal (shabd.education.gov.in) Admin/Commerce tables, which lack static indexed URLs",
+    "Direct headword verification on Hindi Shabdsagar (dsal.uchicago.edu) and Hindwi (hindwi.org) due to automated crawler access restrictions"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-14",
+  "verification_status": "Draft"
+}
