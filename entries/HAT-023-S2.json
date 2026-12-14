@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-023",
+  "sense_id": "HAT-023-S2",
+  "english_term": "forfeiture",
+  "discipline": [
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Property Law",
+    "Contract Law",
+    "Public Procurement and Tender Governance"
+  ],
+  "definition_english": "The extinguishment of a leasehold estate, proprietary interest, earnest money deposit, or performance security caused by a party's breach of an express contractual condition, covenant, or tender obligation.",
+  "definition_hindi": "किसी पक्षकार द्वारा किसी अभिव्यक्त संविदात्मक शर्त, प्रसंविदा या निविदा बाध्यता का भंग किए जाने के परिणामस्वरूप पट्टा-संपदा, सांपत्तिक हित, बयाना राशि या कार्य-निष्पादन प्रतिभूति का समाप्त हो जाना।",
+  "preferred_hindi_equivalent": "समपहरण",
+  "alternative_hindi_equivalents": [
+    "जब्ती",
+    "ज़ब्ती",
+    "स्वत्वहरण"
+  ],
+  "english_lexical_cluster": [
+    "forfeiture",
+    "termination",
+    "re-entry",
+    "default",
+    "estreatment",
+    "extinguishment"
+  ],
+  "hindi_lexical_cluster": [
+    "समपहरण",
+    "जब्ती",
+    "ज़ब्ती",
+    "स्वत्वहरण",
+    "पर्यवसान",
+    "अधित्यजन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "समपहरण",
+      "transliteration": "samapaharaṇa",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Established in Transfer of Property Act, 1882 (Sections 111(g), 112, 114, 115) and government tender rules"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "जब्ती",
+      "transliteration": "jabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in CSTT Vol. XVII, IGNOU translation pedagogy, and commercial procurement practice"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "ज़ब्ती",
+      "transliteration": "zabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested nukta orthographic variant in bilingual dictionaries and commercial Hindi"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "स्वत्वहरण",
+      "transliteration": "svatvahāraṇa",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in CSTT Comprehensive Glossary Vol. XVII for loss of proprietary title"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समपहरण (forfeiture of lease)",
+      "term_b": "पुरोबंध (foreclosure of mortgage)",
+      "difference": "Under the Transfer of Property Act, 1882, समपहरण (Section 111(g)) terminates a leasehold estate or forfeits a security deposit upon breach of an express condition, whereas पुरोबंध (Section 67) is a judicial decree barring a mortgagor's equitable right of redemption."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "अभ्यर्पण (surrender)",
+      "difference": "समपहरण is a unilateral, punitive extinguishment of a lease or deposit triggered by the lessee's or bidder's default, whereas अभ्यर्पण (Section 111(e)-(f), TPA 1882) is the voluntary yielding up of a leasehold interest by mutual consent or operation of law."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "कुर्की (attachment)",
+      "difference": "समपहरण permanently extinguishes the defaulting party's right to a lease, earnest deposit, or performance security, whereas कुर्की is a provisional judicial restraint or seizure of property to secure a debt or pending decree without immediately transferring title."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived via Anglo-Norman and Old French 'forfaiture' ('transgression, penalty, loss of right'), from Old French 'forfait' ('crime, fine'), from Medieval Latin 'forisfactum' ('trespass, offence'), compounded from Latin 'foris' ('outside, beyond') and 'factum' ('deed', past participle of 'facere' 'to do'). In property and contract law, it denotes loss of an estate or deposit following breach of condition.",
+    "hindi": "समपहरण (samapaharaṇa) is a Sanskrit tatsama abstract noun formed from prefixes सम्- (sam-, 'completely') + अप- (apa-, 'away') + हरण (haraṇa, 'taking/depriving', from root √हृ hr̥ + lyuṭ suffix -ana), generating statutory collocations such as पट्टे का समपहरण (forfeiture of lease), समपहरण का अधित्यजन (waiver of forfeiture), and बोली प्रतिभूति का समपहरण (forfeiture of bid security). जब्ती / ज़ब्ती (jabtī / zabtī) is a feminine Perso-Arabic loanword used alongside समपहरण in commercial and tender contexts."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable_and_uncountable",
+      "number": "singular_and_plural",
+      "plural_form": "forfeitures",
+      "related_forms": [
+        "forfeit (verb, noun, adjective)",
+        "forfeited (participial_adjective)"
+      ],
+      "typical_collocations": [
+        "forfeiture of lease",
+        "waiver of forfeiture",
+        "relief against forfeiture",
+        "forfeiture of earnest money",
+        "forfeiture of bid security",
+        "forfeiture of performance security"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "noun",
+      "noun_type": "bhavavachak_sangya",
+      "morphological_origin": "tatsama",
+      "gender": "masculine",
+      "ending": "akaranta",
+      "number": "singular_dominant",
+      "direct_plural": "समपहरण",
+      "oblique_plural": "समपहरणों",
+      "derived_forms": [
+        "समपहृत (past_participle_adjective)",
+        "समपहरणीय (gerundive_adjective)",
+        "समपहरण करना (conjunct_verb_transitive)",
+        "समपहरण होना (conjunct_verb_intransitive)"
+      ],
+      "governing_postpositions": [
+        "का",
+        "के",
+        "की",
+        "द्वारा",
+        "से",
+        "के अधीन"
+      ],
+      "register": "formal_legal_and_procurement"
+    }
+  },
+  "conceptual_analysis": "In Indian property law (Sections 111(g), 112, 114, and 115 of the Transfer of Property Act, 1882), contract law (Section 74 of the Indian Contract Act, 1872), and public procurement governance (General Financial Rules), forfeiture (समपहरण) operates as an agreed or statutory civil consequence of breach or default, extinguishing a tenant's leasehold interest or appropriating a bidder's earnest money or performance security without requiring sovereign criminal prosecution.",
+  "existing_usage": [
+    {
+      "source": "Transfer of Property Act, 1882 (संपत्ति अंतरण अधिनियम, 1882), Sections 111(g), 112, 114, and 115",
+      "term_used": "समपहरण",
+      "context": "Statutory property-law provisions governing determination of lease by forfeiture (समपहरण द्वारा पट्टे का पर्यवसान) and waiver of forfeiture (समपहरण का अधित्यजन).",
+      "url": "https://banaka.in/hi/law/tpa/section-115"
+    },
+    {
+      "source": "Legislative Department, Ministry of Law and Justice — Legal Glossary / विधि शब्दावली (2026)",
+      "term_used": "समपहरण",
+      "context": "Standardized statutory Hindi equivalent for 'forfeiture' across central civil, property, and commercial legislation.",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "source": "Office of the District & Sessions Judge, Rajsamand — Official Government Tender Document (2025)",
+      "term_used": "समपहरण",
+      "context": "Standard procurement clause rendering 'Forfeiture of Bid Security' as 'बोली प्रतिभूति का समपहरण'.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec02544a4f59f691574154a60b8539eb/uploads/2025/07/2025070855.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit-8: विभिन्न प्रयुक्ति क्षेत्रों का अनुवाद - I",
+      "term_used": "जब्ती",
+      "context": "Academic translation courseware mapping commercial/legal 'Forfeiture' to 'जब्ती'.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91648/1/Unit-8.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "title": "Legal Glossary / विधि शब्दावली (Legislative Department, Ministry of Law & Justice, 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "title": "Transfer of Property Act, 1882 (संपत्ति अंतरण अधिनियम, 1882) — Section 115 Bilingual Text",
+      "url": "https://banaka.in/hi/law/tpa/section-115"
+    },
+    {
+      "title": "SARFAESI Act, 2002 (प्रतिभूतिकरण अधिनियम, 2002) — Legislative Department Hindi Text",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/de86bf7c67b61c19945312c459e72065.pdf"
+    },
+    {
+      "title": "Office of the District & Sessions Judge, Rajsamand — Bid Document (Forfeiture of Bid Security)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec02544a4f59f691574154a60b8539eb/uploads/2025/07/2025070855.pdf"
+    },
+    {
+      "title": "Comprehensive Glossary: Volume-XVII (Agriculture Science) (CSTT, 2018)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf"
+    },
+    {
+      "title": "IGNOU eGyanKosh — Unit-8: विभिन्न प्रयुक्ति क्षेत्रों का अनुवाद - I",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91648/1/Unit-8.pdf"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for legal, property, and procurement translation training"
+  },
+  "unresolved_questions": [
+    "Direct programmatic lookup of 'forfeiture' inside CSTT Shabd portal (shabd.education.gov.in) Admin/Commerce tables, which lack static indexed URLs",
+    "Direct headword verification on Hindi Shabdsagar (dsal.uchicago.edu) and Hindwi (hindwi.org) due to automated crawler access restrictions"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-14",
+  "verification_status": "Draft"
+}
