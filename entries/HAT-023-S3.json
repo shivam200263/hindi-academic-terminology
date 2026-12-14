@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-023",
+  "sense_id": "HAT-023-S3",
+  "english_term": "forfeiture",
+  "discipline": [
+    "Law",
+    "Commerce"
+  ],
+  "subdiscipline": [
+    "Corporate Law",
+    "Company Secretarial Practice",
+    "Corporate Accountancy"
+  ],
+  "definition_english": "The punitive cancellation of allotted shares by a company's board of directors upon a shareholder's default in paying allotment or call money, coupled with the removal of the member's name from the register and retention of amounts already paid.",
+  "definition_hindi": "किसी अंशधारी द्वारा आबंटन या याचना राशि का संदाय करने में व्यतिक्रम किए जाने पर कंपनी के निदेशक मंडल द्वारा आबंटित अंशों का दंडात्मक रद्दीकरण, जिसके साथ सदस्यों के रजिस्टर से उसका नाम हटा दिया जाता है और पहले से संदत्त राशि रख ली जाती है।",
+  "preferred_hindi_equivalent": "समपहरण",
+  "alternative_hindi_equivalents": [
+    "हरण",
+    "अंश-हरण",
+    "जब्ती"
+  ],
+  "english_lexical_cluster": [
+    "forfeiture",
+    "cancellation",
+    "surrender",
+    "reissue",
+    "call default",
+    "extinguishment"
+  ],
+  "hindi_lexical_cluster": [
+    "समपहरण",
+    "हरण",
+    "अंश-हरण",
+    "जब्ती",
+    "अभ्यर्पण",
+    "पुनर्निर्गमन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "समपहरण",
+      "transliteration": "samapaharaṇa",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Established in Indian statutory corporate drafting (अंशों का समपहरण / शेयरों का समपहरण) and Vidhi Shabdavali"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "हरण",
+      "transliteration": "haraṇa",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Established in NCERT Business Studies & Accountancy textbooks (अंशों का हरण)"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "अंश-हरण",
+      "transliteration": "aṃśa-haraṇa",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested compound equivalent in Indian corporate accounting (अंश हरण खाता / Share Forfeiture Account)"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "जब्ती",
+      "transliteration": "jabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in university commerce pedagogy (अंशों की जब्ती)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अंशों का समपहरण / हरण (forfeiture of shares)",
+      "term_b": "अंशों का अभ्यर्पण / समर्पण (surrender of shares)",
+      "difference": "अंशों का समपहरण (forfeiture) is a compulsory, punitive cancellation of shares enforced by the board of directors upon a shareholder's non-payment of call money, whereas अंशों का अभ्यर्पण (surrender) is a voluntary return of shares initiated by the shareholder with board consent to avoid formal forfeiture."
+    },
+    {
+      "term_a": "अंशों का समपहरण (forfeiture of shares)",
+      "term_b": "अंशों की पुनर्खरीद (buy-back of shares)",
+      "difference": "अंशों का समपहरण cancels partly paid shares for default without paying consideration to the defaulting member, whereas अंशों की पुनर्खरीद (Section 68, Companies Act, 2013) is a company's voluntary repurchase of its own fully paid shares from holders at a purchase price."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "पुरोबंध (foreclosure)",
+      "difference": "In corporate law, समपहरण cancels defaulted shares and transfers paid-up money to a Share Forfeiture Account, whereas पुरोबंध is a mortgage-law judicial decree barring a mortgagor's equity of redemption."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived via Anglo-Norman and Old French 'forfaiture' ('transgression, penalty, loss of right'), from Medieval Latin 'forisfactum' ('offence', from 'foris' 'outside' + 'factum' 'deed'). In corporate law and accounting, it appears predominantly in the fixed noun phrases 'forfeiture of shares', 'share forfeiture account', and 'reissue of forfeited shares'.",
+    "hindi": "In Indian corporate jurisprudence, two register-stratified Sanskrit tatsama nouns co-exist: समपहरण (samapaharaṇa, from सम्- + अप- + हरण, yielding अंशों का समपहरण and participle समपहृत अंश) in statutory and legal drafting, and हरण (haraṇa, from root √हृ hr̥ + lyuṭ suffix -ana, yielding अंशों का हरण / अंश-हरण) in NCERT and ICAI accountancy textbooks, alongside feminine Perso-Arabic जब्ती (jabtī)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable_and_uncountable",
+      "number": "singular_and_plural",
+      "plural_form": "forfeitures",
+      "related_forms": [
+        "forfeit (verb, noun, adjective)",
+        "forfeited (participial_adjective)"
+      ],
+      "typical_collocations": [
+        "forfeiture of shares",
+        "Share Forfeiture Account",
+        "reissue of forfeited shares",
+        "notice of forfeiture",
+        "resolution for forfeiture"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "noun",
+      "noun_type": "bhavavachak_sangya",
+      "morphological_origin": "tatsama",
+      "gender": "masculine",
+      "ending": "akaranta",
+      "number": "singular_dominant",
+      "direct_plural": "समपहरण",
+      "oblique_plural": "समपहरणों",
+      "derived_forms": [
+        "समपहृत (past_participle_adjective)",
+        "हरण (accountancy_variant)",
+        "अंश-हरण (compound_noun)",
+        "समपहरण करना (conjunct_verb_transitive)",
+        "समपहरण होना (conjunct_verb_intransitive)"
+      ],
+      "governing_postpositions": [
+        "का",
+        "के",
+        "की",
+        "पर",
+        "के लिए"
+      ],
+      "register": "formal_corporate_legal_and_accounting"
+    }
+  },
+  "conceptual_analysis": "Under Table F (Regulations 28–34) of Schedule I to the Companies Act, 2013 and Indian accounting standards, forfeiture of shares (अंशों का समपहरण / हरण) extinguishes a defaulting shareholder's membership and reduces called-up share capital while crediting previously received instalments to a Share Forfeiture Account (अंश समपहरण खाता / अंश हरण खाता), whose surplus after reissue transfers to Capital Reserve (पूँजी आरक्षित खाता).",
+  "existing_usage": [
+    {
+      "source": "Legislative Department, Ministry of Law and Justice — Legal Glossary / विधि शब्दावली (2026)",
+      "term_used": "समपहरण",
+      "context": "Standardized statutory Hindi equivalent for 'forfeiture' across central corporate and civil legislation.",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "source": "NCERT — Business Studies Class XI (व्यवसाय अध्ययन, अध्याय 7: कंपनी निर्माण)",
+      "term_used": "अंशों का हरण",
+      "context": "Official NCERT textbook listing '10. अंशों का हरण' (Forfeiture of shares) among core Articles of Association provisions.",
+      "url": "https://ncert.nic.in/textbook/pdf/khbs107.pdf"
+    },
+    {
+      "source": "Harish Chandra Post Graduate College, Varanasi — B.Com. Corporate Accounting Study Material",
+      "term_used": "अंशों का हरण या जब्तीकरण",
+      "context": "University commerce lecture notes detailing accounting entries for 'Forfeiture and Re-issue of Shares' (अंशों का हरण एवं पुनः निर्गमन).",
+      "url": "http://hcpgcollege.edu.in/sites/default/files/5-%20B.COM-II%20FORFEITURE%20AND%20RE-ISSUE%20OF%20SHARES-%20HINDI%20%28BY%20DR.%20ATUL%20KUMAR%20TIWARI%29.pdf"
+    },
+    {
+      "source": "Chhattisgarh Co-operative Societies Act (Hindi Statutory Text via FAOLEX)",
+      "term_used": "अंशों का समपहरण",
+      "context": "Statutory corporate/cooperative Hindi rendering 'forfeiture of shares' as 'अंशों का समपहरण'.",
+      "url": "https://faolex.fao.org/docs/pdf/IND240132.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "title": "Legal Glossary / विधि शब्दावली (Legislative Department, Ministry of Law & Justice, 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "title": "NCERT Class XI Business Studies (व्यवसाय अध्ययन — कंपनी निर्माण)",
+      "url": "https://ncert.nic.in/textbook/pdf/khbs107.pdf"
+    },
+    {
+      "title": "Harish Chandra PG College — B.Com. II Forfeiture and Re-issue of Shares (Hindi)",
+      "url": "http://hcpgcollege.edu.in/sites/default/files/5-%20B.COM-II%20FORFEITURE%20AND%20RE-ISSUE%20OF%20SHARES-%20HINDI%20%28BY%20DR.%20ATUL%20KUMAR%20TIWARI%29.pdf"
+    },
+    {
+      "title": "Chhattisgarh Co-operative Societies Act (Hindi Statutory Text, FAOLEX)",
+      "url": "https://faolex.fao.org/docs/pdf/IND240132.pdf"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for corporate law and commerce translation training"
+  },
+  "unresolved_questions": [
+    "Direct programmatic lookup of 'forfeiture' inside CSTT Shabd portal (shabd.education.gov.in) Commerce tables, which lack static indexed URLs",
+    "Corpus frequency comparison between statutory 'अंशों का समपहरण' and accounting 'अंशों का हरण' across ICAI Hindi study modules"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-14",
+  "verification_status": "Draft"
+}
