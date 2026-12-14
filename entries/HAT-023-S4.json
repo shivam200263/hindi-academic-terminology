@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-023",
+  "sense_id": "HAT-023-S4",
+  "english_term": "forfeiture",
+  "discipline": [
+    "Public Administration",
+    "Law"
+  ],
+  "subdiscipline": [
+    "Service Jurisprudence",
+    "Civil Service Rules and Pension Administration",
+    "Procedural Law and General Usage"
+  ],
+  "definition_english": "The loss or cancellation of accrued service benefits such as past qualifying service or pension due to misconduct, unapproved resignation, or unauthorized absence, or the automatic loss of a procedural bond, right, or contest due to rule violation or non-appearance.",
+  "definition_hindi": "कदाचार, अननुमोदित पदत्याग या अनधिकृत अनुपस्थिति के कारण पूर्व अर्हक सेवा अथवा पेंशन जैसे अर्जित सेवा-हितलाभों का समाप्त हो जाना, या नियम-उल्लंघन अथवा अनुपस्थिति के कारण किसी प्रक्रियात्मक बंधपत्र, अधिकार या प्रतियोगिता का स्वतः हाथ से निकल जाना।",
+  "preferred_hindi_equivalent": "समपहरण",
+  "alternative_hindi_equivalents": [
+    "जब्ती",
+    "ज़ब्ती",
+    "वंचन"
+  ],
+  "english_lexical_cluster": [
+    "forfeiture",
+    "disqualification",
+    "default",
+    "deprivation",
+    "estreatment",
+    "lapsing"
+  ],
+  "hindi_lexical_cluster": [
+    "समपहरण",
+    "जब्ती",
+    "ज़ब्ती",
+    "वंचन",
+    "निरर्हता",
+    "व्यपगमन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "समपहरण",
+      "transliteration": "samapaharaṇa",
+      "relationship": "Preferred",
+      "semantic_accuracy": "Exact",
+      "usage_status": "Established in CCS (Pension) Rules, Railway Services (Pension) Rules 2026 (पूर्व सेवा का समपहरण), and BNSS 2023 (बंधपत्र का समपहरण)"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "जब्ती",
+      "transliteration": "jabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested in general, administrative, and sports/contest contexts for loss by default"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "ज़ब्ती",
+      "transliteration": "zabtī",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Close",
+      "usage_status": "Attested nukta orthographic variant in general Hindi usage"
+    },
+    {
+      "english_term": "forfeiture",
+      "hindi_equivalent": "वंचन",
+      "transliteration": "vañcana",
+      "relationship": "Acceptable alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Contextual Sanskritic equivalent for deprivation or loss of a right or benefit"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "पूर्व सेवा का समपहरण (forfeiture of past service)",
+      "term_b": "सेवा से निलंबन (suspension from service)",
+      "difference": "पूर्व सेवा का समपहरण permanently wipes out accrued qualifying service and pensionary credit upon dismissal, unapproved resignation, or break in service, whereas सेवा से निलंबन temporarily bars an employee from duty pending departmental inquiry without permanently extinguishing past service unless followed by a major penalty."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "निरर्हता (disqualification)",
+      "difference": "समपहरण denotes the loss of an already accrued benefit, bond, right, or contest due to breach or non-appearance, whereas निरर्हता denotes legal ineligibility to hold a post, contest an election, or participate in future proceedings."
+    },
+    {
+      "term_a": "समपहरण (forfeiture)",
+      "term_b": "पुरोबंध (foreclosure)",
+      "difference": "In service and procedural rules, समपहरण extinguishes past service credit, pension entitlement, or a surety bond upon default, whereas पुरोबंध is strictly a mortgage-law decree barring a mortgagor's right of redemption."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived via Anglo-Norman and Old French 'forfaiture' ('transgression, penalty, loss of right'), from Medieval Latin 'forisfactum' ('offence', from 'foris' 'outside' + 'factum' 'deed'). In service rules, procedural codes, and general usage, it denotes automatic loss of earned service credit, bail security, or a contested match upon default or non-appearance.",
+    "hindi": "समपहरण (samapaharaṇa, masculine akaranta abstract noun from सम्- + अप- + हरण) is the uniform statutory term across Indian service rules (पूर्व सेवा का समपहरण, पेंशन का समपहरण) and procedural bond rules (बंधपत्र का समपहरण), whereas feminine Perso-Arabic जब्ती / ज़ब्ती (jabtī / zabtī) is preferred in general and sporting/contest registers (मैच की जब्ती)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable_and_uncountable",
+      "number": "singular_and_plural",
+      "plural_form": "forfeitures",
+      "related_forms": [
+        "forfeit (verb, noun, adjective)",
+        "forfeited (participial_adjective)"
+      ],
+      "typical_collocations": [
+        "forfeiture of past service",
+        "forfeiture of pension",
+        "forfeiture of approved service",
+        "forfeiture of bail bond",
+        "forfeiture of a match"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "noun",
+      "noun_type": "bhavavachak_sangya",
+      "morphological_origin": "tatsama",
+      "gender": "masculine",
+      "ending": "akaranta",
+      "number": "singular_dominant",
+      "direct_plural": "समपहरण",
+      "oblique_plural": "समपहरणों",
+      "derived_forms": [
+        "समपहृत (past_participle_adjective)",
+        "समपहरणीय (gerundive_adjective)",
+        "समपहरण करना (conjunct_verb_transitive)",
+        "समपहरण होना (conjunct_verb_intransitive)"
+      ],
+      "governing_postpositions": [
+        "का",
+        "के",
+        "की",
+        "के परिणामस्वरूप",
+        "से"
+      ],
+      "register": "formal_service_procedural_and_general"
+    }
+  },
+  "conceptual_analysis": "Under Fundamental Rule 17-A, Rule 26 of the Central Civil Services (Pension) Rules, and Sections 491–493 of the Bharatiya Nagarik Suraksha Sanhita, 2023, forfeiture (समपहरण) operates as an automatic or disciplinary legal consequence of unauthorized absence, unapproved resignation, dismissal, or non-appearance in court, wiping out accrued qualifying service or forfeiting a recognizance bond; in general and sporting contexts, it extends to losing a match or right by default.",
+  "existing_usage": [
+    {
+      "source": "Ministry of Railways (Railway Board) — Railway Services (Pension) Rules, 2026 (Gazette of India Extraordinary, G.S.R. 23(E))",
+      "term_used": "समपहरण",
+      "context": "Statutory service rules rendering 'Forfeiture of service on resignation' as 'पदत्याग पर सेवा का समपहरण' and 'forfeiture of past service' as 'पूर्व सेवा का समपहरण'.",
+      "url": "https://egazette.gov.in/WriteReadData/2026/269424.pdf"
+    },
+    {
+      "source": "High Court of Judicature at Allahabad — Translated Division Bench Judgment (2025:AHC:226662-DB)",
+      "term_used": "समपहरण",
+      "context": "Judicial service-law ruling rendering interruption-triggered loss of service credit as 'पूर्व सेवा का समपहरण'.",
+      "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=84266"
+    },
+    {
+      "source": "Bharatiya Nagarik Suraksha Sanhita, 2023 (भारतीय नागरिक सुरक्षा संहिता, 2023) — Sections 491 & 493 (PRS India)",
+      "term_used": "समपहरण",
+      "context": "Procedural criminal code rendering 'when a bond is forfeited' as 'बंधपत्र का समपहरण हो जाने की दशा में'.",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2023/Hindi_Bill_Text-Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf"
+    },
+    {
+      "source": "Jawaharlal Nehru University (JNU) — Assistant Registrar Examination Question Paper (2014)",
+      "term_used": "समपहरण",
+      "context": "University administrative recruitment exam testing 'Removal from service entails forfeiture of past service'.",
+      "url": "https://www.jnu.ac.in/sites/default/files/PQ/Assistant%20Registrar%202014.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "title": "Railway Services (Pension) Rules, 2026 — Gazette of India Extraordinary, G.S.R. 23(E)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/269424.pdf"
+    },
+    {
+      "title": "Allahabad High Court Translated Judgment (2025:AHC:226662-DB) — Service Interruption and Forfeiture",
+      "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=84266"
+    },
+    {
+      "title": "Bharatiya Nagarik Suraksha Sanhita, 2023 (Hindi Text, PRS Legislative Research)",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2023/Hindi_Bill_Text-Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf"
+    },
+    {
+      "title": "Jawaharlal Nehru University (JNU) — Written Test for Assistant Registrar (January 2014)",
+      "url": "https://www.jnu.ac.in/sites/default/files/PQ/Assistant%20Registrar%202014.pdf"
+    },
+    {
+      "title": "Legal Glossary / विधि शब्दावली (Legislative Department, Ministry of Law & Justice, 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for civil-service rules and administrative translation training"
+  },
+  "unresolved_questions": [
+    "Direct programmatic lookup of 'forfeiture' inside CSTT Shabd portal (shabd.education.gov.in) Admin tables, which lack static indexed URLs",
+    "Corpus frequency of 'समपहरण' vs. 'जब्ती' in general non-legal news reporting of sporting forfeitures"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-14",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-14",
+  "verification_status": "Draft"
+}
