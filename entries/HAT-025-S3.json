@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-025",
+  "sense_id": "HAT-025-S3",
+  "english_term": "writ",
+  "discipline": [
+    "Political Science",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Political Discourse",
+    "Governance and Sovereignty",
+    "Comparative Politics"
+  ],
+  "definition_english": "The effective power or territorial reach of an authority to compel compliance, occurring chiefly in the idiom someone's writ runs.",
+  "definition_hindi": "किसी प्राधिकारी की अनुपालन सुनिश्चित कराने की प्रभावी शक्ति अथवा क्षेत्रीय पहुँच, जो मुख्यतः 'किसी की हुकूमत या प्रभुत्व चलना' (someone's writ runs) के मुहावरे में प्रयुक्त होती है।",
+  "preferred_hindi_equivalent": "प्रभुत्व",
+  "alternative_hindi_equivalents": [
+    "शासनाधिकार",
+    "अधिकार-क्षेत्र",
+    "अधिकारिता"
+  ],
+  "english_lexical_cluster": [
+    "authority",
+    "sway",
+    "jurisdiction",
+    "dominion",
+    "sovereignty",
+    "control"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रभुत्व",
+    "शासनाधिकार",
+    "अधिकार-क्षेत्र",
+    "अधिकारिता",
+    "हुकूमत",
+    "वर्चस्व"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "प्रभुत्व",
+      "transliteration": "prabhutva",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi as sovereign/governing supremacy; no direct bilingual dictionary entry under 'writ'"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "शासनाधिकार",
+      "transliteration": "śāsanādhikār",
+      "relationship": "Alternative (Tatsama governance compound)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi under 'प्रभुता' ('शासन आदि का अधिकार, शासनाधिकार')"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "अधिकार-क्षेत्र",
+      "transliteration": "adhikār-kṣetra",
+      "relationship": "Alternative (territorial jurisdiction)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Captures the spatial/territorial reach nuance of 'where someone's writ runs'"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "अधिकारिता",
+      "transliteration": "adhikāritā",
+      "relationship": "Alternative (formal jurisdiction)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi ('अधिपति होने की अवस्था या भाव') and formal administrative Hindi"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रभुत्व",
+      "term_b": "रिट",
+      "difference": "प्रभुत्व (uncountable masculine Tatsama) renders the figurative political-authority sense of 'writ' ('someone's writ runs'), whereas रिट (countable feminine loanword, S1) denotes a formal court order issued under Articles 32 or 226; informal parliamentary calques ('की रिट चलती है') blur this boundary."
+    },
+    {
+      "term_a": "प्रभुत्व",
+      "term_b": "शासनाधिकार",
+      "difference": "प्रभुत्व emphasizes effective sway, supremacy, and actual enforcement power on the ground, whereas शासनाधिकार foregrounds formal governing authority or right to rule."
+    },
+    {
+      "term_a": "प्रभुत्व",
+      "term_b": "अधिकार-क्षेत्र",
+      "difference": "प्रभुत्व denotes active coercive authority or sway, whereas अधिकार-क्षेत्र denotes the bounded territorial or functional sphere within which that authority operates."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Uncountable abstract noun extended metonymically from the sealed royal or judicial 'writ' (Old English 'writ', 'ġewrit', from 'wrītan' 'to write') to the effective reach of sovereign or institutional power that such instruments enforced. Occurs predominantly in singular possessive constructions with the verb 'run' (e.g., 'someone's writ runs', 'where the law's writ runs') and does not pluralize in this sense.",
+    "hindi": "Because Hindi lacks a single dedicated dictionary headword for uncountable political-authority 'writ', formal political prose renders the concept via Sanskrit Tatsama abstract nouns 'प्रभुत्व' (prabhutva, from 'प्रभु' + abstract suffix '-त्व', अकारान्त पुल्लिंग) or 'शासनाधिकार' (शासन + अधिकार, अकारान्त पुल्लिंग), typically paired with verbs such as 'चलना' ('प्रभुत्व चलता है') or 'होना', while 'अधिकारिता' (आकारान्त स्त्रीलिंग) captures formal jurisdiction."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "writ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [
+        "writ",
+        "writ's"
+      ],
+      "syntactic_patterns": [
+        "someone's writ runs (in/across + NP)",
+        "the writ of + NP + runs/extends",
+        "where NP's writ ceases to run"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रभुत्व",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग; alternative 'अधिकारिता' is feminine स्त्रीलिंग)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (invariant singular: प्रभुत्व)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "पर",
+        "में",
+        "तक"
+      ]
+    }
+  },
+  "conceptual_analysis": "In political commentary, public administration, and historical analysis, 'writ' (S3) shifts from a physical legal document (S1–S2) to an uncountable metonym for de facto state capacity and jurisdictional reach—specifically whether a government, law, or institution can actually compel obedience across a given territory or sector ('where the state's writ runs'). Hindi realizes this abstract power-and-reach concept through 'प्रभुत्व', 'शासनाधिकार', or 'अधिकार-क्षेत्र' rather than judicial 'रिट'.",
+  "existing_usage": [],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "HarperCollins Publishers (Collins English Dictionary)",
+      "title": "SOMEONE'S WRIT RUNS definition and meaning",
+      "url": "https://www.collinsdictionary.com/dictionary/english/someones-writ-runs",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Defines the idiom 'someone's writ runs' as having power or authority of a specified kind or scope",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्रभुत्व के हिंदी अर्थ | prabhutv meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-prabhutv",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender (संज्ञा, पुल्लिंग) of 'प्रभुत्व'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्रभुता के हिंदी अर्थ | prabhutaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-prabhutaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attests 'प्रभुत्व' and 'शासनाधिकार' in the sense of governing authority and supremacy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Duties and Functions of the Commission",
+      "url": "https://cstt.education.gov.in/duties-and-functions-commission",
+      "source_type": "Official terminology commission portal",
+      "claim_supported": "Confirms no standalone CSTT entry exists for the uncountable political-authority sense of 'writ'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No dedicated bilingual dictionary entry in Hindwi, Shabdkosh, Hindi Shabdsagar, or CSTT maps English 'writ' (S3: someone's writ runs) to a standardized Hindi headword",
+    "Corpus study of Hindi political journalism and parliamentary debates is needed to compare standard 'प्रभुत्व / शासनाधिकार चलना' against informal loanword calques ('की रिट चलती है')",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-15",
+  "verification_status": "Draft"
+}
