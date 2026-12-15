@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-025",
+  "sense_id": "HAT-025-S1",
+  "english_term": "writ",
+  "discipline": [
+    "Law"
+  ],
+  "subdiscipline": [
+    "Constitutional Law",
+    "Administrative Law",
+    "Judicial Procedure"
+  ],
+  "definition_english": "A formal written command or sealed instrument issued by a court or judicial authority directing a lower court, public official, or private party to perform or refrain from a specified legal act.",
+  "definition_hindi": "किसी न्यायालय या न्यायिक प्राधिकारी द्वारा अवर न्यायालय, लोक अधिकारी अथवा निजी पक्षकार को कोई विनिर्दिष्ट विधिक कार्य करने या उससे विरत रहने का निदेश देते हुए जारी किया जाने वाला औपचारिक लिखित समादेश या मुद्रांकित विलेख।",
+  "preferred_hindi_equivalent": "रिट",
+  "alternative_hindi_equivalents": [
+    "प्रादेश",
+    "आज्ञापत्र",
+    "समादेश"
+  ],
+  "english_lexical_cluster": [
+    "warrant",
+    "summons",
+    "subpoena",
+    "injunction",
+    "decree",
+    "claim form"
+  ],
+  "hindi_lexical_cluster": [
+    "रिट",
+    "प्रादेश",
+    "आज्ञापत्र",
+    "समादेश",
+    "निदेश",
+    "आदेश"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "रिट",
+      "transliteration": "riṭ",
+      "relationship": "Preferred (constitutional and judicial standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in Article 32 of the Constitution of India, Supreme Court Hindi judgments, NCERT, and IGNOU"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "प्रादेश",
+      "transliteration": "prādeś",
+      "relationship": "Alternative (Tatsama academic gloss)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in NCERT political science textbooks ('प्रादेश या रिट') and Shabdkosh, though carrying spatial senses in general dictionaries"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "आज्ञापत्र",
+      "transliteration": "ājñāpatra",
+      "relationship": "Alternative (Tatsama lexicographical)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi as a court-issued legal order and in Shabdkosh; broader historical scope including royal charters"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "समादेश",
+      "transliteration": "samādeś",
+      "relationship": "Alternative (Tatsama high-register)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi's compound 'समादेश याचिका (रिट)' and Shabdkosh's 'समादेश याचिका'; broader command sense"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रिट",
+      "term_b": "याचिका",
+      "difference": "रिट (writ) is the formal remedial order issued by a court, whereas याचिका (petition) is the formal application filed by a litigant seeking that order; the two combine in रिट याचिका (writ petition)."
+    },
+    {
+      "term_a": "रिट",
+      "term_b": "प्रादेश",
+      "difference": "रिट is the binding constitutional and judicial term in Article 32 of the Constitution of India and Supreme Court usage, whereas प्रादेश is a Sanskritized textbook gloss (e.g., NCERT) that carries non-legal spatial and measurement senses ('hand-span', 'region') in Hindwi."
+    },
+    {
+      "term_a": "रिट",
+      "term_b": "परमादेश",
+      "difference": "रिट is the hypernym denoting any extraordinary judicial remedy, whereas परमादेश (mandamus) is strictly one of the five specific constitutional writ hyponyms alongside बंदी प्रत्यक्षीकरण, प्रतिषेध, अधिकार-पृच्छा, and उत्प्रेषण."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived through Middle English 'writ' from Old English 'writ' and 'ġewrit' ('that which is written, piece of writing'), formed from the past participle stem of Old English 'wrītan' ('to write') and tracing to Proto-Germanic '*writą' and Proto-Indo-European '*wrey-' / '*wrī-' ('to scratch, carve, engrave'). Use for formal legal instruments under seal is attested from the early twelfth century; inflects regularly for plural ('writs').",
+    "hindi": "Naturalized English loanword (विदेशज) 'रिट' (riṭ, also written with halant as 'रिट्' in some constitutional and academic texts), productive in hybrid legal compounds such as 'रिट याचिका' (writ petition) and 'आज्ञापक रिट' (writ of mandamus). Functions grammatically as a feminine consonant-ending (अकारान्त स्त्रीलिंग) noun in standard Hindi, taking plural forms 'रिटें' (direct) and 'रिटों' (oblique) in Supreme Court prose, though Article 32 of the Constitution retains an invariant plural 'रिट' ('...रिट हैं')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "writ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "writs",
+        "writ's",
+        "writs'"
+      ],
+      "syntactic_patterns": [
+        "issue/grant/file a writ (against NP)",
+        "writ of + NP (habeas corpus/mandamus/certiorari)",
+        "writs in the nature of + NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "रिट",
+      "orthographic_variants": [
+        "रिट",
+        "रिट्"
+      ],
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "feminine (स्त्रीलिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "व्यंजनान्त/अकारान्त स्त्रीलिंग (direct singular: रिट; direct plural: रिटें in SCI prose / invariant रिट in Art. 32; oblique singular: रिट; oblique plural: रिटों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "द्वारा",
+        "के लिए",
+        "सहित"
+      ]
+    }
+  },
+  "conceptual_analysis": "In Indian constitutional and administrative law, 'writ' (रिट) designates an extraordinary prerogative remedy issued by the Supreme Court under Article 32 or a High Court under Article 226 in the nature of habeas corpus (बंदी प्रत्यक्षीकरण), mandamus (परमादेश), prohibition (प्रतिषेध), quo warranto (अधिकार-पृच्छा), and certiorari (उत्प्रेषण). Articles 32 and 226 enumerate 'निदेश, आदेश या रिट' ('directions, orders, or writs'), preserving 'रिट' as a distinct common-law remedy alongside general judicial directions (निदेश) and orders (आदेश), while distinguishing it from the litigant's initiating 'रिट याचिका' (writ petition).",
+  "existing_usage": [
+    {
+      "term": "रिट",
+      "publication": "भारत का सर्वोच्च न्यायालय — अधिकार क्षेत्र (Supreme Court of India Hindi Jurisdiction Portal)",
+      "author": "Supreme Court of India",
+      "discipline": "Law",
+      "context": "Official judicial Hindi usage across singular ('रिट'), inflected feminine plural ('रिटें', 'रिटों'), and the five constitutional writ remedies",
+      "usage_type": "Official judicial terminology",
+      "url": "https://www.sci.gov.in/hi/%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0/"
+    },
+    {
+      "term": "प्रादेश या रिट",
+      "publication": "भारतीय संविधान: सिद्धांत और व्यवहार (NCERT Class XI Political Science Textbook, Chapter 2)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Law / Political Science",
+      "context": "Introduces constitutional writs with the dual gloss 'जिन्हें प्रादेश या रिट कहते हैं' before standardizing on 'रिट'",
+      "usage_type": "Academic school textbook usage",
+      "url": "https://ncert.nic.in/textbook/pdf/khps202.pdf"
+    },
+    {
+      "term": "रिट",
+      "publication": "इकाई 24: न्यायिक प्रशासन (IGNOU eGyanKosh Course Module)",
+      "author": "Indira Gandhi National Open University (IGNOU)",
+      "discipline": "Law / Public Administration",
+      "context": "University-level Hindi instruction using 'रिट', oblique plural 'रिटों', and compounds such as 'बंदी प्रत्यक्षीकरण रिट' and 'व्यादेश रिट'",
+      "usage_type": "Academic university usage",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22461/1/Unit-24.pdf"
+    },
+    {
+      "term": "आज्ञापत्र",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Law / Lexicography",
+      "context": "Defines masculine Sanskrit noun 'आज्ञापत्र' explicitly as a court-issued legal order",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aagyaapatra"
+    },
+    {
+      "term": "रिट",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Law / Lexicography",
+      "context": "Records feminine noun 'रिट' alongside 'प्रादेश' and 'आज्ञापत्र' for 'writ' and 'judicial writ'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ/writ-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "अधिकार क्षेत्र | भारत का सर्वोच्च न्यायालय (Jurisdiction Portal in Hindi)",
+      "url": "https://www.sci.gov.in/hi/%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0/",
+      "source_type": "Official judicial portal",
+      "claim_supported": "Authoritative judicial Hindi usage of 'रिट', feminine plural 'रिटें' / 'रिटों', and the five constitutional writs under Article 32",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "अध्याय दो: भारतीय संविधान में अधिकार (khps202.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/khps202.pdf",
+      "source_type": "Official school textbook",
+      "claim_supported": "Academic dual gloss 'प्रादेश या रिट' and standard textbook usage of 'रिट'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "इकाई 24: न्यायिक प्रशासन (eGyanKosh Unit-24.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22461/1/Unit-24.pdf",
+      "source_type": "University course module",
+      "claim_supported": "Higher-education usage of 'रिट', oblique plural 'रिटों', and constitutional/equitable writ compounds",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "आज्ञापत्र के हिंदी अर्थ | aagyaapatra meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aagyaapatra",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attestation of masculine Sanskrit noun 'आज्ञापत्र' as a court-issued legal order",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "writ meaning in Hindi | writ translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ/writ-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attestation of feminine noun 'रिट' and masculine alternatives 'प्रादेश' and 'आज्ञापत्र' (while flagging 'याचिका' and 'परमादेश' conflations)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Duties and Functions of the Commission",
+      "url": "https://cstt.education.gov.in/duties-and-functions-commission",
+      "source_type": "Official terminology commission portal",
+      "claim_supported": "Confirmed absence of a standalone CSTT entry for 'writ' as general legal terminology is handled by Vidhi Shabdavali",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct check of shabd.education.gov.in and primary Legislative Department Vidhi Shabdavali portal to confirm whether any domain-compound entry exists in CSTT and whether 'प्रतिषेध लेख' is an official primary entry",
+    "Quantitative corpus analysis of Supreme Court and High Court Hindi judgments on orthographic and inflectional standardization of 'रिट' vs. 'रिट्' and plural 'रिटें' vs. invariant 'रिट'",
+    "Expert legal-linguistic review of institutional variants such as IGNOU Unit-10 'उत्प्रेरण रिट' and S3WaaS Art. 32 pairing 'अधिकारपच्छा रिट्' against the Article 32 standard 'उत्प्रेषण'"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-15",
+  "verification_status": "Draft"
+}
