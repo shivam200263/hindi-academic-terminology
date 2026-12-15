@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-025",
+  "sense_id": "HAT-025-S4",
+  "english_term": "writ",
+  "discipline": [
+    "Religion",
+    "Literature"
+  ],
+  "subdiscipline": [
+    "Scriptural Studies",
+    "Historical Lexicography",
+    "Ecclesiastical Discourse"
+  ],
+  "definition_english": "Written text or canonical scripture regarded as sacred or unquestionable authority, surviving chiefly in the expressions Holy Writ and Sacred Writ.",
+  "definition_hindi": "पवित्र अथवा निर्विवाद प्रामाणिक माना जाने वाला लिखित पाठ या धर्मग्रंथ, जो मुख्यतः 'होली रिट' (Holy Writ) और 'सेक्रेड रिट' (Sacred Writ) जैसी अभिव्यक्तियों में सुरक्षित है।",
+  "preferred_hindi_equivalent": "धर्मग्रंथ",
+  "alternative_hindi_equivalents": [
+    "शास्त्र",
+    "लेख",
+    "पवित्र लेख"
+  ],
+  "english_lexical_cluster": [
+    "scripture",
+    "Holy Writ",
+    "Sacred Writ",
+    "canon",
+    "text",
+    "writing"
+  ],
+  "hindi_lexical_cluster": [
+    "धर्मग्रंथ",
+    "शास्त्र",
+    "लेख",
+    "पवित्र लेख",
+    "आगम",
+    "धर्मादेश"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "धर्मग्रंथ",
+      "transliteration": "dharmagranth",
+      "relationship": "Preferred (canonical scriptural compound)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh under 'holy writ' and defined in Hindwi as canonical sacred scripture ('पवित्र लेख / शास्त्र')"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "शास्त्र",
+      "transliteration": "śāstra",
+      "relationship": "Alternative (Tatsama scriptural)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and Shabdkosh for canonical religious texts and sacred treatises"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "लेख",
+      "transliteration": "lekh",
+      "relationship": "Alternative (archaic written-text sense)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi as 'लिखे हुए अक्षर, लिखी हुई बात'; captures the general archaic sense of 'something written'"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "पवित्र लेख",
+      "transliteration": "pavitra lekh",
+      "relationship": "Alternative (descriptive phrase)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Used in Hindwi's gloss of 'धर्मग्रंथ' and Shabdkosh's gloss of 'Holy Writ' ('मसीही धर्मों के पवित्र लेख')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "धर्मग्रंथ",
+      "term_b": "धर्मादेश",
+      "difference": "धर्मग्रंथ (masculine Tatsama) denotes canonical sacred scripture or authoritative religious writings ('Holy Writ'), whereas धर्मादेश denotes a religious command, decree, or fatwa issued by an ecclesiastical authority."
+    },
+    {
+      "term_a": "धर्मग्रंथ",
+      "term_b": "लेख",
+      "difference": "धर्मग्रंथ specifically captures the scriptural and canonical sense of 'Holy Writ' or 'Sacred Writ', whereas लेख denotes any written text, inscription, or essay in general and archaic usage."
+    },
+    {
+      "term_a": "धर्मग्रंथ",
+      "term_b": "रिट",
+      "difference": "धर्मग्रंथ renders the scriptural and authoritative-text sense of 'writ' (S4), whereas रिट (S1) is restricted to judicial court orders under Indian constitutional law; phonetic 'होली रिट' in Shabdkosh is a non-standard transliteration."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Noun preserved from the primary Old English meaning of 'writ' and 'ġewrit' ('that which is written, piece of writing', from 'wrītan' 'to write', Proto-Germanic '*writą', PIE '*wrey-' / '*wrī-'), which in Old English 'hālige writu' (plural) translated Latin 'sacrae scripturae'. In Modern English it survives chiefly as an uncountable or proper-style noun phrase in 'Holy Writ' and 'Sacred Writ' (and figuratively for any text treated as unquestionable dogma), as well as in archaic references to written text.",
+    "hindi": "Sanskrit Tatsama compound noun 'धर्मग्रंथ' (dharmagranth), formed from 'धर्म' (dharma, religion/sacred law, from root 'धृ' 'to uphold') + 'ग्रंथ' (granth, composed text/book, from root 'ग्रन्थ्' 'to string/compose'). Inflects as an अकारान्त पुल्लिंग (consonant-ending masculine) noun (direct singular and plural: धर्मग्रंथ; oblique plural: धर्मग्रंथों). Competing Tatsama alternatives 'शास्त्र' (root 'शास्' + suffix '-त्रन्') and 'लेख' (root 'लिख्' + suffix '-घञ्') are likewise अकारान्त पुल्लिंग."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "writ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable (chiefly in Holy Writ / Sacred Writ; archaic countable 'writs')",
+      "number": [
+        "singular"
+      ],
+      "inflections": [
+        "writ",
+        "writs"
+      ],
+      "syntactic_patterns": [
+        "Holy Writ / Sacred Writ",
+        "quote/cite from Holy Writ",
+        "treat NP as Holy Writ"
+      ]
+    },
+    "hindi": {
+      "lemma": "धर्मग्रंथ",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: धर्मग्रंथ; oblique singular: धर्मग्रंथ; oblique plural: धर्मग्रंथों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "से",
+        "पर"
+      ]
+    }
+  },
+  "conceptual_analysis": "Before specializing in twelfth-century Anglo-Norman common law as a sealed royal or judicial command (S1–S2), English 'writ' meant simply 'something written' and became fixed in ecclesiastical English as 'Holy Writ' (from Old English 'hālige writu') for canonical scripture, later extending figuratively to any rulebook or doctrine treated as sacrosanct. In Hindi, standalone 'writ' lacks a dedicated religious entry, so translators use 'धर्मग्रंथ' or 'शास्त्र' for scriptural 'Holy Writ' and 'लेख' for archaic written text.",
+  "existing_usage": [
+    {
+      "term": "धर्मग्रंथ",
+      "publication": "Shabdkosh English–Hindi Dictionary (entry: holy writ)",
+      "author": "Shabdkosh",
+      "discipline": "Religion / Lexicography",
+      "context": "Lists 'धर्मग्रंथ' as the primary Hindi equivalent under the multi-word compound 'holy writ'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/holy%20writ/holy%20writ-meaning-in-hindi"
+    },
+    {
+      "term": "धर्मग्रंथ",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Religion / Lexicography",
+      "context": "Defines 'धर्मग्रंथ' as sacred foundational religious scripture ('शास्त्र, आगम, शरीअत, पवित्र लेख')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-dharmgranth"
+    },
+    {
+      "term": "लेख",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Literature / Lexicography",
+      "context": "Tags masculine noun 'लेख' as written letters, script, or written prose ('लिखे हुए अक्षर, लिपि; लिखी हुई बात')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-lekh"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "HarperCollins Publishers (Collins English Dictionary)",
+      "title": "HOLY WRIT definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/holy-writ",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Documents Old English 'hālige writu' origin and scriptural meaning of 'Holy Writ'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "holy writ meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/holy%20writ/holy%20writ-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'धर्मग्रंथ' as the primary Hindi equivalent for the multi-word expression 'holy writ'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "धर्मग्रंथ के हिंदी अर्थ | dharmgranth meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-dharmgranth",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies canonical scriptural definition of 'धर्मग्रंथ' ('शास्त्र, आगम, शरीअत, पवित्र लेख')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "लेख के हिंदी अर्थ | lekh meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-lekh",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender (संज्ञा, पुल्लिंग) and general written-text sense of 'लेख'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Duties and Functions of the Commission",
+      "url": "https://cstt.education.gov.in/duties-and-functions-commission",
+      "source_type": "Official terminology commission portal",
+      "claim_supported": "Confirms no standalone CSTT entry exists for 'writ' in its scriptural or archaic-writing sense",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone entry in CSTT (cstt.education.gov.in / shabd.education.gov.in), Hindwi, or Hindi Shabdsagar maps single-word 'writ' directly to its scriptural sense (attested only under multi-word 'holy writ' in Shabdkosh)",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-15",
+  "verification_status": "Draft"
+}
