@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-025",
+  "sense_id": "HAT-025-S2",
+  "english_term": "writ",
+  "discipline": [
+    "Public Governance",
+    "Political Science"
+  ],
+  "subdiscipline": [
+    "Electoral Administration",
+    "Parliamentary Procedure",
+    "Constitutional Governance"
+  ],
+  "definition_english": "An official written order issued by an executive or legislative authority to initiate a public election or summon members to a parliamentary chamber.",
+  "definition_hindi": "किसी कार्यपालक या विधायी प्राधिकारी द्वारा लोक निर्वाचन आरंभ करने अथवा सदस्यों को संसदीय सदन में आहूत करने के लिए जारी किया जाने वाला आधिकारिक लिखित आदेश।",
+  "preferred_hindi_equivalent": "आज्ञापत्र",
+  "alternative_hindi_equivalents": [
+    "समादेश",
+    "आदेशपत्र",
+    "राज्यादेश"
+  ],
+  "english_lexical_cluster": [
+    "writ of election",
+    "writ of summons",
+    "proclamation",
+    "mandate",
+    "summons",
+    "directive"
+  ],
+  "hindi_lexical_cluster": [
+    "आज्ञापत्र",
+    "समादेश",
+    "आदेशपत्र",
+    "राज्यादेश",
+    "आह्वान-पत्र",
+    "अधिसूचना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "आज्ञापत्र",
+      "transliteration": "ājñāpatra",
+      "relationship": "Preferred (conceptual and lexicographical alignment)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi, Shabdkosh, and Hindi Shabdsagar as a formal written order, decree, or royal charter; aligns conceptually with executive and electoral writs"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "समादेश",
+      "transliteration": "samādeś",
+      "relationship": "Alternative (Tatsama authoritative command)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi, Hindi Shabdsagar, and Vidhi Shabdavali index ('Command') for formal official mandates"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "आदेशपत्र",
+      "transliteration": "ādeśpatra",
+      "relationship": "Alternative (written executive directive)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in general Hindi administrative lexicon for a written official order or warrant"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "राज्यादेश",
+      "transliteration": "rājyādeś",
+      "relationship": "Alternative (sovereign/state decree)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in general Hindi political lexicon for a sovereign or executive state decree"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "आज्ञापत्र",
+      "term_b": "रिट",
+      "difference": "आज्ञापत्र (masculine Tatsama) aligns conceptually with executive, electoral, or parliamentary writs (S2) as well as historical decrees, whereas रिट (feminine loanword, S1) is restricted in Indian constitutional law to judicial remedies issued by courts under Articles 32 and 226."
+    },
+    {
+      "term_a": "आज्ञापत्र",
+      "term_b": "समादेश",
+      "difference": "आज्ञापत्र emphasizes the formal written instrument or charter conveying an official directive, whereas समादेश denotes a high-register authoritative command or mandate ('Command' in Vidhi Shabdavali index) without foregrounding the physical document."
+    },
+    {
+      "term_a": "आज्ञापत्र",
+      "term_b": "अधिसूचना",
+      "difference": "आज्ञापत्र renders the Westminster and comparative common-law concept of an executive or parliamentary writ (such as a writ of election or writ of summons), whereas अधिसूचना (notification) is the statutory gazette instrument used under Indian electoral law to call elections."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun descending via Middle English 'writ' from Old English 'writ' and 'ġewrit' ('that which is written, formal instrument'), formed from the past participle stem of Old English 'wrītan' ('to write'; Proto-Germanic '*writą', PIE '*wrey-' / '*wrī-'). In public governance and Westminster constitutional practice, 'writ' specializes for formal sealed directives issued by a head of state, governor, or parliamentary speaker to initiate elections ('writ of election') or summon peers and legislators ('writ of summons'); inflects regularly as 'writs'.",
+    "hindi": "Sanskrit Tatsama compound noun 'आज्ञापत्र' (ājñāpatra), formed from 'आज्ञा' (ājñā, command/order, from prefix 'आ-' + root 'ज्ञा' 'to know/command') + 'पत्र' (patra, leaf/document/instrument). Inflects as an अकारान्त पुल्लिंग (consonant-ending masculine) noun (direct singular and plural: आज्ञापत्र; oblique singular: आज्ञापत्र; oblique plural: आज्ञापत्रों). Competing Tatsama alternatives 'समादेश' (सम् + आ + दिश् + घञ्), 'आदेशपत्र', and 'राज्यादेश' are likewise masculine अकारान्त nouns."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "writ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "writs",
+        "writ's",
+        "writs'"
+      ],
+      "syntactic_patterns": [
+        "issue/sign a writ of election",
+        "writ of summons (to Parliament)",
+        "move/issue a writ for a by-election"
+      ]
+    },
+    "hindi": {
+      "lemma": "आज्ञापत्र",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: आज्ञापत्र; oblique singular: आज्ञापत्र; oblique plural: आज्ञापत्रों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "द्वारा",
+        "के लिए"
+      ]
+    }
+  },
+  "conceptual_analysis": "In Westminster and comparative constitutional systems (such as the United Kingdom, Canada, Australia, and US congressional special elections), an executive or legislative authority issues a formal sealed writ—such as a 'writ of election' or a 'writ of summons' to the upper chamber—to set electoral or parliamentary machinery in motion. Because Indian statutory law uses a gazette notification ('अधिसूचना') rather than a common-law writ for calling elections, Hindi lacks a dedicated loanword equivalent for S2 and relies on broader Sanskrit tatsama command-instrument terms such as 'आज्ञापत्र' and 'समादेश' rather than judicial 'रिट' (S1).",
+  "existing_usage": [
+    {
+      "term": "आज्ञापत्र",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Law / Public Governance",
+      "context": "Tags 'आज्ञापत्र' as a masculine Sanskrit noun denoting a formal written order, legal command, or official charter",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aagyaapatra"
+    },
+    {
+      "term": "आज्ञापत्र",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Public Governance / Lexicography",
+      "context": "Records masculine noun 'आज्ञापत्र' as a formal written order equivalent under 'writ'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ/writ-meaning-in-hindi"
+    },
+    {
+      "term": "समादेश",
+      "publication": "हिन्दी शब्दसागर (Hindi Shabdsagar)",
+      "author": "नागरीप्रचारिणी सभा (Nagari Pracharini Sabha)",
+      "discipline": "Lexicography / Governance",
+      "context": "Defines masculine Tatsama noun 'समादेश' as authoritative command or order ('आज्ञा / आदेश')",
+      "usage_type": "Historical dictionary terminology",
+      "url": "https://ia601404.us.archive.org/26/items/in.ernet.dli.2015.348714/2015.348714.Hindi-Shabdasagar_text.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "आज्ञापत्र के हिंदी अर्थ | aagyaapatra meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aagyaapatra",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and formal written order/charter definition of 'आज्ञापत्र'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "समादेश के हिंदी अर्थ | samaadesh meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-samaadesh",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine Tatsama noun 'समादेश' in the sense of authoritative official or sovereign command",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "writ meaning in Hindi | writ translation in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ/writ-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'आज्ञापत्र' (masc.) as an equivalent for 'writ' alongside 'रिट' (fem.)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "नागरीप्रचारिणी सभा (Nagari Pracharini Sabha)",
+      "title": "हिन्दी शब्दसागर (Hindi Shabdsagar)",
+      "url": "https://ia601404.us.archive.org/26/items/in.ernet.dli.2015.348714/2015.348714.Hindi-Shabdasagar_text.pdf",
+      "source_type": "Authoritative historical Hindi dictionary",
+      "claim_supported": "Defines 'समादेश' as formal command/order ('आज्ञा / आदेश')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Duties and Functions of the Commission",
+      "url": "https://cstt.education.gov.in/duties-and-functions-commission",
+      "source_type": "Official terminology commission portal",
+      "claim_supported": "Confirms no standalone CSTT entry exists for executive/electoral writs",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No specialized Hindi statutory or CSTT equivalent is attested on cstt.education.gov.in or shabd.education.gov.in for Westminster/comparative executive, electoral, or parliamentary writs (S2)",
+    "Parallel-corpus verification of Indian parliamentary and diplomatic translations (Lok Sabha / Rajya Sabha Secretariat) for 'writ of election' and 'writ of summons' is required to confirm whether 'आज्ञापत्र', 'समादेश', or 'अधिसूचना' predominates",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-15",
+  "verification_status": "Draft"
+}
