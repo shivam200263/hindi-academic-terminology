@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-025",
+  "sense_id": "HAT-025-S5",
+  "english_term": "writ",
+  "discipline": [
+    "Linguistics",
+    "Literature"
+  ],
+  "subdiscipline": [
+    "Historical Grammar and Morphology",
+    "Rhetoric and Stylistics",
+    "Idiomatic Usage"
+  ],
+  "definition_english": "An archaic or dialectal past tense and past participle of write, surviving in standard English mainly in figurative expressions such as writ large and writ small to signify something displayed on an amplified or diminished scale.",
+  "definition_hindi": "अंग्रेज़ी क्रिया 'write' (लिखना) का एक पुरातन या आंचलिक भूतकालिक तथा भूतकालिक कृदंत रूप, जो मानक अंग्रेज़ी में मुख्यतः 'writ large' और 'writ small' जैसी लाक्षणिक अभिव्यक्तियों में किसी विषय को व्यापक या लघु पैमाने पर स्पष्ट रूप से प्रकट दर्शाने के लिए सुरक्षित है।",
+  "preferred_hindi_equivalent": "स्पष्ट रूप से अंकित",
+  "alternative_hindi_equivalents": [
+    "व्यापक रूप में प्रकट",
+    "बड़े पैमाने पर स्पष्ट",
+    "लिखित"
+  ],
+  "english_lexical_cluster": [
+    "written",
+    "wrote",
+    "writ large",
+    "writ small",
+    "inscribed",
+    "manifested"
+  ],
+  "hindi_lexical_cluster": [
+    "स्पष्ट रूप से अंकित",
+    "व्यापक रूप में प्रकट",
+    "बड़े पैमाने पर स्पष्ट",
+    "लिखित",
+    "अंकित",
+    "सुस्पष्ट"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "स्पष्ट रूप से अंकित",
+      "transliteration": "spaṣṭ rūp se aṅkit",
+      "relationship": "Preferred (preliminary periphrastic participial equivalent for 'writ large')",
+      "semantic_accuracy": "High",
+      "usage_status": "Captures the postpositive participial meaning of 'writ' in 'writ large' ('clearly inscribed/manifested')"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "व्यापक रूप में प्रकट",
+      "transliteration": "vyāpak rūp meṃ prakaṭ",
+      "relationship": "Alternative (amplified-scale rhetorical rendering)",
+      "semantic_accuracy": "High",
+      "usage_status": "Captures the macrocosmic/amplified sense of 'writ large' in political and philosophical prose"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "बड़े पैमाने पर स्पष्ट",
+      "transliteration": "baṛe paimāne par spaṣṭ",
+      "relationship": "Alternative (lexicographical paraphrase)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Aligns with Shabdkosh's gloss of 'writ large' ('made more obvious or prominent' / 'एकदम स्पष्ट')"
+    },
+    {
+      "english_term": "writ",
+      "hindi_equivalent": "लिखित",
+      "transliteration": "likhit",
+      "relationship": "Alternative (archaic past-participle sense of 'write')",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi as Sanskrit past passive participle corresponding to archaic 'writ' ('written')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "स्पष्ट रूप से अंकित",
+      "term_b": "लिखित",
+      "difference": "स्पष्ट रूप से अंकित renders the figurative postpositive idiom 'writ large' (something manifested prominently or on an enlarged scale), whereas लिखित renders the literal archaic past participle 'writ' (= 'written') in historical or literary texts."
+    },
+    {
+      "term_a": "स्पष्ट रूप से अंकित",
+      "term_b": "रिट",
+      "difference": "स्पष्ट रूप से अंकित is a periphrastic adjectival-participial rendering for the verb form 'writ' in 'writ large' (S5), whereas रिट is a naturalized feminine noun denoting a court-issued judicial writ under Indian constitutional law (S1)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Archaic or dialectal simple past tense and past participle of the strong verb 'write' (descending from Old English 'wrāt' [past singular], 'writon' [past plural], and 'writen' [past participle], from 'wrītan' 'to write', PIE '*wrey-' / '*wrī-'), as well as an obsolete third-person singular present indicative form. In Modern English it is syntactically fossilized as a postpositive past participle in 'writ large' (attested from the 1640s, literally 'written in large letters', figuratively 'displayed on a magnified or unmistakable scale') and its antonym 'writ small'.",
+    "hindi": "Hindi has no single morphological verb participle corresponding to English 'writ' (S5); accordingly, the archaic finite past tense is translated with standard past-tense verb forms ('लिखा'), the literal archaic participle with the Sanskrit Tatsama past passive participle 'लिखित' (likhit, from root 'लिख्' + suffix '-क्त'), and the idiomatic postpositive construction 'writ large' periphrastically via invariant Tatsama participles/adjectives such as 'स्पष्ट रूप से अंकित' or 'व्यापक रूप में प्रकट'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "write",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive and intransitive (fossilized in Modern English as a postpositive past participle)",
+      "inflections": [
+        "writ"
+      ],
+      "syntactic_patterns": [
+        "NP + be/appear/remain + writ large (on/across + NP)",
+        "NP + writ large / writ small",
+        "Subject + writ + Object (archaic past tense)"
+      ]
+    },
+    "hindi": {
+      "lemma": "स्पष्ट रूप से अंकित",
+      "part_of_speech": [
+        "विशेषण पदबंध"
+      ],
+      "gender": "invariant (अविकारी कृदंत विशेषण 'अंकित' / 'प्रकट')",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अविकारी (invariable across gender and number; copula 'होना' inflects for subject agreement)",
+      "postpositions": [
+        "पर",
+        "में",
+        "के रूप में"
+      ]
+    }
+  },
+  "conceptual_analysis": "While nominal 'writ' (S1–S4) diverged early from the verbal paradigm of 'write', the strong past-participle stem 'writ' survived as a verb form into Early Modern English and became permanently fixed in rhetorical and philosophical prose through the idiom 'writ large' (from the 1640s, famously exemplified in Plato's analogy of the state as the individual soul 'writ large'). Because Hindi lacks an archaic double participle parallel to 'writ' vs. 'written', translators unpack the figurative scale and visibility semantics periphrastically rather than transferring the legal noun 'रिट'.",
+  "existing_usage": [
+    {
+      "term": "एकदम स्पष्ट / बड़े पैमाने पर स्पष्ट (writ large)",
+      "publication": "Shabdkosh English–Hindi Dictionary (entry: writ large)",
+      "author": "Shabdkosh",
+      "discipline": "Linguistics / Lexicography",
+      "context": "Defines 'writ large' as 'made more obvious or prominent' and links it to Hindi 'एकदम स्पष्ट'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ%20large/writ%20large-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Douglas Harper (Online Etymology Dictionary)",
+      "title": "Writ - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/writ",
+      "source_type": "Etymological reference",
+      "claim_supported": "Documents Old English 'wrītan' past-participle stem origin and 1640s figurative attestation of 'to be writ large'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins Publishers (Collins English Dictionary)",
+      "title": "WRIT definition in American and British English",
+      "url": "https://www.collinsdictionary.com/us/dictionary/english/writ",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Verifies 'writ' as archaic/dialectal past tense and past participle of 'write', surviving mainly in 'writ large'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster, Inc.",
+      "title": "Writ Definition & Meaning - Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/writ",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Attests 'writ' (entry 2 of 2) as past participle of 'write'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "writ large meaning in Hindi | writ large translation in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/writ%20large/writ%20large-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Defines 'writ large' as 'made more obvious or prominent'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Duties and Functions of the Commission",
+      "url": "https://cstt.education.gov.in/duties-and-functions-commission",
+      "source_type": "Official terminology commission portal",
+      "claim_supported": "Confirms no standalone CSTT entry exists for verbal 'writ' or 'writ large'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone entry in CSTT (cstt.education.gov.in / shabd.education.gov.in), Hindwi, or Hindi Shabdsagar maps verbal 'writ' or 'writ large' to a single standardized Hindi lexical headword",
+    "Parallel-corpus analysis of Hindi literary and philosophical translations (such as Plato's Republic) is needed to measure the distribution of 'स्पष्ट रूप से अंकित' vs. 'व्यापक रूप में प्रकट'",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-15",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-15",
+  "verification_status": "Draft"
+}
