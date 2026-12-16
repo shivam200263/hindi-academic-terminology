@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-026",
+  "sense_id": "HAT-026-S1",
+  "english_term": "indenture",
+  "discipline": [
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Conveyancing and Property Deeds",
+    "Contract and Registration Law",
+    "Stamp Duty Administration"
+  ],
+  "definition_english": "A binding bilateral written deed—historically prepared in counterparts and severed along an irregular edge for authentication—that transfers property interests, establishes a lease or mortgage, or records mutual covenants between parties.",
+  "definition_hindi": "संपत्ति-हितों के अंतरण, पट्टे या बंधक को प्रमाणित करने अथवा पक्षकारों के बीच पारस्परिक प्रसंविदाओं को अभिलिखित करने वाला एक औपचारिक, विधिक रूप से आबद्धकर द्विपक्षीय विलेख या लिखित करार।",
+  "preferred_hindi_equivalent": "विलेख",
+  "alternative_hindi_equivalents": [
+    "करार",
+    "पट्टा अनुबंध विलेख",
+    "करारनामा",
+    "दस्तावेज़"
+  ],
+  "english_lexical_cluster": [
+    "deed",
+    "conveyance",
+    "covenant",
+    "indenture of lease",
+    "indenture of mortgage",
+    "counterpart"
+  ],
+  "hindi_lexical_cluster": [
+    "विलेख",
+    "करार",
+    "पट्टा अनुबंध विलेख",
+    "करारनामा",
+    "दस्तावेज़",
+    "प्रसंविदा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "विलेख",
+      "transliteration": "vilekh",
+      "relationship": "Preferred (statutory and conveyancing standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in CSTT Glossary of Administrative Terms (2016, p. 171), CAG/GoI FORM-HBA ('THIS INDENTURE WITNESSETH' -> 'यह विलेख इस बात का साक्षी है'), and S3waas legal drafting glossaries"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "करार",
+      "transliteration": "karār",
+      "relationship": "Alternative (bilateral covenant)",
+      "semantic_accuracy": "High",
+      "usage_status": "Listed as first equivalent in CSTT Glossary of Administrative Terms (2016, p. 171) and attested in GoI FORM-HBA ('indenture of mortgage' -> 'बंधक करार'; 'Principal Indenture' -> 'मूल करार')"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "पट्टा अनुबंध विलेख",
+      "transliteration": "paṭṭā anubandh vilekh",
+      "relationship": "Contextual alternative (lease deed)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in registered bilingual e-Stamp lease instruments rendering 'INDENTURE OF LEASE'"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "करारनामा",
+      "transliteration": "karārnāmā",
+      "relationship": "Alternative (Perso-Arabic / traditional revenue register)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in bilingual dictionaries (Shabdkosh) and traditional revenue/stamp-duty practice"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "दस्तावेज़",
+      "transliteration": "dastāvez",
+      "relationship": "Alternative (broader hypernym)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Listed as third equivalent in CSTT Glossary of Administrative Terms (2016, p. 171); denotes any written legal document"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "विलेख",
+      "term_b": "करार",
+      "difference": "Even within the same Government of India FORM-HBA mortgage instrument, विलेख denotes the executed dispositive legal deed itself ('THIS INDENTURE WITNESSETH' -> 'यह विलेख इस बात का साक्षी है'), whereas करार emphasizes the underlying bilateral contractual covenant ('indenture of mortgage' -> 'बंधक करार'; 'Principal Indenture' -> 'मूल करार')."
+    },
+    {
+      "term_a": "विलेख",
+      "term_b": "दस्तावेज़",
+      "difference": "विलेख is a formal, high-register statutory and conveyancing term for a dispositive deed transferring or creating proprietary rights, whereas दस्तावेज़ is a broader general hypernym for any written document or record."
+    },
+    {
+      "term_a": "विलेख",
+      "term_b": "मांगपत्र",
+      "difference": "विलेख translates a legal conveyancing indenture (S1), whereas मांगपत्र (or अधियाचन) translates a supply or procurement indent (requisition order) and is a false friend."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun derived in Middle English ('endenture', 14th century) from Anglo-French 'endenture' and Old French 'endenteure', from 'endenter' ('to notch or give a serrated edge to', from 'en-' + 'dent' 'tooth', Latin 'dens'). The legal sense originated in the medieval conveyancing practice of writing duplicate deeds on a single sheet of parchment and cutting them apart along an irregular zigzag line so each party's counterpart could be authenticated by matching the indented edges.",
+    "hindi": "Tatsama masculine noun 'विलेख' (vilekh), formed from Sanskrit prefix 'वि-' (vi-) + root 'लिख्' (likh, 'to write, inscribe, incise') + suffix '-घञ्' (-a). Inflects as अकारान्त पुल्लिंग (direct singular and plural: विलेख; oblique singular: विलेख; oblique plural: विलेखों) and governs postpositions such as का, की, के, को, में, पर, and द्वारा (e.g., यह विलेख, इस विलेख द्वारा, विलेखों में). Competing equivalents include 'करार' (masculine Perso-Arabic noun, अकारान्त पुल्लिंग), 'करारनामा' (masculine Perso-Arabic compound, आकारान्त पुल्लिंग), and 'दस्तावेज़' (masculine Perso-Arabic noun with precomposed nukta ज़)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indenture",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "indentures",
+        "indenture's",
+        "indentures'"
+      ],
+      "syntactic_patterns": [
+        "this indenture witnesseth",
+        "by an indenture of mortgage/lease",
+        "execute/sign an indenture"
+      ]
+    },
+    "hindi": {
+      "lemma": "विलेख",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: विलेख; oblique singular: विलेख; oblique plural: विलेखों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "In property conveyancing, lease registration, and mortgage administration under Indian statutory and administrative practice (such as the Transfer of Property Act, 1882 and Indian Stamp Act, 1899), an 'indenture' (विलेख) is a formal bilateral deed executed by two or more parties to transfer property interests, secure loans, or record reciprocal covenants. Selecting 'विलेख' (or 'करार' when foregrounding the covenant) preserves statutory precision and prevents confusion with corporate bond trust indentures (S2), historical colonial labor contracts ('अनुबंध' / 'गिरमिट', S3), typographical/physical indentation ('दंतुरण' / 'हाशिया', S4), and supply requisition indents ('मांगपत्र', false friend).",
+  "existing_usage": [
+    {
+      "term": "करार / विलेख / दस्तावेज़",
+      "publication": "प्रशासनिक शब्दावली (Glossary of Administrative Terms)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT), Ministry of Human Resource Development",
+      "discipline": "Public Administration / Law",
+      "context": "Official CSTT glossary entry (2016, p. 171) listing 'indenture: 1. करार 2. विलेख 3. दस्तावेज़'",
+      "usage_type": "Official CSTT terminology",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf"
+    },
+    {
+      "term": "विलेख / करार",
+      "publication": "FORM No. 7 (FORM-HBA — Deed of Reconveyance of House Building Advance Mortgage)",
+      "author": "Comptroller and Auditor General of India / Government of India",
+      "discipline": "Law / Public Finance",
+      "context": "Bilingual statutory form translating 'THIS INDENTURE WITNESSETH' as 'यह विलेख इस बात का साक्षी है', 'by an indenture of mortgage' as 'बंधक करार द्वारा', and 'Principal Indenture' as 'मूल करार'",
+      "usage_type": "Official government conveyancing instrument",
+      "url": "https://cag.gov.in/uploads/media/FORM-HBA-0634cf022ca2692-36548991.pdf"
+    },
+    {
+      "term": "विलेख",
+      "publication": "Bilingual Legal Drafting Glossary (S3waas Portal)",
+      "author": "Government of India District Administration",
+      "discipline": "Law / Conveyancing",
+      "context": "Official bilingual drafting phrase 'now this indenture witnesseth : यह विलेख इस बात का साक्षी है'",
+      "usage_type": "Official government legal drafting",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/20250825485804577.pdf"
+    },
+    {
+      "term": "विलेख / पट्टा विलेख / अंतरण विलेख / बन्धक विलेख",
+      "publication": "विलेख पर स्टाम्प ड्यूटी कब प्रभार्य होती है (Indian Stamp Act, 1899 Guidance)",
+      "author": "Government of Uttar Pradesh / S3waas Portal",
+      "discipline": "Stamp Duty and Registration Law",
+      "context": "Official stamp-duty guidance using 'विलेख', 'पट्टा विलेख', 'अंतरण विलेख', and 'बन्धक विलेख' for conveyancing deeds",
+      "usage_type": "Official government stamp-duty guidance",
+      "url": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/02/202502261628501468.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), Ministry of Human Resource Development",
+      "title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, p. 171)",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Establishes official CSTT equivalents '1. करार 2. विलेख 3. दस्तावेज़' for 'indenture'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Comptroller and Auditor General of India / Government of India",
+      "title": "FORM No. 7 (FORM-HBA — Bilingual Mortgage Reconveyance Indenture)",
+      "url": "https://cag.gov.in/uploads/media/FORM-HBA-0634cf022ca2692-36548991.pdf",
+      "source_type": "Official government bilingual legal form",
+      "claim_supported": "Verifies 'विलेख' ('THIS INDENTURE WITNESSETH' -> 'यह विलेख इस बात का साक्षी है') and 'करार' ('indenture of mortgage' -> 'बंधक करार') in live Indian conveyancing usage",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Government of India (S3waas Portal)",
+      "title": "Bilingual Legal Drafting Phrases ('now this indenture witnesseth')",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/20250825485804577.pdf",
+      "source_type": "Official government bilingual glossary",
+      "claim_supported": "Confirms 'यह विलेख इस बात का साक्षी है' for 'now this indenture witnesseth'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Government of Uttar Pradesh (S3waas Portal)",
+      "title": "विलेख पर स्टाम्प ड्यूटी कब प्रभार्य होती है (Indian Stamp Act, 1899 Guidance)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s32d579dc29360d8bbfbb4aa541de5afa9/uploads/2025/02/202502261628501468.pdf",
+      "source_type": "Official government legal guidance",
+      "claim_supported": "Attests 'विलेख', 'पट्टा विलेख', 'अंतरण विलेख', and 'बन्धक विलेख' in property registration and stamp-duty administration",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "विलेख के हिंदी अर्थ | vilekh meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vilekh",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender ('स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग') of 'विलेख' while showing classical rather than modern statutory glosses",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Indenture - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/indenture",
+      "source_type": "Etymological reference",
+      "claim_supported": "Documents Middle English/Anglo-French 'endenture' and the medieval notched-parchment authentication origin of 'indenture'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice",
+      "title": "Legal Glossary / विधि शब्दावली (2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official legal glossary",
+      "claim_supported": "Confirms absence of standalone headword 'indenture' while distinguishing 'ad hoc indent' ('तदर्थ मांगपत्र')",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for legal, conveyancing, and administrative translation training"
+  },
+  "unresolved_questions": [
+    "Direct programmatic lookup inside CSTT Shabd portal (shabd.education.gov.in) once accessible to confirm whether specialized Law or Commerce tables add domain-specific sub-entries beyond the Administrative Glossary (2016, p. 171)",
+    "Direct headword inspection of 'विलेख' in Nagari Pracharini Sabha's Hindi Shabdsagar",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-16",
+  "verification_status": "Draft"
+}
