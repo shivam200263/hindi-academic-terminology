@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-026",
+  "sense_id": "HAT-026-S3",
+  "english_term": "indenture",
+  "discipline": [
+    "History",
+    "Labor Studies",
+    "Sociology"
+  ],
+  "subdiscipline": [
+    "Colonial Emigration and Diaspora History",
+    "Apprenticeship and Contract Labor",
+    "Labor Law History"
+  ],
+  "definition_english": "A fixed-term written contract obligating a worker, apprentice, or overseas migrant laborer to serve an employer under stipulated terms—commonly in exchange for training, an advance payment, or debt settlement—or the institutional labor system built upon such agreements.",
+  "definition_hindi": "किसी श्रमिक, प्रशिक्षु या प्रवासी मज़दूर को प्रशिक्षण, अग्रिम भुगतान या ऋण-शोधन के बदले निर्धारित अवधि तक नियोक्ता की सेवा करने के लिए आबद्ध करने वाला लिखित अनुबंध, अथवा ऐसे अनुबंधों पर आधारित ऐतिहासिक श्रम-प्रणाली।",
+  "preferred_hindi_equivalent": "अनुबंध",
+  "alternative_hindi_equivalents": [
+    "गिरमिट",
+    "इकरारनामा",
+    "शर्तनामा",
+    "करारबद्ध श्रम"
+  ],
+  "english_lexical_cluster": [
+    "indenture system",
+    "apprenticeship contract",
+    "bonded labor contract",
+    "indentured labor",
+    "articles of apprenticeship",
+    "service agreement"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुबंध",
+    "गिरमिट",
+    "इकरारनामा",
+    "शर्तनामा",
+    "करारबद्ध श्रम",
+    "गिरमिटिया प्रथा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "अनुबंध",
+      "transliteration": "anubandh",
+      "relationship": "Preferred (pedagogical and historiographical standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in NCERT Class 10 History textbook (India and the Contemporary World-II, Ch. 2: 'एग्रीमेंट (अनुबंध)') for the written labor contract underlying Indentured Labour"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "गिरमिट",
+      "transliteration": "girmiṭ",
+      "relationship": "Historical-diaspora specialized equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Directly verified in Hindwi dictionary ('वह पत्र जिसपर कुलियों से उन्हें उपनिवेशों में काम करने के लिये भेजने के समय हस्ताक्षर कराया जाता था') and NCERT/IGNOU diaspora historiography"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "इकरारनामा",
+      "transliteration": "ikrārnāmā",
+      "relationship": "Alternative (Perso-Arabic / historical contract register)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi as a direct gloss under both 'गिरमिट' and 'अनुबंध' for a written conditional agreement"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "शर्तनामा",
+      "transliteration": "śartnāmā",
+      "relationship": "Alternative (historical conditional-deed register)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi under 'गिरमिट' to highlight stipulated service conditions"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "करारबद्ध श्रम",
+      "transliteration": "karārbaddha śram",
+      "relationship": "Institutional labor-system compound (tentative CSTT reconstruction)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Reconstructed from font-corrupted 'indenture labour. 1. करारब ध- म 2. करारब ध मक' in CSTT Comprehensive Glossary: Agriculture Science Vol. XVII"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अनुबंध",
+      "term_b": "गिरमिट",
+      "difference": "अनुबंध is the neutral, standard Sanskrit-Hindi term used in modern textbooks (NCERT: 'एग्रीमेंट (अनुबंध)') and labor historiography for any fixed-term apprenticeship or labor contract, whereas गिरमिट (folk-etymological adaptation of English 'agreement') is a culturally marked historical term specifically denoting colonial emigration contracts signed by overseas Indian laborers (गिरमिटिया) and also denotes a carpenter's auger."
+    },
+    {
+      "term_a": "अनुबंध",
+      "term_b": "विलेख",
+      "difference": "अनुबंध (S3) denotes a binding bilateral labor or apprenticeship agreement obligating personal service over a fixed term, whereas विलेख (S1) denotes a formal statutory conveyancing deed transferring property interests, leases, or mortgages."
+    },
+    {
+      "term_a": "अनुबंध",
+      "term_b": "ढीठ कर्मचारी",
+      "difference": "अनुबंध (with गिरमिट or करारबद्ध श्रमिक for the worker) accurately translates colonial/apprenticeship indenture, whereas ढीठ कर्मचारी ('impudent/obstinate employee') is an erroneous bilingual dictionary mismatch for 'indentured servants'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable or uncountable common noun denoting either an individual fixed-term contract of apprenticeship or colonial service ('a five-year indenture', plural 'indentures') or the historical institution as a whole ('under indenture', 'the system of indenture'); derived via Middle English/Anglo-French 'endenture' from the medieval practice of cutting duplicate contracts along a notched line.",
+    "hindi": "Tatsama masculine noun 'अनुबंध' (anubandh), formed from Sanskrit prefix 'अनु-' (anu-, following/according to) + root 'बन्ध्' (bandh, to bind) + suffix '-घञ्' (-a). Inflects as अकारान्त पुल्लिंग (direct singular and plural: अनुबंध; oblique singular: अनुबंध; oblique plural: अनुबंधों) and governs postpositions such as का, की, के, को, में, पर, से, के तहत, and के अधीन. Culturally marked alternative 'गिरमिट' (girmiṭ) is a masculine noun (अकारान्त पुल्लिंग) originating as a Bhojpuri/Hindustani folk-etymological adaptation of English 'agreement' (while Hindwi notes Arabic-derived synonyms इकरारनामा and शर्तनामा) and collocates with verbs गिरमिट करना, गिरमिट लिखना, and गिरमिट होना."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indenture",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable and uncountable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "indentures",
+        "indenture's",
+        "indentures'"
+      ],
+      "syntactic_patterns": [
+        "under (a) written indenture",
+        "period/term of indenture",
+        "sign/serve an indenture",
+        "system of indenture"
+      ]
+    },
+    "hindi": {
+      "lemma": "अनुबंध",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक एवं भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग; verified in Hindwi for both 'अनुबंध' and 'गिरमिट')",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: अनुबंध; oblique singular: अनुबंध; oblique plural: अनुबंधों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "से",
+        "के तहत",
+        "के अधीन"
+      ]
+    }
+  },
+  "conceptual_analysis": "Following the abolition of slavery in the British Empire in 1833–1834 and throughout early modern apprenticeship practice, 'indenture' conceptualized a transitional, formally contractual regime of unfree or bounded labor in which a worker or apprentice traded a fixed number of years of service for passage, training, debt discharge, or subsistence. In Hindi, neutral academic discourse uses 'अनुबंध' (as in NCERT's 'एग्रीमेंट (अनुबंध)'), while Indian diaspora historiography preserves the vernacularized historical term 'गिरमिट' alongside Perso-Arabic 'इकरारनामा'.",
+  "existing_usage": [
+    {
+      "term": "एग्रीमेंट (अनुबंध) / गिरमिट",
+      "publication": "भारत और समकालीन विश्व-2 (कक्षा 10 इतिहास पाठ्यपुस्तक, अध्याय 2: भारत में राष्ट्रवाद)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "History / Education",
+      "context": "Explains Indentured Labour in Fiji, Guyana, and the West Indies: 'उन्हें एक एग्रीमेंट (अनुबंध) के तहत ले जाया जाता था। बाद में इसी एग्रीमेंट को ये मज़दूर गिरमिट कहने लगे जिससे आगे चलकर इन मज़दूरों को गिरमिटिया मजदूर कहा जाने लगा। अंग्रेज़ी में इन्हें Indentured Labour कहा जाता है।'",
+      "usage_type": "Official national textbook",
+      "url": "https://ncert.nic.in/textbook/pdf/jhss302.pdf"
+    },
+    {
+      "term": "गिरमिट / इकरारनामा / शर्तनामा",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography / Colonial History",
+      "context": "Tags 'गिरमिट' as 'संज्ञा, पुल्लिंग' and defines Sense 2 as 'वह पत्र जिसमें किसी प्रकार की शर्त लिखी हो; विशेषतः वह पत्र जिसपर कुलियों से उन्हें उपनिवेशों में काम करने के लिये भेजने के समय हस्ताक्षर कराया जाता था, इकरारनामा, शर्तनामा'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-girmit"
+    },
+    {
+      "term": "अनुबंध",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'अनुबंध' as 'स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग' and defines it as 'कोई काम करने के लिए दो या कई पक्षों में होने वाला निश्चय, समझौता, संविदा, क़रार, इक़रारनामा; वह लेखन या दस्तावेज़ जिसमें समझौता लिखा हो'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anubandh"
+    },
+    {
+      "term": "गिरमिटिया",
+      "publication": "इकाई 20: महिलाएँ तथा श्रम / इकाई 3: गिरमिटिया देशों का प्रवासी भारतीय साहित्य",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Diaspora Studies / History",
+      "context": "University courseware documenting Indian indentured diaspora history in Mauritius, Fiji, Suriname, Guyana, and Trinidad",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/103348/1/Unit-3.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "भारत और समकालीन विश्व-2 (Class 10 History Textbook, Chapter 2: भारत में राष्ट्रवाद)",
+      "url": "https://ncert.nic.in/textbook/pdf/jhss302.pdf",
+      "source_type": "Official national textbook",
+      "claim_supported": "Attests 'एग्रीमेंट (अनुबंध)' and 'गिरमिट' / 'गिरमिटिया मजदूर' for 'Indentured Labour' in Indian historical pedagogy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "गिरमिट के हिंदी अर्थ | girmiT meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-girmit",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender (संज्ञा, पुल्लिंग), colonial labor-contract definition, synonyms 'इकरारनामा, शर्तनामा', and verbal collocations of 'गिरमिट'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अनुबंध के हिंदी अर्थ | anubandh meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anubandh",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender (संज्ञा, पुल्लिंग) of 'अनुबंध'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 3: गिरमिटिया देशों का प्रवासी भारतीय साहित्य",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/103348/1/Unit-3.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests academic currency of 'गिरमिटिया' historiography in Indian higher education",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Comprehensive Glossary: Volume-XVII (Agriculture Science)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Search-indexed extract contains font-corrupted 'indenture labour. 1. करारब ध- म 2. करारब ध मक' (tentatively reconstructed as करारबद्ध-श्रम / करारबद्ध श्रमिक)",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for history, diaspora studies, and social-science translation training"
+  },
+  "unresolved_questions": [
+    "Visual glyph confirmation of the font-corrupted 'indenture labour' entry in CSTT Comprehensive Glossary: Volume-XVII (Agriculture Science) and direct lookup on shabd.education.gov.in once accessible",
+    "Direct headword inspection of 'अनुबंध' and 'गिरमिट' in Nagari Pracharini Sabha's Hindi Shabdsagar",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-16",
+  "verification_status": "Draft"
+}
