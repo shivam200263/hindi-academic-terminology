@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-026",
+  "sense_id": "HAT-026-S5",
+  "english_term": "indenture",
+  "discipline": [
+    "History",
+    "Labor Studies",
+    "Law"
+  ],
+  "subdiscipline": [
+    "Apprenticeship and Guild History",
+    "Colonial Emigration and Diaspora Studies",
+    "Contractual Labor History"
+  ],
+  "definition_english": "To obligate an apprentice, servant, or laborer to fixed-term service by executing a written indenture, occurring in modern English chiefly in the participial adjective indentured.",
+  "definition_hindi": "किसी प्रशिक्षु, सेवक या श्रमिक को लिखित करार या अनुबंध द्वारा निश्चित अवधि की सेवा के लिए आबद्ध करना (आधुनिक अंग्रेज़ी में मुख्यतः indentured विशेषण के रूप में प्रयुक्त)।",
+  "preferred_hindi_equivalent": "अनुबंधित करना",
+  "alternative_hindi_equivalents": [
+    "करारबद्ध करना",
+    "आबद्ध करना",
+    "अनुबंधित"
+  ],
+  "english_lexical_cluster": [
+    "bind by contract",
+    "apprentice",
+    "article",
+    "indentured",
+    "enlist",
+    "obligate"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुबंधित करना",
+    "करारबद्ध करना",
+    "आबद्ध करना",
+    "अनुबंधित",
+    "करारबद्ध",
+    "गिरमिटिया"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "अनुबंधित करना",
+      "transliteration": "anubandhit karnā",
+      "relationship": "Preferred (productive conjunct verb and participial base)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested through participial 'अनुबंधित' in JNU ('अनुबंधित (श्रमिक) प्रवासन') and Hindwi ('जिसके संबंध में कोई अनुबंध या समझौता हुआ हो')"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "करारबद्ध करना",
+      "transliteration": "karārbaddha karnā",
+      "relationship": "Alternative (formal contractual binding verb)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi under 'bind' and corroborated via participial 'करारबद्ध श्रमिक' in IGNOU eGyanKosh (Unit-7)"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "आबद्ध करना",
+      "transliteration": "ābaddha karnā",
+      "relationship": "Alternative (high-register legal binding verb)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Standard statutory-register Hindi verb for legally binding a party to service obligations"
+    },
+    {
+      "english_term": "indentured",
+      "hindi_equivalent": "अनुबंधित",
+      "transliteration": "anubandhit",
+      "relationship": "Participial adjective equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Directly verified in JNU symposium notice ('Indentured Migration' -> 'अनुबंधित (श्रमिक) प्रवासन') and Hindwi dictionary"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अनुबंधित करना",
+      "term_b": "करारबद्ध करना",
+      "difference": "अनुबंधित करना (from Sanskrit अनुबंध + -इत) is the standard, widely used academic and pedagogical verb/participial stem in modern Indian universities (e.g., JNU: 'अनुबंधित प्रवासन'), whereas करारबद्ध करना (combining Perso-Arabic करार with Sanskrit -बद्ध) carries a slightly denser statutory-historical tone (as in IGNOU's 'करारबद्ध श्रमिक')."
+    },
+    {
+      "term_a": "अनुबंधित",
+      "term_b": "गिरमिटिया",
+      "difference": "अनुबंधित is a neutral, general participial adjective applicable to both European/guild apprentices and colonial contract laborers, whereas गिरमिटिया is a culturally and historically specialized adjective/noun restricted to overseas Indian colonial contract workers."
+    },
+    {
+      "term_a": "अनुबंधित",
+      "term_b": "ढीठ कर्मचारी",
+      "difference": "अनुबंधित (or करारबद्ध) accurately renders 'indentured' (bound by a written service contract), whereas ढीठ कर्मचारी ('impudent/obstinate employee') is a severe bilingual dictionary error found in Shabdkosh search extracts."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Transitive verb (inflections: 'indenture', 'indentures', 'indentured', 'indenturing') converted from the Middle English/Anglo-French legal noun 'endenture' (notched bilateral deed). Takes a human direct object ('to indenture an apprentice or servant', often with 'to' + master/estate or 'for' + duration), and occurs in contemporary English predominantly in the participial adjective 'indentured' ('indentured servant', 'indentured labor', 'indentured migration').",
+    "hindi": "Transitive conjunct verb 'अनुबंधित करना' (anubandhit karnā), formed from the Sanskrit Tatsama participial adjective 'अनुबंधित' (anubandhit: prefix 'अनु-' + root 'बन्ध्' + suffix '-घञ्' + adjectival suffix '-इत') + light verb 'करना' (karnā). In active finite clauses, the light verb 'करना' inflects for tense, aspect, and gender-number agreement (e.g., 'ने ... को अनुबंधित किया', 'अनुबंधित करता है', 'अनुबंधित करते थे'), while in attributive or passive-participial contexts 'अनुबंधित' remains invariant across gender and number ('अनुबंधित श्रमिक', 'अनुबंधित किया जाता था'). Alternative 'करारबद्ध करना' follows the same conjunct-verb syntax."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indenture",
+      "part_of_speech": [
+        "verb",
+        "adjective"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "indenture",
+        "indentures",
+        "indentured",
+        "indenturing"
+      ],
+      "syntactic_patterns": [
+        "to indenture + human NP (+ to NP / as NP / for duration)",
+        "be indentured to + NP",
+        "indentured + servant/laborer/apprentice/migration"
+      ]
+    },
+    "hindi": {
+      "lemma": "अनुबंधित करना",
+      "part_of_speech": [
+        "सकर्मक संयुक्त क्रिया",
+        "कृदंत विशेषण"
+      ],
+      "transitivity": "सकर्मक (transitive conjunct verb governing को-marked human object)",
+      "gender": "participial base 'अनुबंधित' is invariant (अविकारी विशेषण); light verb 'करना' inflects for masculine/feminine agreement",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "व्यंजनान्त अविकारी विशेषण 'अनुबंधित' + सकर्मक क्रिया 'करना' (किया / की / किए / करता है / करते थे)",
+      "postpositions": [
+        "को",
+        "के लिए",
+        "के अधीन",
+        "के तहत",
+        "के रूप में",
+        "में"
+      ]
+    }
+  },
+  "conceptual_analysis": "Verbal 'indenture' denotes the formal legal act of placing an apprentice, servant, or migrant worker under a binding fixed-term service contract—a foundational mechanism of early modern craft guilds and nineteenth-century post-emancipation colonial labor recruitment. In Hindi, translating the finite verb requires a transitive conjunct construction ('अनुबंधित करना' or 'करारबद्ध करना'), while translating the far more frequent participial adjective 'indentured' uses the invariant adjective 'अनुबंधित' (or 'करारबद्ध' / 'गिरमिटिया' in colonial diaspora contexts).",
+  "existing_usage": [
+    {
+      "term": "अनुबंधित (श्रमिक)",
+      "publication": "Online International Symposium: Indentured Migration in 19-20th Century from India",
+      "author": "Centre of Indian Languages, School of Language, Literature and Culture Studies (SLL&CS), Jawaharlal Nehru University (JNU)",
+      "discipline": "Diaspora Studies / History",
+      "context": "Official bilingual academic event announcement rendering 'Indentured Migration in 19-20th Century from India' as '19-20 वीं सदी में भारत से अनुबंधित (श्रमिक) प्रवासन'",
+      "usage_type": "University academic prose",
+      "url": "https://www.jnu.ac.in/node/159898361"
+    },
+    {
+      "term": "करारबद्ध श्रमिक, गिरमिटिया मजदूर",
+      "publication": "इकाई 7: विभिन्न प्रयुक्ति क्षेत्रों की पारिभाषिक शब्दावली (PGDT Courseware)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Translation Studies / Labor History",
+      "context": "University translation-studies glossary mapping 'Indentured Labour' to 'करारबद्ध श्रमिक, गिरमिटिया मजदूर'",
+      "usage_type": "University academic prose",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91647/1/Unit-7.pdf"
+    },
+    {
+      "term": "अनुबंधित",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'अनुबंधित' as 'शब्दभेद : विशेषण' and defines it as 'जिसके संबंध में कोई अनुबंध या समझौता हुआ हो'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anubandhit"
+    },
+    {
+      "term": "करारबद्ध करना",
+      "publication": "Hindwi Bilingual Dictionary (हिन्दवी डिक्शनरी)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Attests transitive conjunct verb 'करारबद्ध करना' under 'bind'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-bind-2"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Jawaharlal Nehru University (Centre of Indian Languages, SLL&CS)",
+      "title": "Indentured Migration in 19-20th Century from India / 19-20 वीं सदी में भारत से अनुबंधित (श्रमिक) प्रवासन",
+      "url": "https://www.jnu.ac.in/node/159898361",
+      "source_type": "University academic publication",
+      "claim_supported": "Attests 'अनुबंधित (श्रमिक)' for 'Indentured' in Indian higher-education terminology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 7: विभिन्न प्रयुक्ति क्षेत्रों की पारिभाषिक शब्दावली",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91647/1/Unit-7.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'करारबद्ध श्रमिक, गिरमिटिया मजदूर' for 'Indentured Labour' in translation pedagogy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अनुबंधित के हिंदी अर्थ | anuba.ndhit meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anubandhit",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies adjectival category ('शब्दभेद : विशेषण') and contractual definition of 'अनुबंधित'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "bind meaning in Hindi | bind के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-bind-2",
+      "source_type": "Bilingual Hindi dictionary",
+      "claim_supported": "Verifies transitive conjunct verb 'करारबद्ध करना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, p. 171)",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Confirms CSTT lists nominal 'indenture' (p. 171) without a separate verbal headword 'indenture (v.)'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for history, labor studies, and legal-historical translation training"
+  },
+  "unresolved_questions": [
+    "Direct lookup in CSTT History and Sociology tables on shabd.education.gov.in once accessible to confirm whether 'indenture (v.)' or 'indentured' has a dedicated CSTT headword",
+    "Corpus frequency comparison of 'अनुबंधित करना' vs. 'करारबद्ध करना' in Indian historical and legal-historical prose",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-16",
+  "verification_status": "Draft"
+}
