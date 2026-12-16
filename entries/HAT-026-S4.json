@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-026",
+  "sense_id": "HAT-026-S4",
+  "english_term": "indenture",
+  "discipline": [
+    "Typography and Publishing",
+    "Geography",
+    "Mechanical Engineering"
+  ],
+  "subdiscipline": [
+    "Page Layout and Typesetting",
+    "Coastal Geomorphology",
+    "Surface Metrology and Materials Testing"
+  ],
+  "definition_english": "The blank inward offset separating a page margin from the opening of a line of text, or a notched or concave indentation along an edge, surface, or coastline.",
+  "definition_hindi": "पृष्ठ के हाशिये और पंक्ति के आरंभिक पाठ के बीच छोड़ा गया रिक्त अंतराल, अथवा किसी सतह, किनारे या तटरेखा में बना दंतुर कटाव या अवतल मोड़।",
+  "preferred_hindi_equivalent": "दंतुरण",
+  "alternative_hindi_equivalents": [
+    "हाशिया",
+    "दूरारंभ",
+    "दंतुर कटाव",
+    "अंतःकोटि"
+  ],
+  "english_lexical_cluster": [
+    "indentation",
+    "indent",
+    "indention",
+    "notch",
+    "concave recess",
+    "margin offset"
+  ],
+  "hindi_lexical_cluster": [
+    "दंतुरण",
+    "हाशिया",
+    "दूरारंभ",
+    "दंतुर कटाव",
+    "अंतःकोटि",
+    "दंतुरित तट"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "दंतुरण",
+      "transliteration": "danturan",
+      "relationship": "Preferred (physical contour, notched edge, and surface indentation)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in CSTT Comprehensive Glossary: Engineering Vol. XV ('indentation: दंतुरण') and ISRO/VSSC & BARC technical usage"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "हाशिया",
+      "transliteration": "hāśiyā",
+      "relationship": "Contextual alternative (page margin and typographic offset)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh under 'indent' and verified in Hindwi as masculine noun denoting page margin/border"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "दूरारंभ",
+      "transliteration": "dūrārambh",
+      "relationship": "Contextual alternative (typographic line-start offset)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in CSTT Glossary of Administrative Terms (2016, p. 171: 'indented paragraph -> दूरारंभ पैरा') and S3waas administrative glossaries"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "दंतुर कटाव",
+      "transliteration": "dantur kaṭāv",
+      "relationship": "Alternative (descriptive compound for notched/coastal indentation)",
+      "semantic_accuracy": "High",
+      "usage_status": "Aligns with NCERT Geography's 'दंतुरित तटरेखा' (indented coastline) and descriptive geomorphological Hindi"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "अंतःकोटि",
+      "transliteration": "antaḥkoṭi",
+      "relationship": "Alternative (technical/mathematical offset)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh under 'indent'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "दंतुरण",
+      "term_b": "हाशिया",
+      "difference": "दंतुरण (from Sanskrit दन्त, 'tooth') denotes a notched, serrated, or concave physical indentation on a surface, edge, or coastline (as well as typographic indenting by extension), whereas हाशिया (Perso-Arabic) specifically denotes the blank border or margin surrounding a printed or written page."
+    },
+    {
+      "term_a": "दंतुरण",
+      "term_b": "दूरारंभ",
+      "difference": "दंतुरण covers both physical/coastal indentations and typographic indentation generally, whereas दूरारंभ ('distant start', CSTT: 'indented paragraph -> दूरारंभ पैरा') is restricted to setting the opening line of a paragraph inward from the margin."
+    },
+    {
+      "term_a": "दंतुरण",
+      "term_b": "मांगपत्र",
+      "difference": "दंतुरण translates physical or typographic indentation/indenture (S4), whereas मांगपत्र translates a commercial or administrative supply requisition ('indent', CSTT Administrative Glossary p. 171) and is a false friend."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun overlapping semantically with 'indentation' and 'indent' (derived via Anglo-French 'endenture' and Old French 'endenteure' from 'endenter', 'to notch or give a serrated edge to', from Latin 'dens', 'tooth'). While modern English predominantly uses 'indentation' or 'indent' for typographic line offsets and physical/coastal notches, 'indenture' preserves both senses in lexical and literary usage; inflects regularly as 'indentures'.",
+    "hindi": "Tatsama noun 'दंतुरण' (danturan), derived from Sanskrit 'दन्तुर' (dantura, 'toothed, notched, uneven', from 'दन्त' danta 'tooth' + '-उर' -ura) + nominalizing suffix '-अन' (-ana, realized as '-अण' after retroflex 'र'). In monolingual lexicography (Hindwi), 'दंतुरण' is explicitly tagged as feminine ('संज्ञा, स्त्रीलिंग', direct singular/plural: दंतुरण, oblique plural: दंतुरणों), whereas in technical engineering prose (e.g., BARC/VSSC) it frequently behaves as an invariant masculine/neuter action noun ('दंतुरण करता है' / 'दंतुरण युक्त'). Typographic alternative 'हाशिया' is a Perso-Arabic masculine noun (आकारान्त पुल्लिंग, oblique: हाशिये), and 'दूरारंभ' is a Sanskrit masculine compound (अकारान्त पुल्लिंग)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indenture",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "indentures",
+        "indenture's",
+        "indentures'"
+      ],
+      "syntactic_patterns": [
+        "first-line / paragraph indenture",
+        "an indenture in/along the coastline",
+        "circular/shallow indenture on a surface"
+      ]
+    },
+    "hindi": {
+      "lemma": "दंतुरण",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक एवं जातिवाचक संज्ञा",
+      "gender": "feminine in Hindwi lexicography (स्त्रीलिंग); invariant masculine agreement also attested in technical engineering prose (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "व्यंजनान्त (direct singular & plural: दंतुरण; oblique singular: दंतुरण; oblique plural: दंतुरणों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "से",
+        "के साथ"
+      ]
+    }
+  },
+  "conceptual_analysis": "Sense 4 preserves the concrete physical geometry underlying the etymology of 'indenture' (notched/toothed indentation): in publishing and word processing, it denotes the inward horizontal offset of a line from the page margin; in geomorphology and engineering, it denotes a concave notch, bay, or depression cut into a coastline, edge, or material surface. Hindi separates these two subdomains cleanly using 'दंतुरण' (and 'दंतुरित' for coastal geomorphology) for physical/structural notches and 'हाशिया' or 'दूरारंभ' for page-layout offsets.",
+  "existing_usage": [
+    {
+      "term": "दंतुरण",
+      "publication": "बृहत् पारिभाषिक शब्द-संग्रह : इंजीनियरी (Comprehensive Glossary: Engineering Vol. XV)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Mechanical Engineering / Metrology",
+      "context": "Official CSTT glossary mapping 'indentation' to 'दंतुरण' (and 'indentation hardness' to 'दंतुरण कठोरता')",
+      "usage_type": "Official CSTT terminology",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf"
+    },
+    {
+      "term": "दूरारंभ पैरा",
+      "publication": "प्रशासनिक शब्दावली (Glossary of Administrative Terms, 2016, p. 171)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Typography / Office Administration",
+      "context": "Official CSTT glossary entry mapping 'indented paragraph' to 'दूरारंभ पैरा'",
+      "usage_type": "Official CSTT terminology",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf"
+    },
+    {
+      "term": "दंतुरित (indented)",
+      "publication": "भारत : लोग और अर्थव्यवस्था (कक्षा 12 भूगोल पाठ्यपुस्तक, अध्याय 4)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Geography",
+      "context": "Describes coastal indentations: 'कुछ राज्यों में समुद्र तट बहुत दंतुरित (indented) है।'",
+      "usage_type": "Official national textbook",
+      "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf"
+    },
+    {
+      "term": "दंतुरण / Indentation",
+      "publication": "Technical Recruitment Question Paper (Heat Treatment)",
+      "author": "Vikram Sarabhai Space Centre (VSSC), ISRO",
+      "discipline": "Materials Engineering",
+      "context": "Bilingual technical question aligning 'Indentation' with 'दंतुरण'",
+      "usage_type": "Official government technical text",
+      "url": "https://www.vssc.gov.in/images/QUESTIONPAPERS/2019QuestionPapers/tech.b[frgr%20&heat%20tretr]-1260.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Comprehensive Glossary: Engineering Vol. XV (बृहत् पारिभाषिक शब्द-संग्रह : इंजीनियरी)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Establishes 'दंतुरण' for 'indentation' in engineering and surface metrology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, p. 171)",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Verifies 'दूरारंभ पैरा' for 'indented paragraph' while distinguishing supply-order 'indent' ('मांगपत्र, इन्डेंट')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "भारत : लोग और अर्थव्यवस्था (Class 12 Geography Textbook, Chapter 4)",
+      "url": "https://ncert.nic.in/textbook/pdf/lhgy204.pdf",
+      "source_type": "Official national textbook",
+      "claim_supported": "Attests 'दंतुरित (indented)' for coastal indentations in Indian geographical pedagogy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "दंतुरण के हिंदी अर्थ | danturaN meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-danturan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies grammatical category and feminine gender tag ('शब्दभेद : संज्ञा, स्त्रीलिंग') of 'दंतुरण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "हाशिया के हिंदी अर्थ | haashiyaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-haashiyaa-1",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender ('संज्ञा पुल्लिंग') and page-margin definition of 'हाशिया'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for technical, geographical, and editorial translation training"
+  },
+  "unresolved_questions": [
+    "Direct lookup in CSTT Geography and Computer Science/Typography tables on shabd.education.gov.in once accessible to confirm standardized equivalents for 'indention' and 'coastal indentation'",
+    "Grammatical gender standardization of 'दंतुरण' (feminine in Hindwi vs. invariant masculine in technical engineering prose) in CSTT style guides",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-16",
+  "verification_status": "Draft"
+}
