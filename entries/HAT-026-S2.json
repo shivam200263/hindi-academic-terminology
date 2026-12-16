@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-026",
+  "sense_id": "HAT-026-S2",
+  "english_term": "indenture",
+  "discipline": [
+    "Finance",
+    "Corporate Law"
+  ],
+  "subdiscipline": [
+    "Corporate Debt and Bond Markets",
+    "Debt Governance and Trusteeship",
+    "Securities Regulation"
+  ],
+  "definition_english": "A formal written debt contract or trust instrument executed between a bond issuer and bondholders—often administered through an indenture trustee—governing the terms and obligations of the debt.",
+  "definition_hindi": "बांड जारीकर्ता और बांडधारकों के बीच (प्रायः किसी न्यासी के माध्यम से) निष्पादित ऐसा औपचारिक लिखित ऋण-करार या न्यास-लिखत, जिसमें ऋण की शर्तें और दायित्व निर्धारित रहते हैं।",
+  "preferred_hindi_equivalent": "न्यास विलेख",
+  "alternative_hindi_equivalents": [
+    "ऋण-करार",
+    "ट्रस्ट इन्डेन्चर",
+    "न्यास-लिखत"
+  ],
+  "english_lexical_cluster": [
+    "trust indenture",
+    "bond indenture",
+    "debenture trust deed",
+    "indenture trustee",
+    "bond covenant",
+    "debt instrument"
+  ],
+  "hindi_lexical_cluster": [
+    "न्यास विलेख",
+    "ऋण-करार",
+    "ट्रस्ट इन्डेन्चर",
+    "न्यास-लिखत",
+    "डिबेंचर न्यासी",
+    "ऋण प्रसंविदा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "न्यास विलेख",
+      "transliteration": "nyās vilekh",
+      "relationship": "Preferred (Indian securities and corporate trust standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Codified in Gazette of India / SEBI (Debenture Trustees) Regulations for the trust deed executed between a debt-issuing body corporate and trustees for debenture/bond holders"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "ऋण-करार",
+      "transliteration": "ṛṇ-karār",
+      "relationship": "Alternative (bilateral debt-contract focus)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in financial-legal Hindi prose when foregrounding the contractual debt terms between issuer and bondholders"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "ट्रस्ट इन्डेन्चर",
+      "transliteration": "ṭrasṭ inḍenchar",
+      "relationship": "Alternative (phonetic loanword for Anglo-American trust indentures)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh for 'trust indenture'; used in comparative international bond-market contexts"
+    },
+    {
+      "english_term": "indenture",
+      "hindi_equivalent": "न्यास-लिखत",
+      "transliteration": "nyās-likhat",
+      "relationship": "Alternative (statutory instrument variant)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Indian Trust Act and statutory Hindi drafting alongside 'न्यास विलेख'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "न्यास विलेख",
+      "term_b": "ऋण-करार",
+      "difference": "न्यास विलेख aligns with Indian securities and company law (SEBI Debenture Trustee Regulations and Companies Act, 2013), where corporate bond/debenture issues are governed through a trust deed administered by a trustee, whereas ऋण-करार emphasizes the substantive debt agreement between issuer and bondholders."
+    },
+    {
+      "term_a": "न्यास विलेख",
+      "term_b": "ट्रस्ट इन्डेन्चर",
+      "difference": "न्यास विलेख is the native Sanskrit-Hindi statutory and institutional equivalent used in Indian regulatory filings, whereas ट्रस्ट इन्डेन्चर (Shabdkosh) is an unassimilated phonetic transliteration reserved for comparative references to US/foreign bond indentures."
+    },
+    {
+      "term_a": "न्यास विलेख",
+      "term_b": "क्षतिपूर्ति न्यासी",
+      "difference": "न्यास विलेख denotes the debt/trust instrument governing bondholders' rights, whereas क्षतिपूर्ति न्यासी ('indemnity trustee') is a severe bilingual dictionary error conflating 'indenture' with 'indemnity' (क्षतिपूर्ति)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun specialized in corporate finance and securities law (chiefly in the compounds 'bond indenture', 'trust indenture', and 'indenture trustee') from the medieval conveyancing sense of 'indenture' (Anglo-French 'endenture', notched duplicate deed), denoting the master contract governing a debt issue; inflects regularly as 'indentures'.",
+    "hindi": "Tatsama masculine tatpurusha compound 'न्यास विलेख' (nyās vilekh), combining 'न्यास' (nyāsa: नि + √अस् + घञ्, trust/deposit, masculine) + 'विलेख' (vilekh: वि + √लिख् + घञ्, formal deed/instrument, masculine). Inflects as अकारान्त पुल्लिंग (direct singular and plural: न्यास विलेख; oblique singular: न्यास विलेख; oblique plural: न्यास विलेखों) and governs postpositions such as का, की, के, को, में, पर, द्वारा, and के अधीन. Alternative 'ऋण-करार' is likewise अकारान्त पुल्लिंग."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indenture",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "indentures",
+        "indenture's",
+        "indentures'"
+      ],
+      "syntactic_patterns": [
+        "bond/trust indenture",
+        "indenture trustee",
+        "covenants under/in the indenture"
+      ]
+    },
+    "hindi": {
+      "lemma": "न्यास विलेख",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: न्यास विलेख; oblique singular: न्यास विलेख; oblique plural: न्यास विलेखों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "द्वारा",
+        "के अधीन"
+      ]
+    }
+  },
+  "conceptual_analysis": "In international and Anglo-American capital markets, a 'bond indenture' or 'trust indenture' is the master legal contract between a bond issuer and bondholders—administered by an indenture trustee—that sets interest rates, maturity dates, collateral, and protective covenants. In Indian corporate debt governance (Companies Act, 2013 and SEBI Debenture Trustee / Non-Convertible Securities Regulations), the same legal institution is codified as a debenture trust deed ('न्यास विलेख'), making 'न्यास विलेख' (or 'ऋण-करार' when highlighting the debt contract itself) the natural institutional equivalent in Hindi.",
+  "existing_usage": [
+    {
+      "term": "न्यास विलेख",
+      "publication": "भारतीय प्रतिभूति और विनिमय बोर्ड (डिबेंचर न्यासी) (संशोधन) विनियम, 2006 / Gazette of India",
+      "author": "Securities and Exchange Board of India (SEBI)",
+      "discipline": "Corporate Law / Securities Regulation",
+      "context": "Defines 'न्यास विलेख' ('trust deed') as the deed executed by a body corporate in favour of trustees ('डिबेंचर न्यासी') for the benefit of debenture holders",
+      "usage_type": "Official statutory regulation",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2017/1511172465593.pdf"
+    },
+    {
+      "term": "ट्रस्ट डीड / डिबेंचर ट्रस्टी",
+      "publication": "SEBI (LODR) Regulations, 2015 — Regulation 57(2) Compliance Undertaking",
+      "author": "Small Industries Development Bank of India (SIDBI)",
+      "discipline": "Corporate Debt and Bond Markets",
+      "context": "Bilingual debt-listing filing rendering 'in terms of Trust Deed executed with Trustees' as 'न्यासियों के साथ निष्पादित ट्रस्ट डीड के संदर्भ में'",
+      "usage_type": "Official financial institution filing",
+      "url": "https://www.sidbi.in/uploads/disclosure/Regulation57-2.pdf"
+    },
+    {
+      "term": "ट्रस्ट इन्डेन्चर",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / Finance",
+      "context": "Lists phonetic transliteration 'ट्रस्ट इन्डेन्चर' for 'trust indenture'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/trust%20indenture/trust%20indenture-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Securities and Exchange Board of India (SEBI)",
+      "title": "भारतीय प्रतिभूति और विनिमय बोर्ड (डिबेंचर न्यासी) (संशोधन) विनियम, 2006 (Gazette of India)",
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2017/1511172465593.pdf",
+      "source_type": "Official statutory regulation",
+      "claim_supported": "Codifies 'न्यास विलेख' and 'डिबेंचर न्यासी' in Indian corporate debt trusteeship law",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Small Industries Development Bank of India (SIDBI)",
+      "title": "Regulation 57(2) SEBI Listing Regulations Bilingual Compliance Certificate",
+      "url": "https://www.sidbi.in/uploads/disclosure/Regulation57-2.pdf",
+      "source_type": "Official financial institution disclosure",
+      "claim_supported": "Attests bilingual debt-governance usage ('ट्रस्ट डीड' / 'डिबेंचर ट्रस्टी') in NSE debt listings",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्यास के हिंदी अर्थ | nyaas meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaas",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender ('स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग') of 'न्यास'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "trust indenture meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/trust%20indenture/trust%20indenture-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Records phonetic transliteration 'ट्रस्ट इन्डेन्चर' for 'trust indenture'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, p. 171)",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Lists general 'indenture: 1. करार 2. विलेख 3. दस्तावेज़' without a separate corporate bond sub-entry",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": "Ready for TM ingestion"
+  },
+  "nlp_metadata": {
+    "status": "Ready for WSD and term-checking evaluation"
+  },
+  "educational_metadata": {
+    "status": "Suitable for corporate finance, securities law, and financial translation training"
+  },
+  "unresolved_questions": [
+    "Direct lookup in CSTT Commerce/Banking tables on shabd.education.gov.in once accessible to confirm whether a specialized equivalent is listed for 'bond indenture' or 'trust indenture'",
+    "Direct headword inspection of 'न्यास' and 'विलेख' in Nagari Pracharini Sabha's Hindi Shabdsagar",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-16",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-16",
+  "verification_status": "Draft"
+}
