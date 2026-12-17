@@ -1,0 +1,421 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-027",
+ "sense_id": "HAT-027-S3",
+ "english_term": "recede",
+ "discipline": [
+  "Psychology",
+  "Economics",
+  "Public Policy"
+ ],
+ "subdiscipline": [
+  "Cognitive and Memory Studies",
+  "Sensory Perception",
+  "Risk and Epidemiological Discourse",
+  "Financial and Policy Discourse"
+ ],
+ "definition_english": "To become progressively fainter, dimmer, weaker, smaller, or less urgent over time in perception, memory, numerical magnitude, intensity, or risk.",
+ "definition_hindi": "समय के साथ अनुभूति, स्मृति, संख्यात्मक परिमाण, तीव्रता या जोखिम में क्रमिक रूप से अधिक धुँधला, क्षीण, कम अथवा कम अत्यावश्यक होते जाना।",
+ "preferred_hindi_equivalent": "धुँधला पड़ना",
+ "alternative_hindi_equivalents": [
+  "कम होना",
+  "घटना",
+  "हटना",
+  "फीका पड़ना"
+ ],
+ "english_lexical_cluster": [
+  "fade",
+  "dim",
+  "grow faint",
+  "diminish",
+  "wane",
+  "dissipate"
+ ],
+ "hindi_lexical_cluster": [
+  "कम होना",
+  "घटना",
+  "हटना",
+  "फीका पड़ना",
+  "मंद पड़ना",
+  "धुँधलाना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "धुँधला पड़ना",
+   "transliteration": "dhũdhlā paṛnā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Shabdkosh (under 'become faint or more distant'), Hindwi (glossing धुँधलाना), PIB, NCERT, and IGNOU for fading memories, clarity, and boundaries"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "कम होना",
+   "transliteration": "kam honā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Shabdkosh and PIB (जोखिम कम हो जाता है); preferred contextual choice for numerical magnitudes, pain intensity, and policy risks"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "घटना",
+   "transliteration": "ghaṭnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh for quantitative decrease; monitor homograph confusion with घटना ('incident / to occur')"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "हटना",
+   "transliteration": "haṭnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindi Shabdsagar for crises and adversities dissipating (आपदा हटना, संकट हटना)"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "फीका पड़ना",
+   "transliteration": "phīkā paṛnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi (रंग, चमक आदि का धीमा पड़ जाना) for visual and emotional fading"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "धुँधला पड़ना",
+   "term_b": "कम होना",
+   "difference": "धुँधला पड़ना specifically renders perceptual, visual, and cognitive fading (memories, impressions, conceptual clarity), whereas कम होना covers quantitative reduction in pain intensity, financial write-off amounts, pandemic impacts, and policy risks where धुँधला पड़ना is unidiomatic."
+  },
+  {
+   "term_a": "धुँधला पड़ना",
+   "term_b": "फीका पड़ना",
+   "difference": "धुँधला पड़ना profiles loss of clarity, sharpness, or cognitive vividness (growing hazy/indistinct), whereas फीका पड़ना (Hindwi: रंग, चमक आदि का धीमा पड़ जाना) profiles loss of color saturation, luster, or emotional vibrancy."
+  },
+  {
+   "term_a": "धुँधला पड़ना (HAT-027-S3)",
+   "term_b": "पीछे हटना (HAT-027-S1)",
+   "difference": "धुँधला पड़ना denotes abstract, perceptual, or memory fading without physical front displacement (S3), whereas पीछे हटना denotes linear spatial retreat of glaciers, coastlines, eroded slopes, or monsoons (S1)."
+  },
+  {
+   "term_a": "धुँधला पड़ना (HAT-027-S3)",
+   "term_b": "उतरना (HAT-027-S2)",
+   "difference": "धुँधला पड़ना denotes diminishing vividness or clarity in perception and memory (S3), whereas उतरना denotes vertical downward withdrawal of floodwaters or swollen rivers (S2)."
+  },
+  {
+   "term_a": "धुँधला पड़ना (अकर्मक क्रिया)",
+   "term_b": "धुँधलापन (संज्ञा) / Shabdkosh 'noun' tag",
+   "difference": "धुँधला पड़ना is strictly an intransitive predicative verb phrase (misclassified as a 'noun' in Shabdkosh on both English and Hindi interfaces), whereas धुँधलापन is an abstract masculine noun meaning 'haziness/blurriness'."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Intransitive verb (/rɪˈsiːd/; transcribed rɪsid / रिसीड in Shabdkosh; inflections: recedes, receded, receding) derived via Old French receder from Latin recedere ('to go back, fall back; withdraw'), from re- ('back') + cedere ('to go', PIE *ked-). Extended figuratively from spatial withdrawal to becoming fainter or more distant in memory, sensory impression, numerical magnitude, pandemic impact, or risk without taking a direct object.",
+  "hindi": "धुँधला पड़ना (dhũdhlā paṛnā) is an intransitive conjunct-like predicative verb combining the inflecting tadbhava adjective धुँधला ('dim, hazy, indistinct' — analysed by Hindi Shabdsagar as हिं॰ धुंध + ला and reconstructed in Wiktionary from Sanskrit *धूमान्ध, धूम + अन्ध) with the tadbhava intransitive light verb पड़ना (Hindi Shabdsagar: क्रि॰ अ॰ from Sanskrit पतन via Prakrit पड़न). Unlike invariable पीछे in पीछे हटना (S1) or कम in कम होना, BOTH धुँधला and पड़ना inflect to agree with the subject in gender and number (विवेक धुँधला पड़ रहा है m. sg.; ब्योरे धुँधले पड़ गए m. pl.; विभाजक रेखा धुँधली पड़ गई f. sg.; यादें धुँधली पड़ गईं f. pl.), and it never takes ergative ने. Chandrabindu धुँधला (Shabdkosh, Hindwi, NCERT) alternates orthographically in some official texts (PIB, IGNOU) with anusvara धुंधला. For crises or adversities dissipating, Hindi Shabdsagar attests simple intransitive हटना (आपदा हटना, संकट हटना)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "recede",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "intransitive",
+   "inflections": [
+    "recede",
+    "recedes",
+    "receded",
+    "receding"
+   ],
+   "derivations": [
+    "recession",
+    "recess",
+    "recessive",
+    "receding"
+   ],
+   "syntactic_patterns": [
+    "memories/impressions + recede + (in memory / into the distance / as NP)",
+    "risks/amounts/impact + start to recede",
+    "receding + risks/amounts (participial modifier)"
+   ],
+   "collocations": [
+    "memories recede",
+    "receding risks",
+    "receding amounts of bank write-offs",
+    "impact started to recede",
+    "explanations recede"
+   ]
+  },
+  "hindi": {
+   "lemma": "धुँधला पड़ना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "predicative_intransitive",
+   "transitivity": "intransitive",
+   "ergative_ne_behavior": "never_takes_ne",
+   "gender": "no_inherent_gender_masculine_singular_verbal_noun",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "में",
+    "से",
+    "के साथ",
+    "तक",
+    "का",
+    "की",
+    "के"
+   ],
+   "agreement_pattern": "Both adjective धुँधला (m. sg. धुँधला, m. pl. धुँधले, f. sg./pl. धुँधली) and light verb पड़ना agree with the grammatical subject in gender and number.",
+   "morphology": {
+    "lexical_stratum": "Tadbhava",
+    "adjectival_component": "धुँधला (inflecting; variant spelling: धुंधला)",
+    "sanskrit_etymon_adj": "*धूमान्ध (धूम + अन्ध, per English Wiktionary); हिं॰ धुंध + ला (per Hindi Shabdsagar)",
+    "light_verb": "पड़ना (क्रि॰ अ॰)",
+    "sanskrit_etymon_verb": "पतन (Prakrit पड़न, per Hindi Shabdsagar)"
+   },
+   "collocations": [
+    "यादें धुँधली पड़ना",
+    "स्मृतियाँ धुँधली पड़ जाना",
+    "विभाजक रेखा धुँधली पड़ गई",
+    "जोखिम कम होना",
+    "संकट हटना",
+    "आपदा हटना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In its figurative, cognitive, and quantitative sense (HAT-027-S3), 'recede' strips away literal spatial motion to express progressive attenuation—either perceptual/mnemonic blurring (memories, impressions, dividing lines) or scalar reduction (pain, write-off volumes, pandemic impact, risk). Hindi partitions this sense strictly by noun class: धुँधला पड़ना handles visual clarity, memory, and cognitive impressions; कम होना (and घटना) handles numerical magnitudes, physical pain, and policy risks; and हटना handles dissipating crises or adversities (संकट हटना, आपदा हटना). Translators must reject Shabdkosh noise such as tagging धुँधला पड़ना as a noun or mapping 'recede farther' to आगे पीछे हटना ('oscillating back and forth').",
+ "existing_usage": [
+  {
+   "term": "धुँधला पड़ना (become faint or more distant)",
+   "source": "Shabdkosh English–Hindi Dictionary — Entry for 'recede'",
+   "year": "2026",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recede/recede-meaning-in-hindi",
+   "context": "Pairs 'become faint or more distant' ('the unhappy memories of her childhood receded as she grew older') with धुँधला पड़ना, कम होना, and घटना (erroneously also tagging धुँधला पड़ना as 'noun')."
+  },
+  {
+   "term": "धुंधली पड़ जाएं (स्मृतियां भले ही धुंधली पड़ जाएं)",
+   "source": "Press Information Bureau (PIB), Ministry of Tribal Affairs — PRID 2335655 (12 Nov 2026)",
+   "year": "2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335655&reg=48&lang=1",
+   "context": "Official Hindi release quoting Dr. Dharmendra Pare: 'स्मृतियां भले ही धुंधली पड़ जाएं, लेकिन ज्ञान, जागरूकता, आचरण और परंपराएं कभी नष्ट नहीं होतीं।' (anusvara variant extracted in search snippet)."
+  },
+  {
+   "term": "धुँधली पड़ गई (विभाजक रेखा धुँधली पड़ गई)",
+   "source": "NCERT Class 10 History — मुद्रण संस्कृति और आधुनिक दुनिया (jhss305.pdf)",
+   "year": null,
+   "url": "https://ncert.nic.in/textbook/pdf/jhss305.pdf",
+   "context": "Uses chandrabindu spelling in academic prose: 'विभाजक रेखा धुँधली पड़ गई ।'"
+  },
+  {
+   "term": "धुंधला पड़ गया (उसके भाग्य का सितारा धुंधला पड़ गया)",
+   "source": "IGNOU eGyanKosh — Unit 12: जियाउद्दीन बरनी",
+   "year": null,
+   "url": "https://egyankosh.ac.in/bitstream/123456789/83800/3/Unit-12.pdf",
+   "context": "Figurative academic history usage describing fading fortune."
+  },
+  {
+   "term": "हटना (आपदा हटना, संकट हटना)",
+   "source": "Hindi Shabdsagar (via Hindi Wiktionary)",
+   "year": null,
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B9%E0%A4%9F%E0%A4%A8%E0%A4%BE",
+   "context": "Defines हटना as 'न रह जाना । दूर होना । मिटना या शांत होना ।' with collocations 'आपदा हटना, संकट हटना, सूजन हटना'."
+  },
+  {
+   "term": "जोखिम कम हो जाता है",
+   "source": "Press Information Bureau (PIB), Office of the Principal Scientific Adviser — PRID 1720185",
+   "year": "2021",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1720185",
+   "context": "Official Hindi Covid-19 advisory using 'जोखिम कम हो जाता है' for diminishing infection risk."
+  },
+  {
+   "term": "receding amounts of bank write-offs (English policy usage)",
+   "source": "Rajya Sabha Official Debates — 5 December 2023 (Session 262)",
+   "year": "2023",
+   "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/262/5122023/05122023.pdf",
+   "context": "English parliamentary usage: 'this question has been replied to in terms of receding amounts of bank write-offs.' (no paired Hindi excerpt)."
+  },
+  {
+   "term": "receding Covid-19 risks (English policy usage)",
+   "source": "Rajya Sabha Official Debates — 23 March 2021 (Session 253)",
+   "year": "2021",
+   "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/253/2332021/F23032021.pdf",
+   "context": "English parliamentary usage: 'citing the receding Covid-19 risks and the shift of the monetary policy outlook.' (no paired Hindi excerpt)."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), Ministry of Education",
+   "title": "Comprehensive Glossary: Engineering, Volume XV (F–Q)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+   "claim_supported": "Documents absence of English headword 'recede' in CSTT Vol. XV (F–Q).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recede Meaning in Hindi — Shabdkosh English–Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recede/recede-meaning-in-hindi",
+   "claim_supported": "Attests 'become faint or more distant' with धुँधला पड़ना, कम होना, घटना, and exposes the 'noun' tagging error and noisy gloss 'आगे पीछे हटना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh (Hindi Interface)",
+   "title": "receding / recede के हिन्दी अर्थ",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/receding/receding-meaning-in-hindi",
+   "claim_supported": "Confirms repetition of the 'संज्ञा: धुँधला पड़ना' POS misclassification error on the Hindi interface.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Ministry of Tribal Affairs",
+   "title": "राष्ट्रीय जनजातीय साहित्य महोत्सव 2026 का दूसरा संस्करण नई दिल्ली (PRID 2335655)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335655&reg=48&lang=1",
+   "claim_supported": "Search snippet attests 'स्मृतियां भले ही धुंधली पड़ जाएं' (12 Nov 2026; live browse summary truncated before quote).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Office of the Principal Scientific Adviser",
+   "title": "केंद्र सरकार के प्रमुख वैज्ञानिक सलाहकार के महकमे द्वारा सलाह जारी (PRID 1720185)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1720185",
+   "claim_supported": "Attests 'जोखिम कम हो जाता है' for diminishing epidemiological risk.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "मुद्रण संस्कृति और आधुनिक दुनिया — Class 10 History (jhss305.pdf)",
+   "url": "https://ncert.nic.in/textbook/pdf/jhss305.pdf",
+   "claim_supported": "Attests chandrabindu spelling 'विभाजक रेखा धुँधली पड़ गई ।' in academic prose.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "इकाई 12: जियाउद्दीन बरनी (Unit-12.pdf)",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/83800/3/Unit-12.pdf",
+   "claim_supported": "Attests figurative usage 'उसके भाग्य का सितारा धुंधला पड़ गया।'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "धुँधला के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-dhundhlaa",
+   "claim_supported": "Confirms 'धुँधला' as adjective (विशेषण) meaning 'जो साफ़ दिखाई न दे, अस्पष्ट'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "धुँधलाना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-dhundhlaanaa",
+   "claim_supported": "Glosses synthetic verb 'धुँधलाना' directly as 'धुँधला पड़ना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "फीका पड़ना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-phiikaa-pad-na",
+   "claim_supported": "Defines 'फीका पड़ना' as 'रंग, चमक आदि का धीमा पड़ जाना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "धुँधला — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%A7%E0%A5%81%E0%A4%81%E0%A4%A7%E0%A4%B2%E0%A4%BE",
+   "claim_supported": "Confirms adjective tag (वि॰) and morphological note '[हिं॰ धुंध + ला]'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "धुंधला — Etymology and Declension",
+   "url": "https://en.wiktionary.org/wiki/%E0%A4%A7%E0%A5%81%E0%A4%82%E0%A4%A7%E0%A4%B2%E0%A4%BE",
+   "claim_supported": "Documents reconstructed Sanskrit etymon *धूमान्ध (धूम + अन्ध) and full masculine/feminine declension table.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "पड़ना — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A4%A1%E0%A4%BC%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Confirms intransitive tag (क्रि॰ अ॰) and Sanskrit पतन / Prakrit पड़न etymology of 'पड़ना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "हटना — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B9%E0%A4%9F%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Attests 'आपदा हटना, संकट हटना' under dissipating/subsiding sense 'न रह जाना । दूर होना । मिटना या शांत होना ।'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "Official Debates, Session 262 (5 Dec 2023)",
+   "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/262/5122023/05122023.pdf",
+   "claim_supported": "Attests English policy usage 'receding amounts of bank write-offs'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "Official Debates, Session 256 (29 Mar 2022)",
+   "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/256/2932022/F29032022.pdf",
+   "claim_supported": "Attests English usage 'impact of 1st wave of Covid-19 started to recede'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "Official Debates, Session 253 (23 Mar 2021)",
+   "url": "https://cms.rajyasabha.nic.in/UploadedFiles/Debates/OfficialDebatesDatewise/Floor/253/2332021/F23032021.pdf",
+   "claim_supported": "Attests English usage 'receding Covid-19 risks'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Syama Prasad Mookerjee Port, Kolkata",
+   "title": "ALOKE 2026 (Vigilance Publication)",
+   "url": "https://smportkolkata.shipping.gov.in/smpk/wp-content/uploads/2026/12/ALOKE-2026_compressed.pdf",
+   "claim_supported": "Attests abstract institutional usage 'explanations recede'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recede — Origin and history",
+   "url": "https://www.etymonline.com/word/recede",
+   "claim_supported": "Confirms early 15c. receden, Old French receder, Latin recedere (re- + cedere, PIE *ked-).",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and CSTT psychology/economics glossaries for abstract/perceptual 'recede'",
+  "Verification of paired Hindi parliamentary translations (Sansad TV / Rajya Sabha Hindi editions) for 'receding amounts of bank write-offs' and 'receding Covid-19 risks'",
+  "Orthographic standardization between chandrabindu धुँधला पड़ना (Shabdkosh, Hindwi, NCERT) and anusvara धुंधला पड़ना (PIB, IGNOU)",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-17",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-17",
+ "verification_status": "Draft"
+}
