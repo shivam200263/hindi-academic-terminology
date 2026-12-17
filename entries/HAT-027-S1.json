@@ -1,0 +1,423 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-027",
+ "sense_id": "HAT-027-S1",
+ "english_term": "recede",
+ "discipline": [
+  "Geography",
+  "Earth Sciences"
+ ],
+ "subdiscipline": [
+  "Glaciology",
+  "Geomorphology",
+  "Climatology",
+  "Coastal Geography"
+ ],
+ "definition_english": "To shift backward, pull back, or retract progressively from an earlier boundary, front, shoreline, slope position, or seasonal extent, as observed in glaciers, coastlines, eroded slopes, and withdrawing wind systems.",
+ "definition_hindi": "हिमनदों, तटरेखाओं, अपरदित ढालों अथवा लौटती पवन प्रणालियों की भाँति किसी पूर्ववर्ती सीमा, अग्रभाग, तट, ढाल-स्थिति या मौसमी विस्तार से क्रमिक रूप से पीछे की ओर खिसकना या हटना।",
+ "preferred_hindi_equivalent": "पीछे हटना",
+ "alternative_hindi_equivalents": [
+  "हटना",
+  "पीछे जाना",
+  "दूर जाना",
+  "पीछे सरकना"
+ ],
+ "english_lexical_cluster": [
+  "retreat",
+  "draw back",
+  "move back",
+  "pull back",
+  "fall back",
+  "withdraw"
+ ],
+ "hindi_lexical_cluster": [
+  "हटना",
+  "पीछे जाना",
+  "पीछे सरकना",
+  "दूर जाना",
+  "निवर्तन",
+  "पश्चगमन"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "पीछे हटना",
+   "transliteration": "pīche haṭnā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in PIB, ISRO, NCERT, IGNOU eGyanKosh, and SATHEE IIT Kanpur"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "हटना",
+   "transliteration": "haṭnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindi Shabdsagar and Shabdkosh; broader than directional backward retreat"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "पीछे जाना",
+   "transliteration": "pīche jānā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh and general Hindi prose"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "दूर जाना",
+   "transliteration": "dūr jānā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh; emphasizes increasing distance rather than front retraction"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "पीछे सरकना",
+   "transliteration": "pīche saraknā",
+   "relationship": "Alternative (dictionary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindi Shabdsagar gloss for हटना"
+  },
+  {
+   "english_term": "receding",
+   "hindi_equivalent": "पश्चगामी",
+   "transliteration": "paścagāmī",
+   "relationship": "Adjectival counterpart (participle)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Hindwi Dictionary (beta) for participial adjective 'receding'"
+  },
+  {
+   "english_term": "recede (nominalized: retreat / recession)",
+   "hindi_equivalent": "निवर्तन",
+   "transliteration": "nivartan",
+   "relationship": "Academic nominal counterpart",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in NCERT, SATHEE IIT Kanpur, CMJ College, and Maharaja College geography texts"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "पीछे हटना",
+   "term_b": "निवर्तन",
+   "difference": "पीछे हटना is a dynamic intransitive verb phrase used across PIB, ISRO, IGNOU, and NCERT glosses, whereas निवर्तन is a formal tatsama masculine noun restricted to academic geography constructions such as मानसून का निवर्तन, हिमानियों का निवर्तन, and निवर्तन तट."
+  },
+  {
+   "term_a": "पीछे हटना",
+   "term_b": "पीछे हटाना",
+   "difference": "पीछे हटना is strictly intransitive and matches 'recede', whereas पीछे हटाना is its transitive causative counterpart ('to push back or repel') erroneously listed under intransitive 'recede' in Shabdkosh."
+  },
+  {
+   "term_a": "पीछे हटना / निवर्तन",
+   "term_b": "अपसरण",
+   "difference": "पीछे हटना and निवर्तन denote linear backward retraction from a prior boundary (glaciers, coastlines, monsoon fronts), whereas NCERT reserves अपसरण (divergence) for outward spreading of winds, tectonic plates, or magnetic field lines."
+  },
+  {
+   "term_a": "पीछे हटना (HAT-027-S1)",
+   "term_b": "उतरना / कम होना (HAT-027-S2)",
+   "difference": "पीछे हटना profiles horizontal or spatial retreat of physical fronts, slopes, shorelines, or wind belts (S1), whereas उतरना and कम होना profile vertical hydrological subsidence of floodwaters, rivers, or rainfall (S2)."
+  },
+  {
+   "term_a": "पीछे हटना",
+   "term_b": "पश्चगामी",
+   "difference": "पीछे हटना serves verbal and nominalized clausal roles for the verb 'recede', whereas पश्चगामी (attested in Hindwi Dictionary) is an invariable tatsama adjective rendering the participle 'receding'."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Intransitive verb (/rɪˈsiːd/; transcribed rɪsid / रिसीड in Shabdkosh; inflections: recedes, receded, receding), attested from the early 15th century (receden) via Old French receder and directly from Latin recedere ('to go back, fall back; withdraw, depart, retire'), from re- ('back') + cedere ('to go', from PIE root *ked- 'to go, yield'). The sense 'to have a backward inclination, slope, or tendency' is attested by 1866. It takes no direct object, licensing prepositional complements (from, behind, toward, inland), while the present participle 'receding' regularly functions prenominally (receding glacier, receding monsoon, receding coastline).",
+  "hindi": "पीछे हटना (pīche haṭnā) is an intransitive phrasal verb combining the invariable directional adverb पीछे ('backward') with the core tadbhava intransitive verb हटना (haṭnā), which Hindi Shabdsagar derives from Sanskrit घट्टन (ghaṭṭan). It never takes ergative ने or direct-object को; finite verbs agree in gender and number with the subject (हिमनद पीछे हटता है m. sg., तटरेखा पीछे हटती है f. sg., हिमानियाँ पीछे हटीं f. pl.), and the oblique infinitive पीछे हटने governs के, की, and से (हिमनद के पीछे हटने की दर). Academic nominal and adjectival counterparts—निवर्तन (नि- + वृत्), निवर्तित (नि- + वृत् + क्त), पश्चगमन (पश्च + गमन), and पश्चगामी (पश्च + गामिन्)—are learned Sanskrit tatsama formations."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "recede",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "intransitive",
+   "inflections": [
+    "recede",
+    "recedes",
+    "receded",
+    "receding"
+   ],
+   "derivations": [
+    "recession",
+    "recess",
+    "recessive",
+    "receding"
+   ],
+   "syntactic_patterns": [
+    "NP + recede + from + NP",
+    "NP + recede + backward/inland/parallel to NP",
+    "receding + NP (participial modifier)"
+   ],
+   "collocations": [
+    "receding glacier",
+    "receding coastline",
+    "receding monsoon",
+    "parallel slope retreat",
+    "snout recedes"
+   ]
+  },
+  "hindi": {
+   "lemma": "पीछे हटना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "phrasal_intransitive",
+   "transitivity": "intransitive",
+   "ergative_ne_behavior": "never_takes_ne",
+   "gender": "no_inherent_gender_masculine_singular_verbal_noun",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "से",
+    "के",
+    "की",
+    "में",
+    "तक"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tadbhava",
+    "adverb_component": "पीछे (invariable)",
+    "root_verb": "हटना",
+    "sanskrit_etymon": "घट्टन (per Hindi Shabdsagar)",
+    "tatsama_counterparts": [
+     "निवर्तन (m. noun)",
+     "निवर्तित (adj.)",
+     "पश्चगमन (m. noun)",
+     "पश्चगामी (adj.)"
+    ]
+   },
+   "collocations": [
+    "हिमनद के पीछे हटने की दर",
+    "तटरेखा का पीछे हटना",
+    "ढलान के समानांतर पीछे हटना",
+    "पीछे हटता मानसून",
+    "मानसून का निवर्तन"
+   ]
+  }
+ },
+ "conceptual_analysis": "In physical geography, glaciology, geomorphology, and climatology, 'recede' profiles the progressive linear retraction of a spatial boundary, ice snout, shoreline, eroded slope face, or seasonal wind regime relative to an earlier reference position. Public-facing Indian science agencies (PIB, ISRO) consistently favor the plain tadbhava predicate पीछे हटना, whereas NCERT and university texts pair पीछे हटना pedagogically with tatsama nominalizations such as निवर्तन (and occasionally पश्चगमन) and participial modifiers (पीछे हटता मानसून, निवर्तित मानसून). Translators must separate this spatial sense from hydrological subsidence (उतरना / कम होना, S2) and outward divergence (अपसरण).",
+ "existing_usage": [
+  {
+   "term": "पीछे हटना (ग्लेसियर्स/हिमनद के पीछे हटने की दर)",
+   "source": "Press Information Bureau (PIB), Ministry of Science & Technology, Government of India — PRID 1905010",
+   "year": "2023",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1905010",
+   "context": "Uses 'हिमनदों (ग्लेसियर्स) के पीछे हटने को नियंत्रित करते हैं' and 'हिमनद (ग्लेशियर) के पीछे हटने की दर' alongside 'टर्मिनस रिसेसन'."
+  },
+  {
+   "term": "पीछे हटना (ग्लेशियर के पीछे हटने और आगे बढ़ने)",
+   "source": "Press Information Bureau (PIB), Government of India — PRID 2037335",
+   "year": "2024",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2037335",
+   "context": "Cites Geological Survey of India (Ministry of Mines) on 'ग्लेशियर के पीछे हटने और आगे बढ़ने'."
+  },
+  {
+   "term": "पीछे हटना (ग्लेशियरों के पीछे हटने/आगे बढ़ने)",
+   "source": "Indian Space Research Organisation (ISRO) — Hindi Space Applications",
+   "year": null,
+   "url": "https://www.isro.gov.in/ISRO_HINDI/SpaceApplications.html",
+   "context": "Uses 'ग्लेशियरों के पीछे हटने/आगे बढ़ने का अनुमान लगाया गया था।'"
+  },
+  {
+   "term": "पीछे हटना / निवर्तन (मानसून का निवर्तन)",
+   "source": "NCERT Class 11 Geography — India: Physical Environment (Chapter 4)",
+   "year": null,
+   "url": "https://ncert.nic.in/textbook/pdf/khgy104.pdf",
+   "context": "Explicitly defines 'मानसून के पीछे हटने या लौट जाने को मानसून का निवर्तन कहा जाता है।' (with one heading printing variant 'निर्वतन')."
+  },
+  {
+   "term": "पीछे हटना / निवर्तन (समानांतर निवर्तन)",
+   "source": "NCERT Class 11 Geography — Fundamentals of Physical Geography (Chapter 6)",
+   "year": null,
+   "url": "https://ncert.nic.in/textbook/pdf/khgy206.pdf",
+   "context": "Uses 'समानांतर निवर्तन (पीछे हटना ) क्रिया कहते हैं।'"
+  },
+  {
+   "term": "पीछे हटना (ढलान के समानांतर पीछे हटने)",
+   "source": "IGNOU eGyanKosh — Unit 4 (बहिर्जनिक / बहिर्जात प्रक्रियाएँ)",
+   "year": null,
+   "url": "https://egyankosh.ac.in/bitstream/123456789/112688/3/Unit-4.pdf",
+   "context": "Uses 'पेंक का अपरदन चक्र ढलान के समानांतर पीछे हटने पर आधारित है।'"
+  },
+  {
+   "term": "निवर्तन (Retreating तट)",
+   "source": "SATHEE (IIT Kanpur) — NCERT Class 11 Geography Chapter 6",
+   "year": null,
+   "url": "https://sathee.iitk.ac.in/hi/ncert-books/class-11/geography/fundamental-of-physical-geography/chapter-06-landforms-and-their-evolution/",
+   "context": "Uses 'हमारे देश का पश्चिमी तट ऊँचा चट्टानी निवर्तन (Retreating) तट है।'"
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Attested",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), Ministry of Education",
+   "title": "Comprehensive Glossary: Engineering, Volume XV (F–Q)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+   "claim_supported": "Documents absence of English headword 'recede' in Vol. XV (F–Q) while attesting 'ground water recession' as 'भौमजल अपचयन'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Ministry of Science & Technology",
+   "title": "जलवायु परिवर्तन, हिमनदी की स्थलाकृति और आकृति विज्ञान हिमनदों (ग्लेसियर्स) के पीछे हटने को नियंत्रित करते हैं (PRID 1905010)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1905010",
+   "claim_supported": "Attests 'पीछे हटने की दर' for glacier retreat in official government science communication.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Government of India",
+   "title": "ग्लेशियरों के पिघलने से प्राकृतिक आपदाओं का जोखिम (PRID 2037335)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2037335",
+   "claim_supported": "Attests GSI usage 'ग्लेशियर के पीछे हटने और आगे बढ़ने'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Indian Space Research Organisation (ISRO)",
+   "title": "अंतरिक्ष अनुप्रयोग (Space Applications — Hindi)",
+   "url": "https://www.isro.gov.in/ISRO_HINDI/SpaceApplications.html",
+   "claim_supported": "Attests 'ग्लेशियरों के पीछे हटने/आगे बढ़ने' in ISRO Hindi documentation.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "India: Physical Environment, Class 11 Geography, Chapter 4 (khgy104.pdf)",
+   "url": "https://ncert.nic.in/textbook/pdf/khgy104.pdf",
+   "claim_supported": "Explicitly glosses 'मानसून का निवर्तन' via 'मानसून के पीछे हटने या लौट जाने'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "Fundamentals of Physical Geography, Class 11 Geography, Chapter 6 (khgy206.pdf)",
+   "url": "https://ncert.nic.in/textbook/pdf/khgy206.pdf",
+   "claim_supported": "Attests 'समानांतर निवर्तन (पीछे हटना)' for parallel slope retreat.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "Fundamentals of Physical Geography, Class 11 Geography, Chapter 9 (khgy209.pdf)",
+   "url": "https://ncert.nic.in/textbook/pdf/khgy209.pdf",
+   "claim_supported": "Confirms NCERT reserves 'अपसरण' for wind divergence rather than linear recession.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "Unit 4: बहिर्जनिक / बहिर्जात प्रक्रियाएँ",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/112688/3/Unit-4.pdf",
+   "claim_supported": "Attests 'ढलान के समानांतर पीछे हटने' in university geomorphology instruction.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "SATHEE (IIT Kanpur)",
+   "title": "NCERT Class 11 Geography Ch. 6 (भू-आकृतियाँ तथा उनका विकास)",
+   "url": "https://sathee.iitk.ac.in/hi/ncert-books/class-11/geography/fundamental-of-physical-geography/chapter-06-landforms-and-their-evolution/",
+   "claim_supported": "Attests 'निवर्तन (Retreating) तट' for retreating coastline.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "SATHEE (IIT Kanpur)",
+   "title": "NCERT Class 11 Geography Ch. 4 (जलवायु)",
+   "url": "https://sathee.iitk.ac.in/hi/sathee-cuet/student-corner/ncert-books/class-11/geography/india-physical-environment/chapter-04-climate/",
+   "claim_supported": "Attests 'पीछे हटता मानसून ऋतु' in academic climate instruction.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "CMJ College",
+   "title": "हिमानी निर्मित स्थलरूप (Geography Lecture Notes)",
+   "url": "https://cmjcollege.ac.in/wp-content/uploads/2020/07/Mr.-Amar-Kumar-Geo-30-07-2020.pdf",
+   "claim_supported": "Attests 'हिमानियों का निवर्तन' in university glacial geomorphology prose.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Maharaja College",
+   "title": "Main Rivers of Peninsular India & Origin and Mechanism of Monsoon (Hindi Geography Notes)",
+   "url": "http://maharajacollege.ac.in/fileupload/uploads/698d5ee88e6b320260212050232Main%20rivers%20of%20Peninsular%20India.pdf",
+   "claim_supported": "Attests 'पश्चगमन मानसून' (and paired notes attest 'निवर्तित मानसून').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Maharaja College",
+   "title": "Origin & Mechanism of Monsoon (Hindi Geography Notes)",
+   "url": "http://maharajacollege.ac.in/fileupload/uploads/6995576b094d020260218060843Origin%20&%20mechanism%20of%20Monsoon.pdf",
+   "claim_supported": "Attests 'निवर्तित मानसून' and 'मानसून का निवर्तन' in university climatology notes.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recede Meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recede/recede-meaning-in-hindi",
+   "claim_supported": "Attests 'पीछे हटना', 'हटना', 'पीछे जाना', 'दूर जाना' while revealing POS, transitivity, and phrase noise ('धुँधला पड़ना' as noun, transitive 'पीछे हटाना', 'आगे पीछे हटना').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "receding meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-receding",
+   "claim_supported": "Attests adjectival equivalents 'पश्चगामी, पीछे की ओर हटता (या झुका ) हुआ' for 'receding'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi Monolingual Dictionary (Rekhta Foundation)",
+   "title": "अपसरण के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-apasran",
+   "claim_supported": "Confirms 'अपसरण' as a Sanskrit masculine noun meaning moving away/leaving center.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "हटना — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B9%E0%A4%9F%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Attests intransitive verb tag (क्रि॰ अ॰), Sanskrit etymon घट्टन, and 'पीछे की ओर धीरे धीरे जाना । पीछे सरकना । पश्चात्पद होना ।'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recede — Origin and history",
+   "url": "https://www.etymonline.com/word/recede",
+   "claim_supported": "Confirms early 15c. receden, Old French receder, Latin recedere (re- + cedere, PIE *ked-), and 1866 backward-slope sense.",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and inspection of CSTT R-volume glossaries (outside Engineering Vol. XV F–Q)",
+  "CSTT Hindi standardization for 'receding lines' (engineering drawing), 'receding effect' (color theory), and geomagnetic pole recession",
+  "Academic corpus frequency comparison across पीछे हटना, निवर्तन, and पश्चगमन in Indian geography texts",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-17",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-17",
+ "verification_status": "Draft"
+}
