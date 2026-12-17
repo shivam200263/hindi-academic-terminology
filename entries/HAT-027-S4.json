@@ -1,0 +1,451 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-027",
+ "sense_id": "HAT-027-S4",
+ "english_term": "recede",
+ "discipline": [
+  "Law",
+  "Diplomacy and International Relations",
+  "Ethics and Public Affairs"
+ ],
+ "subdiscipline": [
+  "Contract and Promissory Estoppel",
+  "Conflict Management and Governance",
+  "Military and Border Discourse",
+  "General Discourse"
+ ],
+ "definition_english": "To pull back, step aside, or disengage deliberately from a stated stance, promise, undertaking, office, legal application, or confrontation.",
+ "definition_hindi": "किसी घोषित पक्ष, वचन, उपक्रम, पद, विधिक आवेदन या टकराव से स्वेच्छापूर्वक एवं सचेत रूप से पीछे हटना, अलग हो जाना या विमुख होना।",
+ "preferred_hindi_equivalent": "पीछे हटना",
+ "alternative_hindi_equivalents": [
+  "हटना",
+  "बाज़ रहना",
+  "विमुख होना",
+  "पीठ देना"
+ ],
+ "english_lexical_cluster": [
+  "withdraw",
+  "retreat",
+  "back down",
+  "step aside",
+  "renounce",
+  "disengage"
+ ],
+ "hindi_lexical_cluster": [
+  "हटना",
+  "बाज़ रहना",
+  "विमुख होना",
+  "पीठ देना",
+  "हाथ खींचना",
+  "पश्चात्पद होना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "पीछे हटना",
+   "transliteration": "pīche haṭnā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Allahabad HC & Patna HC translated judgments, PIB, News On AIR, Lok Sabha debates, IGNOU, Shabdkosh, and Hindi Shabdsagar"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "हटना",
+   "transliteration": "haṭnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi (वह लड़ने-भिड़ने से नहीं हटता), Hindi Shabdsagar (मंत्री के पद से हट गए), and Shabdkosh"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "बाज़ रहना",
+   "transliteration": "bāz rahnā",
+   "relationship": "Alternative (idiomatic)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi (बाज़ रहना: दूर रहना, अलग रहना), Hindi Shabdsagar (बाज रहना), and Shabdkosh (बाज रहना)"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "विमुख होना",
+   "transliteration": "vimukh honā",
+   "relationship": "Alternative (formal/literary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindi Shabdsagar and Hindwi (कर्तव्य से विमुख होना); emphasizes turning away from a duty or ideal"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "पीठ देना",
+   "transliteration": "pīṭh denā",
+   "relationship": "Alternative (idiomatic/literary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh, Hindwi, and Hindi Shabdsagar (विमुख होना, मुँह मोड़ना, भाग जाना); restricted to idiomatic/narrative contexts"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "छोड़ना",
+   "transliteration": "choṛnā",
+   "relationship": "Dictionary listing (transitivity mismatch)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Listed in Shabdkosh; strictly transitive (सकर्मक), requiring syntax shift and ergative ने unlike intransitive 'recede'"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "हाथ उठाना",
+   "transliteration": "hāth uṭhānā",
+   "relationship": "Flagged dictionary noise (ambiguity / false friend)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Listed in Shabdkosh, but Hindwi and Hindi Shabdsagar define it primarily as raising a hand to strike or greet (vs. हाथ खींचना = withdraw from work)"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "पीछे हटना (अकर्मक)",
+   "term_b": "पीछे हटाना (सकर्मक)",
+   "difference": "पीछे हटना is strictly intransitive and matches 'recede' (दोनों पक्ष पीछे हटने के लिए प्रतिबद्ध हैं), whereas पीछे हटाना is its transitive causative ('to pull back/disengage troops', cf. PIB PRID 1639029: सीमा से सेनाओं को पीछे हटाने) and is erroneously listed under intransitive 'recede' in Shabdkosh."
+  },
+  {
+   "term_a": "पीछे हटना (HAT-027-S4)",
+   "term_b": "पीछे हटना (HAT-027-S1)",
+   "difference": "Both share the Hindi lemma पीछे हटना, but S4 encodes volitional disengagement by human or institutional agents from a promise, office, demand, or confrontation (वचन से पीछे हटना), whereas S1 encodes non-volitional spatial retreat of glaciers, coastlines, eroded slopes, or wind systems."
+  },
+  {
+   "term_a": "हाथ उठाना",
+   "term_b": "हाथ खींचना",
+   "difference": "Shabdkosh lists हाथ उठाना under 'recede', yet Hindwi and Hindi Shabdsagar define हाथ उठाना as raising a hand to strike or greet; the genuine Hindi idiom for withdrawing from an undertaking or withholding support is हाथ खींचना (किसी काम से अलग हो जाना)."
+  },
+  {
+   "term_a": "पीछे हटना",
+   "term_b": "विमुख होना",
+   "difference": "पीछे हटना is the neutral, widely attested legal, diplomatic, and everyday verb for stepping back from a promise, demand, or agreement, whereas विमुख होना is a high-register tatsama predicate implying turning away from a moral duty, devotion, or principle (कर्तव्य से विमुख होना)."
+  },
+  {
+   "term_a": "पीछे हटना",
+   "term_b": "बाज़ रहना / पीठ देना",
+   "difference": "पीछे हटना fits formal legal and policy clauses neutrally, whereas बाज़ रहना (Perso-Arabic loanword idiom) denotes abstaining or keeping away from an act and पीठ देना carries literary/colloquial connotations of fleeing confrontation or turning one's back."
+  },
+  {
+   "term_a": "पीछे हटना (अकर्मक)",
+   "term_b": "छोड़ना (सकर्मक)",
+   "difference": "पीछे हटना licenses an ablative complement (वचन से / मांग से) and never takes ergative ने, whereas transitive छोड़ना (listed in Shabdkosh) requires a direct object and triggers ergative ने in perfective clauses."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Intransitive verb (/rɪˈsiːd/; transcribed rɪsid / रिसीड in Shabdkosh; inflections: recedes, receded, receding), attested from the early 15th century (receden) via Old French receder and directly from Latin recedere ('to go back, fall back; withdraw, depart, retire'), from re- ('back') + cedere ('to go', PIE root *ked- 'to go, yield'). In legal, diplomatic, and ethical prose it regularly selects ablative 'from' (recede from a promise / application / resolve / stance) without taking a direct object.",
+  "hindi": "पीछे हटना (pīche haṭnā) combines invariable directional adverb पीछे with the tadbhava intransitive verb हटना (क्रि॰ अ॰; derived by Hindi Shabdsagar from Sanskrit घट्टन). It never takes ergative ने or direct-object को; the complement being abandoned takes ablative से (वादे से पीछे हटना, मांग से पीछे हटना, दुनिया से पीछे हटना), while finite verbs agree with the agent in gender and number (वह पीछे हट गया m. sg.; मंत्री पद से हट गए m. honorific pl.; प्रतिनिधिमंडल पीछे हट गया m. sg.). Alternatives span three strata: tadbhava/idiomatic (हटना, पीठ देना, हाथ खींचना), Perso-Arabic hybrid (बाज़ रहना, Classical Persian फ़ा॰ बाज़ + रहना, normalized here with precomposed nukta ज़), and literary Sanskrit tatsama (विमुख होना [वि- + मुख], पश्चात्पद होना [पश्चात् + पद])."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "recede",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "intransitive",
+   "inflections": [
+    "recede",
+    "recedes",
+    "receded",
+    "receding"
+   ],
+   "derivations": [
+    "recession",
+    "recess",
+    "recessive",
+    "receding"
+   ],
+   "syntactic_patterns": [
+    "Agent + recede + from + promise / stance / application / office",
+    "Agent + refuse to recede + from + demand / commitment",
+    "Agent + recede + voluntarily / quietly"
+   ],
+   "collocations": [
+    "recede from his promise",
+    "recede from an informal application",
+    "recede from a resolve",
+    "recede from a stance",
+    "refuse to recede from"
+   ]
+  },
+  "hindi": {
+   "lemma": "पीछे हटना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "phrasal_intransitive",
+   "transitivity": "intransitive",
+   "ergative_ne_behavior": "never_takes_ne",
+   "gender": "no_inherent_gender_masculine_singular_verbal_noun",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "से",
+    "के",
+    "की",
+    "को",
+    "पर",
+    "में"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tadbhava",
+    "adverb_component": "पीछे (invariable)",
+    "root_verb": "हटना (क्रि॰ अ॰)",
+    "sanskrit_etymon": "घट्टन (per Hindi Shabdsagar)",
+    "hybrid_alternative": "बाज़ रहना (Perso-Arabic बाज़ + Tadbhava रहना)",
+    "tatsama_alternatives": [
+     "विमुख होना (literary)",
+     "पश्चात्पद होना (archaic/literary)"
+    ]
+   },
+   "collocations": [
+    "वादे से पीछे हटना",
+    "वचन से पीछे हटना",
+    "मांग से पीछे हटना",
+    "पद से हट जाना",
+    "समझौते से पीछे हटना",
+    "कर्तव्य से विमुख होना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In law, diplomacy, ethics, and general discourse (HAT-027-S4), 'recede' denotes an intentional, agentive retreat from a commitment, promise, legal application, office, or conflict—prototypically seen in the Indian doctrine of promissory estoppel ('if the promisor were to recede from his promise' -> वचनदाता का अपने वादे से पीछे हटना). Translators must separate this volitional sense from non-volitional physical retreat (HAT-027-S1, which shares the lemma पीछे हटना), reject Shabdkosh's transitive listings (छोड़ना, पीछे हटाना), and flag हाथ उठाना as a serious ambiguity/false friend relative to हाथ खींचना.",
+ "existing_usage": [
+  {
+   "term": "पीछे हटना (पहले किए गए वादे से पीछे हटने)",
+   "source": "Allahabad High Court — Translated Hindi Judgment (Promissory Estoppel / वचन विबंधन)",
+   "year": null,
+   "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=81621",
+   "context": "Uses 'पहले किए गए वादे से पीछे हटने को उचित ठहरा सके।' in discussion of promissory estoppel (वचन विबंधन) and legitimate expectation."
+  },
+  {
+   "term": "पीछे हट गए (अपने वादे से पीछे हट गए)",
+   "source": "Patna High Court — Indian Law Reports (Hindi PDF)",
+   "year": null,
+   "url": "https://patnahighcourt.gov.in/ILR/viewpdf.aspx?T=HI&ID=OTc3OA%3D%3D-Y5vgdq7eOFQ%3D",
+   "context": "Uses 'हालाँकि, दूसरे पक्ष के प्रतिवादी अपने वादे से पीछे हट गए'."
+  },
+  {
+   "term": "recede from his promise (English Supreme Court precedent)",
+   "source": "Supreme Court of India — M/S Motilal Padampat Sugar Mills Co. Ltd. v. State of U.P., (1979) 2 SCR 641",
+   "year": "1979",
+   "url": "https://indiankanoon.org/doc/871220/",
+   "context": "Landmark English precedent: 'injustice to the promisee which could result if the promisor were to recede from his promise' (also mirrored at api.sci.gov.in/jonew/judis/8578.pdf)."
+  },
+  {
+   "term": "पीछे हटना (आत्मनिर्भरता दुनिया से पीछे हटना नहीं है)",
+   "source": "Press Information Bureau (PIB), Ministry of Defence — PRID 2332404 (03 Nov 2026)",
+   "year": "2026",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332404",
+   "context": "Official Hindi policy release: 'आत्मनिर्भरता दुनिया से पीछे हटना नहीं है; यह वैश्विक सहयोग के लिए भारत की स्थिति को और बेहतर बनाती है।'"
+  },
+  {
+   "term": "पीछे हटना vs. पीछे हटाना (note: English PRID 1639014 uses 'disengagement')",
+   "source": "Press Information Bureau (PIB), Ministry of Defence — PRID 1639029 (16 Jul 2020)",
+   "year": "2020",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1639029",
+   "context": "Contrasts transitive 'सीमा से सेनाओं को पीछे हटाने' with intransitive 'दोनों पक्ष पूरी तरह से पीछे हटने के उद्देश्य को लेकर प्रतिबद्ध हैं।' (paired English release uses 'disengagement', not 'recede')."
+  },
+  {
+   "term": "पीछे हटकर (परिसीमन की मांग से पीछे हटकर)",
+   "source": "News On AIR (Akashvani News), Prasar Bharati — Hindi Political Report (28 Nov 2026)",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/mk-stalin-sets-two-conditions-for-dmk-support-to-delimitation-bill/",
+   "context": "Uses 'उचित परिसीमन की मांग से पीछे हटकर अब परिसीमन का विरोध करना शुरू कर दिया है।'"
+  },
+  {
+   "term": "पीछे हटे हैं (एग्रीमेंट से दोबारा पीछे हटे हैं)",
+   "source": "Lok Sabha Official Debates — 17th Lok Sabha, Session 2",
+   "year": null,
+   "url": "https://sansad.in/ls/debates/view-debate?ls=17&session=2&dbslno=1804",
+   "context": "Parliamentary Hindi floor usage for withdrawing from an international agreement."
+  },
+  {
+   "term": "पीछे हटना (संघर्ष प्रबंधन)",
+   "source": "IGNOU eGyanKosh — Unit 7: संघर्ष प्रबंधन",
+   "year": null,
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/77653/1/Unit-7.pdf",
+   "context": "Academic management courseware listing 'पीछे हटना' as a conflict-handling strategy ('कम तनाव दृष्टिकोण के साथ पीछे हटना')."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Supreme Court of India (via Indian Kanoon & SCI Archive)",
+   "title": "M/S Motilal Padampat Sugar Mills Co. Ltd. v. State of Uttar Pradesh, (1979) 2 SCR 641",
+   "url": "https://indiankanoon.org/doc/871220/",
+   "claim_supported": "Landmark Indian legal attestation of 'recede from his promise' (also mirrored at https://api.sci.gov.in/jonew/judis/8578.pdf).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Appellate Tribunal for Electricity (APTEL)",
+   "title": "DFR No. 32 of 2024 & IA Nos. 108/110 of 2024 (22 Aug 2024)",
+   "url": "https://aptel.gov.in/sites/default/files/2024-08/DFR%20NO%2032%20OF%202024%20%26%20IA%20NO%20108%20OF%202024%20%26%20IA%20NO%20110%20OF%202024.pdf",
+   "claim_supported": "Recent Indian tribunal citation of 'recede from his promise'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Bombay High Court",
+   "title": "Indian Law Reports, Bombay Series, Vol. 10 (1886), p. 381",
+   "url": "https://bombayhighcourt.gov.in/bhc/libweb/archive/lawreports/ilrbom/ILR1886%2810%29/ILR1886%2810%29Bom381.pdf",
+   "claim_supported": "Attests legal procedural phrase 'recede from such an informal application'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Allahabad High Court",
+   "title": "Translated Hindi Judgment (Promissory Estoppel / वचन विबंधन, ID 81621)",
+   "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=81621",
+   "claim_supported": "Attests official judicial Hindi 'पहले किए गए वादे से पीछे हटने'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Patna High Court",
+   "title": "Indian Law Reports — Hindi Translated Judgment (Srinivas Ram Kumar)",
+   "url": "https://patnahighcourt.gov.in/ILR/viewpdf.aspx?T=HI&ID=OTc3OA%3D%3D-Y5vgdq7eOFQ%3D",
+   "claim_supported": "Attests official judicial Hindi 'अपने वादे से पीछे हट गए'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Ministry of Defence",
+   "title": "दिल्ली रक्षा संवाद 2026 में रक्षा मंत्री का वक्तव्य (PRID 2332404, 03 Nov 2026)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2332404",
+   "claim_supported": "Attests 'आत्मनिर्भरता दुनिया से पीछे हटना नहीं है' in policy discourse.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Ministry of Defence",
+   "title": "भारत और चीन के बीच 14 जुलाई को हुई सैन्य स्तर की बैठक (PRID 1639029, 16 Jul 2020)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1639029",
+   "claim_supported": "Contrasts Hindi intransitive 'पीछे हटने' with causative 'पीछे हटाने' (paired English PRID 1639014 uses 'disengagement', not 'recede').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "डीएमके अध्यक्ष एम.के. स्टालिन ... परिसीमन विधेयक (28 Nov 2026)",
+   "url": "https://newsonair.gov.in/hi/mk-stalin-sets-two-conditions-for-dmk-support-to-delimitation-bill/",
+   "claim_supported": "Attests 'मांग से पीछे हटकर' in political news reporting.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Lok Sabha Secretariat",
+   "title": "Official Debates — 17th Lok Sabha, Session 2 (Rule 193)",
+   "url": "https://sansad.in/ls/debates/view-debate?ls=17&session=2&dbslno=1804",
+   "claim_supported": "Attests parliamentary usage 'एग्रीमेंट से दोबारा पीछे हटे हैं'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "इकाई 7: संघर्ष प्रबंधन (Unit-7.pdf)",
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/77653/1/Unit-7.pdf",
+   "claim_supported": "Attests 'पीछे हटना' for volitional withdrawal/avoidance in conflict management.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recede meaning in Hindi — Shabdkosh English–Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recede/recede-meaning-in-hindi",
+   "claim_supported": "Lists 'पीछे हटना', 'हटना', 'बाज रहना', 'पीठ देना', alongside flagged items 'छोड़ना' (transitive), 'पीछे हटाना' (causative), and 'हाथ उठाना' (ambiguous/false friend).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "हटना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-hatna-1",
+   "claim_supported": "Defines 'हटना' as turning away/abstaining from a task or fight ('वह लड़ने-भिड़ने से नहीं हटता').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "बाज़ रहना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-baaz-rahnaa",
+   "claim_supported": "Confirms nukta spelling 'बाज़ रहना' meaning 'दूर रहना, अलग रहना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "पीठ देना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-piith-denaa",
+   "claim_supported": "Defines 'पीठ देना' as turning away, taking leave, or fleeing ('विमुख होना, मुँह मोड़ना; भाग जाना').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "हाथ उठाना के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-haath-uthaanaa",
+   "claim_supported": "Proves 'हाथ उठाना' primarily means raising a hand to strike/beat someone, flagging Shabdkosh's listing under 'recede'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "विमुख के हिंदी अर्थ",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vimukh",
+   "claim_supported": "Defines 'विमुख' as turning away or detached from duty ('कर्तव्य से विमुख होना', printed 'विमूख' in source).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "हटना, बाज, पीठ, हाथ, विमुख — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B9%E0%A4%9F%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Attests घट्टन etymon, 'मंत्री के पद से हट गए', '(किसी बात से) पीछे न हटना', and literary 'पश्चात्पद होना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "बाज — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%AC%E0%A4%BE%E0%A4%9C",
+   "claim_supported": "Confirms Persian etymology '[फ़ा॰ बाज]' and idiom 'बाज रहना = दूर रहना । अलग रहना ।'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "हाथ — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B9%E0%A4%BE%E0%A4%A5",
+   "claim_supported": "Separates 'हाथ उठाना' (salute/strike) from 'हाथ खींचना' (withdraw from work/support).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recede — Origin and history",
+   "url": "https://www.etymonline.com/word/recede",
+   "claim_supported": "Confirms early 15c. receden, Old French receder, and Latin recedere ('to go back, fall back; withdraw, depart, retire').",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and CSTT Political Science / Public Administration / Vidhi glossaries for 'recede' (absent from live indexed results)",
+  "Whether official Hindi translation of Motilal Padampat Sugar Mills (1979) in Supreme Court Uchchatam Nyayalaya Nirnaya Patrika uses 'वादे से पीछे हटना' or 'वचन से विमुख होना'",
+  "Corpus frequency comparison among पीछे हटना, हटना, विमुख होना, and बाज़ रहना across Indian judicial and diplomatic Hindi texts",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-17",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-17",
+ "verification_status": "Draft"
+}
