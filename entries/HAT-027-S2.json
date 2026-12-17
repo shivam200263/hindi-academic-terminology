@@ -1,0 +1,432 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-027",
+ "sense_id": "HAT-027-S2",
+ "english_term": "recede",
+ "discipline": [
+  "Hydrology",
+  "Meteorology"
+ ],
+ "subdiscipline": [
+  "Flood Hydrology",
+  "Hydrogeology",
+  "Rainfall Forecasting",
+  "Agrometeorology"
+ ],
+ "definition_english": "To drop, sink, or subside from a flood peak, elevated water mark, or high intensity toward baseline levels, typically predicated of floodwaters, rivers, precipitation, soil moisture, or groundwater tables.",
+ "definition_hindi": "बाढ़ के पानी, नदियों, वर्षा, मृदा नमी अथवा भूजल स्तर के संदर्भ में बाढ़ के चरम स्तर, बढ़े हुए जलस्तर या उच्च तीव्रता से घटकर सामान्य आधार-स्तर की ओर नीचे उतरना या कम होना।",
+ "preferred_hindi_equivalent": "उतरना",
+ "alternative_hindi_equivalents": [
+  "कम होना",
+  "घटना",
+  "गिरना"
+ ],
+ "english_lexical_cluster": [
+  "subside",
+  "ebb",
+  "fall",
+  "drop",
+  "abate",
+  "sink"
+ ],
+ "hindi_lexical_cluster": [
+  "कम होना",
+  "घटना",
+  "गिरना",
+  "नीचे आना",
+  "उतार पर होना",
+  "अपचयन"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "उतरना",
+   "transliteration": "utarnā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in News On AIR Hindi flood directive, Farrukhabad district flood plan, and Hindi Shabdsagar (नदी अब उतर गई है)"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "कम होना",
+   "transliteration": "kam honā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "High",
+   "usage_status": "High-frequency equivalent in News On AIR Hindi and PIB releases for river stages, floodwaters, and easing rainfall"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "घटना",
+   "transliteration": "ghaṭnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh, PIB (जलस्तर घट रहा है), and Hindi Shabdsagar (कूएँ का पानी घट रहा है); homographic with घटना ('incident / to occur')"
+  },
+  {
+   "english_term": "recede",
+   "hindi_equivalent": "गिरना",
+   "transliteration": "girnā",
+   "relationship": "Alternative",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in NCERT Class 11 Geography (जलस्तर गिरता है) and IGNOU eGyanKosh (भूजल स्तर गिर गया है)"
+  },
+  {
+   "english_term": "recession (ground water recession)",
+   "hindi_equivalent": "अपचयन",
+   "transliteration": "apacayan",
+   "relationship": "Related CSTT nominal counterpart",
+   "semantic_accuracy": "High (in compound भौमजल अपचयन)",
+   "usage_status": "Attested in CSTT Comprehensive Glossary: Engineering Vol. XV for 'ground water recession'; ambiguous outside hydrogeology with chemistry 'reduction'"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "उतरना",
+   "term_b": "कम होना",
+   "difference": "उतरना profiles vertical downward withdrawal of floodwaters and swollen rivers from inundated ground (बाढ़ का पानी उतरना, नदी उतरना), whereas कम होना covers general quantitative reduction across river stages, floodwaters, and easing rainfall (बारिश कम होना), where उतरना is unidiomatic."
+  },
+  {
+   "term_a": "उतरना (HAT-027-S2)",
+   "term_b": "पीछे हटना (HAT-027-S1)",
+   "difference": "उतरना expresses vertical hydrological subsidence from a flood peak or high-water mark (S2), whereas पीछे हटना expresses horizontal or linear spatial retreat of glaciers, shorelines, eroded slopes, or seasonal monsoon belts (S1)."
+  },
+  {
+   "term_a": "घटना (कम होना)",
+   "term_b": "घटना / घटित होना (वृत्तांत होना)",
+   "difference": "Intransitive घटना² (to decrease or diminish, e.g., जलस्तर घट रहा है) is a homograph of घटना¹ / घटित होना (to occur or happen) and the feminine noun घटना (incident); MT and WSD systems frequently confuse them."
+  },
+  {
+   "term_a": "उतरना (अकर्मक)",
+   "term_b": "उतारना (सकर्मक)",
+   "difference": "उतरना is strictly intransitive and matches 'recede' (पानी उतर गया), whereas उतारना is its transitive causative ('to bring down, unload, or remove') and must not replace उतरना in hydrological clauses."
+  },
+  {
+   "term_a": "recede (उतरना / कम होना)",
+   "term_b": "ground water recession (भौमजल अपचयन)",
+   "difference": "The verb 'recede' takes dynamic intransitive predicates (उतरना, कम होना, गिरना), whereas the CSTT hydrogeological nominal 'ground water recession' uses the learned tatsama compound भौमजल अपचयन, even though अपचयन independently denotes chemical reduction in Hindwi."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Intransitive verb (/rɪˈsiːd/; inflections: recedes, receded, receding) derived via Old French receder from Latin recedere ('to go back, fall back, withdraw'), from re- ('back') + cedere ('to go'). In hydrology and meteorology it predicates of floodwaters, river levels, precipitation, soil moisture, and groundwater tables dropping toward baseline levels without taking a direct object.",
+  "hindi": "उतरना (utarnā) is a simple tadbhava intransitive verb (क्रि॰ अ॰), traced by Hindi Shabdsagar to Sanskrit अवतरण (ava- + √tṛ + -ana) or Prakrit उत्तरण (uttaraṇa). It never takes ergative ने or direct-object को; finite verbs agree with the subject (बाढ़ का पानी उतर गया m. sg., नदी उतर गई f. sg.), while the oblique infinitive उतरने governs के and पर (बाढ़ का पानी उतरने के 72 घंटों के भीतर; बाढ़ का पानी उतरने पर). Alternative कम होना pairs the invariable Classical Persian loanword adjective कम ('little, less') with tadbhava होना (जलस्तर कम हो रहा है m. sg., बारिश कम होगी f. sg.). घटना² ('to diminish') must be distinguished from homographic घटना¹/घटित होना ('to happen'), and CSTT's nominal अपचयन (अप- + चि + -अन, m.) functions only inside technical hydrogeological compounds (भौमजल अपचयन)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "recede",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "intransitive",
+   "inflections": [
+    "recede",
+    "recedes",
+    "receded",
+    "receding"
+   ],
+   "derivations": [
+    "recession",
+    "recess",
+    "recessive",
+    "receding"
+   ],
+   "syntactic_patterns": [
+    "floodwaters/river level + recede + from/below + NP",
+    "rainfall + is likely to recede + in/across + NP",
+    "receding + soil moisture / floodwaters (participial modifier)"
+   ],
+   "collocations": [
+    "floodwaters recede",
+    "river water levels receding",
+    "rainfall likely to recede",
+    "receding soil moisture",
+    "recede below the danger mark"
+   ]
+  },
+  "hindi": {
+   "lemma": "उतरना",
+   "part_of_speech": [
+    "verb"
+   ],
+   "verb_type": "simple_intransitive",
+   "transitivity": "intransitive",
+   "ergative_ne_behavior": "never_takes_ne",
+   "gender": "no_inherent_gender_masculine_singular_verbal_noun",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "postpositions": [
+    "से",
+    "पर",
+    "के",
+    "की",
+    "में",
+    "तक"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tadbhava",
+    "root_verb": "उतरना",
+    "sanskrit_etymon": "अवतरण (or Prakrit उत्तरण, per Hindi Shabdsagar)",
+    "hybrid_alternative": "कम होना (Classical Persian कम + Tadbhava होना)",
+    "tatsama_counterpart": "अपचयन (m. noun in CSTT भौमजल अपचयन)"
+   },
+   "collocations": [
+    "बाढ़ का पानी उतरना",
+    "बाढ़ का पानी उतरने पर",
+    "नदी उतर गई",
+    "नदियों का जलस्तर कम होना",
+    "बारिश कम होना",
+    "जलस्तर घटना",
+    "भूजल स्तर गिरना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In flood hydrology, river forecasting, and meteorology, 'recede' denotes a vertical drop in water elevation, inundation depth, moisture content, or precipitation intensity from a peak toward normal levels. Public disaster agencies and broadcasters (News On AIR, PIB, district health plans) split usage cleanly by collocation: उतरना profiles floodwater withdrawing off inundated land (बाढ़ का पानी उतरने पर), whereas कम होना dominates river-stage readings and easing rainfall (नदियों का जलस्तर कम हो रहा है, बारिश कम होगी), supplemented by घटना and गिरना for water-table decline. CSTT's engineering glossary supplies the formal tatsama nominal अपचयन only for the hydrogeological noun 'ground water recession' (भौमजल अपचयन).",
+ "existing_usage": [
+  {
+   "term": "उतरना (बाढ़ का पानी उतरने के 72 घंटों के भीतर)",
+   "source": "News On AIR (Akashvani News), Prasar Bharati — Hindi Broadcast Bulletin",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/flood-threat-persists-in-cuttack-puri-jagatsinghpur-kendrapara-and-khurda-districts/",
+   "context": "Official directive wording: 'उन्होंने अधिकारियों को निर्देश दिया कि बाढ़ का पानी उतरने के 72 घंटों के भीतर नुकसान का आकलन पूरा किया जाए।'"
+  },
+  {
+   "term": "उतरना (बाढ़ का पानी उतरने पर)",
+   "source": "District Administration Farrukhabad (UP) — Post-Flood Epidemic Control Plan",
+   "year": "2011",
+   "url": "https://cdn.s3waas.gov.in/s37a614fd06c325499f1680b9896beedeb/uploads/2018/07/2018071983.pdf",
+   "context": "Uses 'बाढ़ के बाद बाढ़ का पानी उतरने पर महामारियों / संक्रामक रोगों से निपटने के उद्देश्य से'."
+  },
+  {
+   "term": "कम होना (नदियों का जलस्तर धीरे-धीरे कम हो रहा है)",
+   "source": "News On AIR (Akashvani News) — Odisha Flood Report (URL slug: river-water-levels-receding)",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/flood-situation-improves-in-odisha-river-water-levels-receding/",
+   "context": "Pairs English URL slug 'river-water-levels-receding' with 'कम हो रहा नदियों का जलस्तर' and 'नदियों का जलस्तर धीरे-धीरे कम हो रहा है'."
+  },
+  {
+   "term": "कम होना (बाढ़ का पानी धीरे-धीरे कम हो रहा है)",
+   "source": "News On AIR (Akashvani News) — Odisha Flood Report (URL slug: floodwaters-gradually-receding)",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/floodwaters-gradually-receding-in-odisha-situation-remains-challenging-in-several-districts/",
+   "context": "Pairs English URL slug 'floodwaters-gradually-receding' with 'ओडिशा में बाढ़ का पानी धीरे-धीरे कम हो रहा है'."
+  },
+  {
+   "term": "कम होना (बाढ़ का पानी कम हो गया है)",
+   "source": "News On AIR (Akashvani News) — Assam Flood Report (URL slug: floodwaters-recede)",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/flood-situation-improves-in-assam-floodwaters-recede-in-most-areas/",
+   "context": "Pairs English URL slug 'floodwaters-recede' with 'अधिकतर इलाकों में बाढ़ का पानी कम हो गया है।'."
+  },
+  {
+   "term": "कम होना (बारिश कम होने की उम्मीद)",
+   "source": "News On AIR (Akashvani News) — Kerala Rainfall Report (URL slug: rainfall-likely-to-recede)",
+   "year": "2026",
+   "url": "https://newsonair.gov.in/hi/kerala-rainfall-likely-to-recede-in-most-districts-except-kozhikode-kannur-kasaragod/",
+   "context": "Pairs English URL slug 'rainfall-likely-to-recede' with 'बारिश कम होने की उम्मीद' and 'बारिश कम होगी'."
+  },
+  {
+   "term": "कम होना (बाढ़ का पानी कम होने के बाद; जलाशयों में जलस्तर कम हो रहा है)",
+   "source": "Press Information Bureau (PIB), Government of India — PRID 1964899 & PRID 2303590",
+   "year": "2023",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1964899",
+   "context": "Uses 'बाढ़ का पानी कम होने के बाद केंद्र सरकार जलविद्युत परियोजनाओं को हुए नुकसान का...' (Teesta flash flood)."
+  },
+  {
+   "term": "भौमजल अपचयन (ground water recession)",
+   "source": "CSTT Comprehensive Glossary: Engineering Vol. XV (F–Q)",
+   "year": null,
+   "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+   "context": "Attests 'ground water recession' → 'भौमजल अपचयन' (related noun; no exact headword entry for 'recede')."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), Ministry of Education",
+   "title": "Comprehensive Glossary: Engineering, Volume XV (F–Q)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf",
+   "claim_supported": "Attests 'ground water recession' → 'भौमजल अपचयन' while confirming absence of headword 'recede' in Vol. XV (F–Q).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "ओडिशा में बाढ़ का प्रकोप जारी; केरल में लगातार बारिश से तबाही, छह लोगों की मौत",
+   "url": "https://newsonair.gov.in/hi/flood-threat-persists-in-cuttack-puri-jagatsinghpur-kendrapara-and-khurda-districts/",
+   "claim_supported": "Attests 'बाढ़ का पानी उतरने के 72 घंटों के भीतर' in official flood-assessment directive.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "District Administration, Farrukhabad (S3waas Gov.in)",
+   "title": "Post-Flood Epidemic Management Plan (2018071983.pdf)",
+   "url": "https://cdn.s3waas.gov.in/s37a614fd06c325499f1680b9896beedeb/uploads/2018/07/2018071983.pdf",
+   "claim_supported": "Attests 'बाढ़ का पानी उतरने पर' in district disaster-management Hindi.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "ओडिशा में बाढ़ की स्थिति में सुधार, कम हो रहा नदियों का जलस्तर",
+   "url": "https://newsonair.gov.in/hi/flood-situation-improves-in-odisha-river-water-levels-receding/",
+   "claim_supported": "Pairs 'river-water-levels-receding' with 'नदियों का जलस्तर धीरे-धीरे कम हो रहा है'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "ओडिशा: बाढ़ की स्थिति में सुधार, लेकिन कई जिलों में हालात अब भी चुनौतीपूर्ण",
+   "url": "https://newsonair.gov.in/hi/floodwaters-gradually-receding-in-odisha-situation-remains-challenging-in-several-districts/",
+   "claim_supported": "Pairs 'floodwaters-gradually-receding' with 'बाढ़ का पानी धीरे-धीरे कम हो रहा है'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "असम में बाढ़ की स्थिति में सुधार, अधिकतर इलाकों में बाढ़ के पानी में कमी",
+   "url": "https://newsonair.gov.in/hi/flood-situation-improves-in-assam-floodwaters-recede-in-most-areas/",
+   "claim_supported": "Pairs 'floodwaters-recede' with 'बाढ़ का पानी कम हो गया है'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "News On AIR (Akashvani News), Prasar Bharati",
+   "title": "केरल में कोझिकोड, कन्नूर और कासरगोड को छोड़कर सभी जिलों में बारिश कम होने की उम्मीद",
+   "url": "https://newsonair.gov.in/hi/kerala-rainfall-likely-to-recede-in-most-districts-except-kozhikode-kannur-kasaragod/",
+   "claim_supported": "Pairs 'rainfall-likely-to-recede' with 'बारिश कम होने की उम्मीद' and 'बारिश कम होगी'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Ministry of Power",
+   "title": "विद्युत मंत्रालय ने केंद्रीय जलविद्युत परियोजनाओं पर सिक्किम के तीस्ता ... (PRID 1964899)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1964899",
+   "claim_supported": "Attests 'बाढ़ का पानी कम होने के बाद' in official Government of India release (5 Oct 2023).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Government of India",
+   "title": "केन्द्र सरकार नेपाल में अचानक आई बाढ़ से पैदा हुई स्थिति पर कड़ी नज़र रखे ... (PRID 2303590)",
+   "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2303590",
+   "claim_supported": "Attests CWC usage 'जलाशयों में जलस्तर कम हो रहा है' (26 Aug 2026).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Government of India",
+   "title": "खरीफ बुवाई, मानसून, सूखा प्रबंधन, उर्वरक उपलब्धता सहित खाद्यान्न ... (PRID 2280727)",
+   "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2280727&reg=3&lang=2",
+   "claim_supported": "Attests 'जलस्तर घट रहा है' in official agriculture/monsoon release (27 Nov 2026).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "India Meteorological Department (IMD) — MAUSAM Journal",
+   "title": "Real time implementation of agricultural contingency plans (Vol. article 1176)",
+   "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/view/1176/1008",
+   "claim_supported": "Attests English agrometeorological collocation 'receding soil moisture conditions'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "महासागरीय जल संचलन — Class 11 Geography (khgy213.pdf)",
+   "url": "https://ncert.nic.in/textbook/pdf/khgy213.pdf",
+   "claim_supported": "Attests 'जब जलस्तर गिरता है, भाटा (Ebb) कहलाता है' for falling water levels.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "पर्यावरण और सतत विकास (Block-5.pdf)",
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/92205/1/Block-5.pdf",
+   "claim_supported": "Attests 'भूजल स्तर गिर गया है' in academic environmental prose.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "उतरना — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%89%E0%A4%A4%E0%A4%B0%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Verifies intransitive tag (क्रि॰ अ॰), Sanskrit अवतरण / Prakrit उत्तरण origin, and hydrological example 'नदी अब उतर गई है'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "उतार — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%89%E0%A4%A4%E0%A4%BE%E0%A4%B0",
+   "claim_supported": "Verifies nominal counterpart 'उतार' in hydrological idiom 'नदी अब उतार पर है'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "घटना — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%98%E0%A4%9F%E0%A4%A8%E0%A4%BE",
+   "claim_supported": "Verifies घटना² ('कूएँ का पानी घट रहा है') and documents homographic distinction from घटना¹ ('to happen / incident').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "उतरना के हिंदी अर्थ (utarnā)",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-utarnaa",
+   "claim_supported": "Tags उतरना as intransitive verb (अकर्मक क्रिया); conflates the 'to float' homograph alongside descending sense.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "कम होना के हिंदी अर्थ (kam honā)",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-kam-hona",
+   "claim_supported": "Confirms general diminution sense of conjunct verb 'कम होना'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi (Rekhta Foundation)",
+   "title": "अपचयन के हिंदी अर्थ (apacayan)",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-apachyan",
+   "claim_supported": "Documents that 'अपचयन' in general Hindi dictionaries primarily denotes chemical reduction, distinct from CSTT's 'भौमजल अपचयन'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recede meaning in Hindi — Shabdkosh English-Hindi Dictionary",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recede/recede-meaning-in-hindi",
+   "claim_supported": "Attests 'कम होना' and 'घटना' under English headword 'recede'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "कम — Etymology",
+   "url": "https://en.wiktionary.org/wiki/%E0%A4%95%E0%A4%AE",
+   "claim_supported": "Documents Classical Persian borrowing کم (kam) for the adjective component of 'कम होना'.",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and inspection of CSTT Hydrology / Geography R-volume glossaries for 'recede' and 'flood recession'",
+  "Standard Hindi terminology for agrometeorological 'receding soil moisture' (cf. IMD MAUSAM journal)",
+  "Corpus frequency comparison among उतरना, कम होना, घटना, and गिरना in Central Water Commission (CWC) and NDMA Hindi reports",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-17",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-17",
+ "verification_status": "Draft"
+}
