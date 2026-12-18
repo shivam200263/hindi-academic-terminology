@@ -1,321 +1,321 @@
 {
-  "schema_version": "1.2",
-  "record_type": "term",
-  "lang_pair": "en-hi",
-  "entry_id": "HAT-027",
-  "sense_id": "HAT-027-S1",
-  "english_term": "indictment",
-  "discipline": [
-    "Law"
-  ],
-  "subdiscipline": [
-    "Criminal Law",
-    "Criminal Procedure",
-    "Comparative Law"
-  ],
-  "definition_english": "A formal written charging instrument adopted by a prosecuting authority, grand jury, or competent legal tribunal—typically for a serious or indictable offence—alleging that a named person committed a specific crime so as to initiate trial.",
-  "definition_hindi": "किसी अभियोजक प्राधिकारी, ग्रैंड जूरी या सक्षम विधिक अधिकरण द्वारा सामान्यतः गंभीर अथवा अभ्यारोपणीय अपराध के संदर्भ में जारी वह औपचारिक लिखित अभियोग-दस्तावेज़, जिसमें विचारण आरंभ करने के लिए किसी नामित व्यक्ति पर विशिष्ट अपराध करने का आरोप लगाया जाता है।",
-  "preferred_hindi_equivalent": "अभियोग-पत्र",
-  "alternative_hindi_equivalents": [
-    "अभ्यारोपण",
-    "अभियोग"
-  ],
-  "english_lexical_cluster": [
-    "bill of indictment",
-    "presentment",
-    "charge",
-    "accusation",
-    "information",
-    "indictable offence"
-  ],
-  "hindi_lexical_cluster": [
-    "अभियोग-पत्र",
-    "अभ्यारोपण",
-    "अभियोग",
-    "अभ्यारोपणीय अपराध",
-    "अभ्यारोपण सार",
-    "अभियोगाधीन"
-  ],
-  "equivalence_mapping": [
-    {
-      "english_term": "indictment",
-      "hindi_equivalent": "अभियोग-पत्र",
-      "transliteration": "abhiyog-patra",
-      "relationship": "Preferred (document-specific equivalent)",
-      "semantic_accuracy": "High",
-      "usage_status": "Attested in Hindwi (defined as a letter setting out an accusation and requesting inquiry) and Shabdkosh ('perjury indictment'); note Indian courts also apply 'अभियोग पत्र' to CrPC s. 173(2) police charge-sheets"
-    },
-    {
-      "english_term": "indictment",
-      "hindi_equivalent": "अभ्यारोपण",
-      "transliteration": "abhyāropaṇ",
-      "relationship": "Alternative (official statutory equivalent)",
-      "semantic_accuracy": "High",
-      "usage_status": "Codified verbatim in Legislative Department's Vidhi Shabdavali (Part I EN-HI & Part III HI-EN) for 'indictment: a written accusation that an offence has been committed by one or more persons', NCDC Manak Shabdavali, and Saral Prashasnik Shabdavali (OCR: अभ्यारोपर्)"
-    },
-    {
-      "english_term": "indictment",
-      "hindi_equivalent": "अभियोग",
-      "transliteration": "abhiyog",
-      "relationship": "Alternative (general legal-historical headword)",
-      "semantic_accuracy": "Moderate",
-      "usage_status": "Primary dictionary headword on Hindwi, Hindwi Beta (explicitly glosses 'indictment'), and Shabdkosh; broader than the physical written document"
-    }
-  ],
-  "pairwise_comparison": [
-    {
-      "term_a": "अभियोग-पत्र",
-      "term_b": "अभ्यारोपण",
-      "difference": "अभियोग-पत्र explicitly isolates the concrete written charging instrument (S1, countable document noun), whereas अभ्यारोपण is the official Vidhi Shabdavali statutory equivalent covering both the written accusation (S1) and the formal legal act of accusing (S2); note that Hindwi Beta erroneously defines अभ्यारोपण as a jury's verdict of guilt rather than an accusation."
-    },
-    {
-      "term_a": "अभियोग-पत्र",
-      "term_b": "आरोप-पत्र",
-      "difference": "अभियोग-पत्र renders the formal charging instrument (indictment) in grand-jury or indictable-offence criminal systems, whereas आरोप-पत्र is reserved in Vidhi Shabdavali (2025/2026) strictly for police 'charge sheet', though Supreme Court Hindi translations (e.g., Ramswaroop Soni v. State of MP, 2019) and Hindwi also use अभियोग-पत्र for a CrPC s. 173(2) charge-sheet."
-    },
-    {
-      "term_a": "अभियोग-पत्र",
-      "term_b": "दोषारोपण",
-      "difference": "अभियोग-पत्र denotes the written charging instrument (S1), whereas Vidhi Shabdavali maps दोषारोपण to 'arraignment' (citing 'accusation; indictment, [s. 105, Navy Act]' inside the English gloss) and general Hindi usage favors दोषारोपण for assigning blame or moral condemnation (S3)."
-    },
-    {
-      "term_a": "अभियोग-पत्र",
-      "term_b": "नालिश",
-      "difference": "अभियोग-पत्र is a masculine Sanskrit-Hindi term for a formal criminal charging instrument, whereas नालिश (listed erroneously under 'indictment' on Shabdkosh) is a feminine Perso-Arabic term primarily denoting a traditional civil complaint or suit for redress."
-    },
-    {
-      "term_a": "अभियोग-पत्र",
-      "term_b": "कलंक",
-      "difference": "अभियोग-पत्र denotes a formal written legal accusation initiating criminal trial (S1), whereas कलंक (listed on Shabdkosh) denotes a reputational stain, blemish, or disgrace applicable only loosely to figurative condemnation (S3)."
-    }
-  ],
-  "linguistic_analysis": {
-    "english": "Countable common noun (plural: 'indictments'), first attested c. 1300 as 'endytement' ('action of accusing') from Anglo-French and Old French 'enditement' (from 'enditer', 'to accuse, indict'). The concrete legal-document sense ('formal legal document containing a charge proved before a grand jury') emerged c. 1500. Re-Latinized in the 17th century with an inserted silent 'c' while retaining the French-derived pronunciation /ɪnˈdaɪtmənt/. Distinct from the verb 'indict' and literary 'indite/inditement'.",
-    "hindi": "Tatsama masculine tatpurusha compound 'अभियोग-पत्र' (abhiyog-patra), formed from 'अभियोग' (अभि- + योग, from Sanskrit root √युज्, 'formal accusation/charge') + 'पत्र' ('written instrument/document'; both components verified masculine). Official alternative 'अभ्यारोपण' (abhyāropaṇ) combines 'अभि-' + 'आरोपण' via yaṇ sandhi. Inflects as अकारान्त पुल्लिंग (direct singular & plural: अभियोग-पत्र; oblique singular: अभियोग-पत्र; oblique plural: अभियोग-पत्रों), governing postpositions such as का, की, के, को, में, पर, के विरुद्ध, द्वारा, and से."
-  },
-  "grammatical_metadata": {
-    "status": "Verified",
-    "english": {
-      "lemma": "indictment",
-      "part_of_speech": [
-        "noun"
-      ],
-      "countability": "countable",
-      "number": [
-        "singular",
-        "plural"
-      ],
-      "inflections": [
-        "indictments",
-        "indictment's",
-        "indictments'"
-      ],
-      "syntactic_patterns": [
-        "return/file/issue/dismiss/quash an indictment",
-        "indictment against NP for + offence",
-        "the indictment alleges that + clause",
-        "bill of indictment"
-      ]
-    },
-    "hindi": {
-      "lemma": "अभियोग-पत्र",
-      "part_of_speech": [
-        "संज्ञा"
-      ],
-      "noun_type": "जातिवाचक संज्ञा",
-      "gender": "masculine (पुल्लिंग)",
-      "number": [
-        "एकवचन",
-        "बहुवचन"
-      ],
-      "declension": "अकारान्त पुल्लिंग (direct singular & plural: अभियोग-पत्र; oblique singular: अभियोग-पत्र; oblique plural: अभियोग-पत्रों)",
-      "postpositions": [
-        "का",
-        "की",
-        "के",
-        "को",
-        "में",
-        "पर",
-        "के विरुद्ध",
-        "द्वारा",
-        "से"
-      ]
-    }
-  },
-  "conceptual_analysis": "In comparative criminal procedure (notably Anglo-American jurisdictions using grand juries or indictable offences), an indictment is the formal written charging instrument that notifies the accused of specified criminal counts, establishes trial-court jurisdiction, and initiates trial—strictly prior to and separate from any verdict of guilt or conviction. Because domestic Indian procedure uses a police charge-sheet (आरोप-पत्र under Vidhi Shabdavali; colloquially also अभियोग-पत्र) and judicial framing of charges rather than grand-jury indictments, translators must keep S1 distinct from conviction (दोषसिद्धि), civil complaints (नालिश), and moral stigma (कलंक).",
-  "existing_usage": [
-    {
-      "term": "अभ्यारोपण",
-      "publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi & Part III Hindi–English",
-      "author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice, Government of India",
-      "discipline": "Law / Statutory Drafting",
-      "context": "Part I defines 'indictment : a written accusation that an offence has been committed by one or more persons' as 'अभ्यारोपण'; Part III lists 'अभ्यारोपण : indictment', 'अभ्यारोपणीय अपराध : indictable offence', and 'अभ्यारोपित करना : 1. impute; 2. indict'",
-      "usage_type": "Official statutory glossary",
-      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf"
-    },
-    {
-      "term": "अभ्यारोपण (OCR: अभ्यारोपर्)",
-      "publication": "सरल प्रशासनिक शब्दावली",
-      "author": "Government of India (hosted by Central GST Trivandrum Zone & East Coast Railway)",
-      "discipline": "Public Administration / Official Hindi",
-      "context": "Lists 'indictment. (n) - अभ्यारोपर्' (OCR artifact for अभ्यारोपण)",
-      "usage_type": "Government-hosted glossary",
-      "url": "https://cgstcustvmzone.gov.in/hindi/wp-content/uploads/PDFs/20181008-%20saralshabdavali.pdf"
-    },
-    {
-      "term": "अभ्यारोपण",
-      "publication": "मानक शब्दावली (Standard Terminology)",
-      "author": "National Cooperative Development Corporation (NCDC)",
-      "discipline": "Public Administration",
-      "context": "Maps English headword 'Indictment' directly to 'अभ्यारोपण'",
-      "usage_type": "Government institutional glossary",
-      "url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf"
-    },
-    {
-      "term": "अभियोग पत्र",
-      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
-      "author": "Rekhta Foundation / Hindwi",
-      "discipline": "Lexicography",
-      "context": "Defines 'अभियोग पत्र' as 'वह पत्र जिसमें किसी अभियोग का उल्लेख और उसकी जाँच की प्रार्थना या अनुरोध हो' (untagged for gender)",
-      "usage_type": "Dictionary terminology",
-      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhiyog-patr"
-    },
-    {
-      "term": "अभियोग पत्र (charge-sheet caveat)",
-      "publication": "Criminal Appeal No. 614/2019 (Ramswaroop Soni v. State of Madhya Pradesh, Hindi translation)",
-      "author": "Supreme Court of India",
-      "discipline": "Criminal Procedure",
-      "context": "Uses unhyphenated 'अभियोग पत्र' for a police charge-sheet under CrPC s. 173(2), demonstrating domestic judicial overlap with 'charge sheet' (contrast Vidhi Shabdavali: आरोप पत्र)",
-      "usage_type": "Judicial Hindi translation",
-      "url": "https://api.sci.gov.in/supremecourt_vernacular/2019/2047/2047_2019_8_28_13668_Judgement_08-Apr-2019_HIN.pdf"
-    }
-  ],
-  "proposed_terminology": {
-    "term": null,
-    "proposal_status": "No new equivalent proposed"
-  },
-  "terminology_status": "UNDER STANDARDISATION",
-  "linguistic_validity": "Strong",
-  "academic_acceptance": "Limited",
-  "evidence_strength": "Moderate",
-  "references": [
-    {
-      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
-      "title": "विधि शब्दावली (Legal Glossary) — Part I English–Hindi (S3waas PDF)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf",
-      "source_type": "Official statutory glossary",
-      "claim_supported": "Maps standalone 'indictment : a written accusation that an offence has been committed by one or more persons' to 'अभ्यारोपण'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
-      "title": "विधि शब्दावली (Legal Glossary) — Part III Hindi–English (2025/08 S3waas PDF)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508251307756593.pdf",
-      "source_type": "Official statutory glossary",
-      "claim_supported": "Verifies 'अभ्यारोपण : indictment', 'अभ्यारोपणीय अपराध : indictable offence', 'अभ्यारोपित करना : 1. impute; 2. indict', and 'आरोप पत्र : charge-sheet'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Legislative Department, Ministry of Law and Justice",
-      "title": "विधि शब्दावली (2026/05 upload)",
-      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
-      "source_type": "Official statutory glossary",
-      "claim_supported": "Confirms 'indictment, [s. 105, Navy. Act]' belongs inside the entry for 'arraignment → दोषारोपण' and 'charge sheet → आरोप पत्र'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
-      "title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, LPAI hosted)",
-      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
-      "source_type": "Official CSTT glossary",
-      "claim_supported": "Confirms headword 'indictment' precedes 'indifference' in the 2016 CSTT Glossary (Hindi gloss unreadable in extracted OCR)",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "National Cooperative Development Corporation (NCDC)",
-      "title": "मानक शब्दावली (Standard Terminology)",
-      "url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf",
-      "source_type": "Government institutional glossary",
-      "claim_supported": "Maps 'Indictment' directly to 'अभ्यारोपण'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Hindwi (Rekhta Foundation)",
-      "title": "अभियोग पत्र, अभियोग, पत्र, नालिश, कलंक (monolingual dictionary entries)",
-      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhiyog-patr",
-      "source_type": "Monolingual Hindi dictionary",
-      "claim_supported": "Verifies definition of 'अभियोग पत्र', Sanskrit masculine gender of 'अभियोग' and 'पत्र', feminine Persian 'नालिश', and stain sense of 'कलंक'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Hindwi Beta (Rekhta Foundation)",
-      "title": "अभ्यारोपण के हिंदी अर्थ | abhyaropan meaning in Hindi",
-      "url": "https://www.hindwidictionary.com/meaning-of-abhyaaropan",
-      "source_type": "Monolingual Hindi dictionary (Beta)",
-      "claim_supported": "Verifies masculine gender of 'अभ्यारोपण' and documents its erroneous verdict-like definition conflating accusation with conviction",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Shabdkosh",
-      "title": "indictment meaning in Hindi - Shabdkosh.com",
-      "url": "https://www.shabdkosh.com/dictionary/english-hindi/indictment/indictment-meaning-in-hindi",
-      "source_type": "Bilingual online dictionary",
-      "claim_supported": "Attests 'अभियोग (masc.)' and 'अभ्यारोपण (masc.)', IPA /ɪndaɪtmənt/, and noisy entries 'कलंक', 'नालिश', and verbal phrase 'अपराध या कलंक लगाना'",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Supreme Court of India",
-      "title": "Ramswaroop Soni v. State of Madhya Pradesh (Criminal Appeal No. 614/2019, Hindi translation)",
-      "url": "https://api.sci.gov.in/supremecourt_vernacular/2019/2047/2047_2019_8_28_13668_Judgement_08-Apr-2019_HIN.pdf",
-      "source_type": "Judicial translation",
-      "claim_supported": "Demonstrates domestic judicial use of 'अभियोग पत्र' for a CrPC s. 173(2) police charge-sheet",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
-      "title": "Indictment - Etymology, Origin & Meaning",
-      "url": "https://www.etymonline.com/word/indictment",
-      "source_type": "Etymological reference",
-      "claim_supported": "Verifies c. 1300 'endytement', Anglo-French/Old French 'enditement', c. 1500 written-document sense, and 17c. silent-'c' re-Latinization",
-      "verification_status": "Verified"
-    },
-    {
-      "author_or_institution": "Encyclopaedia Britannica",
-      "title": "indictment summary | Britannica",
-      "url": "https://www.britannica.com/summary/indictment",
-      "source_type": "Reference encyclopedia",
-      "claim_supported": "Corroborates S1 definition as a formal written accusation of a crime affirmed by a grand jury and handed up to start trial",
-      "verification_status": "Verified"
-    }
-  ],
-  "licensing_information": {
-    "content_licence": "CC BY 4.0",
-    "status": "Original text by project author"
-  },
-  "translation_memory_metadata": {
-    "status": null
-  },
-  "nlp_metadata": {
-    "status": null
-  },
-  "educational_metadata": {
-    "status": null
-  },
-  "unresolved_questions": [
-    "Recover the exact Hindi gloss and page number for 'indictment' inside the 2016 CSTT Glossary of Administrative Terms PDF (lpai.mha.gov.in) via visual page inspection",
-    "Query shabd.education.gov.in directly once accessible to check CSTT online entries across Law and Administration",
-    "Inspect standalone Hindi Shabdsagar headword scans for अभियोग and अभ्यारोपण",
-    "Academic corpus frequency comparison of 'अभियोग-पत्र' vs. 'अभ्यारोपण' vs. 'अभियोग' in aligned Hindi-medium legal and university texts (IGNOU, NCERT)",
-    "Expert review"
-  ],
-  "reviewer_feedback": [],
-  "revision_history": [
-    {
-      "version": "0.1.0",
-      "date": "2026-12-18",
-      "change": "Initial research record"
-    }
-  ],
-  "last_research_date": "2026-12-18",
-  "verification_status": "Draft"
+"schema_version": "1.2",
+"record_type": "term",
+"lang_pair": "en-hi",
+"entry_id": "HAT-028",
+"sense_id": "HAT-028-S1",
+"english_term": "indictment",
+"discipline": [
+"Law"
+],
+"subdiscipline": [
+"Criminal Law",
+"Criminal Procedure",
+"Comparative Law"
+],
+"definition_english": "A formal written charging instrument adopted by a prosecuting authority, grand jury, or competent legal tribunal—typically for a serious or indictable offence—alleging that a named person committed a specific crime so as to initiate trial.",
+"definition_hindi": "किसी अभियोजक प्राधिकारी, ग्रैंड जूरी या सक्षम विधिक अधिकरण द्वारा सामान्यतः गंभीर अथवा अभ्यारोपणीय अपराध के संदर्भ में जारी वह औपचारिक लिखित अभियोग-दस्तावेज़, जिसमें विचारण आरंभ करने के लिए किसी नामित व्यक्ति पर विशिष्ट अपराध करने का आरोप लगाया जाता है।",
+"preferred_hindi_equivalent": "अभियोग-पत्र",
+"alternative_hindi_equivalents": [
+"अभ्यारोपण",
+"अभियोग"
+],
+"english_lexical_cluster": [
+"bill of indictment",
+"presentment",
+"charge",
+"accusation",
+"information",
+"indictable offence"
+],
+"hindi_lexical_cluster": [
+"अभियोग-पत्र",
+"अभ्यारोपण",
+"अभियोग",
+"अभ्यारोपणीय अपराध",
+"अभ्यारोपण सार",
+"अभियोगाधीन"
+],
+"equivalence_mapping": [
+{
+"english_term": "indictment",
+"hindi_equivalent": "अभियोग-पत्र",
+"transliteration": "abhiyog-patra",
+"relationship": "Preferred (document-specific equivalent)",
+"semantic_accuracy": "High",
+"usage_status": "Attested in Hindwi (defined as a letter setting out an accusation and requesting inquiry) and Shabdkosh ('perjury indictment'); note Indian courts also apply 'अभियोग पत्र' to CrPC s. 173(2) police charge-sheets"
+},
+{
+"english_term": "indictment",
+"hindi_equivalent": "अभ्यारोपण",
+"transliteration": "abhyāropaṇ",
+"relationship": "Alternative (official statutory equivalent)",
+"semantic_accuracy": "High",
+"usage_status": "Codified verbatim in Legislative Department's Vidhi Shabdavali (Part I EN-HI & Part III HI-EN) for 'indictment: a written accusation that an offence has been committed by one or more persons', NCDC Manak Shabdavali, and Saral Prashasnik Shabdavali (OCR: अभ्यारोपर्)"
+},
+{
+"english_term": "indictment",
+"hindi_equivalent": "अभियोग",
+"transliteration": "abhiyog",
+"relationship": "Alternative (general legal-historical headword)",
+"semantic_accuracy": "Moderate",
+"usage_status": "Primary dictionary headword on Hindwi, Hindwi Beta (explicitly glosses 'indictment'), and Shabdkosh; broader than the physical written document"
+}
+],
+"pairwise_comparison": [
+{
+"term_a": "अभियोग-पत्र",
+"term_b": "अभ्यारोपण",
+"difference": "अभियोग-पत्र explicitly isolates the concrete written charging instrument (S1, countable document noun), whereas अभ्यारोपण is the official Vidhi Shabdavali statutory equivalent covering both the written accusation (S1) and the formal legal act of accusing (S2); note that Hindwi Beta erroneously defines अभ्यारोपण as a jury's verdict of guilt rather than an accusation."
+},
+{
+"term_a": "अभियोग-पत्र",
+"term_b": "आरोप-पत्र",
+"difference": "अभियोग-पत्र renders the formal charging instrument (indictment) in grand-jury or indictable-offence criminal systems, whereas आरोप-पत्र is reserved in Vidhi Shabdavali (2025/2026) strictly for police 'charge sheet', though Supreme Court Hindi translations (e.g., Ramswaroop Soni v. State of MP, 2019) and Hindwi also use अभियोग-पत्र for a CrPC s. 173(2) charge-sheet."
+},
+{
+"term_a": "अभियोग-पत्र",
+"term_b": "दोषारोपण",
+"difference": "अभियोग-पत्र denotes the written charging instrument (S1), whereas Vidhi Shabdavali maps दोषारोपण to 'arraignment' (citing 'accusation; indictment, [s. 105, Navy Act]' inside the English gloss) and general Hindi usage favors दोषारोपण for assigning blame or moral condemnation (S3)."
+},
+{
+"term_a": "अभियोग-पत्र",
+"term_b": "नालिश",
+"difference": "अभियोग-पत्र is a masculine Sanskrit-Hindi term for a formal criminal charging instrument, whereas नालिश (listed erroneously under 'indictment' on Shabdkosh) is a feminine Perso-Arabic term primarily denoting a traditional civil complaint or suit for redress."
+},
+{
+"term_a": "अभियोग-पत्र",
+"term_b": "कलंक",
+"difference": "अभियोग-पत्र denotes a formal written legal accusation initiating criminal trial (S1), whereas कलंक (listed on Shabdkosh) denotes a reputational stain, blemish, or disgrace applicable only loosely to figurative condemnation (S3)."
+}
+],
+"linguistic_analysis": {
+"english": "Countable common noun (plural: 'indictments'), first attested c. 1300 as 'endytement' ('action of accusing') from Anglo-French and Old French 'enditement' (from 'enditer', 'to accuse, indict'). The concrete legal-document sense ('formal legal document containing a charge proved before a grand jury') emerged c. 1500. Re-Latinized in the 17th century with an inserted silent 'c' while retaining the French-derived pronunciation /ɪnˈdaɪtmənt/. Distinct from the verb 'indict' and literary 'indite/inditement'.",
+"hindi": "Tatsama masculine tatpurusha compound 'अभियोग-पत्र' (abhiyog-patra), formed from 'अभियोग' (अभि- + योग, from Sanskrit root √युज्, 'formal accusation/charge') + 'पत्र' ('written instrument/document'; both components verified masculine). Official alternative 'अभ्यारोपण' (abhyāropaṇ) combines 'अभि-' + 'आरोपण' via yaṇ sandhi. Inflects as अकारान्त पुल्लिंग (direct singular & plural: अभियोग-पत्र; oblique singular: अभियोग-पत्र; oblique plural: अभियोग-पत्रों), governing postpositions such as का, की, के, को, में, पर, के विरुद्ध, द्वारा, and से."
+},
+"grammatical_metadata": {
+"status": "Verified",
+"english": {
+"lemma": "indictment",
+"part_of_speech": [
+"noun"
+],
+"countability": "countable",
+"number": [
+"singular",
+"plural"
+],
+"inflections": [
+"indictments",
+"indictment's",
+"indictments'"
+],
+"syntactic_patterns": [
+"return/file/issue/dismiss/quash an indictment",
+"indictment against NP for + offence",
+"the indictment alleges that + clause",
+"bill of indictment"
+]
+},
+"hindi": {
+"lemma": "अभियोग-पत्र",
+"part_of_speech": [
+"संज्ञा"
+],
+"noun_type": "जातिवाचक संज्ञा",
+"gender": "masculine (पुल्लिंग)",
+"number": [
+"एकवचन",
+"बहुवचन"
+],
+"declension": "अकारान्त पुल्लिंग (direct singular & plural: अभियोग-पत्र; oblique singular: अभियोग-पत्र; oblique plural: अभियोग-पत्रों)",
+"postpositions": [
+"का",
+"की",
+"के",
+"को",
+"में",
+"पर",
+"के विरुद्ध",
+"द्वारा",
+"से"
+]
+}
+},
+"conceptual_analysis": "In comparative criminal procedure (notably Anglo-American jurisdictions using grand juries or indictable offences), an indictment is the formal written charging instrument that notifies the accused of specified criminal counts, establishes trial-court jurisdiction, and initiates trial—strictly prior to and separate from any verdict of guilt or conviction. Because domestic Indian procedure uses a police charge-sheet (आरोप-पत्र under Vidhi Shabdavali; colloquially also अभियोग-पत्र) and judicial framing of charges rather than grand-jury indictments, translators must keep S1 distinct from conviction (दोषसिद्धि), civil complaints (नालिश), and moral stigma (कलंक).",
+"existing_usage": [
+{
+"term": "अभ्यारोपण",
+"publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi & Part III Hindi–English",
+"author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice, Government of India",
+"discipline": "Law / Statutory Drafting",
+"context": "Part I defines 'indictment : a written accusation that an offence has been committed by one or more persons' as 'अभ्यारोपण'; Part III lists 'अभ्यारोपण : indictment', 'अभ्यारोपणीय अपराध : indictable offence', and 'अभ्यारोपित करना : 1. impute; 2. indict'",
+"usage_type": "Official statutory glossary",
+"url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf"
+},
+{
+"term": "अभ्यारोपण (OCR: अभ्यारोपर्)",
+"publication": "सरल प्रशासनिक शब्दावली",
+"author": "Government of India (hosted by Central GST Trivandrum Zone & East Coast Railway)",
+"discipline": "Public Administration / Official Hindi",
+"context": "Lists 'indictment. (n) - अभ्यारोपर्' (OCR artifact for अभ्यारोपण)",
+"usage_type": "Government-hosted glossary",
+"url": "https://cgstcustvmzone.gov.in/hindi/wp-content/uploads/PDFs/20181008-%20saralshabdavali.pdf"
+},
+{
+"term": "अभ्यारोपण",
+"publication": "मानक शब्दावली (Standard Terminology)",
+"author": "National Cooperative Development Corporation (NCDC)",
+"discipline": "Public Administration",
+"context": "Maps English headword 'Indictment' directly to 'अभ्यारोपण'",
+"usage_type": "Government institutional glossary",
+"url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf"
+},
+{
+"term": "अभियोग पत्र",
+"publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+"author": "Rekhta Foundation / Hindwi",
+"discipline": "Lexicography",
+"context": "Defines 'अभियोग पत्र' as 'वह पत्र जिसमें किसी अभियोग का उल्लेख और उसकी जाँच की प्रार्थना या अनुरोध हो' (untagged for gender)",
+"usage_type": "Dictionary terminology",
+"url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhiyog-patr"
+},
+{
+"term": "अभियोग पत्र (charge-sheet caveat)",
+"publication": "Criminal Appeal No. 614/2019 (Ramswaroop Soni v. State of Madhya Pradesh, Hindi translation)",
+"author": "Supreme Court of India",
+"discipline": "Criminal Procedure",
+"context": "Uses unhyphenated 'अभियोग पत्र' for a police charge-sheet under CrPC s. 173(2), demonstrating domestic judicial overlap with 'charge sheet' (contrast Vidhi Shabdavali: आरोप पत्र)",
+"usage_type": "Judicial Hindi translation",
+"url": "https://api.sci.gov.in/supremecourt_vernacular/2019/2047/2047_2019_8_28_13668_Judgement_08-Apr-2019_HIN.pdf"
+}
+],
+"proposed_terminology": {
+"term": null,
+"proposal_status": "No new equivalent proposed"
+},
+"terminology_status": "UNDER STANDARDISATION",
+"linguistic_validity": "Strong",
+"academic_acceptance": "Limited",
+"evidence_strength": "Moderate",
+"references": [
+{
+"author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+"title": "विधि शब्दावली (Legal Glossary) — Part I English–Hindi (S3waas PDF)",
+"url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf",
+"source_type": "Official statutory glossary",
+"claim_supported": "Maps standalone 'indictment : a written accusation that an offence has been committed by one or more persons' to 'अभ्यारोपण'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+"title": "विधि शब्दावली (Legal Glossary) — Part III Hindi–English (2025/08 S3waas PDF)",
+"url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508251307756593.pdf",
+"source_type": "Official statutory glossary",
+"claim_supported": "Verifies 'अभ्यारोपण : indictment', 'अभ्यारोपणीय अपराध : indictable offence', 'अभ्यारोपित करना : 1. impute; 2. indict', and 'आरोप पत्र : charge-sheet'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Legislative Department, Ministry of Law and Justice",
+"title": "विधि शब्दावली (2026/05 upload)",
+"url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+"source_type": "Official statutory glossary",
+"claim_supported": "Confirms 'indictment, [s. 105, Navy. Act]' belongs inside the entry for 'arraignment → दोषारोपण' and 'charge sheet → आरोप पत्र'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+"title": "Glossary of Administrative Terms / प्रशासनिक शब्दावली (2016, LPAI hosted)",
+"url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
+"source_type": "Official CSTT glossary",
+"claim_supported": "Confirms headword 'indictment' precedes 'indifference' in the 2016 CSTT Glossary (Hindi gloss unreadable in extracted OCR)",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "National Cooperative Development Corporation (NCDC)",
+"title": "मानक शब्दावली (Standard Terminology)",
+"url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf",
+"source_type": "Government institutional glossary",
+"claim_supported": "Maps 'Indictment' directly to 'अभ्यारोपण'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Hindwi (Rekhta Foundation)",
+"title": "अभियोग पत्र, अभियोग, पत्र, नालिश, कलंक (monolingual dictionary entries)",
+"url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhiyog-patr",
+"source_type": "Monolingual Hindi dictionary",
+"claim_supported": "Verifies definition of 'अभियोग पत्र', Sanskrit masculine gender of 'अभियोग' and 'पत्र', feminine Persian 'नालिश', and stain sense of 'कलंक'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Hindwi Beta (Rekhta Foundation)",
+"title": "अभ्यारोपण के हिंदी अर्थ | abhyaropan meaning in Hindi",
+"url": "https://www.hindwidictionary.com/meaning-of-abhyaaropan",
+"source_type": "Monolingual Hindi dictionary (Beta)",
+"claim_supported": "Verifies masculine gender of 'अभ्यारोपण' and documents its erroneous verdict-like definition conflating accusation with conviction",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Shabdkosh",
+"title": "indictment meaning in Hindi - Shabdkosh.com",
+"url": "https://www.shabdkosh.com/dictionary/english-hindi/indictment/indictment-meaning-in-hindi",
+"source_type": "Bilingual online dictionary",
+"claim_supported": "Attests 'अभियोग (masc.)' and 'अभ्यारोपण (masc.)', IPA /ɪndaɪtmənt/, and noisy entries 'कलंक', 'नालिश', and verbal phrase 'अपराध या कलंक लगाना'",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Supreme Court of India",
+"title": "Ramswaroop Soni v. State of Madhya Pradesh (Criminal Appeal No. 614/2019, Hindi translation)",
+"url": "https://api.sci.gov.in/supremecourt_vernacular/2019/2047/2047_2019_8_28_13668_Judgement_08-Apr-2019_HIN.pdf",
+"source_type": "Judicial translation",
+"claim_supported": "Demonstrates domestic judicial use of 'अभियोग पत्र' for a CrPC s. 173(2) police charge-sheet",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+"title": "Indictment - Etymology, Origin & Meaning",
+"url": "https://www.etymonline.com/word/indictment",
+"source_type": "Etymological reference",
+"claim_supported": "Verifies c. 1300 'endytement', Anglo-French/Old French 'enditement', c. 1500 written-document sense, and 17c. silent-'c' re-Latinization",
+"verification_status": "Verified"
+},
+{
+"author_or_institution": "Encyclopaedia Britannica",
+"title": "indictment summary | Britannica",
+"url": "https://www.britannica.com/summary/indictment",
+"source_type": "Reference encyclopedia",
+"claim_supported": "Corroborates S1 definition as a formal written accusation of a crime affirmed by a grand jury and handed up to start trial",
+"verification_status": "Verified"
+}
+],
+"licensing_information": {
+"content_licence": "CC BY 4.0",
+"status": "Original text by project author"
+},
+"translation_memory_metadata": {
+"status": null
+},
+"nlp_metadata": {
+"status": null
+},
+"educational_metadata": {
+"status": null
+},
+"unresolved_questions": [
+"Recover the exact Hindi gloss and page number for 'indictment' inside the 2016 CSTT Glossary of Administrative Terms PDF (lpai.mha.gov.in) via visual page inspection",
+"Query shabd.education.gov.in directly once accessible to check CSTT online entries across Law and Administration",
+"Inspect standalone Hindi Shabdsagar headword scans for अभियोग and अभ्यारोपण",
+"Academic corpus frequency comparison of 'अभियोग-पत्र' vs. 'अभ्यारोपण' vs. 'अभियोग' in aligned Hindi-medium legal and university texts (IGNOU, NCERT)",
+"Expert review"
+],
+"reviewer_feedback": [],
+"revision_history": [
+{
+"version": "0.1.0",
+"date": "2026-12-18",
+"change": "Initial research record"
+}
+],
+"last_research_date": "2026-12-18",
+"verification_status": "Draft"
 }
