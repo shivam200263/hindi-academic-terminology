@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-027",
+  "sense_id": "HAT-027-S3",
+  "english_term": "indictment",
+  "discipline": [
+    "Political Science",
+    "Public Policy",
+    "Rhetoric and Critical Discourse"
+  ],
+  "subdiscipline": [
+    "Political Commentary",
+    "Social Criticism",
+    "International Relations",
+    "Policy Evaluation"
+  ],
+  "definition_english": "A forceful condemnation or sweeping accusation alleging systemic failure, hypocrisy, incompetence, or moral wrongdoing by a government, institution, society, or body of thought.",
+  "definition_hindi": "किसी सरकार, संस्था, समाज या विचारधारा की प्रणालीगत विफलता, पाखंड, अक्षमता अथवा नैतिक चूक को उजागर करने वाली गंभीर निंदा या व्यापक दोषारोपण।",
+  "preferred_hindi_equivalent": "दोषारोपण",
+  "alternative_hindi_equivalents": [
+    "आरोप",
+    "कलंक",
+    "तीखी आलोचना",
+    "आक्षेप"
+  ],
+  "english_lexical_cluster": [
+    "condemnation",
+    "denunciation",
+    "censure",
+    "reproach",
+    "critique",
+    "stigma"
+  ],
+  "hindi_lexical_cluster": [
+    "दोषारोपण",
+    "आरोप",
+    "आक्षेप",
+    "लांछन",
+    "कलंक",
+    "तीखी आलोचना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "दोषारोपण",
+      "transliteration": "doṣāropaṇ",
+      "relationship": "Preferred (conceptual and discourse-aligned equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi (fault/blame/stigma attribution), Shabdkosh ('indictment charged'), NCERT social-science/history texts (सरकार पर दोषारोपण; अतिशयोक्तिपूर्ण दोषारोपण), and IGNOU eGyanKosh; no standalone CSTT S3 entry"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "आरोप",
+      "transliteration": "ārop",
+      "relationship": "Alternative (everyday political/journalistic usage)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi and non-aligned Lok Sabha Hindi debates ('आरोप लगाना'); broader and less severe than systemic condemnation"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "कलंक",
+      "transliteration": "kalaṅk",
+      "relationship": "Alternative (contextual stigma/disgrace nuance)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Bidirectionally listed on Shabdkosh ('indictment' ↔ 'कलंक') and in Wiktionary's Saral Hindi Vakya Kosh-2 mirror ('damning indictment of modern society' → 'आधुनिक समाज पर एक घोर कलंक')"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "तीखी आलोचना",
+      "transliteration": "tīkhī ālocanā",
+      "relationship": "Alternative (analytical/evaluative phrasing)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Natural analytical Hindi rendering for English 'scathing/damning indictment of [policy]'; 'आलोचना' verified feminine Sanskrit noun on Hindwi"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "आक्षेप",
+      "transliteration": "ākṣep",
+      "relationship": "Alternative (formal literary/critical reproach)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested on Hindwi ('दोषारोपण, अपवाद, लांछन, कटुक्ति, निंदा'); high-register literary alternative"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "दोषारोपण",
+      "term_b": "अभियोग-पत्र",
+      "difference": "दोषारोपण (S3) expresses sweeping moral, political, or policy condemnation of a government, institution, or society, whereas अभियोग-पत्र (S1) denotes a concrete written criminal charging instrument issued to start a court trial."
+    },
+    {
+      "term_a": "दोषारोपण",
+      "term_b": "अभ्यारोपण",
+      "difference": "Both share '-आरोपण' morphology; दोषारोपण readily extends beyond law into moral, social, and political blame (NCERT, IGNOU), whereas अभ्यारोपण stays specialized in formal statutory/procedural indictment (Vidhi Shabdavali) and service-rule imputations (S2)."
+    },
+    {
+      "term_a": "दोषारोपण",
+      "term_b": "आरोप",
+      "difference": "दोषारोपण carries heavier moral and systemic weight (attributing fault, blame, or reproach across institutions), whereas आरोप is the broader everyday term for any allegation, claim, or charge in journalism and parliamentary floor debates."
+    },
+    {
+      "term_a": "दोषारोपण",
+      "term_b": "कलंक",
+      "difference": "दोषारोपण names the active act or pronouncement of assigning fault or condemnation, whereas कलंक names the resulting reputational stain, blemish, or disgrace (though Saral Hindi Vakya Kosh-2 renders 'damning indictment' as 'घोर कलंक')."
+    },
+    {
+      "term_a": "दोषारोपण",
+      "term_b": "तीखी आलोचना",
+      "difference": "दोषारोपण is a masculine Sanskrit noun emphasizing fault attribution and moral blame; तीखी आलोचना is a feminine analytical phrase framing the statement as sharp evaluative criticism or review."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable (usually singular, though plural 'indictments' is attested) figurative extension of the legal noun 'indictment' (from Anglo-French/Old French 'enditement', re-Latinized in the 17c. with silent 'c', pronounced /ɪnˈdaɪtmənt/). Regularly takes 'of' or 'on' before the criticized target ('an indictment of modern society', 'an indictment of hypocrisy') and pairs with intensifying adjectives such as 'damning', 'scathing', 'searing', 'devastating', 'harsh', and 'moral'.",
+    "hindi": "Tatsama masculine noun 'दोषारोपण' (doṣāropaṇ), formed via dīrgha sandhi from 'दोष' (doṣa, 'fault, blame') + 'आरोपण' (āropaṇa, 'placing upon, imposing', from आ- + √रुह् causal + -अन). Inflects as अकारान्त पुल्लिंग (direct singular and plural: दोषारोपण; oblique singular: दोषारोपण; oblique plural: दोषारोपणों, rare as singular-dominant). Notice the prepositional shift: English 'indictment of [X]' renders idiomatically as '[X] पर दोषारोपण' (e.g., 'सरकार पर दोषारोपण', 'आधुनिक समाज पर एक कठोर दोषारोपण'). Competing nouns differ in gender: आरोप, कलंक, लांछन, and आक्षेप are masculine, while निंदा, भर्त्सना, and आलोचना are feminine."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indictment",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "indictments",
+        "indictment's",
+        "indictments'"
+      ],
+      "syntactic_patterns": [
+        "a damning/scathing/moral indictment of + NP",
+        "stand/serve as an indictment of + NP",
+        "parliamentary indictment on + NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "दोषारोपण",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग; alternatives 'आलोचना', 'निंदा', and 'भर्त्सना' are feminine स्त्रीलिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct singular & plural: दोषारोपण; oblique singular: दोषारोपण; oblique plural: दोषारोपणों [rare])",
+      "postpositions": [
+        "पर",
+        "का",
+        "की",
+        "के",
+        "के विरुद्ध",
+        "के रूप में"
+      ]
+    }
+  },
+  "conceptual_analysis": "Outside criminal courts, 'indictment' (S3) functions metaphorically in political, social, academic, and international discourse to cast an observed failure—such as urban poverty, illiteracy, corruption, or diplomatic double standards—as unmistakable proof of moral or systemic wrongdoing. Translators must shift English 'of' to Hindi 'पर' ('आधुनिक समाज पर दोषारोपण') and keep S3 firmly separate from formal legal charging instruments (अभियोग-पत्र, S1), procedural accusation (अभ्यारोपण, S2), and civil-suit false friends (नालिश).",
+  "existing_usage": [
+    {
+      "term": "दोषारोपण (सरकार पर दोषारोपण)",
+      "publication": "सामाजिक एवं राजनीतिक जीवन-II (Class 7, Ch. 3: राज्य शासन कैसे काम करता है)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Political Science / Civics",
+      "context": "Uses 'विरोधी पक्ष के सदस्य बिना वजह ही सरकार पर दोषारोपण कर रहे हैं।' illustrating political blaming against a government with postposition 'पर'",
+      "usage_type": "School textbook Hindi usage",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss303.pdf"
+    },
+    {
+      "term": "दोषारोपण (अतिशयोक्तिपूर्ण दोषारोपण)",
+      "publication": "विभाजन विभीषिका (Secondary Stage Module, Aug 2025)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "History / Social Criticism",
+      "context": "Uses 'यह एक अतिशयोक्तिपूर्ण दोषारोपण था।' illustrating countable singular sweeping accusation",
+      "usage_type": "Educational module Hindi usage",
+      "url": "https://ncert.nic.in/pdf/module/Partition_Horrors/Partition_Horrors-Secondary_Stage_Hi.pdf"
+    },
+    {
+      "term": "दोषारोपण",
+      "publication": "इकाई 12: तनाव, अभिघात और मनोविकृति",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Psychology / Academic Prose",
+      "context": "Uses 'स्वयं या दूसरों पर गलत तरीके से दोषारोपण' (note one typographical instance 'दोशारोपण' elsewhere in the same PDF)",
+      "usage_type": "University courseware Hindi usage",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/88263/1/Unit-12.pdf"
+    },
+    {
+      "term": "घोर कलंक (damning indictment mirror)",
+      "publication": "विक्षनरी: सरल हिन्दी वाक्य कोश-२ (mirror of Saral Prashasnik Shabdavali)",
+      "author": "Hindi Wiktionary (secondary mirror)",
+      "discipline": "Public Administration / Official Sentence Bank",
+      "context": "Pairs 'The poverty in our cities is a damning indictment of ...' with 'हमारे शहरों में गरीबी आधुनिक समाज पर एक घोर कलंक है।'",
+      "usage_type": "Secondary mirror of government sentence bank",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%B0%E0%A4%B2_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A5%8B%E0%A4%B6-%E0%A5%A8"
+    },
+    {
+      "term": "indictment of the hypocrisy (English-only academic usage)",
+      "publication": "Indian Journal of International Law, Vol. 62, No. 1 (2022)",
+      "author": "Indian Society of International Law (ISIL)",
+      "discipline": "International Law / Diplomacy",
+      "context": "English-only attestation: 'It is an indictment of the hypocrisy and double standards in the UNSC referrals'",
+      "usage_type": "Academic journal usage (English only)",
+      "url": "https://isil-aca.org/cart/book-pdfs/IJIL-DAY-VOL62-1-2022.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "indictment noun - Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/indictment",
+      "source_type": "Standard English learner's dictionary",
+      "claim_supported": "Verifies S3 sense '[countable, usually singular] indictment (of/on somebody/something): a sign that a system, society, etc. is very bad or very wrong'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "INDICTMENT | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/indictment",
+      "source_type": "Standard English learner's dictionary",
+      "claim_supported": "Verifies S3 definition and collocation 'indictment of our society'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "WordReference (Random House Unabridged Dictionary)",
+      "title": "indictment - WordReference.com Dictionary of English",
+      "url": "https://www.wordreference.com/definition/indictment",
+      "source_type": "English dictionary",
+      "claim_supported": "Corroborates countable S3 sense ('any charge, accusation, serious criticism, or cause for blame')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "दोषारोपण, आरोप, कलंक, लांछन, आक्षेप, निंदा, भर्त्सना, आलोचना (dictionary entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-doshaaropan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender of दोषारोपण, आरोप, कलंक, लांछन, आक्षेप; feminine gender of निंदा, भर्त्सना, आलोचना",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "indictment meaning in Hindi & कलंक meaning in English",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/indictment/indictment-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests S3 definition ('the book is an indictment of modern philosophy') and bidirectional link 'कलंक' ↔ 'indictment'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "राज्य शासन कैसे काम करता है (Class 7, ghss303.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss303.pdf",
+      "source_type": "Official school textbook",
+      "claim_supported": "Attests political-discourse usage 'सरकार पर दोषारोपण कर रहे हैं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "विभाजन विभीषिका — Secondary Stage Module (Aug 2025)",
+      "url": "https://ncert.nic.in/pdf/module/Partition_Horrors/Partition_Horrors-Secondary_Stage_Hi.pdf",
+      "source_type": "Official educational module",
+      "claim_supported": "Attests countable singular usage 'यह एक अतिशयोक्तिपूर्ण दोषारोपण था'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 12: तनाव, अभिघात और मनोविकृति (Unit-12.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/88263/1/Unit-12.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests academic Hindi usage 'दूसरों पर गलत तरीके से दोषारोपण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirror)",
+      "title": "विक्षनरी:सरल हिन्दी वाक्य कोश-२",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%B0%E0%A4%B2_%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80_%E0%A4%B5%E0%A4%BE%E0%A4%95%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A5%8B%E0%A4%B6-%E0%A5%A8",
+      "source_type": "Secondary government-glossary mirror",
+      "claim_supported": "Recovers full Hindi sentence 'हमारे शहरों में गरीबी आधुनिक समाज पर एक घोर कलंक है।' for 'damning indictment of modern society'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indian Society of International Law (ISIL)",
+      "title": "Indian Journal of International Law, Vol. 62, No. 1 (2022)",
+      "url": "https://isil-aca.org/cart/book-pdfs/IJIL-DAY-VOL62-1-2022.pdf",
+      "source_type": "Peer-reviewed journal (English only)",
+      "claim_supported": "Attests English S3 usage 'an indictment of the hypocrisy and double standards' (corrects typo 'IJIL-CI' in earlier report)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "The Age of Human Rights Journal (University of Jaén)",
+      "title": "Fifteen Years of Right to Information Act in India: A Long Way To Go",
+      "url": "https://revistaselectronicas.ujaen.es/index.php/TAHRJ/article/download/6537/6205/35736?inline=1",
+      "source_type": "Academic journal (English only)",
+      "claim_supported": "Attests English S3 collocation 'a moral indictment of secrecy'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Lok Sabha Secretariat (Digital Sansad)",
+      "title": "Lok Sabha Debates (25 Jul 2023 & 05 Feb 2024)",
+      "url": "https://sansad.in/getFile/debatestextmk/17/XV/05.02.2024.pdf?source=loksabhadocs",
+      "source_type": "Parliamentary proceedings (non-aligned)",
+      "claim_supported": "Attests parliamentary S3 English phrasing ('an indictment of this government's priorities') alongside non-aligned Hindi 'आरोप'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standalone CSTT glossary or shabd.education.gov.in entry covers the figurative S3 sense of 'indictment'",
+    "Confirm the exact Hindi sentence for 'damning indictment of modern society' directly on the original government-hosted Saral Prashasnik Shabdavali PDF page (corroborating Wiktionary's 'घोर कलंक')",
+    "Build aligned English–Hindi parliamentary/editorial corpus counts comparing 'दोषारोपण', 'आरोप', 'कलंक', and 'तीखी आलोचना' for S3 'indictment of'",
+    "Inspect standalone Hindi Shabdsagar headword scan for दोषारोपण",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-18",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-18",
+  "verification_status": "Draft"
+}
