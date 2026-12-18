@@ -1,0 +1,340 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-027",
+  "sense_id": "HAT-027-S2",
+  "english_term": "indictment",
+  "discipline": [
+    "Law",
+    "History"
+  ],
+  "subdiscipline": [
+    "Criminal Law",
+    "Criminal Procedure",
+    "Legal History"
+  ],
+  "definition_english": "The formal legal act or procedural step of accusing a person of a crime before a competent authority, distinct from both the physical charging document and any verdict of guilt.",
+  "definition_hindi": "किसी सक्षम प्राधिकारी के समक्ष किसी व्यक्ति पर अपराध का औपचारिक विधिक आरोप लगाने की क्रिया या प्रक्रिया, जो भौतिक आरोप-दस्तावेज़ तथा दोषसिद्धि के निर्णय दोनों से पृथक है।",
+  "preferred_hindi_equivalent": "अभ्यारोपण",
+  "alternative_hindi_equivalents": [
+    "अभियोग",
+    "दोषारोपण"
+  ],
+  "english_lexical_cluster": [
+    "arraignment",
+    "accusation",
+    "prosecution",
+    "preferment of charges",
+    "charging",
+    "indicting"
+  ],
+  "hindi_lexical_cluster": [
+    "अभ्यारोपण",
+    "अभियोग",
+    "दोषारोपण",
+    "अभ्यारोपित करना",
+    "अभ्यारोपणीय अपराध",
+    "अभियोजन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "अभ्यारोपण",
+      "transliteration": "abhyāropaṇ",
+      "relationship": "Preferred (statutory and process-focused equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Codified for 'indictment' in Legislative Department Vidhi Shabdavali (Part I), NCDC Manak Shabdavali, and Shabdkosh; morphologically encodes the act of formally placing a charge (अभि- + आरोपण). Note Hindwi's erroneous verdict-like gloss and service-rule overlap with 'imputation'"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "अभियोग",
+      "transliteration": "abhiyog",
+      "relationship": "Alternative (general legal-historical term)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Primary dictionary headword on Hindwi and Shabdkosh; broader term encompassing accusation, criminal case, and judicial proceeding"
+    },
+    {
+      "english_term": "indictment",
+      "hindi_equivalent": "दोषारोपण",
+      "transliteration": "doṣāropaṇ",
+      "relationship": "Alternative (procedural/arraignment and blame overlap)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Vidhi Shabdavali under 'arraignment : accusation; indictment, [s. 105, Navy Act]' and Shabdkosh ('indictment charged'), though general Hindi favors it for moral/political blame (S3)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अभ्यारोपण",
+      "term_b": "अभियोग-पत्र",
+      "difference": "अभ्यारोपण (action noun) denotes the formal legal act or procedural stage of accusing a person of a crime (S2), whereas अभियोग-पत्र isolates the concrete physical charging instrument (S1)."
+    },
+    {
+      "term_a": "अभ्यारोपण",
+      "term_b": "अभियोग",
+      "difference": "अभ्यारोपण is narrower and procedural, matching formal statutory and common-law phrasing ('on indictment', 'prior to indictment'), whereas अभियोग is broader and spans accusation, lawsuit/case, and literary prosecution."
+    },
+    {
+      "term_a": "अभ्यारोपण",
+      "term_b": "दोषारोपण",
+      "difference": "Both share the '-आरोपण' action-noun morphology; Vidhi Shabdavali reserves अभ्यारोपण for standalone 'indictment' and maps 'arraignment' (citing 'indictment, [s. 105, Navy Act]' in the gloss) to दोषारोपण, which also strongly signals moral, social, or political blame (S3)."
+    },
+    {
+      "term_a": "अभ्यारोपण",
+      "term_b": "दोषसिद्धि",
+      "difference": "अभ्यारोपण is the preliminary formal act of accusation prior to trial, strictly separate from any finding of guilt; दोषसिद्धि denotes a final verdict or judgment of conviction. Both main Hindwi and Hindwi Beta erroneously define अभ्यारोपण as a jury declaring the accused guilty."
+    },
+    {
+      "term_a": "अभ्यारोपण",
+      "term_b": "आरोपण",
+      "difference": "आरोपण is a general Sanskrit action noun meaning imposition, superimposition, mounting, or transplantation (Hindwi), whereas prefixed अभ्यारोपण specializes in formal legal indictment and (in Indian service rules) disciplinary imputation."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Uncountable abstract common noun (rarely pluralized in S2), first attested c. 1300 as 'endytement' meaning 'action of accusing' (the earliest sense of the word in English, preceding the c. 1500 concrete document sense), borrowed from Anglo-French and Old French 'enditement' (from 'enditer', 'to accuse, indict'). Re-Latinized in the 17th century with a silent 'c' while preserving /ɪnˈdaɪtmənt/. Characteristically occurs article-less in legal constructions such as 'tried on indictment', 'proceed by indictment', 'prior to indictment', and 'face indictment for NP'.",
+    "hindi": "Tatsama masculine action noun 'अभ्यारोपण' (abhyāropaṇ), derived from Sanskrit prefix 'अभि-' (abhi-, 'toward/against/upon') + 'आरोपण' (āropaṇa, 'placing upon, imposing', from आ- + √रुह् causal + -अन with णत्व) via yaṇ sandhi (इ + आ → या). Its action-noun morphology directly mirrors English S2 ('action of accusing'). Inflects as अकारान्त पुल्लिंग, singular-dominant in abstract procedural S2 (direct: अभ्यारोपण; oblique singular: अभ्यारोपण), though oblique plural 'अभ्यारोपणों' is attested in government service rules when referring to multiple imputations. Governs postpositions such as का, की, के, पर, द्वारा, से पूर्व, के अधीन, and के विरुद्ध."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "indictment",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [],
+      "syntactic_patterns": [
+        "trial on indictment / tried on indictment",
+        "proceed by indictment / charged by indictment",
+        "prior to indictment",
+        "face indictment for + offence",
+        "under indictment for + offence"
+      ]
+    },
+    "hindi": {
+      "lemma": "अभ्यारोपण",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (singular-dominant as abstract action noun; oblique plural अभ्यारोपणों attested in service rules for 'imputations')",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "पर",
+        "द्वारा",
+        "से पूर्व",
+        "के अधीन",
+        "के विरुद्ध"
+      ]
+    }
+  },
+  "conceptual_analysis": "Historically and doctrinally, S2 captures the procedural act or mode of criminal accusation ('tried on indictment', 'proceed by indictment', 'prior to indictment') rather than the parchment or digital bill itself (S1). In common-law criminal history and contemporary Anglo-American/Commonwealth systems, it marks the threshold dividing investigation from formal trial jurisdiction and triggers safeguards such as grand-jury review or jury trial. Translators must distinguish it rigorously from conviction (दोषसिद्धि), civil complaints (नालिश), and moral censure (कलंक / S3), and also remain alert to Indian service-rule usage where 'अभ्यारोपण' renders disciplinary 'imputation'.",
+  "existing_usage": [
+    {
+      "term": "अभ्यारोपण",
+      "publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (S3waas PDF)",
+      "author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Law / Statutory Drafting",
+      "context": "Maps standalone headword 'indictment : a written accusation that an offence has been committed by one or more persons' to 'अभ्यारोपण'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf"
+    },
+    {
+      "term": "दोषारोपण (under arraignment)",
+      "publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (S3waas PDF)",
+      "author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Law / Naval & Criminal Procedure",
+      "context": "Maps 'arraign : to put upon trial; to accuse publicly — दोषारोपण करना' and 'arraignment : accusation; indictment, [s. 105, Navy Act] — दोषारोपण'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf"
+    },
+    {
+      "term": "अभ्यारोपण",
+      "publication": "मानक शब्दावली (Standard Terminology)",
+      "author": "National Cooperative Development Corporation (NCDC)",
+      "discipline": "Public Administration",
+      "context": "Maps English headword 'Indictment' directly to 'अभ्यारोपण'",
+      "usage_type": "Government institutional glossary",
+      "url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf"
+    },
+    {
+      "term": "अभ्यारोपणों (imputation caveat)",
+      "publication": "IFSCA Service Regulations 2020 (bilingual notification)",
+      "author": "International Financial Services Centres Authority (IFSCA)",
+      "discipline": "Administrative / Service Law",
+      "context": "Uses oblique plural 'अभ्यारोपणों' to render English 'imputations' ('statement of imputations of lapses'), illustrating administrative polysemy alongside UP/Uttarakhand service rules",
+      "usage_type": "Government regulatory text",
+      "url": "https://www.ifsca.gov.in/CommonDirect/ViewFile?id=d09c93fc98191af1801a5914f30696a3&fileName=ifsca-service-regulations19112020102830.pdf"
+    },
+    {
+      "term": "indictment (contrasted with final verdict)",
+      "publication": "Justice Administration and Human Rights (DHR-107)",
+      "author": "Uttarakhand Open University (UOU)",
+      "discipline": "Human Rights / Legal Studies",
+      "context": "English-only university courseware contrasting 'the first indictment' with 'a final verdict', reinforcing the accusation-vs-conviction boundary",
+      "usage_type": "University study material (English only)",
+      "url": "https://uou.ac.in/sites/default/files/slm/DHR-107.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary) — Part I English–Hindi (2023021779-4.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-4.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Verifies standalone statutory mapping of 'indictment' to 'अभ्यारोपण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary) — Part I English–Hindi (2023021795-3.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Verifies 'arraignment : accusation; indictment, [s. 105, Navy Act] — दोषारोपण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Cooperative Development Corporation (NCDC)",
+      "title": "मानक शब्दावली (Standard Terminology)",
+      "url": "https://www.ncdc.in/documents/other/2612200419Terminology.pdf",
+      "source_type": "Government institutional glossary",
+      "claim_supported": "Verifies government-glossary mapping 'Indictment → अभ्यारोपण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "International Financial Services Centres Authority (IFSCA)",
+      "title": "IFSCA Service Regulations (2020, bilingual PDF)",
+      "url": "https://www.ifsca.gov.in/CommonDirect/ViewFile?id=d09c93fc98191af1801a5914f30696a3&fileName=ifsca-service-regulations19112020102830.pdf",
+      "source_type": "Government regulatory text",
+      "claim_supported": "Verifies service-law use of 'अभ्यारोपणों' for 'imputations'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अभ्यारोपण, अभियोग, दोषारोपण, आरोपण (dictionary entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhyaaropan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender of 'अभ्यारोपण' and documents its erroneous verdict-like gloss on both main Hindwi and Beta",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अभियोग के हिंदी अर्थ | abhiyog meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-abhiyog",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and accusation/lawsuit senses of 'अभियोग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "दोषारोपण के हिंदी अर्थ | doshaaropan meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-doshaaropan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and fault-attribution sense of 'दोषारोपण'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "indictment meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/indictment/indictment-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies 'अभ्यारोपण (masc.)', 'अभियोग (masc.)', 'indictment charged → दोषारोपण', and noisy entries ('कलंक', 'नालिश')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "Indictment Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/indictment",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Verifies S2 sense 2a ('the action or the legal process of indicting'), earliest 14th-century use, and distinction from S1 document",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "INDICTMENT | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/indictment",
+      "source_type": "Learner's & Business English dictionary",
+      "claim_supported": "Verifies [U] law-specialized sense and collocations 'prior to indictment', 'under indictment for', 'tried on indictment'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "indictment noun - Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/indictment",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Verifies [uncountable] legal-act sense ('face indictment for perjury')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Indictment - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/indictment",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies c. 1300 'endytement' ('action of accusing') predating c. 1500 concrete document sense",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirror)",
+      "title": "विक्षनरी:विधि शब्दावली",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "source_type": "Secondary legal glossary mirror",
+      "claim_supported": "Corroborates 'indictment — अभ्यारोपण' and 'Accusation — अभियोग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Uttarakhand Open University (UOU)",
+      "title": "Justice Administration and Human Rights (DHR-107)",
+      "url": "https://uou.ac.in/sites/default/files/slm/DHR-107.pdf",
+      "source_type": "University study material (English only)",
+      "claim_supported": "Demonstrates Indian academic usage contrasting 'the first indictment' with 'a final verdict'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Query shabd.education.gov.in directly once accessible to check CSTT online entries for 'indictment' and 'अभ्यारोपण'",
+    "Recover the exact Hindi equivalent and page number for 'indictment' inside the 2016 CSTT Glossary of Administrative Terms PDF (lpai.mha.gov.in)",
+    "Flag and notify Hindwi/Rekhta Foundation regarding the verdict-like definition of 'अभ्यारोपण' on both hindwi.org and hindwidictionary.com",
+    "Measure aligned Hindi-medium legal corpus frequency comparing 'अभ्यारोपण', 'अभियोग', and 'दोषारोपण' in S2 procedural contexts",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-18",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-18",
+  "verification_status": "Draft"
+}
