@@ -1,0 +1,434 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-029",
+  "sense_id": "HAT-029-S3",
+  "english_term": "justice",
+  "discipline": [
+    "Law",
+    "Constitutional Governance"
+  ],
+  "subdiscipline": [
+    "Higher Judiciary",
+    "Judicial Offices and Titles",
+    "Court Administration",
+    "Comparative Constitutional Law"
+  ],
+  "definition_english": "A judge serving on a court—especially a superior court such as a High Court or Supreme Court—and the capitalized honorific placed before that judge's name.",
+  "definition_hindi": "किसी न्यायालय—विशेषकर उच्च न्यायालय या सर्वोच्च न्यायालय जैसे उच्चतर न्यायालय—में कार्यरत न्यायाधीश तथा उस न्यायाधीश के नाम से पूर्व लगाई जाने वाली सम्मानसूचक उपाधि।",
+  "preferred_hindi_equivalent": "न्यायमूर्ति",
+  "alternative_hindi_equivalents": [
+    "न्यायाधीश",
+    "न्यायाधिपति",
+    "जस्टिस",
+    "जज"
+  ],
+  "english_lexical_cluster": [
+    "judge",
+    "jurist",
+    "magistrate",
+    "Chief Justice",
+    "Associate Justice",
+    "justice of the peace"
+  ],
+  "hindi_lexical_cluster": [
+    "न्यायमूर्ति",
+    "न्यायाधीश",
+    "न्यायाधिपति",
+    "मुख्य न्यायाधीश",
+    "मुख्य न्यायमूर्ति",
+    "जस्टिस"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्यायमूर्ति",
+      "transliteration": "nyāyamūrti",
+      "relationship": "Preferred (constitutional, judicial, and title standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established across the Constitution of India (मुख्य न्यायमूर्ति in Arts. 124, 126, 130, 217), Supreme Court of India Hindi profiles, PIB/Ministry of Law & Justice, IGNOU Unit-12/Unit-24, NCERT khps206.pdf, Hindwi, Shabdkosh, and project notebook glossary (Kruti Dev U;k;ewfrZ)"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्यायाधीश",
+      "transliteration": "nyāyādhīśa",
+      "relationship": "Alternative (office designation)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established for the institutional judicial office (e.g., उच्च न्यायालय के न्यायाधीश, मुख्य न्यायाधीश) across SCI Hindi, President of India speeches, PIB, NCERT, and Hindwi; paired separately with English 'judge' in the notebook glossary"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्यायाधिपति",
+      "transliteration": "nyāyādhipati",
+      "relationship": "Alternative (elevated Tatsama title)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi (defining 'न्यायमूर्ति') and Shabdkosh; high-register literary/classical alternative, rare in contemporary Indian court drafting"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "जस्टिस",
+      "transliteration": "jasṭis",
+      "relationship": "Alternative (English loanword transliteration)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi ('न्यायाधीश; न्यायमूर्ति') and Shabdkosh ('जस्टिस फ्रैंकफर्टर'); common in Hindi news journalism and foreign-court references, non-standard in statutory text"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "जज",
+      "transliteration": "jaj",
+      "relationship": "Alternative (general loanword)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi (meaning-of-jaj-1) and Shabdkosh; colloquial/general term lacking the superior-court honorific force of 'न्यायमूर्ति'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "न्यायमूर्ति",
+      "term_b": "न्यायाधीश",
+      "difference": "Across Supreme Court of India Hindi profiles, PIB releases, and NCERT textbooks, न्यायमूर्ति operates as the pre-nominal honorific title (e.g., न्यायमूर्ति पी. एन. भगवती; oblique plural न्यायमूर्तियों), whereas न्यायाधीश names the institutional office held (e.g., उच्चतम न्यायालय के न्यायाधीश), matching the notebook glossary's split (justice → न्यायमूर्ति; judge → न्यायाधीश)."
+    },
+    {
+      "term_a": "मुख्य न्यायमूर्ति",
+      "term_b": "मुख्य न्यायाधीश",
+      "difference": "Both translate 'Chief Justice': मुख्य न्यायमूर्ति is the form used in the Hindi text of Articles 124(1), 126, 130, and 217(3) of the Constitution of India and several High Court gazettes, whereas मुख्य न्यायाधीश predominates in SCI navigation menus, PIB press releases, President of India speeches, and NCERT textbooks; both coexist even within SCI's own Hindi history and judge pages."
+    },
+    {
+      "term_a": "न्यायमूर्ति (S3: judge / honorific)",
+      "term_b": "न्याय (S1–S2: principle / adjudication)",
+      "difference": "न्यायमूर्ति is a countable person/title noun (pl. oblique न्यायमूर्तियों; English pl. justices), whereas न्याय is an uncountable abstract noun denoting moral fairness (S1) or judicial process (S2)."
+    },
+    {
+      "term_a": "न्यायमूर्ति",
+      "term_b": "न्यायमूर्ती",
+      "difference": "Standard Tatsama spelling ends in short '-i' (न्यायमूर्ति, matching Sanskrit मूर्ति); long '-ī' (न्यायमूर्ती) appears as a crowd-sourced spelling error on Shabdkosh and must be excluded."
+    },
+    {
+      "term_a": "न्यायमूर्ति",
+      "term_b": "न्यायाधिपति",
+      "difference": "Both denote high-ranking judges; न्यायमूर्ति is the active constitutional and judicial standard, whereas न्यायाधिपति is an elevated literary/classical Tatsama synonym (gender untagged on Hindwi)."
+    },
+    {
+      "term_a": "न्यायमूर्ति",
+      "term_b": "न्यायकर्ता",
+      "difference": "Hindwi tags न्यायकर्ता as a Sanskrit adjective (विशेषण: 'one who administers justice'), whereas न्यायमूर्ति is a standard judicial noun and honorific title; न्यायकर्ता is therefore kept out of core noun alternatives."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable common noun and capitalized pre-nominal honorific ('Justice' + Surname; plural 'justices', possessive 'justice's'/'justices''), first attested as a title for a judicial officer in English c. 1200 (Etymonline), with 'justice of the peace' attested from the early 14th century (local magistrate, plural 'Justices of the Peace'). Borrowed via Anglo-French 'justise' from Latin 'iūstitia' (abstract quality transferred metonymically to the officer embodying/administering it). Used broadly for superior-court judges (e.g., Supreme Court and High Court justices, U.S. Associate Justices, UK Lord Justices) as distinct from lower-court 'judges' or 'magistrates'.",
+    "hindi": "Tatsama compound noun 'न्यायमूर्ति' (nyāyamūrti), formed from 'न्याय' (Sanskrit 'नि-' + '√इ' + 'घञ्') + 'मूर्ति' ('embodiment, form', short '-i' इकारान्त, never non-standard '-ī' न्यायमूर्ती). Hindwi tags 'न्यायमूर्ति' as masculine noun (संज्ञा पुल्लिंग), yet official Supreme Court of India Hindi biographies (Justices Hima Kohli, Bela M. Trivedi, B.V. Nagarathna) confirm it acts as a morphologically invariant epicene pre-nominal honorific for female judges, triggering feminine honorific plural predicate agreement ('जन्मीं', 'नियुक्त की गईं', 'नियुक्त हुईं'; note rare editorial masculine slips such as 'सेवानिवृत्त हुए'). Direct singular and plural are invariant ('न्यायमूर्ति'); oblique plural 'न्यायमूर्तियों' is officially attested in PIB (PRID=2033702) and Election Commission of India Hindi documents."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "justice",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "justices",
+        "justice's",
+        "justices'"
+      ],
+      "syntactic_patterns": [
+        "Justice + Surname (honorific title)",
+        "Chief Justice (of India / of + Court)",
+        "Associate Justice",
+        "a justice of the Supreme Court",
+        "Justice of the Peace (pl. Justices of the Peace)"
+      ]
+    },
+    "hindi": {
+      "lemma": "न्यायमूर्ति",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (also honorific title / उपाधि)",
+      "gender": "masculine (पुल्लिंग) in dictionaries; epicene/invariant as a pre-nominal title for female judges with feminine honorific predicate concord",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "इकारान्त संज्ञा (direct sg./pl.: न्यायमूर्ति; oblique sg.: न्यायमूर्ति; oblique pl.: न्यायमूर्तियों)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "ने",
+        "द्वारा",
+        "से",
+        "के समक्ष",
+        "के रूप में"
+      ],
+      "morphology": {
+        "stratum": "Tatsama compound",
+        "components": "न्याय (नि- + √इ + घञ्) + मूर्ति ('embodiment, form')"
+      }
+    }
+  },
+  "conceptual_analysis": "In judicial and constitutional usage, 'justice' (S3) shifts metonymically from abstract fairness and legal process (S1–S2) to the countable person wielding adjudicative authority—chiefly a judge of a superior appellate or supreme court (and historically local magistrates in 'justice of the peace'). In Indian constitutional and institutional Hindi, 'न्यायमूर्ति' serves as the dignified pre-nominal title ('न्यायमूर्ति वर्मा', 'माननीय न्यायमूर्ति', pl. oblique 'न्यायमूर्तियों'), while 'न्यायाधीश' typically designates the structural office ('सर्वोच्च न्यायालय के न्यायाधीश'); both 'मुख्य न्यायमूर्ति' (Constitution Hindi text) and 'मुख्य न्यायाधीश' (SCI menus, PIB, NCERT) remain active for 'Chief Justice'. Editors must suppress Shabdkosh crowd-sourced/MT noise ('न्यायमूर्ती', 'सत्यता', 'भगवान जस्टिस', 'न्यायमूर्ति आवधिक') and Wiktionary typos ('मुख्य न्यायपूर्ति', 'मुख्य न्ययाधीश').",
+  "existing_usage": [
+    {
+      "term": "न्यायमूर्ति / मुख्य न्यायमूर्ति / न्यायाधीश",
+      "publication": "भारत का सर्वोच्च न्यायालय (Hindi Judge Profile — न्यायमूर्ति हिमा कोहली; updated Dec 1, 2026)",
+      "author": "Supreme Court of India",
+      "discipline": "Higher Judiciary",
+      "context": "Uses invariant epicene title 'न्यायमूर्ति हिमा कोहली' with feminine concord ('जन्मीं', 'नियुक्त की गईं', 'सर्वोच्च न्यायालय की न्यायाधीश') alongside 'उच्च न्यायालय के मुख्य न्यायमूर्ति' (note one editorial slip 'सेवानिवृत्त हुए')",
+      "usage_type": "Official judicial portal",
+      "url": "https://www.sci.gov.in/hi/judge/%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%AE%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE-%E0%A4%95%E0%A5%8B%E0%A4%B9%E0%A4%B2%E0%A5%80/"
+    },
+    {
+      "term": "न्यायमूर्तियों / मुख्य न्यायाधीश / न्यायाधीश",
+      "publication": "प्रेस विज्ञप्ति (रिलीज़ आईडी: 2033702, 16 July 2024)",
+      "author": "Press Information Bureau / विधि एवं न्याय मंत्रालय (Government of India)",
+      "discipline": "Judicial Appointments / Constitutional Law",
+      "context": "Attests oblique plural 'न्यायमूर्तियों' ('एस/श्री न्यायमूर्तियों (i) एन. कोटिश्वर सिंह, मुख्य न्यायाधीश ... और (ii) आर. महादेवन, न्यायाधीश ... को भारत के उच्चतम न्यायालय के न्यायाधीशों के रूप में नियुक्त किया है')",
+      "usage_type": "Official government press release",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2033702"
+    },
+    {
+      "term": "भारत के मुख्य न्यायमूर्ति",
+      "publication": "The Constitution of India (Hindi), Articles 124(1), 126, 130, 217(3)",
+      "author": "Constituent Assembly / Official Languages Wing (via ConstitutionofIndia.in)",
+      "discipline": "Constitutional Law",
+      "context": "Renders 'Chief Justice of India' as 'भारत के मुख्य न्यायमूर्ति' while distinguishing associate judges as 'अन्य न्यायाधीशों' / 'किसी न्यायाधीश'",
+      "usage_type": "Official constitutional text (secondary web mirror)",
+      "url": "https://constitutionofindia.in/article-124-of-indian-constitution-in-hindi/"
+    },
+    {
+      "term": "न्यायमूर्तियों",
+      "publication": "कार्यकलाप (भारत में निर्वाचन प्रणाली)",
+      "author": "Election Commission of India (Hindi)",
+      "discipline": "Constitutional Governance",
+      "context": "Uses oblique plural 'न्यायमूर्तियों को मिलाकर एक स्वतंत्र परिसीमन आयोग गठन करता है'",
+      "usage_type": "Official constitutional body portal",
+      "url": "https://hindi.eci.gov.in/about/about-eci/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%B2%E0%A4%BE%E0%A4%AA-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80-r2/"
+    },
+    {
+      "term": "न्यायमूर्ति / प्रधान न्यायाधीश / मुख्य न्यायमूर्ति",
+      "publication": "इकाई 24: न्यायिक प्रशासन & इकाई 12: सूचना का अधिकार अधिनियम 2005",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Public Administration / Law",
+      "context": "Unit-24 uses 'उच्चतम न्यायालय के तत्कालीन न्यायाधीश न्यायमूर्ति पी. एन. भगवती' and 'भारत के प्रधान न्यायाधीश न्यायमूर्ति आर. एस. पाठक'; Unit-12 uses 'सर्वोच्च न्यायालय के मामले में मुख्य न्यायमूर्ति'",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22461/1/Unit-24.pdf"
+    },
+    {
+      "term": "न्यायमूर्ति / मुख्य न्यायाधीश",
+      "publication": "भारत का संविधान — सिद्धांत और व्यवहार (Class XI), अध्याय 6: न्यायपालिका",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Political Science / Civics",
+      "context": "Uses 'न्यायमूर्ति ए एन रे को भारत का मुख्य न्यायाधीश नियुक्त किया गया', 'न्यायमूर्ति एच आर खन्ना', 'न्यायमूर्ति एम एच बेग', and 'न्यायमूर्ति वी. रामास्वामी'",
+      "usage_type": "Official school textbook",
+      "url": "https://ncert.nic.in/textbook/pdf/khps206.pdf"
+    },
+    {
+      "term": "न्यायमूर्ति",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'न्यायमूर्ति' as 'संज्ञा पुल्लिंग' and defines it as 'किसी देश, राज्य या प्रांत के सर्वोच्च न्यायालय के न्यायाधीश या जज की उपाधि; न्यायाधिपति; न्यायाधीश; (जस्टिस)'",
+      "usage_type": "Monolingual dictionary",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaayamuurti"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "न्यायमूर्ति हिमा कोहली | भारत का सर्वोच्च न्यायालय (updated Dec 1, 2026)",
+      "url": "https://www.sci.gov.in/hi/judge/%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%AE%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%BE-%E0%A4%95%E0%A5%8B%E0%A4%B9%E0%A4%B2%E0%A5%80/",
+      "source_type": "Official judicial portal",
+      "claim_supported": "Verifies epicene title usage of 'न्यायमूर्ति', feminine honorific concord, and coexistence of 'मुख्य न्यायमूर्ति' and 'न्यायाधीश'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "न्यायमूर्ति बेला एम. त्रिवेदी | भारत का सर्वोच्च न्यायालय",
+      "url": "https://www.sci.gov.in/hi/judge/%E0%A4%A8%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%AE%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%AC%E0%A5%87%E0%A4%B2%E0%A4%BE-%E0%A4%8F%E0%A4%AE-%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF/",
+      "source_type": "Official judicial portal",
+      "claim_supported": "Corroborates feminine honorific agreement ('जन्मीं', 'नियुक्त की गईं', 'कार्यरत थीं') alongside invariant 'न्यायमूर्ति' title",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "इतिहास | भारत का सर्वोच्च न्यायालय",
+      "url": "https://www.sci.gov.in/hi/about-department/%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/",
+      "source_type": "Official judicial portal",
+      "claim_supported": "Demonstrates official coexistence of 'मुख्य न्यायमूर्ति', 'मुख्य न्यायाधीश', and 'न्यायमूर्ति' (e.g., मुख्य न्यायाधीश न्यायमूर्ति डॉ. डी. वाई. चंद्रचूड़)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (Ministry of Law and Justice, Govt. of India)",
+      "title": "प्रेस विज्ञप्ति (PRID: 2033702, 16 July 2024)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2033702",
+      "source_type": "Official government press release",
+      "claim_supported": "Attests oblique plural 'न्यायमूर्तियों' alongside 'मुख्य न्यायाधीश' and 'न्यायाधीशों'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Election Commission of India (Hindi)",
+      "title": "कार्यकलाप (भारत में निर्वाचन प्रणाली)",
+      "url": "https://hindi.eci.gov.in/about/about-eci/%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A4%B2%E0%A4%BE%E0%A4%AA-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%9A%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%B2%E0%A5%80-r2/",
+      "source_type": "Official constitutional body portal",
+      "claim_supported": "Corroborates oblique plural 'न्यायमूर्तियों'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "High Court / State Gazette Notification (via S3waas)",
+      "title": "Gazette Notification No. 4601 dated 27.08.2026 (Patna High Court & Govt. of Bihar)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec01a0ba2648acd23dc7a5829968ce53/uploads/2026/09/2026090143.pdf",
+      "source_type": "Official bilingual gazette",
+      "claim_supported": "Maps bilingual 'Chief Justice of the Patna High Court' to 'मुख्य न्यायमूर्ति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "ConstitutionofIndia.in (mirror of Constitution of India, Hindi)",
+      "title": "Article 124 of Indian Constitution in Hindi",
+      "url": "https://constitutionofindia.in/article-124-of-indian-constitution-in-hindi/",
+      "source_type": "Secondary constitutional text mirror",
+      "claim_supported": "Attests 'भारत के मुख्य न्यायमूर्ति' (Art. 124(1)) alongside 'अन्य न्यायाधीशों'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "President of India Secretariat",
+      "title": "राष्ट्रपति का संविधान दिवस समापन समारोह में सम्बोधन (26.11.2022)",
+      "url": "https://www.presidentofindia.gov.in/hi/speeches/bhaarata-kai-raasatarapatai-maananaiyaa-saraimatai-daraaupadai-mauramau-kaa-bhaarata-kae",
+      "source_type": "Official constitutional speech",
+      "claim_supported": "Attests executive-register preference for 'भारत के मुख्य न्यायाधीश' and 'सर्वोच्च न्यायालय के न्यायाधीशों'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई 24: न्यायिक प्रशासन (Unit-24.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22461/1/Unit-24.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies pairing of office ('न्यायाधीश'/'प्रधान न्यायाधीश') with title ('न्यायमूर्ति')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई 12: सूचना का अधिकार अधिनियम 2005 (Unit-12.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/87541/1/Unit-12.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies statutory-academic usage of 'मुख्य न्यायमूर्ति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "भारत का संविधान — सिद्धांत और व्यवहार (Class XI), अध्याय 6: न्यायपालिका (khps206.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/khps206.pdf",
+      "source_type": "Official school textbook",
+      "claim_supported": "Verifies pedagogical usage of 'न्यायमूर्ति' before judge names and 'मुख्य न्यायाधीश' for the office",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्यायमूर्ति के हिंदी अर्थ | nyaayamuurti meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaayamuurti",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies 'संज्ञा पुल्लिंग' tag and superior-court judge title definition",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्यायाधीश, न्यायाधिपति, न्यायकर्ता, जस्टिस, जज (dictionary entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaayaadhiish",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit masculine 'न्यायाधीश'; checked alongside meaning-of-nyaayaadhipti (संज्ञा, gender untagged), meaning-of-nyaaykartaa (विशेषण!), meaning-of-jastis (संज्ञा पुल्लिंग), and meaning-of-jaj-1 (distinguished from meaning-of-jaj 'योद्धा')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "justice meaning in Hindi & chief justice meaning in Hindi",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/justice/justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'न्यायमूर्ति', 'न्यायाधीश', 'न्यायाधिपति', 'जज', plural 'justices', and documents crowd-sourced noise ('न्यायमूर्ती', 'सत्यता', duplicated 'न्यायाधीश -5')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "chief justice - अर्थ, मतलब, अनुवाद, उच्चारण",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/chief%20justice/chief%20justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests 'मुख्य न्यायमूर्ति', 'मुख्य न्यायाधीश', and 'चीफ जस्टिस'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (secondary mirrors)",
+      "title": "विक्षनरी:विधि शब्दावली & शासकीय विभाग व पदनाम",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "source_type": "Secondary legal glossary mirror",
+      "claim_supported": "Documents spelling corruptions to avoid ('मुख्य न्ययाधीश', and 'मुख्य न्यायपूर्ति' on शासकीय विभाग व पदनाम)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "JUSTICE Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Verifies S3 countable judge/title sense (General 1b; Legal 3) and 'Justice of the Peace'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Justice - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/justice",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies c. 1200 judicial-officer title attestation and early 14c. 'justice of the peace'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "JUSTICE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/justice",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Corroborates countable 'justice noun (JUDGE)' sense",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) entry lookup — portal blocked automated fetching and cstt.education.gov.in showed only an incidental honorific mention ('JUSTICE RUMA PAL')",
+    "Verify the exact official Legislative Department Vidhi Shabdavali PDF page containing standalone 'justice' / 'Chief Justice' / 'justice of the peace' (primary 2025 pocket Constitution PDF truncated before Article 124 during automated fetch)",
+    "Quantitative institutional frequency comparing 'मुख्य न्यायमूर्ति' (Constitution Hindi text / Gazettes) vs. 'मुख्य न्यायाधीश' (SCI navigation / PIB / NCERT / President's Secretariat)",
+    "Verify standalone headword entry for 'न्यायमूर्ति' in Nagari Pracharini Sabha's Hindi Shabdsagar (archive hits retrieved so far show only literary citations)",
+    "Verify the issuing agency, title, and publication date of the unattributed Kruti Dev bilingual glossary excerpt in the project notebook",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-19",
+  "verification_status": "Draft"
+}
