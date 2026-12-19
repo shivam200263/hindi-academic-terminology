@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-029",
+  "sense_id": "HAT-029-S2",
+  "english_term": "justice",
+  "discipline": [
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Judicial Administration",
+    "Procedural Law",
+    "Criminal Justice",
+    "Access to Justice"
+  ],
+  "definition_english": "The institutional apparatus and adjudicative process by which courts and authorized bodies determine legal rights, distinguish guilt from innocence, and assign proportionate remedies or penalties.",
+  "definition_hindi": "वह संस्थागत तंत्र और न्यायनिर्णयन प्रक्रिया जिसके माध्यम से न्यायालय तथा प्राधिकृत निकाय विधिक अधिकारों का निर्धारण करते हैं, दोष और निर्दोषता में अंतर करते हैं तथा आनुपातिक उपचार या दंड नियत करते हैं।",
+  "preferred_hindi_equivalent": "न्याय",
+  "alternative_hindi_equivalents": [
+    "इंसाफ़",
+    "न्याय प्रशासन",
+    "न्याय प्रणाली"
+  ],
+  "english_lexical_cluster": [
+    "adjudication",
+    "legal process",
+    "due process",
+    "administration of law",
+    "criminal justice",
+    "law enforcement"
+  ],
+  "hindi_lexical_cluster": [
+    "न्याय",
+    "इंसाफ़",
+    "न्याय प्रशासन",
+    "न्याय प्रणाली",
+    "न्यायनिर्णयन",
+    "अदल"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्याय",
+      "transliteration": "nyāya",
+      "relationship": "Preferred (statutory, judicial, and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in Article 39A, Vidhi Shabdavali, Supreme Court of India Hindi releases, BPR&D/MHA, IGNOU eGyanKosh, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "इंसाफ़",
+      "transliteration": "insāf",
+      "relationship": "Alternative (Perso-Arabic / general register)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and Shabdkosh; common in general courtroom narratives and journalism, rare in statutory drafting"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्याय प्रशासन",
+      "transliteration": "nyāya praśāsana",
+      "relationship": "Alternative (institutional compound for administration of justice)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Codified in Vidhi Shabdavali (s. 2(c)(iii), Contempt of Courts Act), Ministry of Law & Justice budget heads, SCI 2026 press release, and IGNOU MSW-032; expands bare 'justice' to its administrative process"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्याय प्रणाली",
+      "transliteration": "nyāya praṇālī",
+      "relationship": "Alternative (systemic compound for justice system)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in SCI 2026 press release, BPR&D/MHA ('आपराधिक न्याय प्रणाली'), IGNOU Unit-10 and Unit-24, and Shabdkosh ('justice system'); specifies the institutional system"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "न्याय (S2: विधिक/न्यायिक प्रक्रिया)",
+      "term_b": "न्याय (S1: नैतिक/सामाजिक सिद्धांत)",
+      "difference": "Both share the Hindi lemma न्याय; S2 designates courts, legal proceedings, remedies, and access to adjudication (न्याय वितरण, न्याय प्रशासन, न्याय तक पहुँच), whereas S1 designates the abstract ethical and distributive standard (सामाजिक न्याय, वितरणात्मक न्याय)."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "न्यायनिर्णयन",
+      "difference": "In CSTT's Administrative Glossary (p. 9, notebook source), न्यायनिर्णयन translates 'adjudication' (the formal act of hearing and deciding a dispute), whereas न्याय (S2) covers the broader institutional system, process, and rightful outcome of law."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "निर्णय",
+      "difference": "न्याय is the uncountable adjudicative process and lawful outcome (S2), whereas निर्णय (Hindwi: masculine noun) denotes a specific countable judgment, ruling, or decision resolving an individual case."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "न्यायपालिका",
+      "difference": "न्याय denotes the adjudicative process and system of lawful determination (S2), whereas न्यायपालिका (Hindwi: संज्ञा; standard grammar: feminine) denotes the judiciary as the constitutional organ composed of courts and judges."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "न्यायमूर्ति",
+      "difference": "न्याय (S2) is an uncountable abstract noun for the legal/adjudicative process, whereas न्यायमूर्ति (S3) is a countable personal honorific prefixed to the name of a superior-court judge."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "कार्रवाई",
+      "difference": "कार्रवाई (Hindwi: feminine noun; spelling variant कार्यवाही) refers to legal or executive action/proceedings, and is flagged as an over-broad mapping on Shabdkosh rather than a true equivalent for 'justice'."
+    },
+    {
+      "term_a": "न्याय (S2: justice)",
+      "term_b": "न्याय (तर्कशास्त्र / लौकिक न्याय)",
+      "difference": "Reverse-polysemy hazard: identical Hindi lemma न्याय also designates the classical Nyāya system of logic (तर्कशास्त्र) and traditional maxims, unrelated to modern judicial administration."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Uncountable abstract common noun in S2, first attested in the 12th century in the legal-process sense (Merriam-Webster sense 1a: 'the process or result of using laws to fairly judge cases, redress wrongs, and punish crimes'). Borrowed via Anglo-French 'justise' from Latin 'iūstitia' (← 'iūstus' 'lawful, upright' ← 'iūs' 'right, body of law', distinct from 'lex', enacted statute). Productive in fixed legal collocations: 'administration of justice', 'criminal justice system', 'access to justice', 'obstruction of justice', 'miscarriage of justice', 'pervert the course of justice', 'dispense justice', and 'bring someone to justice'.",
+    "hindi": "Tatsama masculine abstract noun 'न्याय' (nyāya), Sanskrit 'नि-' + '√इ' (इण्) + 'घञ्' (अकारान्त पुल्लिंग; invariant singular in S2). Combines with postpositions 'का', 'की', 'के', 'को', 'में', 'से', 'पर', and 'तक' (e.g., 'न्याय तक पहुँच' for 'access to justice', attested in SCI 2026 press release), and with formal light verbs ('न्याय प्रदान करना', 'न्याय देना', 'न्याय पाना', 'न्याय दिलाना', 'न्याय सुलभ कराना'). Note register and gender divergence: Perso-Arabic alternative 'इंसाफ़' and classical 'अदल' are masculine (पुल्लिंग), compound 'न्याय प्रणाली' is feminine (head: प्रणाली), and 'न्याय प्रशासन' is masculine (head: प्रशासन)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "justice",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [],
+      "syntactic_patterns": [
+        "administration/obstruction/miscarriage of justice",
+        "dispense/administer/seek/obtain justice",
+        "access to justice",
+        "bring somebody to justice",
+        "pervert the course of justice",
+        "criminal/civil/natural justice"
+      ],
+      "antonyms": [
+        "injustice"
+      ]
+    },
+    "hindi": {
+      "lemma": "न्याय",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (invariant singular in S2)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "से",
+        "पर",
+        "तक"
+      ],
+      "morphology": {
+        "stratum": "Tatsama",
+        "prefix": "नि-",
+        "root": "√इ (इण्)",
+        "suffix": "घञ्"
+      },
+      "antonyms": [
+        "अन्याय"
+      ]
+    }
+  },
+  "conceptual_analysis": "In law and judicial administration, 'justice' (S2) names the institutional architecture, procedural safeguards, and adjudicative operations by which courts and tribunals enforce legal norms, decide competing claims, convict or acquit defendants, and grant remedies. In Indian constitutional and statutory Hindi, it anchors Article 39A ('समान न्याय और निःशुल्क विधिक सहायता'), the Seventh Schedule Concurrent List head ('न्याय प्रशासन'), procedural doctrine ('नैसर्गिक न्याय' / 'प्राकृतिक न्याय' — rule against bias and fair hearing), criminal-justice reform ('आपराधिक न्याय प्रणाली' / 'दंड न्याय प्रशासन'), and e-Courts modernization ('न्याय तक पहुँच', 'न्याय वितरण प्रणाली'). It must remain distinct from S1 (moral/distributive philosophy), S3 (individual judge titles), S4 (government departments), and institutional organs ('न्यायपालिका').",
+  "existing_usage": [
+    {
+      "term": "न्याय प्रशासन",
+      "publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021795-3.pdf)",
+      "author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "discipline": "Law / Statutory Drafting",
+      "context": "Maps 'administration of justice : [s. 2(c)(iii), Contempt of Courts Act]' to 'न्याय प्रशासन'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf"
+    },
+    {
+      "term": "समान न्याय",
+      "publication": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021779-3.pdf)",
+      "author": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "discipline": "Constitutional Law",
+      "context": "Maps 'equal justice and free legal aid : [art 39A, margin, Const.]' to 'समान न्याय और निःशुल्क विधिक सहायता'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-3.pdf"
+    },
+    {
+      "term": "न्याय प्रणाली / न्याय प्रशासन / न्याय तक पहुंच",
+      "publication": "प्रेस विज्ञप्ति दिनांक 9 अप्रैल, 2026 (ई-समिति, भारत के सर्वोच्च न्यायालय)",
+      "author": "Supreme Court of India (e-Committee)",
+      "discipline": "Judicial Administration",
+      "context": "Uses 'न्याय प्रणाली को सशक्त बनाना', 'न्याय वितरण प्रणाली', 'न्याय प्रशासन में दक्षता, पारदर्शिता और सुलभता', and 'न्याय तक पहुंच को व्यापक बनाकर'",
+      "usage_type": "Official judicial press release",
+      "url": "https://www.sci.gov.in/hi/9-%E0%A4%85%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%B2-2026-%E0%A4%95%E0%A5%8B-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%B5%E0%A4%BF%E0%A4%9C/"
+    },
+    {
+      "term": "आपराधिक न्याय प्रणाली",
+      "publication": "पुलिस अनुसंधान एवं विकास ब्यूरो (BPR&D) PDF, 2026",
+      "author": "Bureau of Police Research and Development, Ministry of Home Affairs",
+      "discipline": "Criminal Justice",
+      "context": "Uses 'आपराधिक न्याय प्रणाली की भविष्य की रूपरेखा' alongside English 'Criminal Justice System'",
+      "usage_type": "Official government publication",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/1796386288_1a9f46735b64e7818030.pdf"
+    },
+    {
+      "term": "दंड न्याय प्रशासन / न्याय प्रणाली",
+      "publication": "MSW-032 समाज कार्य और दंड न्याय (2019) & Unit-24 न्यायिक प्रशासन",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Law / Public Administration / Social Work",
+      "context": "Uses 'भारत में दंड न्याय प्रशासन की अवधारणा', 'दंड न्याय प्रक्रियाएं', 'न्याय प्रणाली', and 'न्याय को ग्रामीण जनता के दरवाजे तक ले जाना'",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/handle/123456789/52597"
+    },
+    {
+      "term": "न्याय",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Defines Senses 2–3 of masculine Sanskrit noun 'न्याय' as impartial lawful conduct and adjudicating guilt/innocence and rights between disputing parties",
+      "usage_type": "Monolingual dictionary",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaay"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021795-3.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021795-3.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Maps 'administration of justice [s. 2(c)(iii), Contempt of Courts Act]' to 'न्याय प्रशासन'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021779-3.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021779-3.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Maps 'equal justice and free legal aid [art 39A, margin, Const.]' to 'समान न्याय और निःशुल्क विधिक सहायता'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021780.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021780.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Attests 'नैसर्गिक न्याय के सिद्धांत' and English context 'facilitate the administration of justice'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Supreme Court of India (e-Committee)",
+      "title": "प्रेस विज्ञप्ति दिनांक 9 अप्रैल, 2026 — न्यायिक प्रक्रिया के पुनर्रचना एवं डिजिटल परिवर्तन",
+      "url": "https://www.sci.gov.in/hi/9-%E0%A4%85%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%88%E0%A4%B2-2026-%E0%A4%95%E0%A5%8B-%E0%A4%9C%E0%A4%BE%E0%A4%B0%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%B5%E0%A4%BF%E0%A4%9C/",
+      "source_type": "Official judicial press release",
+      "claim_supported": "Verifies active Supreme Court Hindi usage of 'न्याय प्रणाली', 'न्याय वितरण प्रणाली', 'न्याय प्रशासन', and 'न्याय तक पहुंच'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Bureau of Police Research and Development (BPR&D), Ministry of Home Affairs",
+      "title": "आपराधिक न्याय प्रणाली की भविष्य की रूपरेखा (2026 PDF)",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/1796386288_1a9f46735b64e7818030.pdf",
+      "source_type": "Official government publication",
+      "claim_supported": "Verifies official Hindi equivalent 'आपराधिक न्याय प्रणाली' for 'Criminal Justice System'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh (SOSW)",
+      "title": "MSW-032 समाज कार्य और दंड न्याय (2019)",
+      "url": "https://egyankosh.ac.in/handle/123456789/52597",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies postgraduate Hindi academic usage of 'दंड न्याय', 'दंड न्याय प्रशासन', and 'दंड न्याय प्रक्रियाएं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई 24: न्यायिक प्रशासन (Unit-24.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22461/1/Unit-24.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies academic usage of 'न्याय प्रणाली' and 'न्याय प्राप्त करने के अवसर'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई 10: न्यायपालिका की भूमिका (Unit-10.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/23570/1/Unit-10.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies 'भारत में न्याय प्रणाली' and 'न्याय की सामान्य प्रक्रिया'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "Unit-9 (प्रशासनिक प्राधिकरण एवं न्याय प्रशासन)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/69275/1/Unit-9.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies 'प्राकृतिक न्याय के सिद्धान्त' and 'न्याय प्रशासन'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्याय के हिंदी अर्थ | nyaay meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaay",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and adjudicative definitions of 'न्याय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "इंसाफ़ के हिंदी अर्थ | insaaf meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-insaaf",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Arabic origin, masculine gender, and 'न्याय, अदल, न्यायोचित फ़ैसला' glosses",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अदल के हिंदी अर्थ | adal meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-adal-1",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine noun 'अदल' ('न्याय, इंसाफ़'); distinguishes it from homograph slug 'meaning-of-adal' ('अड़ल' verb)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "निर्णय के हिंदी अर्थ | nirNay meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nirnay",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Distinguishes masculine noun 'निर्णय' (case-specific judgment/decision) from 'न्याय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "कार्रवाई के हिंदी अर्थ | kaarravaa.ii meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-kaarravaaii",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies feminine noun 'कार्रवाई' (action/proceedings) to separate it from 'न्याय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "justice meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/justice/justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests S2 English gloss, 'न्याय प्रणाली' ('justice system'), and crowd-sourced noise ('कार्यवाही', 'सत्यता')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirror of Vidhi Shabdavali)",
+      "title": "विक्षनरी:विधिक शब्दावली (अंग्रेजी-हिन्दी)/J-N",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80)/J-N",
+      "source_type": "Secondary legal glossary mirror",
+      "claim_supported": "Corroborates 'court of justice of a civil nature [preamble, C.P.C.] → सिविल न्यायालय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "JUSTICE Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Verifies S2 definitions (General 1a, 1c; Legal 2a–2b) and 12th-century earliest attestation",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "justice noun - Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/justice",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Verifies [uncountable] legal-system sense and idioms ('obstruction/miscarriage of justice', 'bring somebody to justice')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "JUSTICE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/justice",
+      "source_type": "Learner's & Academic English dictionary",
+      "claim_supported": "Corroborates legal-system sense ('the system of laws in a country that judges and punishes people')",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) entry lookup — portal blocked automated fetching (opt-out) and cstt.education.gov.in showed only an incidental judge-honorific match",
+    "Retrieve the standalone Legislative Department Vidhi Shabdavali entry for 'miscarriage of justice' and 'obstruction of justice' directly from official PDFs",
+    "Verify the Hindi headword scan of 'न्याय' in Nagari Pracharini Sabha's Hindi Shabdsagar (volume and page number unverified)",
+    "Quantify institutional preference between 'नैसर्गिक न्याय' (statutory/Vidhi Shabdavali) vs. 'प्राकृतिक न्याय' (IGNOU/law syllabi) and 'आपराधिक न्याय प्रणाली' (BPR&D) vs. 'दंड न्याय प्रशासन' (IGNOU MSW-032)",
+    "Verify Hindwi's gender tag on 'न्यायपालिका' (search snippet omitted gender tag; standard Hindi grammar treats it as feminine)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-19",
+  "verification_status": "Draft"
+}
