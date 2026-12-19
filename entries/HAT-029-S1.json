@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-029",
+  "sense_id": "HAT-029-S1",
+  "english_term": "justice",
+  "discipline": [
+    "Philosophy",
+    "Political Science",
+    "Ethics"
+  ],
+  "subdiscipline": [
+    "Moral Philosophy",
+    "Political Theory",
+    "Social Ethics",
+    "Distributive Justice"
+  ],
+  "definition_english": "The moral principle and social standard requiring impartial treatment, ethical rectitude, and the fair distribution of rights, opportunities, resources, and obligations so that each person receives what is rightfully due.",
+  "definition_hindi": "वह नैतिक सिद्धांत और सामाजिक मानक जो निष्पक्ष व्यवहार, नैतिक शुचिता तथा अधिकारों, अवसरों, संसाधनों और दायित्वों के ऐसे उचित वितरण की अपेक्षा करता है जिससे प्रत्येक व्यक्ति को उसका न्यायसंगत प्राप्य प्राप्त हो।",
+  "preferred_hindi_equivalent": "न्याय",
+  "alternative_hindi_equivalents": [
+    "इंसाफ़",
+    "औचित्य",
+    "न्यायता",
+    "अपक्षपात"
+  ],
+  "english_lexical_cluster": [
+    "fairness",
+    "equity",
+    "impartiality",
+    "justness",
+    "righteousness",
+    "rectitude"
+  ],
+  "hindi_lexical_cluster": [
+    "न्याय",
+    "इंसाफ़",
+    "औचित्य",
+    "न्यायता",
+    "निष्पक्षता",
+    "समता"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्याय",
+      "transliteration": "nyāya",
+      "relationship": "Preferred (constitutional, academic, and lexicographic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in the Preamble to the Constitution of India, IGNOU BPYE-142 and BPSC-131, NCERT Class XI Political Theory, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "इंसाफ़",
+      "transliteration": "insāf",
+      "relationship": "Alternative (Perso-Arabic / general register)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and Shabdkosh; common in general, emotive, literary, and journalistic prose, absent from the Preamble and NCERT Ch. 4"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "औचित्य",
+      "transliteration": "aucitya",
+      "relationship": "Alternative (contextual / propriety)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi and Shabdkosh; narrows toward appropriateness or rational justifiability rather than full rights-based fairness"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "न्यायता",
+      "transliteration": "nyāyatā",
+      "relationship": "Alternative (abstract derivative)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi and Shabdkosh; feminine abstract noun aligning more closely with English 'justness'"
+    },
+    {
+      "english_term": "justice",
+      "hindi_equivalent": "अपक्षपात",
+      "transliteration": "apakṣapāta",
+      "relationship": "Alternative (contextual / impartiality)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi and Shabdkosh; captures the non-partisanship facet rather than distributive fairness"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "justice",
+      "term_b": "justness",
+      "difference": "Justness names strictly the moral quality of being fair or upright, whereas justice (S1) covers both that attribute and the broader normative standard of distributive and social fairness (and extends in S2–S5 to judicial systems, judges, ministries, and idioms)."
+    },
+    {
+      "term_a": "justice",
+      "term_b": "equity",
+      "difference": "Justice (न्याय) is the overarching moral and social ideal of fair entitlement; equity (साम्या / ईक्विटी in the project notebook glossary) emphasizes contextual fairness and remedial balance modifying strict formal rules."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "इंसाफ़",
+      "difference": "Both are masculine nouns spanning S1 and S2; Tatsama न्याय is the established standard across constitutional text (Preamble), IGNOU modules, and NCERT political theory, whereas Arabic-origin इंसाफ़ carries broader everyday, emotive, and Urdu-inflected resonance."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "औचित्य",
+      "difference": "न्याय encompasses substantive fairness, rights allocation, and moral rectitude, whereas औचित्य narrows to propriety, suitability, or justification (corresponding closer to 'justifiability' or 'propriety')."
+    },
+    {
+      "term_a": "न्याय",
+      "term_b": "धर्म",
+      "difference": "Classical Indian sources (e.g., Bṛhadāraṇyaka Upaniṣad 4.14 cited in IGNOU BPYE-142, and NCERT Ch. 4) linked न्याय with धर्म (righteous social order); modern secular political theory separates public distributive justice from religious duty or caste-based rules."
+    },
+    {
+      "term_a": "न्याय (S1: नैतिक/सामाजिक सिद्धांत)",
+      "term_b": "न्याय (S2: विधिक प्रक्रिया)",
+      "difference": "Both senses share the Hindi lemma न्याय; S1 denotes moral, distributive, and social fairness (सामाजिक न्याय, वितरणात्मक न्याय), whereas S2 denotes courts, adjudication, and legal remedies (न्याय प्रणाली, न्याय प्रशासन)."
+    },
+    {
+      "term_a": "न्याय (S1: justice)",
+      "term_b": "न्याय (तर्कशास्त्र / लौकिक न्याय)",
+      "difference": "Reverse-polysemy hazard: identical Hindi lemma न्याय also denotes the classical Nyāya system of logic (तर्कशास्त्र), syllogisms, and illustrative maxims (e.g., काकतालीय-न्याय, घुणाक्षर न्याय), which do not translate English 'justice'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Uncountable abstract common noun in S1, borrowed via Middle English from Anglo-French and Old French 'justise' and modelled on classical Latin 'iūstitia' (from 'iūstus' 'upright, lawful' + abstract suffix '-itia', ultimately from 'iūs' 'right, body of law', contrasted in Roman law with enacted 'lex'). Attested in Old English glosses via 'rehtwisnisse' (Mercian hymns); the distributive/moral sense 'right order, equity, rewarding everyone their due' is attested from the late 14th century. Does not pluralize in S1 ('justices' belongs exclusively to S3).",
+    "hindi": "Tatsama masculine abstract noun 'न्याय' (nyāya), formed in Sanskrit from preverb 'नि-' (ni-, 'into/down') + verbal root '√इ' (iṇ, 'to go') + nominal suffix 'घञ्' (ghañ), lit. 'that to which a matter leads back; guiding rule, norm, propriety' (Apte / Wisdomlib). Inflects as अकारान्त पुल्लिंग (invariant singular 'न्याय' in S1; no plural in the abstract ethical sense) and governs postpositions 'का', 'की', 'के', 'को', 'में', 'से', and 'पर'. Alternatives diverge in gender: 'इंसाफ़', 'औचित्य', and 'अपक्षपात' are masculine (पुल्लिंग), whereas 'न्यायता' and 'निष्पक्षता' are feminine (स्त्रीलिंग)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "justice",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [],
+      "syntactic_patterns": [
+        "sense of justice",
+        "demand/seek/achieve justice (for + NP)",
+        "justice requires + NP / clause",
+        "social/economic/political/distributive justice"
+      ],
+      "antonyms": [
+        "injustice"
+      ]
+    },
+    "hindi": {
+      "lemma": "न्याय",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (invariant singular in S1)",
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "को",
+        "में",
+        "से",
+        "पर"
+      ],
+      "morphology": {
+        "stratum": "Tatsama",
+        "prefix": "नि-",
+        "root": "√इ (इण्)",
+        "suffix": "घञ्"
+      },
+      "antonyms": [
+        "अन्याय"
+      ]
+    }
+  },
+  "conceptual_analysis": "In moral philosophy, political theory, and social ethics, 'justice' (S1) operates as the foundational normative criterion regulating how rights, liberties, opportunities, resources, and burdens are allocated across society. In Indian constitutional and academic Hindi, the Preamble triad ('सामाजिक, आर्थिक और राजनैतिक न्याय') and university curricula (IGNOU BPYE-142, BPSC-131; NCERT Class XI) establish 'न्याय' across classical traditions (Plato, Aristotle, Bṛhadāraṇyaka Upaniṣad's dharma-linked order), Enlightenment ethics (Kant), modern egalitarian liberalism (Rawls's veil of ignorance and difference principle), and Ambedkar's social-justice framework anchored in liberty, equality, and fraternity. Translators must isolate S1 from courtroom adjudication (S2), judicial honorifics (S3), government departments (S4), and classical Indian logic ('तर्कशास्त्र').",
+  "existing_usage": [
+    {
+      "term": "न्याय",
+      "publication": "The Constitution of India — Preamble (bilingual official PDF)",
+      "author": "Constituent Assembly / Government of India (via S3waas)",
+      "discipline": "Constitutional Law / Political Theory",
+      "context": "Renders 'JUSTICE, social, economic and political' as 'सामाजिक, आर्थिक और राजनैतिक न्याय'",
+      "usage_type": "Official constitutional text",
+      "url": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506201986509827.pdf"
+    },
+    {
+      "term": "न्याय",
+      "publication": "BPYE-142 सामाजिक एवं राजनीतिक दर्शनः भारतीय और पाश्चात्य — इकाई-4 न्याय",
+      "author": "मानिक कोंच; इंदिरा गांधी राष्ट्रीय मुक्त विश्वविद्यालय (IGNOU eGyanKosh)",
+      "discipline": "Philosophy",
+      "context": "BA Philosophy university module analyzing सामाजिक, आर्थिक, राजनीतिक, प्राकृतिक, and कानूनी न्याय, Upaniṣadic dharma-centered justice, and B.R. Ambedkar's vision of social justice",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/handle/123456789/100944"
+    },
+    {
+      "term": "न्याय",
+      "publication": "BPSC-131 राजनीतिक सिद्धांत का परिचय — इकाई-5 न्याय",
+      "author": "रचना, सुचिमंयी; इंदिरा गांधी राष्ट्रीय मुक्त विश्वविद्यालय (IGNOU eGyanKosh)",
+      "discipline": "Political Science",
+      "context": "BA Political Science module covering वितरणात्मक न्याय, सामाजिक न्याय, प्रक्रियात्मक न्याय, Aristotle, Marx, Roscoe Pound, and Rawls's भिन्नता सिद्धांत",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/handle/123456789/53997"
+    },
+    {
+      "term": "न्याय",
+      "publication": "राजनीतिक सिद्धांत (Class XI), अध्याय 4: सामाजिक न्याय (Reprint 2026–27)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Political Science",
+      "context": "Introduces distributive and social justice ('न्याय का सरोकार', 'वितरणात्मक न्याय', 'न्याय में तमाम लोगों की भलाई निहित') through Socrates, Plato, Confucius, Kant, and Rawls",
+      "usage_type": "Official school textbook",
+      "url": "https://ncert.nic.in/textbook/pdf/khps104.pdf"
+    },
+    {
+      "term": "न्याय",
+      "publication": "Hindwi Hindi Dictionary (हिन्दवी शब्दकोश)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Tags 'न्याय' as 'स्रोत : संस्कृत; शब्दभेद : संज्ञा, पुल्लिंग' and defines Sense 1 as 'नियम के अनुकूल बात, उचित बात, हक़ बात, नीति, इंसाफ़'",
+      "usage_type": "Monolingual dictionary",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaay"
+    },
+    {
+      "term": "न्याय",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Lists masculine noun 'न्याय' alongside 'इंसाफ़', 'औचित्य', 'न्यायता', and 'अपक्षपात' under the definition 'the quality of being just or fair' (note: contains crowd-sourced noise such as 'सत्यता', 'कार्यवाही', and 'न्यायमूर्ती')",
+      "usage_type": "Bilingual online dictionary",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/justice/justice-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Government of India (S3waas official PDF)",
+      "title": "The Constitution of India — Preamble & Fundamental Duties (Bilingual)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s370bfeb105a2a7019757b543303a2a79c/uploads/2025/06/202506201986509827.pdf",
+      "source_type": "Official constitutional text",
+      "claim_supported": "Official Hindi rendering of 'JUSTICE, social, economic and political' as 'सामाजिक, आर्थिक और राजनैतिक न्याय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Official Languages Wing, Legislative Department, Ministry of Law and Justice",
+      "title": "विधि शब्दावली (Legal Glossary), Part I English–Hindi (2023021780.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/02/2023021780.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Attests statutory compound 'purpose of justice : न्याय का प्रयोजन'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirror of Vidhi Shabdavali)",
+      "title": "विक्षनरी:विधि शब्दावली",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "source_type": "Secondary legal glossary mirror",
+      "claim_supported": "Corroborates Vidhi Shabdavali mapping 'justice — न्याय, न्यायमूर्ति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh (SOITS)",
+      "title": "BPYE-142 इकाई-4 न्याय (मानिक कोंच, 2023)",
+      "url": "https://egyankosh.ac.in/handle/123456789/100944",
+      "source_type": "University self-learning material",
+      "claim_supported": "Higher-education philosophy usage of 'न्याय', types of justice, dharma link, and Ambedkar's social justice",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh (SOSS)",
+      "title": "BPSC-131 इकाई-5 न्याय (रचना, सुचिमंयी, 2020)",
+      "url": "https://egyankosh.ac.in/handle/123456789/53997",
+      "source_type": "University self-learning material",
+      "claim_supported": "Higher-education political-theory usage of 'न्याय', वितरणात्मक न्याय, सामाजिक न्याय, and Rawls's भिन्नता सिद्धांत",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "राजनीतिक सिद्धांत — अध्याय 4: सामाजिक न्याय (khps104.pdf, Reprint 2026–27)",
+      "url": "https://ncert.nic.in/textbook/pdf/khps104.pdf",
+      "source_type": "Official school textbook",
+      "claim_supported": "Pedagogical usage and postpositional patterns of 'न्याय' in S1 political theory",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्याय के हिंदी अर्थ | nyaay meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaay",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender (संज्ञा, पुल्लिंग), and moral/fairness definition of 'न्याय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "इंसाफ़ के हिंदी अर्थ | insaaf meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-insaaf",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Arabic origin, masculine gender (संज्ञा, पुल्लिंग), and 'न्याय, अदल' gloss for 'इंसाफ़'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "औचित्य के हिंदी अर्थ | auchity meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-auchity",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and propriety definition of 'औचित्य'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्यायता के हिंदी अर्थ | nyaaytaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaaytaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, feminine gender (संज्ञा, स्त्रीलिंग), and 'न्याय का भाव, औचित्य' gloss for 'न्यायता'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अपक्षपात के हिंदी अर्थ | apakshpaat meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-apakshpaat",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender (संज्ञा, पुल्लिंग), and impartiality definition of 'अपक्षपात'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "justice meaning in Hindi - Shabdkosh.com",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/justice/justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies S1 English gloss ('the quality of being just or fair'), Hindi equivalents, and editorial noise ('सत्यता', 'कार्यवाही', 'न्यायमूर्ती')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "JUSTICE Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Verifies S1 definitions (2a–2b) and Anglo-French/Latin etymology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "JUSTICE | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/justice",
+      "source_type": "Learner's & Academic English dictionary",
+      "claim_supported": "Verifies [U] fairness/moral sense, synonyms, and opposite 'injustice'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "justice noun - Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/justice",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Verifies [uncountable] fair-treatment sense and distributive/social/economic collocations",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Justice - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/justice",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies late 14c. distributive/moral sense and Old English gloss 'rehtwisnisse'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Wisdomlib (citing Apte Sanskrit–English Dictionary)",
+      "title": "Nyaya, Nyāya: 29 definitions",
+      "url": "https://www.wisdomlib.org/definition/nyaya",
+      "source_type": "Sanskrit lexicographical reference",
+      "claim_supported": "Verifies Sanskrit morphological derivation of 'न्याय' (ni- + √i + ghañ)",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) entry lookup — portal blocked automated fetching (opt-out) and cstt.education.gov.in showed only an incidental judge-honorific match",
+    "Retrieve a legible scan of the 'न्याय' headword page in Nagari Pracharini Sabha's Hindi Shabdsagar (volume and page number unverified due to corrupted OCR)",
+    "Locate the standalone 'justice' entry page in the primary Legislative Department Vidhi Shabdavali PDF (currently corroborated via Hindi Wiktionary mirror and compound 'purpose of justice : न्याय का प्रयोजन')",
+    "Verify the issuing agency, title, and publication date of the unattributed Kruti Dev bilingual glossary excerpt in the project notebook",
+    "Quantitative Hindi academic corpus frequency comparing 'न्याय', 'इंसाफ़', 'औचित्य', and 'न्यायता' in moral-philosophy prose",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-19",
+  "verification_status": "Draft"
+}
