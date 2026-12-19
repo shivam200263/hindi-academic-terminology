@@ -1,0 +1,385 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-029",
+  "sense_id": "HAT-029-S4",
+  "english_term": "justice",
+  "discipline": [
+    "Public Administration",
+    "Law"
+  ],
+  "subdiscipline": [
+    "Comparative Law",
+    "Federal Law Enforcement",
+    "Executive Agencies",
+    "Civil Rights Administration"
+  ],
+  "definition_english": "The capitalized shortened institutional name for a national executive department responsible for enforcing federal laws and civil rights, chiefly the United States Department of Justice.",
+  "definition_hindi": "संघीय क़ानूनों और नागरिक अधिकारों के प्रवर्तन के लिए उत्तरदायी किसी राष्ट्रीय कार्यकारी विभाग—मुख्यतः संयुक्त राज्य अमेरिका के न्याय विभाग (डिपार्टमेंट ऑफ़ जस्टिस)—का संक्षिप्त संस्थागत नाम।",
+  "preferred_hindi_equivalent": "न्याय विभाग",
+  "alternative_hindi_equivalents": [
+    "अमेरिकी न्याय विभाग",
+    "न्याय मंत्रालय",
+    "जस्टिस डिपार्टमेंट"
+  ],
+  "english_lexical_cluster": [
+    "Department of Justice",
+    "Justice Department",
+    "DOJ",
+    "Ministry of Justice",
+    "Attorney General's office",
+    "federal enforcement agency"
+  ],
+  "hindi_lexical_cluster": [
+    "न्याय विभाग",
+    "अमेरिकी न्याय विभाग",
+    "न्याय मंत्रालय",
+    "जस्टिस डिपार्टमेंट",
+    "विधि और न्याय मंत्रालय",
+    "महान्यायवादी कार्यालय"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "Justice",
+      "hindi_equivalent": "न्याय विभाग",
+      "transliteration": "nyāya vibhāga",
+      "relationship": "Preferred (expanded institutional phrase; no bare single-word equivalent exists in Hindi)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh ('Department of Justice' / 'justice department'), Government of India (doj.gov.in, PIB PRID=1980821), and DD News / ED Hindi reporting (via अमेरिकी न्याय विभाग)"
+    },
+    {
+      "english_term": "Justice",
+      "hindi_equivalent": "अमेरिकी न्याय विभाग",
+      "transliteration": "amerikī nyāya vibhāga",
+      "relationship": "Alternative (country-explicit expansion for U.S. DOJ)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested verbatim in DD News (24 Jan 2025), Enforcement Directorate press-release PDF, and mainstream Hindi press when preventing confusion with India's Department of Justice"
+    },
+    {
+      "english_term": "Justice",
+      "hindi_equivalent": "न्याय मंत्रालय",
+      "transliteration": "nyāya mantrālaya",
+      "relationship": "Alternative (comparative-government ministry equivalent)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in PIB (PRID=2187290) and DD News for national Ministries of Justice (e.g., UK, Japan) rather than the U.S. cabinet department"
+    },
+    {
+      "english_term": "Justice",
+      "hindi_equivalent": "जस्टिस डिपार्टमेंट",
+      "transliteration": "jasṭis ḍipārṭamenṭ",
+      "relationship": "Alternative (English loanword rendering)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindi news journalism (e.g., Dainik Jagran, Dec 2026) as a gloss alongside 'अमेरिकी न्याय विभाग'; non-standard in formal administrative Hindi"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "Justice / DOJ (संयुक्त राज्य अमेरिका)",
+      "term_b": "न्याय विभाग (भारत, विधि और न्याय मंत्रालय)",
+      "difference": "Identical Hindi label ('न्याय विभाग'), divergent statutory mandate: U.S. DOJ (est. 1870, headed by the Attorney General) oversees federal prosecutions, the FBI, antitrust, and civil-rights enforcement, whereas India's Department of Justice (under the Ministry of Law & Justice, Allocation of Business Rules 1961) handles judicial appointments/transfers, e-Courts, court infrastructure, legal aid, and judicial reforms—not criminal prosecution."
+    },
+    {
+      "term_a": "न्याय विभाग",
+      "term_b": "न्याय मंत्रालय",
+      "difference": "न्याय विभाग translates 'Department of Justice' (U.S. federal department; Indian sub-ministerial department), whereas न्याय मंत्रालय translates 'Ministry of Justice' (cabinet-level ministries in countries such as the UK and Japan)."
+    },
+    {
+      "term_a": "Justice (S4: कार्यकारी विभाग)",
+      "term_b": "न्यायपालिका (judiciary)",
+      "difference": "Justice (S4) is an executive-branch law-enforcement and litigation agency led by the Attorney General, whereas न्यायपालिका denotes the independent judicial branch composed of courts and judges."
+    },
+    {
+      "term_a": "Justice (S4: कार्यकारी विभाग)",
+      "term_b": "न्यायमूर्ति (S3: judge / honorific)",
+      "difference": "Both appear capitalized as 'Justice' in English; S4 refers to an institutional government agency ('Justice filed suit'), whereas S3 refers to a superior-court judge or pre-nominal title ('Justice Verma')."
+    },
+    {
+      "term_a": "Justice (S4: कार्यकारी विभाग)",
+      "term_b": "न्याय (S1–S2: principle / adjudication)",
+      "difference": "Bare Hindi 'न्याय' conveys abstract fairness (S1) or judicial process (S2) and cannot stand alone for the U.S. department (S4); Hindi requires explicit expansion to 'न्याय विभाग'."
+    },
+    {
+      "term_a": "न्याय विभाग",
+      "term_b": "जस्टिस डिपार्टमेंट",
+      "difference": "न्याय विभाग is the standard formal and official Hindi rendering, whereas transliterated जस्टिस डिपार्टमेंट serves occasional journalistic or explanatory glossing for foreign news readers."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Capitalized elliptical proper noun functioning as a shortened institutional name for the 'Department of Justice' (syn. 'Justice Department', 'DOJ'), attested in Collins Dictionary, Dictionary.com, and Shabdkosh (deriving from WordNet). In U.S. legal, journalistic, and policy prose, bare 'Justice' appears without an article ('at Justice', 'Justice filed suit', 'officials from Justice') and never takes a plural inflection ('*Justices' belongs exclusively to S3). The U.S. Department of Justice was created by the Act to Establish the Department of Justice, ch. 150, 16 Stat. 162 (1870), effective July 1, 1870, consolidating federal litigation under the Attorney General.",
+    "hindi": "Hindi has no single-word equivalent for bare English 'Justice' (S4) and must expand the ellipted noun into the masculine Tatsama tatpuruṣa compound 'न्याय विभाग' (nyāya vibhāga). Both constituents are Sanskrit-derived masculine nouns (संज्ञा, पुल्लिंग): 'न्याय' (preverb 'नि-' + '√इ' + 'घञ्') + 'विभाग' (Hindwi: संस्कृत, संज्ञा, पुल्लिंग; Monier-Williams p. 977 col. 2 via English Wiktionary: 'वि-' + 'भाग' / division, administrative department). As an institutional singular noun phrase, 'न्याय विभाग' takes singular masculine verb concord and governs postpositions 'ने', 'को', 'का', 'की', 'के', 'द्वारा', 'में', 'से', and 'पर'. For non-U.S. contexts, qualify explicitly (e.g., 'अमेरिकी न्याय विभाग') to prevent misreading as India's Department of Justice."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "Justice",
+      "part_of_speech": [
+        "proper noun"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [
+        "Justice's"
+      ],
+      "syntactic_patterns": [
+        "Justice + transitive verb (e.g., Justice filed / blocked / argued)",
+        "attorneys/officials at/from Justice",
+        "funding/oversight for Justice",
+        "Justice's Antitrust / Civil Rights Division"
+      ]
+    },
+    "hindi": {
+      "lemma": "न्याय विभाग",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "संस्थावाचक यौगिक संज्ञा (tatpuruṣa compound)",
+      "gender": "masculine (पुल्लिंग; head noun विभाग)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग पदबंध (invariant singular)",
+      "postpositions": [
+        "ने",
+        "को",
+        "का",
+        "की",
+        "के",
+        "द्वारा",
+        "में",
+        "से",
+        "पर"
+      ],
+      "morphology": {
+        "stratum": "Tatsama compound",
+        "components": "न्याय ('justice') + विभाग ('वि-' + 'भाग', division/department)"
+      }
+    }
+  },
+  "conceptual_analysis": "In U.S. public administration and comparative law, capitalized 'Justice' (S4) operates as an organizational metonym standing for the entire U.S. Department of Justice (DOJ), an executive cabinet department enforcing federal statutes, prosecuting federal crimes, representing the United States in litigation, and safeguarding civil rights. Because bare Hindi 'न्याय' exclusively signals abstract fairness or adjudication (S1–S2), faithful Hindi translation demands structural expansion to 'न्याय विभाग' (and country-tagging as 'अमेरिकी न्याय विभाग' whenever Indian readers might otherwise read it as India's Department of Justice inside the Ministry of Law and Justice, whose mandate centers on judicial appointments and court infrastructure rather than criminal prosecution).",
+  "existing_usage": [
+    {
+      "term": "अमेरिकी न्याय विभाग",
+      "publication": "डीडी न्यूज़ (DD News Hindi) — ट्रंप के जन्मसिद्ध नागरिकता आदेश पर अदालत की रोक (24 Jan 2025)",
+      "author": "Prasar Bharati / DD News",
+      "discipline": "International News / Public Administration",
+      "context": "Uses 'अमेरिकी न्याय विभाग के वकील' to denote attorneys of the U.S. Department of Justice defending a federal executive order in court",
+      "usage_type": "Official public broadcaster",
+      "url": "https://ddnews.gov.in/court-puts-a-stay-on-us-president-donald-trumps-executive-order-limiting-birthright-citizenship/"
+    },
+    {
+      "term": "अमेरिकी न्याय विभाग",
+      "publication": "प्रेस विज्ञप्ति (फर्जी कॉल सेंटर गिरफ्तारी)",
+      "author": "Directorate of Enforcement (ED), Government of India",
+      "discipline": "Law Enforcement",
+      "context": "Refers to forged documents purporting to be from 'अमेरिकी न्याय विभाग'",
+      "usage_type": "Official government press release",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/942698fb-00af-448c-a6e9-1ec87ce26d7e_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF-%20%E0%A4%97%E0%A4%BF%E0%A4%B0%E0%A4%AB%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%80%20%E0%A4%95%E0%A5%89%E0%A4%B2%20%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%B0_13.pdf"
+    },
+    {
+      "term": "न्याय विभाग",
+      "publication": "प्रेस विज्ञप्ति (PRID: 1980821, 30 Oct 2023)",
+      "author": "Press Information Bureau / Ministry of Law and Justice, Government of India",
+      "discipline": "Public Administration",
+      "context": "Bilingual rendering of India's 'Department of Justice, Ministry of Law and Justice' as 'कानून और न्याय मंत्रालय के न्याय विभाग' (distinct mandate from U.S. DOJ)",
+      "usage_type": "Official government press release",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980821"
+    },
+    {
+      "term": "ब्रिटेन के न्याय मंत्रालय",
+      "publication": "प्रेस विज्ञप्ति (PRID: 2187290, 7 Nov 2025)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Comparative Public Administration",
+      "context": "Renders the UK 'Ministry of Justice (MoJ)' as 'ब्रिटेन के न्याय मंत्रालय'",
+      "usage_type": "Official government press release",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2187290"
+    },
+    {
+      "term": "न्याय विभाग",
+      "publication": "Shabdkosh English–Hindi Dictionary (Department of Justice)",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Maps U.S. 'Department of Justice' (with synonyms 'DoJ', 'Justice Department', 'Justice') directly to 'न्याय विभाग'",
+      "usage_type": "Bilingual online dictionary",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/Department%20of%20Justice/Department%20of%20Justice-meaning-in-hindi"
+    },
+    {
+      "term": "अमेरिकी न्याय विभाग (जस्टिस डिपार्टमेंट)",
+      "publication": "दैनिक जागरण (17 Dec 2026) — अमेरिका के जस्टिस डिपार्टमेंट पर बड़ा साइबर अटैक",
+      "author": "Dainik Jagran",
+      "discipline": "Journalism / International News",
+      "context": "Pairs 'अमेरिकी न्याय विभाग' with parenthetical loanword '(जस्टिस डिपार्टमेंट)' and later uses bare 'न्याय विभाग'",
+      "usage_type": "Mainstream Hindi news",
+      "url": "https://www.jagran.com/world/america-major-cyberattack-on-the-us-department-of-justice-40471474.html"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "United States Department of Justice",
+      "title": "About DOJ",
+      "url": "https://www.justice.gov/about",
+      "source_type": "Official government agency portal",
+      "claim_supported": "Verifies DOJ mission (uphold rule of law, keep country safe, protect civil rights), leadership by the Attorney General, >30 components, and >115,000 employees",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "United States Department of Justice",
+      "title": "2010 Budget and Performance Summary — U.S. Department of Justice Overview",
+      "url": "https://www.justice.gov/archives/jmd/2010-budget-and-performance-summary-us-department-justice-overview",
+      "source_type": "Official government archive",
+      "claim_supported": "Verifies statutory creation via Act to Establish the Department of Justice, ch. 150, 16 Stat. 162 (1870), effective July 1, 1870",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Encyclopaedia Britannica",
+      "title": "Department of Justice | Early History, FBI, Civil Rights Act",
+      "url": "https://www.britannica.com/topic/US-Department-of-Justice",
+      "source_type": "Reference encyclopedia",
+      "claim_supported": "Corroborates July 1, 1870 founding, 'Justice Department' shorthand, DOJ acronym, and Attorney General leadership",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Department of Justice, Ministry of Law and Justice, Government of India",
+      "title": "Home | Department of Justice (doj.gov.in) & Appointments Division",
+      "url": "https://doj.gov.in/",
+      "source_type": "Official government agency portal",
+      "claim_supported": "Documents India's Department of Justice mandate under Allocation of Business (Rules), 1961 (distinct from U.S. DOJ federal prosecution)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Prasar Bharati / DD News (Hindi)",
+      "title": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप के जन्मसिद्ध नागरिकता को सीमित करने वाले कार्यकारी आदेश पर अदालत ने लगाई रोक (24 Jan 2025)",
+      "url": "https://ddnews.gov.in/court-puts-a-stay-on-us-president-donald-trumps-executive-order-limiting-birthright-citizenship/",
+      "source_type": "Official public broadcaster",
+      "claim_supported": "Attests 'अमेरिकी न्याय विभाग' for the U.S. Department of Justice",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Directorate of Enforcement (ED), Government of India",
+      "title": "प्रेस विज्ञप्ति — फर्जी कॉल सेंटर गिरफ्तारी",
+      "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/942698fb-00af-448c-a6e9-1ec87ce26d7e_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF-%20%E0%A4%97%E0%A4%BF%E0%A4%B0%E0%A4%AB%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%20%E0%A4%AB%E0%A4%B0%E0%A5%8D%E0%A4%9C%E0%A5%80%20%E0%A4%95%E0%A5%89%E0%A4%B2%20%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A4%B0_13.pdf",
+      "source_type": "Official government press release",
+      "claim_supported": "Corroborates official Indian law-enforcement rendering 'अमेरिकी न्याय विभाग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (Ministry of Law and Justice, Govt. of India)",
+      "title": "न्याय विभाग ने निगरानी जागरूकता सप्ताह मनाया (PRID: 1980821, 30 Oct 2023)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980821",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies bilingual mapping 'Department of Justice' ↔ 'न्याय विभाग' in Indian government Hindi",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (Govt. of India)",
+      "title": "ब्रिटेन के न्याय मंत्रालय के प्रतिनिधिमंडल... (PRID: 2187290, 7 Nov 2025)",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2187290",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies comparative equivalent 'न्याय मंत्रालय' for UK Ministry of Justice (MoJ)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "Department of Justice - अर्थ, मतलब, अनुवाद, उच्चारण",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/Department%20of%20Justice/Department%20of%20Justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Maps 'Department of Justice' (syn. 'Justice', 'Justice Department', 'DoJ') to 'न्याय विभाग'; notes duplicated English synonyms",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "Justice - जस्टस / जस्टिस / जस्टिस का अर्थ, मतलब, अनुवाद, उच्चारण",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/Justice/Justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Lists capitalized 'Justice' as U.S. federal department (1870) alongside WordNet-derived synonyms",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "विभाग के हिंदी अर्थ | vibhaag meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vibhaag",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender (संज्ञा, पुल्लिंग) of head noun 'विभाग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "मंत्रालय के हिंदी अर्थ | mantraalay meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-mantraalay",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, masculine gender, and ministerial-department definition of 'मंत्रालय'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "विभाग - Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%97",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies Sanskrit borrowing 'vibhāga' ('वि-' + 'भाग', citing Monier-Williams 1899, p. 977 col. 2)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Collins English Dictionary",
+      "title": "JUSTICE definition and meaning",
+      "url": "https://www.collinsdictionary.com/dictionary/english/justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Attests capitalized 'Justice' (sense 9: 'Also called: Justice Department. the Department of Justice')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Dictionary.com",
+      "title": "JUSTICE Definition & Meaning",
+      "url": "https://www.dictionary.com/browse/justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Corroborates capitalized 'Justice' as shortened form of 'the Department of Justice'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Dainik Jagran",
+      "title": "अमेरिका के जस्टिस डिपार्टमेंट पर बड़ा साइबर अटैक (17 Dec 2026)",
+      "url": "https://www.jagran.com/world/america-major-cyberattack-on-the-us-department-of-justice-40471474.html",
+      "source_type": "Mainstream Hindi news",
+      "claim_supported": "Attests 'अमेरिकी न्याय विभाग (जस्टिस डिपार्टमेंट)' and bare subsequent 'न्याय विभाग'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) entry lookup for 'Department of Justice' / 'न्याय विभाग' (no indexed hit returned)",
+    "Academic corpus frequency in Hindi political-science and comparative-law textbooks (e.g., IGNOU eGyanKosh) for bare 'Justice' → 'न्याय विभाग'",
+    "Confirm whether Hindi administrative style guides mandate qualifying 'अमेरिकी न्याय विभाग' on first mention in comparative-law texts to avoid confusion with India's Department of Justice",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-19",
+  "verification_status": "Draft"
+}
