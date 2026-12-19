@@ -1,0 +1,380 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-029",
+  "sense_id": "HAT-029-S5",
+  "english_term": "justice",
+  "discipline": [
+    "Rhetoric",
+    "General Discourse",
+    "Translation Studies"
+  ],
+  "subdiscipline": [
+    "Idiomatic Usage",
+    "Literary and Media Criticism",
+    "Stylistics",
+    "Editorial Practice"
+  ],
+  "definition_english": "Within the fixed verbal idiom 'do justice to' (or 'do someone/something justice'), to evaluate, represent, appreciate, or fulfill the actual merit, character, or scale of someone or something faithfully and proportionately.",
+  "definition_hindi": "स्थिर क्रियात्मक मुहावरे 'do justice to' (या 'do someone/something justice') में किसी व्यक्ति या वस्तु के वास्तविक गुण, स्वरूप अथवा विस्तार का निष्ठापूर्ण और आनुपातिक रूप से मूल्यांकन, चित्रण, आस्वादन या निर्वाह करना।",
+  "preferred_hindi_equivalent": "के साथ न्याय करना",
+  "alternative_hindi_equivalents": [
+    "के साथ न्यायसंगत व्यवहार करना",
+    "अपनी पूरी योग्यता दिखाना",
+    "वास्तविकता दिखाना"
+  ],
+  "english_lexical_cluster": [
+    "do justice to",
+    "do credit to",
+    "treat fairly",
+    "represent accurately",
+    "give full due to",
+    "live up to"
+  ],
+  "hindi_lexical_cluster": [
+    "के साथ न्याय करना",
+    "के साथ न्यायसंगत व्यवहार करना",
+    "अपनी पूरी योग्यता दिखाना",
+    "वास्तविकता दिखाना",
+    "पूरा मान रखना",
+    "सही मूल्यांकन करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "do justice to",
+      "hindi_equivalent": "के साथ न्याय करना",
+      "transliteration": "ke sātha nyāya karanā",
+      "relationship": "Preferred (idiomatic, dictionary, and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh, HinKhoj, Hindwi quotations, IGNOU eGyanKosh (4 units including Translation Studies Unit-3), and NCERT Prathmik Shikshak (Jan 2019)"
+    },
+    {
+      "english_term": "do justice to",
+      "hindi_equivalent": "के साथ न्यायसंगत व्यवहार करना",
+      "transliteration": "ke sātha nyāyasaṅgata vyavahāra karanā",
+      "relationship": "Alternative (explicit/formal paraphrase)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh and HinKhoj; fits interpersonal or evaluative treatment better than photography or culinary sub-senses"
+    },
+    {
+      "english_term": "do oneself justice",
+      "hindi_equivalent": "अपनी पूरी योग्यता दिखाना",
+      "transliteration": "apnī pūrī yogyatā dikhānā",
+      "relationship": "Alternative (reflexive ability sub-sense)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; matches Oxford/Cambridge 'do yourself justice' rather than generic external-object 'do justice to'"
+    },
+    {
+      "english_term": "do justice to",
+      "hindi_equivalent": "वास्तविकता दिखाना",
+      "transliteration": "vāstavikatā dikhānā",
+      "relationship": "Alternative (visual/representational sub-sense)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh; narrower representational gloss suited to photographs, portraits, or recordings"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "के साथ न्याय करना (S5: do justice to)",
+      "term_b": "न्याय करना (S2: administer justice)",
+      "difference": "Postposition 'के साथ' shifts the frame from legal adjudication (S2: 'न्यायाधीश का कार्य न्याय करना है') to idiomatic faithful representation, thorough coverage, or appreciation of a subject, work, or meal (S5: 'मूल पाठ के साथ न्याय करना')."
+    },
+    {
+      "term_a": "के साथ न्याय करना",
+      "term_b": "के साथ न्यायसंगत व्यवहार करना",
+      "difference": "के साथ न्याय करना is concise and covers creative works, translations, topics, photographs, and persons alike, whereas के साथ न्यायसंगत व्यवहार करना expands 'justice' into explicit conduct ('व्यवहार') and suits human-treatment contexts more naturally."
+    },
+    {
+      "term_a": "के साथ न्याय करना",
+      "term_b": "सचाई का व्यवहार करना",
+      "difference": "Shabdkosh lists 'सचाई का व्यवहार करना' (and 'किसी को अधिकार देना') under 'do justice to', but truthful conduct/empowerment misses the idiom's core meaning of faithful representation, full merit, or due appreciation."
+    },
+    {
+      "term_a": "do justice to",
+      "term_b": "do oneself justice",
+      "difference": "do justice to (+ external NP) evaluates or represents another person, topic, artwork, or meal faithfully ('के साथ न्याय करना'), whereas reflexive do oneself justice means performing up to one's own full ability ('अपनी पूरी योग्यता दिखाना')."
+    },
+    {
+      "term_a": "के साथ न्याय करना (S5)",
+      "term_b": "न्यायमूर्ति / न्याय विभाग (S3–S4)",
+      "difference": "S5 functions as a transitive verbal idiom built on abstract masculine noun 'न्याय'; substituting person title 'न्यायमूर्ति' (S3) or executive agency 'न्याय विभाग' (S4) yields an ungrammatical cross-sense error."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Fixed verbal idiom built on the uncountable abstract noun 'justice' (Anglo-French 'justise', Latin 'iūstitia') as object of light verb 'do', occurring in two interchangeable syntactic patterns: 'do justice to + NP' and 'do + NP + justice' (plus reflexive 'do oneself justice'). Inflects on the light verb ('does justice', 'doing justice', 'did justice', 'done justice'). Chronology note: Merriam-Webster dates sense 1b ('to treat fairly or adequately') to 1610, whereas Etymonline dates 'to do justice to (someone or something)' ('deal with as is right or fitting') to the 1670s.",
+    "hindi": "Complex conjunct verbal idiom (संयुक्त/नामधातु-सम क्रिया पदबंध) 'के साथ न्याय करना' (ke sātha nyāya karanā), pairing compound postposition 'के साथ' + Tatsama masculine noun 'न्याय' (Sanskrit 'नि-' + '√इ' + 'घञ्'; संज्ञा, पुल्लिंग) + light verb 'करना'. In imperfective and future frames, 'करना' agrees in gender and number with the grammatical subject ('फ़िल्म ... न्याय करती है', 'अनुवाद ... न्याय करेगा'); in ergative perfective frames with 'ने', 'करना' defaults to masculine singular 'किया', agreeing with bare direct object 'न्याय' ('गायिका ने ... न्याय किया'). Under negation, 'नहीं' intervenes before the verb ('के साथ न्याय नहीं कर सकती'). Alternative head nouns checked on Hindwi: 'व्यवहार' (masculine), 'योग्यता' (feminine, Sanskrit), 'वास्तविकता' (abstract noun), and modifier 'न्यायसंगत' (adjective)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "justice",
+      "idiomatic_frame": "do justice to + NP / do + NP + justice / do oneself justice",
+      "part_of_speech": [
+        "noun (within verbal idiom)"
+      ],
+      "countability": "uncountable",
+      "number": [
+        "singular"
+      ],
+      "inflections": [
+        "does justice",
+        "doing justice",
+        "did justice",
+        "done justice"
+      ],
+      "syntactic_patterns": [
+        "NP + do justice to + NP",
+        "NP + do + NP + justice",
+        "NP + do oneself justice",
+        "to do him/her justice (parenthetical sentence adverbial)"
+      ]
+    },
+    "hindi": {
+      "lemma": "के साथ न्याय करना",
+      "head_noun": "न्याय",
+      "part_of_speech": [
+        "क्रिया पदबंध (conjunct verb phrase)"
+      ],
+      "transitivity": "सकर्मक (takes oblique object marked by 'के साथ')",
+      "gender": "head noun 'न्याय' is masculine (पुल्लिंग); finite verb agrees with subject in non-ergative tenses and with masculine singular 'न्याय' in ergative 'ने' tenses",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "verb_forms": [
+        "के साथ न्याय करता है",
+        "के साथ न्याय करती है",
+        "के साथ न्याय किया",
+        "के साथ न्याय करेगा",
+        "के साथ न्याय करने"
+      ],
+      "postpositions": [
+        "के साथ",
+        "ने",
+        "नहीं (pre-verbal negation)"
+      ],
+      "morphology": {
+        "stratum": "Hybrid compound-postposition + Tatsama noun + Tadbhava light verb",
+        "components": "के साथ + न्याय (नि- + √इ + घञ्) + करना"
+      }
+    }
+  },
+  "conceptual_analysis": "In rhetoric, translation studies, arts criticism, and everyday discourse, 'do justice to' (S5) extends the fairness core of 'justice' figuratively from moral or legal entitlement (S1–S2) to epistemic, aesthetic, and communicative adequacy—capturing whether a biography, film, translation, photograph, speaker, or diner responds to the true caliber, nuance, or richness of its object. In Hindi, the compound postposition 'के साथ' cleanly separates this idiomatic evaluative frame ('मूल पाठ के साथ न्याय करना', 'विषय की जटिलता के साथ न्याय करना') from courtroom adjudication ('न्याय करना'), while dictionary-noise pitfalls ('किसी को अधिकार देना', 'सचाई का व्यवहार करना', and HinKhoj's 'कौश्यलता दिखाना') must be excluded from editorial and NLP gold standards.",
+  "existing_usage": [
+    {
+      "term": "के साथ न्याय कर पाता है",
+      "publication": "इकाई-3: अनुवादक के गुण, दायित्व और अपेक्षाएँ (खंड-1: अनुवाद: प्रक्रिया-प्रविधियाँ और अनुवादक)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Translation Studies",
+      "context": "Uses 'तभी वह रचनाकार तथा उसकी रचना के साथ न्याय कर पाता है।' to describe a translator faithfully rendering an author's work",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/94385/1/Unit-3.pdf"
+    },
+    {
+      "term": "के साथ न्याय करने के लिए",
+      "publication": "इकाई-6: मत लेखन (Unit-6.pdf)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Journalism / Media Writing",
+      "context": "Uses 'आपके पास इस विषय के साथ न्याय करने के लिए पर्याप्त मौलिक ज्ञान है।'",
+      "usage_type": "University academic textbook",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/102987/1/Unit-6.pdf"
+    },
+    {
+      "term": "के साथ न्याय कर सकें",
+      "publication": "eGyanKosh Block-1 (handle 123456789/127640)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Higher Education / Research Methodology",
+      "context": "Uses 'वे अध्ययन के विषय की जटिलता के साथ न्याय कर सकें'",
+      "usage_type": "University academic textbook",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/127640/1/Block-1.pdf"
+    },
+    {
+      "term": "के साथ न्याय कर पाया है",
+      "publication": "प्राथमिक शिक्षक (January 2019)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Education",
+      "context": "Uses 'एवं दृष्टिकोण के साथ न्याय कर पाया है?' in educational evaluation prose",
+      "usage_type": "Official educational periodical",
+      "url": "https://ncert.nic.in/pdf/publication/journalsandperiodicals/prathmikshikshak/Prathmik-Shikshak-Jan2019.pdf"
+    },
+    {
+      "term": "के साथ न्याय करने",
+      "publication": "Hindwi Quotes (Honoré de Balzac translation)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Literary Translation / Rhetoric",
+      "context": "Attests 'इतिहासकार को हरेक के साथ न्याय करने का अपना मिशन कभी भूलना नहीं चाहिए।'",
+      "usage_type": "Published literary quote",
+      "url": "https://www.hindwi.org/quotes/itihaskar-ko-harek-ke-sath-nyay-honor-de-balzac-quotes"
+    },
+    {
+      "term": "के साथ न्याय करना / के साथ न्यायसंगत व्यवहार करना",
+      "publication": "Shabdkosh English–Hindi Dictionary (do justice)",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Maps 'do justice' and 'do justice to' to all four dataset equivalents (note erroneous 'noun' POS tag and noisy glosses 'किसी को अधिकार देना', 'सचाई का व्यवहार करना')",
+      "usage_type": "Bilingual online dictionary",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/do%20justice/do%20justice-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई-3: अनुवादक के गुण, दायित्व और अपेक्षाएँ (Unit-3.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/94385/1/Unit-3.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies academic Hindi usage 'रचनाकार तथा उसकी रचना के साथ न्याय कर पाता है'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई-4: अनुवाद पुनरीक्षण (Unit-4.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/101506/1/Unit-4.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Corroborates Translation Studies idiom usage 'के साथ न्याय कर सकता है'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई-6: मत लेखन (Unit-6.pdf)",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/102987/1/Unit-6.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies 'इस विषय के साथ न्याय करने के लिए' in media-writing instruction",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "Block-1 (handle 123456789/127640)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/127640/1/Block-1.pdf",
+      "source_type": "University self-learning material",
+      "claim_supported": "Verifies 'अध्ययन के विषय की जटिलता के साथ न्याय कर सकें'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "प्राथमिक शिक्षक (January 2019)",
+      "url": "https://ncert.nic.in/pdf/publication/journalsandperiodicals/prathmikshikshak/Prathmik-Shikshak-Jan2019.pdf",
+      "source_type": "Official educational periodical",
+      "claim_supported": "Verifies educational prose usage 'दृष्टिकोण के साथ न्याय कर पाया है'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "do justice meaning in Hindi | do justice translation in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/do%20justice/do%20justice-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Attests Hindi equivalents and documents 'noun' POS mislabelling plus noisy glosses ('किसी को अधिकार देना', 'सचाई का व्यवहार करना')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HinKhoj Dictionary",
+      "title": "do justice meaning in Hindi",
+      "url": "https://dict.hinkhoj.com/do%20justice-meaning-in-hindi.words",
+      "source_type": "Bilingual online dictionary (noise audit)",
+      "claim_supported": "Documents editorial noise to suppress ('दो जस्टिस / डॉ', misspelling 'कौश्यलता', S2 conflation 'न्यायाधीश का प्रमुख कार्य न्याय करना है!')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "इतिहासकार को हरेक के साथ न्याय... (Quotes) & component dictionary entries",
+      "url": "https://www.hindwi.org/quotes/itihaskar-ko-harek-ke-sath-nyay-honor-de-balzac-quotes",
+      "source_type": "Literary quotation archive",
+      "claim_supported": "Attests literary idiom usage; paired with verified Hindwi entries for न्याय (masc.), न्यायसंगत (adj.), व्यवहार (masc.), योग्यता (fem.), and वास्तविकता (abstract noun)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "न्यायसंगत के हिंदी अर्थ | nyaaysangat meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nyaaysangat",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies adjectival POS (विशेषण) of 'न्यायसंगत' in alternative phrase 'के साथ न्यायसंगत व्यवहार करना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "DO JUSTICE Definition & Meaning (updated Nov 30, 2026)",
+      "url": "https://www.merriam-webster.com/dictionary/do%20justice",
+      "source_type": "Standard English dictionary",
+      "claim_supported": "Verifies idiom sub-senses (1a–1c, 2) and earliest known use '1610' for sense 1b",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Justice - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/justice",
+      "source_type": "Etymological reference",
+      "claim_supported": "Documents 1670s dating for 'to do justice to (someone or something)'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "DO JUSTICE TO SOMEONE/SOMETHING - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/do-justice-to",
+      "source_type": "Learner's & Academic English dictionary",
+      "claim_supported": "Verifies C2 idiom status, interchangeable word orders, and reflexive 'do justice to yourself'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "justice noun - Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/justice",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Verifies both idiomatic sub-senses (representation, complete treatment/meal appreciation) plus 'do yourself justice'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "DO JUSTICE definition and meaning | Collins COBUILD",
+      "url": "https://www.collinsdictionary.com/dictionary/english/do-justice",
+      "source_type": "Learner's English dictionary",
+      "claim_supported": "Corroborates accurate reproduction and complete-treatment sub-senses",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "do justice - Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/do_justice",
+      "source_type": "Open reference dictionary",
+      "claim_supported": "Corroborates verbal inflection paradigm ('does/doing/did/done justice')",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No CSTT (cstt.education.gov.in / shabd.education.gov.in) or Vidhi Shabdavali entry records the idiomatic phrase 'do justice to'",
+    "Reconcile the earlier attestation date between Merriam-Webster (1610, sense 1b) and Etymonline (1670s, 'to do justice to') by inspecting the full Oxford English Dictionary entry directly",
+    "Verify a standalone Hindwi dictionary entry for the idiomatic verb phrase 'के साथ न्याय करना' (currently attested on Hindwi only in a translated quotation)",
+    "Quantify parallel-corpus frequency comparing 'के साथ न्याय करना' vs. 'के साथ न्यायसंगत व्यवहार करना' across Hindi literary, journalistic, and translation-studies corpora",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-19",
+  "verification_status": "Draft"
+}
