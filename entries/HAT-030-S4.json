@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-030",
+  "sense_id": "HAT-030-S4",
+  "english_term": "impound",
+  "discipline": [
+    "Law",
+    "History",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "International Humanitarian Law",
+    "Wartime Detention and Neutrality",
+    "Administrative Restraint",
+    "Institutional Confinement"
+  ],
+  "definition_english": "To confine or restrict the liberty, movement, or scope of persons, enemy nationals, or belligerent craft within a delimited physical or institutional space, including specialized usage referencing wartime detention.",
+  "definition_hindi": "किसी व्यक्ति, शत्रु नागरिक या युद्धरत जलयान की स्वतंत्रता, गतिशीलता अथवा पहुँच को किसी परिसीमित भौतिक या संस्थागत क्षेत्र में रोककर सीमित करना, जिसमें युद्धकाल में रोके रखने का विशेषीकृत प्रयोग भी सम्मिलित है।",
+  "preferred_hindi_equivalent": "सीमित करना",
+  "alternative_hindi_equivalents": [
+    "परिसीमित करना",
+    "प्रतिबंधित करना",
+    "नज़रबंद करना",
+    "निरुद्ध करना"
+  ],
+  "english_lexical_cluster": [
+    "confine",
+    "restrict",
+    "restrain",
+    "intern",
+    "incarcerate",
+    "detain"
+  ],
+  "hindi_lexical_cluster": [
+    "सीमित करना",
+    "परिसीमित करना",
+    "प्रतिबंधित करना",
+    "नज़रबंद करना",
+    "निरुद्ध करना",
+    "नज़रबंदी"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "सीमित करना",
+      "transliteration": "sīmit karnā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Sole attested Hindi dictionary gloss on Hindwi Beta for extended restriction; broad in scope and requires locative context when expressing physical or wartime confinement"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "परिसीमित करना",
+      "transliteration": "parisīmit karnā",
+      "relationship": "Alternative (formal spatial/boundary restriction)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Formed from Hindwi-verified Sanskrit adjective 'परिसीमित' ('सीमाबद्ध'); formal for delimiting physical or operational bounds, though unattested directly under 'impound'"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "प्रतिबंधित करना",
+      "transliteration": "pratibandhit karnā",
+      "relationship": "Alternative (access/movement restriction)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Formed from Hindwi-verified Sanskrit adjective 'प्रतिबंधित' ('सीमित; जिस पर प्रतिबंध लगा हो'); foregrounds prohibition or access control"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "नज़रबंद करना",
+      "transliteration": "nazarband karnā",
+      "relationship": "Contextual alternative (wartime/state internment)",
+      "semantic_accuracy": "High (in wartime internment contexts only)",
+      "usage_status": "Directly aligns with English 'intern' (cf. NCERT Class 11 Sociology 'सीमित या नज़रबंद रहना', BPR&D 'नजरबंदी केंद्रों', and Shabdkosh 'युद्धकालीन नज़रबंदी'); too narrow for non-custodial scope restriction"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "निरुद्ध करना",
+      "transliteration": "niruddh karnā",
+      "relationship": "Contextual alternative (statutory detention)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Aligns with statutory Hindi 'निरुद्ध' ('detained', Vidhi Shabdavali) and 'निरोध' ('detention', Hindwi-verified Sanskrit masculine noun); appropriate for official detention contexts"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सीमित करना",
+      "term_b": "नज़रबंद करना",
+      "difference": "सीमित करना covers general spatial, institutional, or scope restriction (Hindwi Beta's gloss for S4), whereas नज़रबंद करना specifically renders state surveillance or wartime internment (cf. NCERT 'सीमित या नज़रबंद रहना'); note Hindwi also records a homonymous sleight-of-hand magic sense for नज़रबंद."
+    },
+    {
+      "term_a": "सीमित करना (S4)",
+      "term_b": "परिबद्ध करना (S1/S2)",
+      "difference": "सीमित करना restricts liberty, movement, or scope of persons or craft within a delimited space (S4), whereas परिबद्ध करना places documents, vehicles, or instruments in legal custody (S1) or stray/trespassing livestock in a public pound (S2)."
+    },
+    {
+      "term_a": "सीमित करना (S4)",
+      "term_b": "अवरुद्ध करना (S3)",
+      "difference": "सीमित करना confines or limits human or institutional movement/access (S4), whereas अवरुद्ध करना dams or holds back water, runoff, or industrial slurry behind a barrier (S3) and should not take human patients or detainees as direct objects."
+    },
+    {
+      "term_a": "सीमित करना / नज़रबंदी (S4)",
+      "term_b": "कुर्क करना / कुर्की (attachment false friend)",
+      "difference": "S4 restricts liberty or interns persons/belligerent craft during war, whereas कुर्क करना / कुर्की attaches property under civil/criminal process; Shabdkosh erroneously conflates 'internment' with 'impounding / कुर्की' via synset mixing."
+    },
+    {
+      "term_a": "सीमित करना (S4)",
+      "term_b": "कारावास देना (imprison)",
+      "difference": "Extended restraint or wartime internment (S4) limits movement inside a camp, enclave, or designated zone without necessarily imposing penal conviction, whereas कारावास (Administrative Glossary p. 167: 'imprisonment') denotes punitive incarceration in a prison."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Extended, peripheral transitive-verb sense of 'impound' ('impounds', 'impounded', 'impounding'), broadening the early-15c. enclosure schema ('to shut up in a pound') to general restraint of human liberty or wartime holding of enemy aliens and belligerent vessels. Indirectly attested via major English dictionaries defining 'intern' (v.1, 1866, from French 'interner', Latin 'internus', distinct etymon from 'impound'): Merriam-Webster ('to confine or impound especially during a war') and Dictionary.com/Random House ('to impound or hold within a country until the termination of a war, as a ship of a belligerent'). Also grouped with 'confine, limit, restrict, incarcerate, intern' in Merriam-Webster Thesaurus.",
+    "hindi": "Tatsama transitive conjunct verb 'सीमित करना' (sīmit karnā), combining invariant Sanskrit adjective 'सीमित' (सीमा 'boundary' + इत suffix; verified on Hindwi as 'उचित सीमा के अंदर का; जो व्यापक न हो') with the inflecting transitive light verb 'करना'. Direct animate/inanimate objects take को ('आगंतुकों को सीमित करना') and spatial bounds take के भीतर or में ('शिविर के भीतर'). In specialized wartime-internment contexts, Hindi shifts toward 'नज़रबंद करना' (nominal feminine 'नज़रबंदी', verified on Hindwi without origin tag; dual homonym with magic trickery) or statutory tatsama 'निरुद्ध करना' (nominal masculine 'निरोध', verified Sanskrit noun on Hindwi)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "impound",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "impounds",
+        "impounded",
+        "impounding"
+      ],
+      "related_nouns": [
+        "internment",
+        "internee",
+        "confinement",
+        "restraint"
+      ],
+      "syntactic_patterns": [
+        "impound persons/nationals within a zone/camp",
+        "impound a belligerent vessel until hostilities end",
+        "to confine or impound especially during a war"
+      ]
+    },
+    "hindi": {
+      "lemma": "सीमित करना",
+      "part_of_speech": [
+        "सकर्मक संयुक्त क्रिया"
+      ],
+      "transitivity": "सकर्मक (transitive)",
+      "morphological_structure": "तत्सम विशेषण 'सीमित' (सीमा + इत; invariant) + सकर्मक क्रिया 'करना' (inflecting head)",
+      "related_nominal_and_verbal_forms": [
+        "नज़रबंदी (संज्ञा, स्त्रीलिंग; Hindwi verified)",
+        "निरोध (संज्ञा, पुल्लिंग, अकारान्त; Hindwi verified)",
+        "परिसीमित करना (सकर्मक संयुक्त क्रिया)",
+        "प्रतिबंधित करना (सकर्मक संयुक्त क्रिया)"
+      ],
+      "postpositions": [
+        "को",
+        "के भीतर",
+        "में",
+        "तक",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "Sense 4 represents the outermost figurative extension of 'impound', moving from legal custody of objects (S1) and enclosure of livestock (S2) to restricting the movement or liberty of people and wartime craft within delimited physical or institutional spaces. Because no Indian statute uses 'impound' for wartime internment (preferring 'detain' / 'निरोध' / 'नज़रबंदी'), Hindi translators face a precision trade-off: 'सीमित करना' captures broad spatial and institutional limitation (matching Hindwi Beta) but loses wartime detention specificity unless paired with locative phrases or replaced contextually by 'नज़रबंद करना' / 'निरुद्ध करना'.",
+  "existing_usage": [
+    {
+      "term": "सीमित करना",
+      "publication": "Hindwi Beta Bilingual Dictionary",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Lists 'सीमित करना' as the second gloss under transitive verb 'impound' (carries explicit pre-launch beta notice; zero example sentences).",
+      "usage_type": "Bilingual online dictionary (Beta)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound"
+    },
+    {
+      "term": "to confine or impound especially during a war",
+      "publication": "Merriam-Webster Dictionary — entry 'intern' (verb 2)",
+      "author": "Merriam-Webster",
+      "discipline": "General English / Wartime History",
+      "context": "Indirectly attests wartime-confinement sense of 'impound' inside the definition of 'intern' (first known use: 1866).",
+      "usage_type": "Authoritative English dictionary (indirect attestation)",
+      "url": "https://www.merriam-webster.com/dictionary/intern"
+    },
+    {
+      "term": "to impound or hold within a country until the termination of a war",
+      "publication": "Dictionary.com (Random House Unabridged) — entry 'intern 2'",
+      "author": "Dictionary.com / Random House",
+      "discipline": "International Law / Maritime Neutrality",
+      "context": "Attests wartime holding of a belligerent ship putting into a neutral port beyond a limited period.",
+      "usage_type": "Authoritative English dictionary (indirect attestation)",
+      "url": "https://www.dictionary.com/browse/intern"
+    },
+    {
+      "term": "सीमित या 'नज़रबंद' रहना",
+      "publication": "समाजशास्त्र — अनुसंधान पद्धतियाँ (कक्षा 11, अध्याय 5, khsy105.pdf)",
+      "author": "NCERT",
+      "discipline": "Sociology / Anthropology",
+      "context": "Snippet attests unaligned Hindi pairing for restricted spatial confinement: 'उनका एक विशेष जगह में ही सीमित या \'नज़रबंद\' रहना ज़रूरी था।'",
+      "usage_type": "Official school textbook (unaligned Hindi usage)",
+      "url": "https://ncert.nic.in/textbook/pdf/khsy105.pdf"
+    },
+    {
+      "term": "नजरबंद व्यक्तियों / नजरबंदी केंद्रों",
+      "publication": "पुलिस विज्ञान (Police Vigyan, Vol. 48, Apr–Jun 2001)",
+      "author": "Bureau of Police Research and Development (BPR&D), MHA",
+      "discipline": "Policing and Human Rights",
+      "context": "Snippet attests government Hindi usage without nukta ('नजरबंद व्यक्तियों को चिकित्सा, सुधार अथवा सुरक्षा के लिए रखा गया है'; 'नजरबंदी केंद्रों में सुधार').",
+      "usage_type": "Official government journal (unaligned Hindi usage)",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/police_vigyan/68.%20APR-JUN-2001.pdf"
+    },
+    {
+      "term": "युद्धकालीन नज़रबंदी (and synset-conflated कुर्की)",
+      "publication": "Shabdkosh English–Hindi Dictionary — entry 'internment'",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography (MT/synset noise audit)",
+      "context": "Attests 'युद्धकालीन नज़रबंदी' alongside cross-conflation with 'impounding / कुर्की' and MT errors ('internment camps → प्रशिक्षण शिविर', 'internment policy → अंतःकरण नीति').",
+      "usage_type": "Bilingual online dictionary (severe noise)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/internment/internment-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Hindwi Beta (Rekhta Foundation)",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound",
+      "source_type": "Bilingual online dictionary (Beta)",
+      "claim_supported": "Sole Hindi dictionary entry attesting 'सीमित करना' under transitive verb 'impound' (carries beta notice).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "INTERN Definition & Meaning (verb 2)",
+      "url": "https://www.merriam-webster.com/dictionary/intern",
+      "source_type": "English dictionary",
+      "claim_supported": "Verifies indirect wartime-detention gloss ': to confine or impound especially during a war' (first use 1866).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Dictionary.com (Random House Unabridged)",
+      "title": "INTERN Definition & Meaning (intern 2)",
+      "url": "https://www.dictionary.com/browse/intern",
+      "source_type": "English dictionary",
+      "claim_supported": "Corrects DR report by adding a second English dictionary attesting 'to impound or hold within a country until the termination of a war' (belligerent ship).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster Thesaurus",
+      "title": "IMPOUND Synonyms: 48 Similar and Opposite Words",
+      "url": "https://www.merriam-webster.com/thesaurus/impound",
+      "source_type": "English thesaurus",
+      "claim_supported": "Verifies core cluster 'confine, keep, limit, incarcerate, restrict, imprison, jail, restrain, hold, intern'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Intern - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/intern",
+      "source_type": "Etymological reference",
+      "claim_supported": "Confirms 'intern' (v.1, 1866, French interner < Latin internus) is etymologically distinct from 'impound'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "सीमित, परिसीमित, प्रतिबंधित, निरोध, नज़रबंद, नज़रबंदी (monolingual entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-siimit",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit adjective 'सीमित', 'परिसीमित', 'प्रतिबंधित', masc. noun 'निरोध', fem. noun 'नज़रबंदी', and homonymy on 'नज़रबंद'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "नज़रबंदी के हिंदी अर्थ | nazarbandii meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-nazarbandii",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies feminine gender ('संज्ञा, स्त्रीलिंग') and state-custody surveillance definition of 'नज़रबंदी'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "internment meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/internment/internment-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary (MT/synset noise audit)",
+      "claim_supported": "Documents 'युद्धकालीन नज़रबंदी', cross-conflation with 'impounding / कुर्की', and MT internship errors ('प्रशिक्षण शिविर', 'अंतःकरण नीति').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "समाजशास्त्र — अनुसंधान पद्धतियाँ (कक्षा 11, अध्याय 5, khsy105.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/khsy105.pdf",
+      "source_type": "Official school textbook (search snippet verified)",
+      "claim_supported": "Attests Hindi phrase 'एक विशेष जगह में ही सीमित या \'नज़रबंद\' रहना'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Bureau of Police Research and Development (BPR&D), MHA",
+      "title": "पुलिस विज्ञान (Police Vigyan, Apr–Jun 2001)",
+      "url": "https://bprd.mha.gov.in/uploads/pdf/police_vigyan/68.%20APR-JUN-2001.pdf",
+      "source_type": "Official government journal (search snippet verified)",
+      "claim_supported": "Attests 'नजरबंद व्यक्तियों' and 'नजरबंदी केंद्रों' in government Hindi prose.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No Indian statutory Hindi text or CSTT glossary entry (cstt.education.gov.in / shabd.education.gov.in) attests 'impound' directly in the sense of wartime internment or general restraint of persons",
+    "Direct lookup of 'intern', 'internment', and 'detention' on shabd.education.gov.in and inside Hindi Shabdsagar scans for सीमित, नज़रबंद, and निरुद्ध",
+    "Verify whether wartime-vessel/human internment should remain mapped under 'सीमित करना' or be split out under 'नज़रबंद करना' / 'निरुद्ध करना' upon expert review",
+    "Verify standalone noun 'impound' (e.g., impound/escrow account, vehicle pound) and executive/budgetary 'impoundment' before considering any future HAT-030 expansion",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-20",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-20",
+  "verification_status": "Draft"
+}
