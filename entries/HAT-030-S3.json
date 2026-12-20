@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-030",
+  "sense_id": "HAT-030-S3",
+  "english_term": "impound",
+  "discipline": [
+    "Civil Engineering",
+    "Hydrology",
+    "Environmental Engineering"
+  ],
+  "subdiscipline": [
+    "Dam and Reservoir Engineering",
+    "Water Resources Management",
+    "Mining Tailings Containment",
+    "Industrial Safety and Dyke Containment"
+  ],
+  "definition_english": "To collect, hold back, and confine water, surface runoff, or liquid/solid industrial residues (such as mining tailings) behind a dam, embankment, dyke, or artificial basin for water supply, irrigation, flow regulation, or hazard containment.",
+  "definition_hindi": "पेयजल आपूर्ति, सिंचाई, प्रवाह-नियमन अथवा सुरक्षा हेतु बाँध, तटबंध, डाइक या कृत्रिम जलाशय के पीछे जल, अपवाह या औद्योगिक अपशिष्ट (जैसे खनन टेलिंग्स) को रोककर एकत्रित करना।",
+  "preferred_hindi_equivalent": "अवरुद्ध करना",
+  "alternative_hindi_equivalents": [
+    "जलाशय में अवरुद्ध करना",
+    "रोककर एकत्रित करना",
+    "भंडारित करना"
+  ],
+  "english_lexical_cluster": [
+    "dam",
+    "contain",
+    "retain",
+    "collect",
+    "reservoir",
+    "impoundment"
+  ],
+  "hindi_lexical_cluster": [
+    "अवरुद्ध करना",
+    "जलाशय अवरोधन",
+    "जल भंडारण",
+    "जल संग्रहण",
+    "संचयन",
+    "अवरोधन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "अवरुद्ध करना",
+      "transliteration": "avaruddh karnā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Aligned to Hindwi Beta's '(जलाशय में) अवरुद्ध करना' (beta notice); requires hydrological context because bare 'अवरुद्ध करना' means 'to obstruct/block' in general Hindi"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "जलाशय में अवरुद्ध करना",
+      "transliteration": "jalāśay meṃ avaruddh karnā",
+      "relationship": "Alternative (explicitly contextualized Hindwi Beta gloss)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verbatim Hindwi Beta gloss (parentheses removed); useful when English omits 'in a reservoir', redundant if 'reservoir' is already present"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "रोककर एकत्रित करना",
+      "transliteration": "rokkar ekatrit karnā",
+      "relationship": "Alternative (descriptive engineering paraphrase)",
+      "semantic_accuracy": "High",
+      "usage_status": "Parallels NCERT Class 10/12 Geography phrasing ('बहते जल को रोकने ... एकत्र करने') and captures both barrier holding and storage collection"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "भंडारित करना",
+      "transliteration": "bhaṇḍārit karnā",
+      "relationship": "Alternative (water-resources storage emphasis)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Aligns with PIB/News On AIR/ISRO VEDAS 'जलाशयों में जल भंडारण'; foregrounds storage volume more than barrier obstruction"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अवरुद्ध करना (S3)",
+      "term_b": "परिबद्ध करना (S1/S2)",
+      "difference": "अवरुद्ध करना holds back water, runoff, or industrial slurry behind a dam, embankment, or dyke (S3), whereas परिबद्ध करना places documents, vehicles, instruments (S1), or trespassing livestock (S2) into statutory legal custody or a public pound."
+    },
+    {
+      "term_a": "जलाशय अवरोधन (reservoir impoundment)",
+      "term_b": "अवरोधन (canopy/drain interception)",
+      "difference": "In CEA/CSTT's 2010 Vidhyut Shabdawali ('Reservoir Impoundment → जलाशय अवरोधन', Kruti Dev 010 pending visual check), अवरोधन denotes barrier containment in a reservoir; in IGNOU eGyanKosh Unit-2 (2.5.2) and CWC rs-1.pdf, bare अवरोधन denotes vegetation interception of rainfall or drain interception and diversion."
+    },
+    {
+      "term_a": "जलाशय अवरोधन (impoundment)",
+      "term_b": "जलग्रहण / संचयन (catchment / harvesting)",
+      "difference": "जलाशय अवरोधन denotes physical containment behind a dam or dyke; जलग्रहण (catchment basin/area) names the drainage area feeding water into a stream or reservoir, and संचयन (water harvesting) denotes broader rainwater collection and recharge."
+    },
+    {
+      "term_a": "अवरुद्ध करना (impound)",
+      "term_b": "निष्कासित करना / पानी की निकासी (drain / discharge)",
+      "difference": "अवरुद्ध करना retains and holds back water behind a barrier, whereas निष्कासित करना or पानी की निकासी releases or drains water away—yet Shabdkosh erroneously outputs 'impounded water → पानी की निकासी' (exact semantic opposite) and 'impounding reservoir → अकल्पनीय जलाशय' ('unimaginable reservoir')."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Regular transitive verb ('impounds', 'impounded', 'impounding') extended figuratively by analogy with animal pounds (S2, early 15c.) to confining liquids or slurries inside a barrier-bounded basin or reservoir (Merriam-Webster sense 2). Takes direct object NPs such as 'river water', 'surface runoff', 'rainwater', 'excess water', 'industrial slurry', and 'leaked liquid', often with locative prepositional phrases ('behind a dam', 'in a reservoir', 'inside a dyke'). Derived nominal 'impoundment' (1660s; plural 'impoundments') frequently refers both to the act of containment and to the resulting reservoir or dyke-bounded basin.",
+    "hindi": "Tatsama transitive conjunct verb 'अवरुद्ध करना' (avaruddh karnā), combining invariant Sanskrit past-participle adjective 'अवरुद्ध' (अव- + रुद्ध, verified Sanskrit adjective on Hindwi: 'रुँधा हुआ, रुका हुआ, बाधित') with the inflecting transitive light verb 'करना'. Direct objects take को ('जल को अवरुद्ध करना') and locative containers take में or के पीछे ('जलाशय में', 'बाँध के पीछे'). Related masculine tatsama nominal 'अवरोधन' (अव- + रोधन, verified Sanskrit masculine noun on Hindwi) heads the compound 'जलाशय अवरोधन' decoded from CEA/CSTT Vidhyut Shabdawali (2010) Kruti Dev 010 string 'tyk'k; voj¨/ku' (where Alt+0168 '¨' encodes ो-matra; visual check pending for '/' = ध्/ध), while 'जलाशय' itself is properly classified as a Sanskrit masculine noun ('जलाशय² संज्ञा पुं॰') in Hindi Shabdsagar (note Hindwi tags it only as विशेषण)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "impound",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "impounds",
+        "impounded",
+        "impounding"
+      ],
+      "related_nouns": [
+        "impoundment",
+        "reservoir impoundment",
+        "impounding reservoir",
+        "tailings impoundment",
+        "dyke area"
+      ],
+      "syntactic_patterns": [
+        "impound water/runoff/slurry behind a dam/dyke",
+        "impound water in a reservoir/basin",
+        "impoundment or dyke areas"
+      ]
+    },
+    "hindi": {
+      "lemma": "अवरुद्ध करना",
+      "part_of_speech": [
+        "सकर्मक संयुक्त क्रिया"
+      ],
+      "transitivity": "सकर्मक (transitive)",
+      "morphological_structure": "तत्सम विशेषण 'अवरुद्ध' (अव- + रुद्ध; invariant) + सकर्मक क्रिया 'करना' (inflecting head)",
+      "nominal_counterparts": [
+        "जलाशय अवरोधन (पुल्लिंग, अकारान्त; अवरोधन verified masc. on Hindwi, जलाशय² verified masc. in Hindi Shabdsagar)",
+        "जल भंडारण (पुल्लिंग, अकारान्त)",
+        "संचयन (पुल्लिंग, अकारान्त; Hindwi verified)"
+      ],
+      "postpositions": [
+        "को",
+        "में",
+        "के पीछे",
+        "के भीतर",
+        "द्वारा"
+      ]
+    }
+  },
+  "conceptual_analysis": "In hydrology, hydropower, mining, and industrial safety, 'impound' (S3) transfers the enclosure schema of S2 from animals in a pound to fluids and semi-fluid residues held behind an engineered barrier—a concrete/masonry dam, earthen embankment, tailings dyke, or secondary containment wall. Because standard Hindi 'अवरुद्ध करना' foregrounds flow obstruction without inherently marking beneficial storage, translators frequently pair it with 'जलाशय में', 'बाँध के पीछे', or descriptive 'रोककर एकत्रित करना' / 'भंडारित करना', and must distinguish dam impoundment from vegetation/drain interception (also 'अवरोधन' in IGNOU Unit-2 and CWC), natural drainage catchments ('जलग्रहण क्षेत्र'), and drainage discharge ('पानी की निकासी').",
+  "existing_usage": [
+    {
+      "term": "Reservoir Impoundment → tyk'k; voj¨/ku (decoded: जलाशय अवरोधन; visual check pending)",
+      "publication": "विद्युत शब्दावली — Power Glossary (English–Hindi, 2010 edition, published by NHPC Ltd.)",
+      "author": "Ministry of Power & Commission for Scientific and Technical Terminology (CSTT), hosted by CEA",
+      "discipline": "Hydropower / Civil Engineering",
+      "context": "Exact headword is 'Reservoir Impoundment' (not bare 'Impoundment'); Kruti Dev 010 string 'tyk'k; voj¨/ku' preserves Alt+0168 '¨' (ो-matra), decoding to 'जलाशय अवरोधन' pending visual PDF inspection of '/' (ध् vs. ध).",
+      "usage_type": "Official CSTT/Ministry glossary (legacy Kruti Dev 010 font)",
+      "url": "https://cea.nic.in/whats-new/file?path=%2Fhome%2Fcea_website%2Freports%2Fgeneral%2Fen%2Fvidhyut_shabdawali_h.pdf&mode=view"
+    },
+    {
+      "term": "(जलाशय में) अवरुद्ध करना",
+      "publication": "Hindwi Beta Bilingual Dictionary",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Lists '(जलाशय में) अवरुद्ध करना' as the third gloss under transitive verb 'impound' (carries explicit pre-launch beta notice).",
+      "usage_type": "Bilingual online dictionary (Beta)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound"
+    },
+    {
+      "term": "बहते जल को रोकने ... प्राकृतिक बहाव अवरुद्ध होता है",
+      "publication": "समकालीन भारत-2 (भूगोल, कक्षा 10, अध्याय 3: जल संसाधन)",
+      "author": "NCERT",
+      "discipline": "Geography / Water Resources",
+      "context": "Defines a dam as a barrier to stop flowing water creating a reservoir ('बाँध बहते जल को रोकने ... जो आमतौर पर जलाशय, झील अथवा जलभरण बनाती हैं') and notes 'उनका प्राकृतिक बहाव अवरुद्ध होता है'.",
+      "usage_type": "School textbook Hindi usage (unaligned)",
+      "url": "https://ncert.nic.in/textbook/pdf/jhss103.pdf"
+    },
+    {
+      "term": "जलाशयों में जल भंडारण",
+      "publication": "कृषि मंत्रालय की साप्ताहिक समीक्षा बैठक (PRID 2287136, 21 July 2026) & News On AIR Hindi (7 Aug 2026)",
+      "author": "Press Information Bureau (PIB), Government of India",
+      "discipline": "Agriculture / Water Resources",
+      "context": "Official government Hindi phrasing for reservoir water storage ('जलाशयों में जल भंडारण इत्यादि की स्थिति की विस्तार से समीक्षा की गई').",
+      "usage_type": "Government press release (unaligned)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287136"
+    },
+    {
+      "term": "Impoundment or dyke areas (English regulatory attestation)",
+      "publication": "Static and Mobile Pressure Vessels (Unfired) Rules, 2016 (IIT Roorkee safety repository; double-underscore URL)",
+      "author": "Government of India (G.S.R. 1109(E))",
+      "discipline": "Industrial Safety / Pressure Vessels",
+      "context": "'Impoundment or dyke areas must be designed so that all areas drain completely to prevent water collection.' (corroborated in PNGRB T4S Amendment, 15 Sept 2020).",
+      "usage_type": "Official statutory regulation (English only)",
+      "url": "https://www.iitr.ac.in/safety/Rules/Static__Mobile_Pressure_Vessel_Rules_2016.pdf"
+    },
+    {
+      "term": "Reservoir impoundment / Tailings dam (English regulatory attestation)",
+      "publication": "Federal Guidelines for Dam Safety (FEMA P-93) & Dams and Public Safety (USBR)",
+      "author": "Federal Emergency Management Agency (FEMA) / U.S. Bureau of Reclamation",
+      "discipline": "Dam Safety / Mining Engineering",
+      "context": "Attests 'reservoir impoundment' explicitly covering both conventional water dams and mining tailings dams (Buffalo Creek Tailings Dam).",
+      "usage_type": "Official engineering guidelines (English only)",
+      "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/AZ1130.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Ministry of Power & CSTT (hosted by Central Electricity Authority)",
+      "title": "विद्युत शब्दावली — Power Glossary (English–Hindi, 2010 edition, NHPC Ltd.)",
+      "url": "https://cea.nic.in/whats-new/file?path=%2Fhome%2Fcea_website%2Freports%2Fgeneral%2Fen%2Fvidhyut_shabdawali_h.pdf&mode=view",
+      "source_type": "Official CSTT/Ministry glossary (Kruti Dev 010)",
+      "claim_supported": "Corrects headword to 'Reservoir Impoundment' and exact Kruti Dev string 'tyk'k; voj¨/ku' (Alt+0168 = ो; visual check pending).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Beta (Rekhta Foundation)",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound",
+      "source_type": "Bilingual online dictionary (Beta)",
+      "claim_supported": "Verifies '(जलाशय में) अवरुद्ध करना' gloss under सकर्मक क्रिया and explicit beta notice.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "अवरुद्ध, अवरोधन, संचयन (monolingual entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-avrodhan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender of अवरोधन and संचयन, and Sanskrit adjective tag of अवरुद्ध.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+      "title": "जलाशय — विक्षनरी (शब्दसागर)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%9C%E0%A4%B2%E0%A4%BE%E0%A4%B6%E0%A4%AF",
+      "source_type": "Monolingual Hindi dictionary (historical)",
+      "claim_supported": "Confirms 'जलाशय² संज्ञा पुं॰ [सं॰]' (masculine noun), correcting Hindwi's adjective-only POS tag.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "impound / impounded meaning in Hindi",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/impounded/impounded-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary (MT noise audit)",
+      "claim_supported": "Documents omission of hydrological verb sense and severe MT corruptions: 'impounded water → पानी की निकासी', 'impounding reservoir → अकल्पनीय जलाशय', 'impoundment control → आधिक्य नियंत्रण'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "समकालीन भारत-2, कक्षा 10 भूगोल, अध्याय 3 (jhss103.pdf) & कक्षा 12 भूगोल (lhgy204.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/jhss103.pdf",
+      "source_type": "Official school textbook",
+      "claim_supported": "Attests dam definition ('बहते जल को रोकने ... प्राकृतिक बहाव अवरुद्ध होता है') and chandrabindu 'बाँध' spelling.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh",
+      "title": "इकाई 2: जल संतुलन (Unit-2.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/44840/1/Unit-2.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Documents competing hydrological meaning of 'अवरोधन' (section 2.5.2: canopy/vegetation interception of rainfall).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Water Commission (CWC), Ministry of Jal Shakti",
+      "title": "जल संसाधन दस्तावेज़ (rs-1.pdf)",
+      "url": "https://www.cwc.gov.in/sites/default/files/rs-1.pdf",
+      "source_type": "Official government technical PDF",
+      "claim_supported": "Attests 'अवरोधन और मोड़' (interception and diversion) alongside check dams and ponds.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "कृषि मंत्रालय की साप्ताहिक समीक्षा बैठक (PRID 2287136, 21 July 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287136",
+      "source_type": "Official government press release",
+      "claim_supported": "Attests standard official Hindi phrase 'जलाशयों में जल भंडारण'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IIT Roorkee Safety Repository (reproducing GoI Rules)",
+      "title": "Static and Mobile Pressure Vessels (Unfired) Rules, 2016",
+      "url": "https://www.iitr.ac.in/safety/Rules/Static__Mobile_Pressure_Vessel_Rules_2016.pdf",
+      "source_type": "Official regulation PDF (English; double-underscore URL)",
+      "claim_supported": "Attests industrial-safety phrase 'Impoundment or dyke areas' (correcting single-underscore URL typo).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Petroleum and Natural Gas Regulatory Board (PNGRB)",
+      "title": "Retail Outlets T4S Amendment Regulations (15 Sept 2020)",
+      "url": "https://pngrb.gov.in/OurRegulation/PNGRB%20Regulations/D.%20Technical%20Standards%20and%20Specifications%20including%20Safety%20Standards%20(T4S)/D.5.%20Retail%20Outlets%20T4S%20Regulations/RO%20T4S-Amendment-15.09.2020.pdf",
+      "source_type": "Official regulatory PDF (English)",
+      "claim_supported": "Corroborates 'Impoundment or dyke areas shall be designed to prevent water collection'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "U.S. Bureau of Reclamation (USBR) & FEMA",
+      "title": "Dams and Public Safety (AZ1130.pdf) & Federal Guidelines for Dam Safety (FEMA P-93)",
+      "url": "https://www.usbr.gov/tsc/techreferences/mands/mands-pdfs/AZ1130.pdf",
+      "source_type": "Official engineering guidelines (English)",
+      "claim_supported": "Verifies 'reservoir impoundment' covering both conventional water dams and mining tailings dams.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "IMPOUND Definition & Meaning (and Thesaurus May 2026 dam citation)",
+      "url": "https://www.merriam-webster.com/dictionary/impound",
+      "source_type": "English dictionary",
+      "claim_supported": "Verifies sense 2 ('to collect and confine (water) in or as if in a reservoir') and contemporary dam usage.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Visually inspect the rendered PDF page of CEA/CSTT Vidhyut Shabdawali (2010) for 'Reservoir Impoundment → tyk'k; voj¨/ku' to confirm exact page number and whether '/' renders as ध or ध् in the embedded font",
+    "Query shabd.education.gov.in directly across Civil Engineering, Water Resources, and Environmental Science once accessible for any standalone 'impound' or 'impoundment' entry",
+    "Inspect standalone Hindi Shabdsagar headword scans for अवरोधन and अवरुद्ध (including engineering/hydrological sense scope)",
+    "Locate aligned bilingual Indian government or CWC/NHPC/THDC Hindi–English texts translating 'impound' and 'tailings impoundment' directly (beyond English-only mentions in Static & Mobile Pressure Vessel Rules and Chanda Tal wetland notification)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-20",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-20",
+  "verification_status": "Draft"
+}
