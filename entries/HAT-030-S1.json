@@ -1,0 +1,388 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-030",
+  "sense_id": "HAT-030-S1",
+  "english_term": "impound",
+  "discipline": [
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Criminal Procedure",
+    "Stamp and Revenue Law",
+    "Tax Administration",
+    "Policing and Enforcement"
+  ],
+  "definition_english": "To take temporary or procedural custody of a vehicle, legal instrument, passport, book of account, document, or other object under statutory or judicial authority for investigation, revenue compliance, evidentiary preservation, or pending litigation without necessarily transferring ownership to the State.",
+  "definition_hindi": "किसी सांविधिक या न्यायिक प्राधिकार के अधीन जाँच, राजस्व-अनुपालन, साक्ष्य-संरक्षण अथवा लंबित वाद के लिए किसी वाहन, लिखत, पासपोर्ट, लेखा बही, दस्तावेज़ या अन्य वस्तु को बिना आवश्यक रूप से स्वामित्व राज्य को अंतरित किए अस्थायी या प्रक्रियात्मक अभिरक्षा में लेकर रोक रखना।",
+  "preferred_hindi_equivalent": "परिबद्ध करना",
+  "alternative_hindi_equivalents": [
+    "जब्त करना",
+    "ज़ब्त करना"
+  ],
+  "english_lexical_cluster": [
+    "detain",
+    "retain in custody",
+    "seize",
+    "attach",
+    "confiscate",
+    "sequester"
+  ],
+  "hindi_lexical_cluster": [
+    "परिबद्ध करना",
+    "परिबंधन",
+    "परिबद्धकरण",
+    "परिबंधन प्राधिकारी",
+    "जब्त करना",
+    "ज़ब्त करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "परिबद्ध करना",
+      "transliteration": "paribaddh karnā",
+      "relationship": "Preferred (official statutory and administrative equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified on Administrative Glossary scan (p. 167), CrPC s. 104, BNSS 2023 s. 109, Income-tax Act s. 131(3), Stamp Act s. 33 proviso (2)(ख), and Chhattisgarh HC WP(C) 147/2018; derived title परिबंधन प्राधिकारी verified at CHTI and NCERT"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "जब्त करना",
+      "transliteration": "jabt karnā",
+      "relationship": "Acceptable alternative (divergent departmental/portal usage)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested without nukta in MEA Passports Act s. 10 Hindi guidance, Taxmann-copyrighted Stamp Act s. 33(1)/(2)(क) on Income Tax India portal, and CHTI compound 'जब्ती अधिकारी'; semantically broader than custodial impounding"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "ज़ब्त करना",
+      "transliteration": "zabt karnā",
+      "relationship": "Acceptable alternative (nukta orthographic variant)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified nukta variant on Hindwi ('संपत्ति, अधिकार आदि अपने क़ब्ज़े में लेना'); common in general and semi-formal legal prose, though broader than custodial retention"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "जब्त करना",
+      "difference": "परिबद्ध करना precisely marks custodial retention of documents, instruments, vehicles, or books of account pending proceedings without extinguishing title, whereas जब्त करना (and nukta variant ज़ब्त करना) appears in MEA Passports Act s. 10 guidance and Taxmann's Stamp Act s. 33(1) translation but blurs custodial impounding with broader seizure or confiscation."
+    },
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "कुर्क करना",
+      "difference": "परिबद्ध करना holds instruments, records, or vehicles in custodial safekeeping (e.g., BNSS 2023 s. 109), whereas कुर्क करना (nominal feminine कुर्की) attaches or restrains property against alienation (e.g., BNSS 2023 s. 107 proceeds of crime); Shabdkosh and the Sept 2026 OCR glossary conflate them."
+    },
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "समपहरण करना",
+      "difference": "परिबद्ध करना retains an item temporarily pending inquiry, revenue compliance, or adjudication without transferring ownership, whereas समपहरण (forfeiture, HAT-023) permanently extinguishes title in favour of the State as a statutory or penal consequence."
+    },
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "अवरुद्ध करना",
+      "difference": "परिबद्ध करना denotes legal custodial detention (S1/S2), whereas अवरुद्ध करना denotes physical obstruction or damming of water (S3); applying अवरुद्ध करना to court documents (as seen in an OCR-degraded S3waas CrPC s. 104 compilation) obscures custodial safekeeping."
+    },
+    {
+      "term_a": "परिबद्ध (Legal S1/S2)",
+      "term_b": "परिबद्ध (STEM false friend)",
+      "difference": "Identical Sanskrit-derived spelling, unrelated domain senses: legal custody (e.g., लिखत का परिबद्ध किया जाना, परिबद्ध पशु) versus mathematical bounded intervals/functions, bound charges, ligands, and enclosed gases attested across IGNOU eGyanKosh and NCERT textbooks."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Regular transitive verb (impounds, impounded, impounding), first attested in the early 15th century meaning 'to shut up in a pen or pound' (originally of cattle seized by law), combining assimilated Latin prefix in- ('into, in', PIE *en) with native English noun pound ('enclosure'). Extended to legal custody of documents, vehicles, instruments, and premises, taking direct object NPs. Related forms include verbal noun/modifier impounding (1550s), impoundage (1610s), and impoundment (1660s).",
+    "hindi": "Tatsama conjunct verb 'परिबद्ध करना' (paribaddh karnā), combining invariant Sanskrit past-participle adjective 'परिबद्ध' (परि- 'around' + बद्ध 'bound', verified Sanskrit adjective on Hindwi: 'चारों ओर से बँधा हुआ') with the transitive light verb 'करना'. Related abstract nominalizations 'परिबंधन' (paribandhan, verified Sanskrit masculine noun on Hindwi) and 'परिबद्धकरण' (paribaddhkaran) yield official titles such as 'परिबंधन प्राधिकारी' (impounding authority). In active clauses the object takes को (dative-accusative) and करना inflects for tense/aspect/agreement (invariant masc. sing. under ergative ने + को); in statutory passives genitive का links the document to masculine singular किया जाना (e.g., लिखत का परिबद्ध किया जाना). Competing loanword 'ज़ब्त करना' / 'जब्त करना' derives from Arabic masc. noun ज़ब्त (ضبط, verified Arabic masc. noun on Hindwi) with optional nukta."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "impound",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "impounds",
+        "impounded",
+        "impounding"
+      ],
+      "related_nouns": [
+        "impoundment",
+        "impounding",
+        "impounding authority",
+        "impounding officer"
+      ],
+      "syntactic_patterns": [
+        "impound a vehicle/passport/document/instrument",
+        "impound and retain in custody",
+        "power to impound any document or thing produced"
+      ]
+    },
+    "hindi": {
+      "lemma": "परिबद्ध करना",
+      "part_of_speech": [
+        "सकर्मक संयुक्त क्रिया"
+      ],
+      "transitivity": "सकर्मक (transitive)",
+      "morphological_structure": "तत्सम विशेषण 'परिबद्ध' (परि- + बद्ध; invariant) + सकर्मक क्रिया 'करना' (inflecting head)",
+      "nominal_counterparts": [
+        "परिबंधन (पुल्लिंग, अकारान्त; Hindwi verified)",
+        "परिबद्धकरण (पुल्लिंग*, अकारान्त)"
+      ],
+      "postpositions": [
+        "को",
+        "का",
+        "के अधीन",
+        "द्वारा",
+        "में"
+      ]
+    }
+  },
+  "conceptual_analysis": "Under Indian procedural and revenue statutes (CrPC s. 104, replaced by BNSS 2023 s. 109; Income-tax Act, 1961 s. 131(3); Indian Stamp Act, 1899 s. 33), impounding places an object or instrument under formal official custody to safeguard evidence, verify stamp duty, or hold items pending investigation—distinct from permanent forfeiture of title (समपहरण, HAT-023), attachment of property (कुर्की), or physical containment of water behind a dam (अवरोधन, S3). Standardizing on परिबद्ध करना preserves these statutory boundaries and avoids cross-domain collision with the STEM adjective परिबद्ध ('bounded/bound') in IGNOU and NCERT texts.",
+  "existing_usage": [
+    {
+      "term": "परिबद्ध करना / परिबंधन प्राधिकारी",
+      "publication": "प्रशासनिक शब्दावली (Administrative Glossary) — scanned pp. 166–167 (notebook attachment; exact edition metadata pending)",
+      "author": "Government of India / CSTT (pending edition confirmation)",
+      "discipline": "Public Administration / Official Hindi",
+      "context": "Page 167 visually maps 'impound' to 'परिबद्ध करना' and 'impounding authority' to 'परिबंधन प्राधिकारी' (resolving garbled OCR seen on third-party web mirrors).",
+      "usage_type": "Official glossary scan (notebook source)",
+      "url": null
+    },
+    {
+      "term": "परिबद्ध करना",
+      "publication": "भारतीय नागरिक सुरक्षा संहिता, 2023 (BNSS), धारा 109 (Hindi Bill text)",
+      "author": "Parliament of India / PRSIndia",
+      "discipline": "Criminal Procedure",
+      "context": "Section 109 heading: 'पेश की गई दस्तावेज आदि को परिबद्ध करने की शक्ति' (replacing CrPC s. 104; distinct from s. 107 'कुर्की, अभिग्रहण, जब्ती या वापसी' and s. 108 search in magistrate's presence).",
+      "usage_type": "Statutory Hindi text",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2023/Hindi_Bill_Text-Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf"
+    },
+    {
+      "term": "परिबद्ध करना",
+      "publication": "आपराधिक प्रक्रिया संहिता, 1973 (CrPC), धारा 104 (Income Tax India portal)",
+      "author": "Central Board of Direct Taxes (CBDT), Ministry of Finance",
+      "discipline": "Criminal Procedure",
+      "context": "'पेश की गई दस्तावेज आदि, को परिबद्ध करने की शक्ति। 104. यदि कोई न्यायालय ठीक समझता है, तो वह किसी दस्तावेज या चीज को, जो इस संहिता के अधीन उसके समक्ष पेश की गई है, परिबद्ध कर सकता है ।'",
+      "usage_type": "Government portal statutory text",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-104-86"
+    },
+    {
+      "term": "परिबद्ध करना",
+      "publication": "आय-कर अधिनियम, 1961 (Income-tax Act), धारा 131(3) (Income Tax India portal)",
+      "author": "CBDT, Ministry of Finance (Taxmann copyright notice on page)",
+      "discipline": "Tax Administration",
+      "context": "'किन्हीं लेखा बहियों या अन्य दस्तावेजों को परिबद्ध कर सकेगा और ऐसी अवधि के लिए जो वह ठीक समझता है, अपनी अभिरक्षा में रख सकेगा'",
+      "usage_type": "Government-hosted statutory translation",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-131-3"
+    },
+    {
+      "term": "जब्त करना / परिबद्ध करना (mixed inside same section)",
+      "publication": "भारतीय स्टाम्प अधिनियम, 1899 (Indian Stamp Act), धारा 33 (Income Tax India portal)",
+      "author": "CBDT, Ministry of Finance (© Taxmann Publication Pvt. Ltd.)",
+      "discipline": "Stamp and Revenue Law",
+      "context": "Uses 'जब्त कर लेगा' in s. 33(1) and (2)(क), yet uses 'उसे परिबद्ध करने का कर्तव्य' inside proviso (2)(ख) of the exact same section (alongside loose translations 'कर्तव्य' for duty and 'उपकरण' for instrument).",
+      "usage_type": "Commercial translation hosted on government portal",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-33-149"
+    },
+    {
+      "term": "जब्ती अधिकारी, परिबंधन प्राधिकारी",
+      "publication": "आज का शब्द (Word of the Day)",
+      "author": "Central Hindi Training Institute (CHTI), Department of Official Language, MHA",
+      "discipline": "Public Administration / Rajbhasha",
+      "context": "'आज का शब्द: impounding authority - जब्ती अधिकारी, परिबंधन प्राधिकारी'",
+      "usage_type": "Official government training portal",
+      "url": "https://chti.rajbhasha.gov.in/?9610?12"
+    },
+    {
+      "term": "परिबंधन प्राधिकारी",
+      "publication": "नवीन शब्दावली — परिशिष्ट के रूप में सामान्य शब्दावली",
+      "author": "NCERT",
+      "discipline": "Education / Administration",
+      "context": "Maps headword 'Impounding authority' to 'परिबंधन प्राधिकारी'.",
+      "usage_type": "Autonomous government institution glossary",
+      "url": "https://ncert.nic.in/cells/hc/pdf/naveen%20shabdawali.pdf"
+    },
+    {
+      "term": "परिबद्ध करना",
+      "publication": "WP(C) No. 147/2018 (Hindi judgment)",
+      "author": "High Court of Chhattisgarh",
+      "discipline": "Stamp Law / Judiciary",
+      "context": "'स्टाम्प कलेक्टर द्वारा परिबद्ध करने का आदेश पारित नहीं किया जा सकता था।'",
+      "usage_type": "Judicial Hindi text",
+      "url": "https://highcourt.cg.gov.in/hcbspjudgement/judgements_web_hindi/WP(C)147_18(06.04.18).pdf"
+    },
+    {
+      "term": "जब्त करना",
+      "publication": "NRI Marriage Problems Advisory (Hindi PDF)",
+      "author": "Ministry of External Affairs (MEA), Government of India",
+      "discipline": "Passport and Consular Administration",
+      "context": "'पासपोर्ट जब्त करना और निरसन करना पासपोर्ट अधिनियम 1967 की धारा 10 के तहत शासित है।'",
+      "usage_type": "Government advisory publication",
+      "url": "https://www.mea.gov.in/images/attach/How_to_address_problems_associated_Hindi.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Parliament of India / PRSIndia",
+      "title": "भारतीय नागरिक सुरक्षा संहिता, 2023 (Hindi Bill Text — s. 107, s. 108, s. 109)",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2023/Hindi_Bill_Text-Bharatiya_Nagarik_Suraksha_Sanhita_2023.pdf",
+      "source_type": "Statutory Hindi text",
+      "claim_supported": "Confirms s. 109 is 'पेश की गई दस्तावेज आदि को परिबद्ध करने की शक्ति', resolving the BNSS s. 108 conflict.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Crime Records Bureau (NCRB), MHA",
+      "title": "Bharatiya Nagarik Suraksha Sanhita, 2023 (English PDF — ss. 107–109)",
+      "url": "https://www.ncrb.mha.gov.in/uploads/SankalanPortal/DownloadPDF/BNSS2023.pdf",
+      "source_type": "Official government statutory PDF",
+      "claim_supported": "Confirms English headings of BNSS s. 107 (attachment/forfeiture/restoration), s. 108 (search in magistrate's presence), and s. 109 (power to impound document, etc., produced).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "CBDT, Ministry of Finance (Income Tax India Portal)",
+      "title": "धारा 104 — आपराधिक प्रक्रिया संहिता, 1973",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-104-86",
+      "source_type": "Government portal statutory text",
+      "claim_supported": "Confirms statute name CrPC 1973 and wording 'पेश की गई दस्तावेज आदि, को परिबद्ध करने की शक्ति'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "CBDT, Ministry of Finance (Income Tax India Portal)",
+      "title": "धारा 131 — आय-कर अधिनियम, 1961 (s. 131(3))",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-131-3",
+      "source_type": "Government-hosted statutory translation",
+      "claim_supported": "Attests 'लेखा बहियों या अन्य दस्तावेजों को परिबद्ध कर सकेगा और ... अपनी अभिरक्षा में रख सकेगा' under Income-tax Act, 1961 s. 131(3).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "CBDT, Ministry of Finance (Income Tax India Portal; © Taxmann)",
+      "title": "धारा 33 — भारतीय स्टाम्प अधिनियम, 1899",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-33-149",
+      "source_type": "Commercial translation hosted on government portal",
+      "claim_supported": "Identifies Indian Stamp Act, 1899 and Taxmann copyright; documents mixing of 'जब्त कर लेगा' (s. 33(1)/(2)(क)) with 'परिबद्ध करने का कर्तव्य' (proviso (2)(ख)).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Hindi Training Institute (CHTI), Dept. of Official Language, MHA",
+      "title": "आज का शब्द: impounding authority",
+      "url": "https://chti.rajbhasha.gov.in/?9610?12",
+      "source_type": "Official government training portal",
+      "claim_supported": "Verifies 'impounding authority - जब्ती अधिकारी, परिबंधन प्राधिकारी'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "परिशिष्ट के रूप में सामान्य शब्दावली (naveen shabdawali.pdf)",
+      "url": "https://ncert.nic.in/cells/hc/pdf/naveen%20shabdawali.pdf",
+      "source_type": "Autonomous government institution glossary",
+      "claim_supported": "Verifies 'Impounding authority' → 'परिबंधन प्राधिकारी'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "High Court of Chhattisgarh",
+      "title": "WP(C) No. 147/2018 (Hindi judgment)",
+      "url": "https://highcourt.cg.gov.in/hcbspjudgement/judgements_web_hindi/WP(C)147_18(06.04.18).pdf",
+      "source_type": "Judicial Hindi text",
+      "claim_supported": "Attests 'स्टाम्प कलेक्टर द्वारा परिबद्ध करने का आदेश पारित नहीं किया जा सकता था।' in stamp-duty litigation.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Ministry of External Affairs (MEA), Government of India",
+      "title": "NRI Marriage Problems Advisory (Hindi PDF)",
+      "url": "https://www.mea.gov.in/images/attach/How_to_address_problems_associated_Hindi.pdf",
+      "source_type": "Government advisory PDF",
+      "claim_supported": "Attests 'पासपोर्ट जब्त करना' for Passports Act, 1967 s. 10.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "परिबद्ध, परिबंधन, ज़ब्त, ज़ब्त करना (monolingual dictionary entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-paribandhan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit masculine noun 'परिबंधन', Sanskrit adjective 'परिबद्ध', Arabic masculine noun 'ज़ब्त', and conjunct verb 'ज़ब्त करना'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Beta (Rekhta Foundation)",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound",
+      "source_type": "Bilingual online dictionary (Beta)",
+      "claim_supported": "Attests transitive-verb tag (सकर्मक क्रिया), 4 glosses including '(कानूनन) कब्ज़ा करना', and explicit pre-launch beta notice.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/impound/impound-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Documents missing Hindi gloss under the legal-custody verb sense and conflation with 'attach, confiscate, seize, sequester'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh & NCERT",
+      "title": "इकाई 10 संतत फलनों के गुणधर्म (Unit-10.pdf) & उपसहसंयोजन यौगिक (lhch105.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/18473/1/Unit-10.pdf",
+      "source_type": "Academic STEM textbooks",
+      "claim_supported": "Establishes cross-domain STEM false friend 'परिबद्ध' meaning 'bounded' (mathematics) and 'bound' (chemistry ligands).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Impound - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/impound",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies early 15c. origin (in- + pound), 1550s impounding, and 1660s impoundment.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "IMPOUND Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/impound",
+      "source_type": "English dictionary",
+      "claim_supported": "Corroborates legal custody definition covering vehicles, dwellings, manuscripts, and court records.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) query once accessible across Administration and Law-adjacent categories, and confirm exact edition/publication metadata of the scanned Administrative Glossary pp. 166–167 in the notebook",
+    "Direct inspection of standalone Hindi Shabdsagar headword scans for परिबद्ध and परिबंधन (confirming historical definitions and gender markings)",
+    "Visual inspection of official Gazette of India enacted BNSS 2023 Hindi text (Act 46 of 2023) to verify final wording of s. 109 against the 2023 Hindi Bill text hosted on PRSIndia",
+    "Verify official Legislative Department Hindi text of Indian Stamp Act, 1899 s. 33 (separate from Taxmann's mixed जब्त/परिबद्ध portal translation) and Passports Act, 1967 s. 10(3)",
+    "Corpus frequency comparison of परिबद्ध करना vs. जब्त करना across aligned Supreme Court and High Court Hindi judgments",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-20",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-20",
+  "verification_status": "Draft"
+}
