@@ -1,0 +1,350 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-030",
+  "sense_id": "HAT-030-S2",
+  "english_term": "impound",
+  "discipline": [
+    "Law",
+    "Local Government",
+    "Forestry"
+  ],
+  "subdiscipline": [
+    "Cattle-Trespass Law",
+    "Municipal Pound Administration",
+    "Forest Protection",
+    "Distraint of Goods"
+  ],
+  "definition_english": "To place stray, trespassing, or legally distrained domestic animals—or, by legal extension, detained goods—inside an authorized enclosure or public pound until the owner satisfies statutory penalties, fees, or release conditions.",
+  "definition_hindi": "भटकते हुए, अतिक्रमणकारी अथवा विधिक रूप से रोके गए पालतू पशुओं (या विस्तारतः माल) को किसी प्राधिकृत बाड़े या कांजी हाउस में बंद करके रखना, ताकि विहित दंड, शुल्क या विधिक शर्तों की पूर्ति तक उन्हें रोके रखा जा सके।",
+  "preferred_hindi_equivalent": "परिबद्ध करना",
+  "alternative_hindi_equivalents": [
+    "कांजी हाउस में बंद कर देना",
+    "बाड़े में बंद करना",
+    "परिरुद्ध रखना"
+  ],
+  "english_lexical_cluster": [
+    "pound",
+    "pen",
+    "corral",
+    "enclose",
+    "confine",
+    "poundkeeper"
+  ],
+  "hindi_lexical_cluster": [
+    "परिबद्ध करना",
+    "परिबद्ध पशु",
+    "कांजी हाउस",
+    "कांजी हाउस में बंद कर देना",
+    "बाड़े में बंद करना",
+    "परिरुद्ध रखना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "परिबद्ध करना",
+      "transliteration": "paribaddh karnā",
+      "relationship": "Preferred (official statutory and administrative equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified in Administrative Glossary scan (2016, p. 167), Cattle-trespass Act, 1871 s. 12 ('परिबद्ध पशुओं के जुर्माने'), Vidhi Shabdavali Part I, Jharkhand Forest Dept. Sankalp, and Chhattisgarh HC WP 1607/2006"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "कांजी हाउस में बंद कर देना",
+      "transliteration": "kāñjī hāus meṃ band kar denā",
+      "relationship": "Acceptable alternative (descriptive dictionary phrase)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "First verb gloss on Hindwi Beta; idiomatic for stray livestock, though inapplicable to distrained goods without adaptation (noun 'कांजी हाउस' verified on 2016 Administrative Glossary scan p. 52)"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "बाड़े में बंद करना",
+      "transliteration": "bāṛe meṃ band karnā",
+      "relationship": "Acceptable alternative (general enclosure phrase)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested on Shabdkosh under both 'impound' and 'impoundment' (spelled 'बाड़े में बन्द करना'); conveys physical enclosure rather than formal statutory custody"
+    },
+    {
+      "english_term": "impound",
+      "hindi_equivalent": "परिरुद्ध रखना",
+      "transliteration": "pariruddh rakhnā",
+      "relationship": "Acceptable alternative (statutory confinement phrasing)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified in Cattle-trespass Act, 1871 s. 12 and s. 12-ख Explanation ('किसी रूंधान दीवाल या परकोटे के भीतर रखना'); emphasizes physical confinement within a walled enclosure"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "कांजी हाउस में बंद कर देना",
+      "difference": "परिबद्ध करना is the concise statutory verb applicable to both trespassing cattle and distrained goods (e.g., 'पशुओं को परिबद्ध करना', 'माल को परिबद्ध करना'), whereas कांजी हाउस में बंद कर देना is a descriptive municipal/dictionary phrase restricted to livestock sent to a cattle pound."
+    },
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "घेरना",
+      "difference": "परिबद्ध करना denotes lawful custodial detention in a pound until fines or release fees are paid, whereas घेरना (Hindwi: encircling, surrounding, or grazing cattle; Shabdkosh's pound gloss) is colloquial and omits statutory custody and redemption conditions."
+    },
+    {
+      "term_a": "परिबद्ध करना (S2)",
+      "term_b": "परिबद्ध करना (S1)",
+      "difference": "Identical official Hindi verb, distinct legal domains: S2 confines stray/trespassing livestock or distrained goods in a pound or enclosure pending statutory pound fees, whereas S1 holds documents, legal instruments, passports, books of account, or vehicles in judicial or enforcement custody."
+    },
+    {
+      "term_a": "परिबद्ध करना",
+      "term_b": "परिशुद्ध करना",
+      "difference": "परिबद्ध करना means to impound in lawful custody/pound; परिशुद्ध करना ('to purify/refine') is a severe typographical corruption circulating on Shabdkosh's 'impound' verb page and must be rejected."
+    },
+    {
+      "term_a": "परिबद्ध (S2)",
+      "term_b": "परिबद्ध (STEM false friend)",
+      "difference": "Identical Sanskrit-derived spelling with unrelated meanings: impounded cattle ('परिबद्ध पशु') under the Cattle-trespass Act versus bounded mathematical intervals/functions, bound charges, ligands, and enclosed gases in IGNOU and NCERT textbooks."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Earliest attested sense of the regular transitive verb 'impound' (early 15th century, 'to shut up in a pen or pound, originally of cattle seized by law'), combining assimilated Latin prefix in- ('into, in', PIE *en) with native English noun 'pound' (enclosure, late 14th century, also used for storing seized goods). Frequently occurs in statutory collocations such as 'impounded cattle', 'impounding cattle', 'impounding goods', 'cattle pound', and 'pound-keeper'.",
+    "hindi": "Tatsama transitive conjunct verb 'परिबद्ध करना' (paribaddh karnā), formed from the invariant Sanskrit past-participle adjective 'परिबद्ध' (परि- 'around' + बद्ध 'bound', verified on Hindwi as 'चारों ओर से बँधा हुआ') plus inflecting light verb 'करना'. Takes को on direct animate or inanimate objects ('पशुओं को परिबद्ध करना', 'माल को परिबद्ध करना') and modifies nouns attributively in statutory phrases ('परिबद्ध पशु', Cattle-trespass Act s. 12). Descriptive pound-keeping equivalents include 'कांजी हाउस में बंद कर देना' (where 'कांजी हाउस' is the 2016 Administrative Glossary term for 'cattle pound', p. 52) and 'बाड़े में बंद करना' ('बाड़ा', verified Sanskrit masculine noun on Hindwi)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "impound",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive",
+      "inflections": [
+        "impounds",
+        "impounded",
+        "impounding"
+      ],
+      "related_nouns": [
+        "cattle pound",
+        "pound",
+        "pound-keeper",
+        "impoundage",
+        "impoundment"
+      ],
+      "syntactic_patterns": [
+        "impound stray/trespassing cattle",
+        "impound distrained goods",
+        "impounded cattle/animals",
+        "impound + NP + in a pound"
+      ]
+    },
+    "hindi": {
+      "lemma": "परिबद्ध करना",
+      "part_of_speech": [
+        "सकर्मक संयुक्त क्रिया"
+      ],
+      "transitivity": "सकर्मक (transitive)",
+      "morphological_structure": "तत्सम विशेषण 'परिबद्ध' (परि- + बद्ध; invariant) + सकर्मक क्रिया 'करना' (inflecting head)",
+      "participial_and_noun_collocations": [
+        "परिबद्ध पशु (attributive adjective + noun)",
+        "कांजी हाउस (masculine compound noun, Administrative Glossary 2016 p. 52)",
+        "बाड़ा (masculine noun, Hindwi verified)"
+      ],
+      "postpositions": [
+        "को",
+        "में",
+        "के अधीन",
+        "से",
+        "तक"
+      ]
+    }
+  },
+  "conceptual_analysis": "Historically, pound-keeping is the core original sense of English 'impound' (15th century) from which general legal custody (S1) and reservoir containment (S3) evolved. Under Indian statutes—chiefly the Cattle-trespass Act, 1871 (ss. 4–14) and forest-protection resolutions applying it via Section 70 of the Indian Forest Act, 1927—impounding places trespassing livestock or distrained goods into an authorized public pound ('कांजी हाउस') under the charge of a pound-keeper ('कांजी हाउस रखवाला') until the owner pays statutory fines and feeding charges. Retaining 'परिबद्ध करना' maintains legal continuity with S1 while clearly distinguishing lawful pound custody from colloquial herding/encircling ('घेरना'), permanent forfeiture ('समपहरण'), and extended confinement ('सीमित करना', S4).",
+  "existing_usage": [
+    {
+      "term": "कांजी हाउस / परिबद्ध करना",
+      "publication": "प्रशासनिक शब्दावली (Glossary of Administrative Terms, 9—161 M/o HRD/2016), pp. 52 & 167",
+      "author": "Government of India / CSTT (notebook image scans)",
+      "discipline": "Public Administration / Local Government",
+      "context": "Page 52 maps 'cattle pound' to 'कांजी हाउस' (and 'cattle shed' to 'पशुशाला'); page 167 maps 'impound' to 'परिबद्ध करना'.",
+      "usage_type": "Official glossary scan (notebook source)",
+      "url": null
+    },
+    {
+      "term": "परिबद्ध पशुओं / परिरुद्ध रखने",
+      "publication": "पशु अतिचार अधिनियम, 1871 (Cattle-trespass Act, 1871 — Hindi statutory extract, ss. 12, 12-क, 12-ख)",
+      "author": "State Panchayati Raj Portal (samarthpanchayat.gov.in; CP & Berar / MP amendments)",
+      "discipline": "Cattle-Trespass Law / Local Government",
+      "context": "Section 12 heading: 'परिबद्ध पशुओं के जुर्माने' ('पूर्वोक्त रूप से परिरुद्ध प्रत्येक पशु के लिए कांजी हाउस रखवाला ऐसा जुर्माना उद्ग्रहीत करेगा...'); Section 12-क: 'कांजी हाउस में बंद पशु के लिए प्रतिभूति'.",
+      "usage_type": "State-hosted statutory Hindi text",
+      "url": "https://samarthpanchayat.gov.in/Handlers/GetFile.ashx?fp=tl/638743646056247039/1.pdf"
+    },
+    {
+      "term": "परिबद्ध पशुओं",
+      "publication": "सरल कानूनी ज्ञान माला — 3: वन सम्बन्धी कानून की संक्षिप्त जानकारी",
+      "author": "Uttarakhand State Legal Services Authority (High Court Campus, Nainital)",
+      "discipline": "Forestry / Legal Literacy",
+      "context": "Summarizing Cattle-trespass Act, 1871: 'काजी हौस जिला मजिस्ट्रेट के नियंत्रण के अधीन होंगे, और वह परिबद्ध पशुओं को खिलाने-पिलाने के लिए प्रभारों की दरों को नियत करेगा' (alongside 'कांजी हाउस रखवाला').",
+      "usage_type": "Official judicial legal-services publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39f329089b8d9644b96ba05d545355d67/uploads/2025/06/20250609586550605.pdf"
+    },
+    {
+      "term": "पशुओं को परिबद्ध करना",
+      "publication": "संयुक्त वन प्रबंधन संकल्प (Resolution 05/2000-3658, dated 27 Sept 2001)",
+      "author": "Department of Forest & Environment, Government of Jharkhand",
+      "discipline": "Forestry / Joint Forest Management",
+      "context": "'वन / वनों के सुरक्षा के लिए निषिद्ध क्षेत्र में प्रवेश करनेवाले पशुओं को परिबद्ध करना, 48 घंटे तक रोके रखना तथा पशु-स्वामी से दण्ड की राशि प्राप्ति-पर्णी देकर वसूल करना ।'",
+      "usage_type": "Government resolution (Hindi PDF)",
+      "url": "https://forest.jharkhand.gov.in/files/acts-rules/JFMC_Sankalp.pdf"
+    },
+    {
+      "term": "पशुओं को परिबद्ध कर लिया था",
+      "publication": "WP No. 1607/2006 (2008: CGHC 912, Hindi order dated 17 June 2008)",
+      "author": "High Court of Chhattisgarh, Bilaspur",
+      "discipline": "Judiciary / Cattle Disputes",
+      "context": "Records party allegation: 'आपत्तिकर्तागण जिनकी संख्या 130 है, ने सभी पशुओं को परिबद्ध कर लिया था'.",
+      "usage_type": "Judicial Hindi text",
+      "url": "https://highcourt.cg.gov.in/hcbspjudgement/judgements_web_hindi/WP1607_06(17.06.08).pdf"
+    },
+    {
+      "term": "(कांजी हाउस) में बंद कर देना",
+      "publication": "Hindwi Beta Bilingual Dictionary",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Lists '(कांजी हाउस) में बंद कर देना' as the first gloss under transitive verb 'impound' (carries explicit pre-launch beta notice).",
+      "usage_type": "Bilingual online dictionary (Beta)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound"
+    },
+    {
+      "term": "बाड़े में बन्द करना / घेरना / परिबद्ध करना (plus typo परिशुद्ध करना)",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography",
+      "context": "Verb box lists 'घेरना', 'बाड़े में बन्द करना', and 'परिबद्ध करना' alongside severe typo 'परिशुद्ध करना' and garbled automated phrase 'impounded animals → पशुओं को पकड़ा'.",
+      "usage_type": "Bilingual online dictionary (mixed noise)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/impound/impound-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "State Panchayati Raj Portal (samarthpanchayat.gov.in)",
+      "title": "पशु अतिचार अधिनियम, 1871 (Sections 12, 12-क, 12-ख — Hindi statutory text)",
+      "url": "https://samarthpanchayat.gov.in/Handlers/GetFile.ashx?fp=tl/638743646056247039/1.pdf",
+      "source_type": "State-hosted statutory Hindi text",
+      "claim_supported": "Verifies 'परिबद्ध पशुओं के जुर्माने', 'कांजी हाउस रखवाला', 'कांजी हाउस में बंद पशु', and definition of 'परिरुद्ध रखने'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Uttarakhand State Legal Services Authority",
+      "title": "सरल कानूनी ज्ञान माला — 3: वन सम्बन्धी कानून की संक्षिप्त जानकारी",
+      "url": "https://cdnbbsr.s3waas.gov.in/s39f329089b8d9644b96ba05d545355d67/uploads/2025/06/20250609586550605.pdf",
+      "source_type": "Official judicial legal-services booklet",
+      "claim_supported": "Attests 'परिबद्ध पशुओं को खिलाने-पिलाने' and 'कांजी हाउस रखवाला' under Cattle-trespass Act, 1871.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Department of Forest & Environment, Government of Jharkhand",
+      "title": "संयुक्त वन प्रबंधन संकल्प (JFMC_Sankalp.pdf, 27 Sept 2001)",
+      "url": "https://forest.jharkhand.gov.in/files/acts-rules/JFMC_Sankalp.pdf",
+      "source_type": "Government resolution (Hindi PDF)",
+      "claim_supported": "Attests 'पशुओं को परिबद्ध करना, 48 घंटे तक रोके रखना' in forest-protection practice.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "High Court of Chhattisgarh, Bilaspur",
+      "title": "WP No. 1607/2006 (2008: CGHC 912, Hindi order)",
+      "url": "https://highcourt.cg.gov.in/hcbspjudgement/judgements_web_hindi/WP1607_06(17.06.08).pdf",
+      "source_type": "Judicial Hindi text",
+      "claim_supported": "Attests 'सभी पशुओं को परिबद्ध कर लिया था' in a cattle-detention dispute.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indian Kanoon (reproducing Central Act 1 of 1871)",
+      "title": "The Cattle-Trespass Act, 1871 (English text, ss. 4–14)",
+      "url": "https://indiankanoon.org/doc/71679/",
+      "source_type": "Statutory English text mirror",
+      "claim_supported": "Verifies English statutory structure: pounds (s. 4), 'impounded cattle' (s. 5), pound-keepers (ss. 6–9), and fines (s. 12).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Beta (Rekhta Foundation)",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-impound",
+      "source_type": "Bilingual online dictionary (Beta)",
+      "claim_supported": "Verifies '(कांजी हाउस) में बंद कर देना' gloss and explicit pre-launch beta notice.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "बाड़ा के हिंदी अर्थ | baa.Daa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-baadaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and masculine gender of 'बाड़ा' (livestock enclosure / cattle shed).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "घेरना के हिंदी अर्थ | ghernaa meaning in Hindi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-ghernaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin and transitive-verb tag of 'घेरना' (encircling, surrounding, grazing cattle).",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "impound meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/impound/impound-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies verb glosses 'बाड़े में बन्द करना', 'घेरना', and 'परिबद्ध करना' while documenting severe typo 'परिशुद्ध करना' and garbled automated phrases.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "IMPOUND Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/impound",
+      "source_type": "English dictionary",
+      "claim_supported": "Verifies sense 1a ('to shut up in or as if in a pound : confine') as the earliest 15th-century use.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Impound & Pound - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/impound",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies early 15c. origin ('to shut up in a pen or pound ... Originally of cattle seized by law') and storage of seized goods.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct CSTT Shabd portal (shabd.education.gov.in) query once accessible across Administration, Veterinary Science, and Forestry categories",
+    "Inspect standalone Legislative Department diglot/Hindi edition of Cattle-trespass Act, 1871 (specifically verifying exact central wording of ss. 5, 10, 11, and 'impounding goods' in Vidhi Shabdavali Part I)",
+    "Direct inspection of Hindi Shabdsagar headwords for ढोर, बाड़ा, कांजी हाउस, and परिबद्ध (noting Hindwi URL meaning-of-dhor returns dental धोर, not retroflex ढोर)",
+    "Verify official Hindi text of Indian Forest Act, 1927 s. 70 (page omitted from partial PDF browse of moef.gov.in/uploads/2019/06/IFA-1927-bilingual.pdf)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-20",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-20",
+  "verification_status": "Draft"
+}
