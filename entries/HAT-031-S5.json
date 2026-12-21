@@ -1,0 +1,382 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-031",
+  "sense_id": "HAT-031-S5",
+  "english_term": "rejoinder",
+  "discipline": [
+    "Literature",
+    "General Discourse",
+    "Law"
+  ],
+  "subdiscipline": [
+    "Literary Prose and Historical Usage",
+    "Verbal Rhetoric and Dialogue",
+    "Procedural Filing (Minor Usage)"
+  ],
+  "definition_english": "To utter, write, or file a counter-reply answering a preceding statement, remark, argument, or pleading (used intransitively to deliver a rejoinder or transitively to state something as a rejoinder).",
+  "definition_hindi": "किसी पूर्ववर्ती कथन, टिप्पणी, तर्क या अभिवचन का उत्तर देते हुए प्रति-उत्तर बोलना, लिखना अथवा दाख़िल करना (जो अकर्मक रूप में प्रत्युत्तर प्रस्तुत करने और सकर्मक रूप में किसी बात को प्रत्युत्तर के रूप में कहने हेतु प्रयुक्त होता है)।",
+  "preferred_hindi_equivalent": "प्रत्युत्तर देना",
+  "alternative_hindi_equivalents": [
+    "उत्तर देना",
+    "जवाब देना",
+    "प्रत्युत्तर दाख़िल करना",
+    "प्रतिउत्तर देना"
+  ],
+  "english_lexical_cluster": [
+    "rejoin",
+    "reply",
+    "retort",
+    "respond",
+    "answer",
+    "counter"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रत्युत्तर देना",
+    "उत्तर देना",
+    "जवाब देना",
+    "प्रत्युत्तर दाख़िल करना",
+    "प्रतिउत्तर देना",
+    "प्रत्युत्तर प्रस्तुत करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रत्युत्तर देना",
+      "transliteration": "pratyuttar denā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Natural Hindi conjunct verb attested across Allahabad HC, NCERT (hhes106.pdf), e-PG Pathshala, Rajya Sabha, IGNOU eGyanKosh, and Hindwi (meaning-of-mankhan); English verb 'rejoinder' itself is rare and only mapped on Shabdkosh via the typo 'पत्युत्तर देना'"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "उत्तर देना",
+      "transliteration": "uttar denā",
+      "relationship": "Hypernymic / general alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified as क्रिया on Hindwi ('किसी प्रश्न आदि का उत्तर देना'); omits sequential counter-reply nuance"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "जवाब देना",
+      "transliteration": "javāb denā",
+      "relationship": "General register alternative (Perso-Arabic)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified as क्रिया on Hindwi; polysemous (also covers retaliation and mechanical/system failure)"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रत्युत्तर दाख़िल करना",
+      "transliteration": "pratyuttar dākhil karnā",
+      "relationship": "Domain-specific legal collocation (file a rejoinder)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Allahabad High Court orders (ID 59187, 97881, 44920) for filing a written legal rejoinder"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रतिउत्तर देना",
+      "transliteration": "pratiuttar denā",
+      "relationship": "Orthographic variant (non-sandhi)",
+      "semantic_accuracy": "High",
+      "usage_status": "Non-sandhi variant of प्रत्युत्तर देना (cf. Hindi Shabdsagar Vol. 6 DJVU 438 cross-reference)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रत्युत्तर देना",
+      "term_b": "पत्युत्तर देना",
+      "difference": "प्रत्युत्तर देना is the correct Sanskrit-based compound verb phrase (प्रति- + उत्तर + देना), whereas पत्युत्तर देना is a Shabdkosh typographical error omitting conjunct र् that even propagates into a broken reverse Hindi–English entry (patyuttara dēnā)."
+    },
+    {
+      "term_a": "प्रत्युत्तर देना",
+      "term_b": "उत्तर देना",
+      "difference": "उत्तर देना covers answering any primary question or inquiry (Hindwi), whereas प्रत्युत्तर देना specifically denotes delivering a counter-reply to a preceding reply, objection, remark, or pleading."
+    },
+    {
+      "term_a": "प्रत्युत्तर देना",
+      "term_b": "जवाब देना",
+      "difference": "प्रत्युत्तर देना is formal and monosemous for verbal/written counter-replies, whereas जवाब देना is general Perso-Arabic and polysemous (Hindwi also lists retaliating and breaking down/deteriorating)."
+    },
+    {
+      "term_a": "प्रत्युत्तर देना",
+      "term_b": "प्रत्युत्तर दाख़िल करना",
+      "difference": "प्रत्युत्तर देना covers general speaking, writing, or responding to arguments and notices, whereas प्रत्युत्तर दाख़िल करना specifically encodes formal court filing of a rejoinder pleading."
+    },
+    {
+      "term_a": "rejoinder (v., S5)",
+      "term_b": "rejoin (v.² / v.¹)",
+      "difference": "Verb 'rejoinder' (OED: 1659, ~0.08/million) is a rare noun-conversion verb, whereas doublet 'rejoin v.²' (OED: 1479, ~1/million) is the standard literary verb for replying sharply; both differ sharply from 'rejoin v.¹' (physically reunite/reattach, confused in HinKhoj's broken-toy example)."
+    },
+    {
+      "term_a": "प्रत्युत्तर देना (S5, Verb)",
+      "term_b": "प्रत्युत्तर (S1–S3, Noun)",
+      "difference": "S5 is a transitive conjunct verb phrase requiring the light verb देना to predicate the act of replying; dropping देना produces a bare noun and a grammatical POS mismatch when translating verbal 'rejoindered'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Extremely rare verb formed within English by internal conversion from the noun 'rejoinder' (1447, Law French rejoindre < Latin iungere, PIE *yeug-), first attested in OED in 1659 in Henry Hammond's theological prose (~0.08 occurrences per million words in modern English vs. 0.059 in 1750; absent from Merriam-Webster, Collins, and Cambridge). Inflects regularly ('rejoinders', 'rejoindering', 'rejoindered') in both intransitive ('to issue a rejoinder', often + 'to NP') and transitive ('to state something as a rejoinder', e.g., + 'that'-clause) frames. Standard modern English overwhelmingly prefers the doublet verb 'rejoin' (v.², ~1/million) or 'deliver/file a rejoinder'.",
+    "hindi": "Hindi lacks a single-word synthetic verb equivalent and renders verbal 'rejoinder' via the transitive conjunct light-verb predicate (संयुक्त क्रिया पदबंध) प्रत्युत्तर देना (masculine Tatsama consonant-ending noun प्रत्युत्तर [प्रति- + उत्तर, yan sandhi] + Tadbhava transitive light verb देना). In non-ergative tenses, देना agrees with the subject (अधिवक्ता प्रत्युत्तर देगा; लेखिका प्रत्युत्तर देती है); in perfective aspect, ergative ने attaches to the subject and देना defaults to masculine singular दिया agreeing with bare direct object प्रत्युत्तर (गवाह ने प्रत्युत्तर दिया). Note that Hindi प्रत्युत्तर देना also stretches in counseling/pedagogy (IGNOU) to translate English 'responding'. Dataset hygiene requires quarantining Shabdkosh's misspelt पत्युत्तर देना (and its broken reverse page) plus HinKhoj's homograph noise (प्रत्युत्तर देना -> 'object' / 'meet with' / 'rejoin his broken toy'; प्रत्युत्तर दना -> shoe-heel 'counter')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "rejoinder",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive and intransitive",
+      "inflections": [
+        "rejoinders",
+        "rejoindering",
+        "rejoindered"
+      ],
+      "register_label": "rare / literary / historical (OED: ~0.08 per million words)",
+      "syntactic_patterns": [
+        "NP + rejoinder (to NP) [intransitive]",
+        "NP + rejoinder + that-clause / quote [transitive]",
+        "Before/While rejoindering to NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रत्युत्तर देना",
+      "head_noun": "प्रत्युत्तर",
+      "part_of_speech": [
+        "क्रिया पदबंध (conjunct verb phrase)"
+      ],
+      "transitivity": "सकर्मक (transitive light-verb predicate)",
+      "gender": "head noun प्रत्युत्तर is masculine (पुल्लिंग); finite verb agrees with subject in non-ergative tenses and with masculine singular प्रत्युत्तर in ergative ने perfective clauses",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "verb_forms": [
+        "प्रत्युत्तर देता है",
+        "प्रत्युत्तर देती है",
+        "प्रत्युत्तर दिया",
+        "प्रत्युत्तर देगा",
+        "प्रत्युत्तर देना",
+        "प्रत्युत्तर देने",
+        "प्रत्युत्तर देते हुए"
+      ],
+      "postpositions": [
+        "का",
+        "के",
+        "की",
+        "को",
+        "पर",
+        "ने",
+        "में"
+      ],
+      "ergative_ne_behavior": "takes_ne_in_perfective_aspect",
+      "morphology": {
+        "lexical_stratum": "Hybrid Tatsama noun + Tadbhava light verb",
+        "components": "प्रति- + उत्तर (यण संधि → प्रत्युत्तर) + देना (transitive light verb)"
+      }
+    }
+  },
+  "conceptual_analysis": "Although English 'rejoinder' functions overwhelmingly as a noun across legal, official, rhetorical, and patent registers (S1–S4), a rare internal verb conversion arose in mid-17th-century prose (1659) and survives sporadically in literary and legal writing as well as conjugators/open dictionaries. In Hindi, this verbal sense maps transparently to the analytical light-verb construction प्रत्युत्तर देना (or प्रत्युत्तर दाख़िल करना for court filings), making error detection crucial against three real-world bugs: Shabdkosh's misspelt पत्युत्तर देना, HinKhoj's homograph confusion with physical 'rejoin', and POS-mismatch truncation to bare noun प्रत्युत्तर.",
+  "existing_usage": [
+    {
+      "term": "rejoinder, v. (1659–, two meanings)",
+      "publication": "Oxford English Dictionary (revised Dec 2009; modified Dec 2025)",
+      "author": "Oxford University Press",
+      "discipline": "Historical Lexicography",
+      "context": "Formed by internal conversion from 'rejoinder, n.'; earliest use 1659 (Henry Hammond); frequency ~0.08 per million words in modern written English (0.059 in 1750)",
+      "usage_type": "Historical English dictionary (indexed snippet)",
+      "url": "https://www.oed.com/dictionary/rejoinder_v"
+    },
+    {
+      "term": "rejoinder (verb: rejoinders, rejoindering, rejoindered)",
+      "publication": "English Wiktionary (edited Nov 19, 2026)",
+      "author": "Wiktionary contributors",
+      "discipline": "Lexicography",
+      "context": "'(intransitive) To issue a rejoinder. (transitive) To say as a rejoinder.'",
+      "usage_type": "Open crowd-sourced dictionary (opened live)",
+      "url": "https://en.wiktionary.org/wiki/rejoinder"
+    },
+    {
+      "term": "प्रत्युत्तर देने / प्रत्युत्तर देना",
+      "publication": "Translated High Court Orders (ID 98809, 08 Jul 2026; ID 44920, 2025)",
+      "author": "Allahabad High Court",
+      "discipline": "Law / Judicial Procedure",
+      "context": "'याचिकाकर्ता उसका प्रत्युत्तर देने में विफल रहा।' and 'प्रत्युत्तर दाखिल करके इसका प्रत्युत्तर देना आवश्यक था।'",
+      "usage_type": "Official judicial Hindi usage (indexed snippets)",
+      "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=98809"
+    },
+    {
+      "term": "काव्यात्मक पंक्ति के साथ प्रत्युत्तर दिया",
+      "publication": "समाज का अध्ययन: भारत और उसके आगे, कक्षा 8, भाग 1, पाठ 6 (hhes106.pdf, Oct 2025)",
+      "author": "NCERT",
+      "discipline": "Political Science / Parliamentary Rhetoric",
+      "context": "'मनमोहन सिंह ने शांतिपूर्वक एक अन्य काव्यात्मक पंक्ति के साथ प्रत्युत्तर दिया-'",
+      "usage_type": "Official school textbook Hindi usage",
+      "url": "https://ncert.nic.in/textbook/pdf/hhes106.pdf"
+    },
+    {
+      "term": "तर्कों का प्रत्युत्तर दे पाएँगे",
+      "publication": "e-PG Pathshala HND P12 M15 (सरहपा 2)",
+      "author": "INFLIBNET / MHRD",
+      "discipline": "Literary Philosophy / Criticism",
+      "context": "'पाशुपत या जैन उनके तर्कों का प्रत्युत्तर दे पाएँगे, इसकी लेशमात्र भी आशंका सरहपा को नहीं है।'",
+      "usage_type": "University postgraduate courseware (indexed snippet)",
+      "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000018HI/P001377/M016479/ET/1466051227HND_P12_M15.pdf"
+    },
+    {
+      "term": "प्रत्युत्तर देना (broad 'responding' scope)",
+      "publication": "IGNOU eGyanKosh (47053/1/Unit-2.pdf; 65287/1/Unit-2.pdf)",
+      "author": "Indira Gandhi National Open University",
+      "discipline": "Education / Counseling Psychology",
+      "context": "65287 pairs 'प्रत्युत्तर देना अथवा प्रतिक्रिया व्यक्त करना (responding)', confirming wider Hindi verbal scope than English 'rejoinder'",
+      "usage_type": "University OER (scope caveat)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/65287/1/Unit-2.pdf"
+    },
+    {
+      "term": "प्रत्युत्तर देना (defining dialectal verb मनखण)",
+      "publication": "Hindwi Monolingual Dictionary (meaning-of-mankhan)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Defines क्रिया 'मनखण' as 'प्रत्युत्तर देना, सुनकर उत्तर देना'",
+      "usage_type": "Monolingual Hindi dictionary (opened live)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-mankhan"
+    },
+    {
+      "term": "पत्युत्तर देना [TYPO] → rejoinder (verb)",
+      "publication": "Shabdkosh English–Hindi & broken Hindi–English entry",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography (noise audit)",
+      "context": "Misprints 'पत्युत्तर देना' (omitting र्) under 'rejoinder' and propagates a standalone reverse entry 'patyuttara dēnā → rejoinder'",
+      "usage_type": "Defective dictionary entry (quarantine from NLP datasets)",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A4%BE/%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A4%BE-meaning-in-english"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Oxford University Press",
+      "title": "rejoinder, v. & rejoin, v.² — Oxford English Dictionary",
+      "url": "https://www.oed.com/dictionary/rejoinder_v",
+      "source_type": "Historical English dictionary",
+      "claim_supported": "Verifies 1659 conversion (Henry Hammond), two meanings, Dec 2025 modification, and ~0.08/million frequency vs. rejoin v.² (~1/million)",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "rejoinder — Wiktionary, the free dictionary (edited Nov 19, 2026)",
+      "url": "https://en.wiktionary.org/wiki/rejoinder",
+      "source_type": "Open crowd-sourced English dictionary",
+      "claim_supported": "Documents verb paradigm (rejoinders, rejoindering, rejoindered) and intransitive/transitive definitions",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster, Collins & Cambridge Dictionaries",
+      "title": "rejoinder (absence of verb entry); rejoin (verb doublet)",
+      "url": "https://www.collinsdictionary.com/dictionary/english/rejoin",
+      "source_type": "Standard English dictionaries",
+      "claim_supported": "Confirms major contemporary dictionaries omit verb 'rejoinder' and list verbal 'rejoin' instead",
+      "verification_status": "Verified (indexed snippets)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "rejoinder (English–Hindi) & पत्युत्तर देना (Hindi–English)",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A4%BE/%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A4%BE-meaning-in-english",
+      "source_type": "Bilingual online dictionary (noise audit)",
+      "claim_supported": "Documents Shabdkosh typo 'पत्युत्तर देना' and its standalone broken reverse entry mapping back to verb 'rejoinder'",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "HinKhoj / ShabdKhoj",
+      "title": "प्रत्युत्तर देना (Pratyuttar dena) meaning in English",
+      "url": "https://dict.hinkhoj.com/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%20%E0%A4%A6%E0%A5%87%E0%A4%A8%E0%A4%BE-meaning-in-english.words",
+      "source_type": "Bilingual online dictionary (noise audit)",
+      "claim_supported": "Documents homograph/synset pollution ('object', 'meet with', 'rejoin his broken toy', and typo 'प्रत्युत्तर दना → counter')",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "उत्तर देना, जवाब देना & मनखण (dictionary entries)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-javaaba-dena",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies क्रिया POS and definitions for उत्तर देना, जवाब देना (incl. polysemy), and प्रत्युत्तर देना gloss inside मनखण",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "समाज का अध्ययन: भारत और उसके आगे, कक्षा 8, भाग 1, पाठ 6 (hhes106.pdf, Oct 2025)",
+      "url": "https://ncert.nic.in/textbook/pdf/hhes106.pdf",
+      "source_type": "Official school textbook PDF",
+      "claim_supported": "Attests 'काव्यात्मक पंक्ति के साथ प्रत्युत्तर दिया' (metadata opened live; target quote via search index)",
+      "verification_status": "Verified (partial PDF open & indexed snippet)"
+    },
+    {
+      "author_or_institution": "Allahabad High Court",
+      "title": "Translated Orders (ID 98809, 44920, 59187, 97881)",
+      "url": "https://elegalix.allahabadhighcourt.in/elegalix/WebDownloadTranslatedHCJudgmentDocument.do?translatedJudgmentID=98809",
+      "source_type": "Official High Court orders",
+      "claim_supported": "Attests 'प्रत्युत्तर देने/देना' and 'प्रत्युत्तर दाखिल करना' in judicial Hindi",
+      "verification_status": "Verified (indexed snippets)"
+    },
+    {
+      "author_or_institution": "Rajya Sabha Secretariat (Digital Sansad)",
+      "title": "Unstarred Question No. 1152 (Au1152.pdf)",
+      "url": "https://sansad.in/getFile/qhindi/225/Au1152.pdf?source=pqars",
+      "source_type": "Official parliamentary answer",
+      "claim_supported": "Attests 'के संबंध में पारस्परिक प्रत्युत्तर देना'",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "IGNOU eGyanKosh & e-PG Pathshala (INFLIBNET)",
+      "title": "Unit-2.pdf (47053; 65287) & HND P12 M15 (सरहपा 2)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/65287/1/Unit-2.pdf",
+      "source_type": "University open courseware",
+      "claim_supported": "Attests 'तर्कों का प्रत्युत्तर दे पाएँगे' and documents broader 'responding' scope of Hindi प्रत्युत्तर देना",
+      "verification_status": "Verified (indexed snippets)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary",
+      "title": "प्रत्युत्तर - विक्षनरी",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0",
+      "source_type": "Wiki dictionary",
+      "claim_supported": "Provides light-verb usage example 'उसने मेरे प्रश्न का स्पष्ट प्रत्युत्तर दिया।'",
+      "verification_status": "Verified (opened live)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Entry ID reconciliation required: Deep Research report assigns HAT-031 (5 senses) whereas earlier notebook draft assigned HAT-016 (2 senses, omitting S4 and S5)",
+    "CSTT verification: no standalone verb entry for 'rejoinder' or 'प्रत्युत्तर देना' retrieved on cstt.education.gov.in or shabd.education.gov.in",
+    "Direct authenticated inspection of full OED 'rejoinder, v.' entry to verify exact wording of its two senses and Henry Hammond's 1659 quotation",
+    "Report/flag typo 'पत्युत्तर देना' on Shabdkosh and homograph pollution ('प्रत्युत्तर दना') on HinKhoj if maintaining external dictionary blocklists",
+    "Academic corpus frequency comparison between English verb 'rejoinder' and doublet 'rejoin' in Indian English legal/literary corpora",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-21",
+      "change": "Initial research record synthesized from HAT-031 Deep Research report with independent live verification and Shabdkosh/HinKhoj noise audit"
+    }
+  ],
+  "last_research_date": "2026-12-21",
+  "verification_status": "Draft"
+}
