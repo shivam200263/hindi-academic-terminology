@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-031",
+  "sense_id": "HAT-031-S4",
+  "english_term": "rejoinder",
+  "discipline": [
+    "Law",
+    "Intellectual Property Law"
+  ],
+  "subdiscipline": [
+    "US Patent Law",
+    "Patent Prosecution"
+  ],
+  "definition_english": "In US patent prosecution, the procedural withdrawal of a restriction requirement and re-entry for full examination on the merits of previously withdrawn nonelected claims that depend from or require all limitations of an allowable claim when the elected invention is in condition for allowance.",
+  "definition_hindi": "अमेरिकी पेटेंट अभियोजन प्रक्रिया में चयनित आविष्कार के स्वीकार्य होने की स्थिति में पहुंचने पर प्रतिबंध-आवश्यकता को वापस लेकर पूर्व में हटाए गए उन अचयनित दावों को गुण-दोष के आधार पर पूर्ण परीक्षण हेतु पुनः शामिल करने की प्रक्रिया, जो किसी स्वीकार्य दावे पर आश्रित हों या उसकी सभी परिसीमाओं की अपेक्षा रखते हों।",
+  "preferred_hindi_equivalent": "पुनः समावेश",
+  "alternative_hindi_equivalents": [
+    "पुनः प्रवेश",
+    "पुनःस्थापन",
+    "पुनः संयोजन"
+  ],
+  "english_lexical_cluster": [
+    "reinstatement",
+    "re-entry",
+    "restriction requirement",
+    "nonelected claim",
+    "divisional application",
+    "election"
+  ],
+  "hindi_lexical_cluster": [
+    "पुनः समावेश",
+    "पुनः प्रवेश",
+    "पुनःस्थापन",
+    "पुनः संयोजन",
+    "पुनर्परीक्षण",
+    "पुनर्योजन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "पुनः समावेश",
+      "transliteration": "punaḥ samāveś",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Proposed provisional term; unattested in CSTT, statutory, dictionary, or academic Hindi sources for US patent law"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "पुनः प्रवेश",
+      "transliteration": "punaḥ praveś",
+      "relationship": "Proposed descriptive equivalent (re-entry)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested for 're-entry' (T.P. Act s. 65A(e) in Vidhi Shabdavali) and 'readmission' (Hindwi), but unattested specifically for US patent-law rejoinder"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "पुनःस्थापन",
+      "transliteration": "punaḥsthāpan",
+      "relationship": "Proposed near-equivalent (reinstatement)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested as masculine Sanskrit noun on Hindwi and as 'reinstatement' on Hindi Wiktionary, but unattested for MPEP § 821.04 rejoinder"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "पुनः संयोजन",
+      "transliteration": "punaḥ saṁyojan",
+      "relationship": "Proposed literal calque (with domain-collision risk)",
+      "semantic_accuracy": "Weak",
+      "usage_status": "Unattested for patent law; risks collision with biological/chemical 'recombination' (पुनर्संयोजन / पुनः संयोजन)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "पुनः समावेश (S4)",
+      "term_b": "प्रत्युत्तर (S1–S3)",
+      "difference": "In US patent prosecution (S4), rejoinder refers to re-entering previously withdrawn nonelected claims for examination, NOT a reply pleading or counter-remark; translating S4 as प्रत्युत्तर creates a severe cross-sense error."
+    },
+    {
+      "term_a": "पुनः समावेश",
+      "term_b": "पुनःस्थापन",
+      "difference": "Under MPEP § 821.04(a), rejoinder applies to previously withdrawn claims that were retained in the application, whereas reinstatement (पुनःस्थापन) typically applies to canceled claims re-added by amendment."
+    },
+    {
+      "term_a": "पुनः समावेश",
+      "term_b": "पुनः संयोजन / पुनर्योजन",
+      "difference": "पुनर्योजन and पुनः संयोजन are standardized in Indian life-science glossaries (IIST/CSTT biology, Hindi Wiktionary) for genetic recombination, creating a false-friend collision in biotechnology and genetics patent texts."
+    },
+    {
+      "term_a": "rejoinder (US patent law, S4)",
+      "term_b": "rejoinder (IP litigation pleading, S1)",
+      "difference": "Intellectual Property India (ipindia.gov.in) and Indian High Courts use 'rejoinder' solely for S1 reply pleadings and affidavits of rejoinder in opposition or infringement suits, never for claim re-entry."
+    },
+    {
+      "term_a": "rejoinder (35 U.S.C. § 121 / MPEP § 821.04)",
+      "term_b": "divisional application (Patents Act, 1970, s. 16)",
+      "difference": "US rejoinder re-enters withdrawn claims inside the same parent patent application upon allowance of the elected invention, whereas Indian patent law handles lack of unity (s. 10(5)) via separate divisional applications under Section 16."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Specialized legal-technical noun in US patent prosecution, derived from the same Law French rejoindre etymology (Latin iungere, 'to join again') as S1, re-motivated transparently as 'joining back together' previously restricted patent claims. Although English Wiktionary lists the noun under plural 'rejoinders', primary USPTO MPEP § 821.04 uses it predominantly as an uncountable procedural noun ('eligible for rejoinder', 'right to rejoinder', 'upon rejoinder', 'rejoinder occurs'), paired with the active/passive verb 'rejoin' ('rejoined claims', 'claims have been rejoined').",
+    "hindi": "No official, dictionary, or academic Hindi equivalent is attested for S4. The provisionally proposed equivalent पुनः समावेश combines the Sanskrit indeclinable adverb पुनः ('again') with masculine consonant-ending tatsama noun समावेश ('inclusion within another', अकारान्त पुल्लिंग; direct sg./pl. & oblique sg. समावेश, oblique pl. समावेशों). Parallel provisional options पुनः प्रवेश (attested for legal 're-entry') and पुनःस्थापन (verified संज्ञा, पुल्लिंग on Hindwi for 'reinstatement') also govern masculine agreement (पुनः समावेश का/पर/के लिए). Translators must avoid प्रत्युत्तर (S1–S3 cross-sense error) and पुनर्योजन/पुनः संयोजन (biology 'recombination' false friend), and note that legal Hindi दावा ('claim', pl. दावे, obl. pl. दावों) is masculine despite a Hindwi headword conflation with feminine Sanskrit दावानल."
+  },
+  "grammatical_metadata": {
+    "status": "Partially verified (English primary rules verified; Hindi equivalent provisional)",
+    "english": {
+      "lemma": "rejoinder",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable (predominantly in MPEP § 821.04 as a procedural action/status; Wiktionary lists lemma under plural rejoinders)",
+      "number": [
+        "singular"
+      ],
+      "register_label": "specialized US patent prosecution (MPEP § 821.04)",
+      "related_verb": "rejoin (rejoined claims)",
+      "syntactic_patterns": [
+        "eligible for rejoinder",
+        "right to rejoinder",
+        "upon rejoinder of NP",
+        "rejoinder occurs",
+        "rejoinder between product/process inventions"
+      ]
+    },
+    "hindi": {
+      "lemma": "पुनः समावेश",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा पदबंध (प्रस्तावित)",
+      "gender": "masculine (पुल्लिंग; proposed head समावेश and alternatives प्रवेश, पुनःस्थापन are masculine)",
+      "number": [
+        "एकवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग head noun (समावेश invariable in direct sg. & oblique sg.; typically uncountable in procedural usage)",
+      "postpositions": [
+        "का",
+        "के",
+        "पर",
+        "के लिए",
+        "के अंतर्गत"
+      ],
+      "light_verbs": [
+        "स्वीकृत करना",
+        "अनुमत करना",
+        "पर विचार करना",
+        "के पात्र होना"
+      ],
+      "ergative_ne_behavior": "takes_ne_with_transitive_light_verbs",
+      "morphology": {
+        "lexical_stratum": "Tatsama (provisional compound phrase)",
+        "prefix": "पुनः (indeclinable adverb, 'again')",
+        "root": "समावेश (सम् + आ + विश् + घञ्)"
+      }
+    }
+  },
+  "conceptual_analysis": "Under US patent law (35 U.S.C. § 121; 37 CFR § 1.142; MPEP § 821.04), when an examiner restricts an application to one elected invention, claims to nonelected inventions are withdrawn. Once all elected claims are in condition for allowance—not strictly post-allowance/post-issuance as Wiktionary's shorthand suggests—the examiner must reconsider restriction and rejoin nonelected claims that depend from or require all limitations of an allowable claim. Rejoined claims still undergo full examination under 37 CFR § 1.104 (35 U.S.C. §§ 101, 102, 103, 112), and withdrawing the restriction terminates § 121 safe-harbor protection against double patenting (In re Ziegler, 443 F.2d 1211). Because Indian patent law lacks this procedure (relying on s. 10(5) unity of invention and s. 16 divisional applications), no standardized Hindi term exists yet.",
+  "existing_usage": [
+    {
+      "term": "Rejoinder (US patent prosecution — English primary rule)",
+      "publication": "Manual of Patent Examining Procedure (MPEP), Ninth Ed., Rev. 01.2024, § 821.04 (Nov 2024)",
+      "author": "United States Patent and Trademark Office (USPTO, mirrored on BitLaw)",
+      "discipline": "US Patent Law",
+      "context": "'Rejoinder involves withdrawal of a restriction requirement between an allowable elected invention and a nonelected invention and examination of the formerly nonelected invention on the merits.'",
+      "usage_type": "Primary regulatory manual (English S4)",
+      "url": "https://www.bitlaw.com/source/mpep/821-04.html"
+    },
+    {
+      "term": "rejoinder (English dictionary entry)",
+      "publication": "English Wiktionary (edited Nov 19, 2026)",
+      "author": "Wiktionary contributors",
+      "discipline": "Lexicography / US Patent Law",
+      "context": "'(US patent law) A reinsertion, typically after the allowance of a patent application, of patent claims that had been withdrawn from examination under a restriction requirement.' (Note: slightly imprecise vs MPEP § 821.04 'in condition for allowance')",
+      "usage_type": "Secondary crowd-sourced dictionary (English S4)",
+      "url": "https://en.wiktionary.org/wiki/rejoinder"
+    },
+    {
+      "term": "rejoinder (Indian IP practice — S1 contrast)",
+      "publication": "बौद्धिक न्यायवृत्त (IP LEX, Aug 2026, Doc 842)",
+      "author": "Office of the Controller General of Patents, Designs & Trade Marks (IP India)",
+      "discipline": "Indian Intellectual Property Litigation",
+      "context": "'rejoinder by the appellant within one week thereafter' — confirms Indian patent/IP portals use 'rejoinder' exclusively for S1 reply pleadings, not S4 claim re-entry",
+      "usage_type": "Official Indian IP portal (contrastive evidence)",
+      "url": "https://ipindia.gov.in/resource/bouddhik-nyayavritt-ip-lex/docs/842"
+    },
+    {
+      "term": "rejoinder : उत्तर ; प्रत्युत्तर | re-entry : पुनः प्रवेश",
+      "publication": "Official Languages Wing Glossary PDF (Aug 2025)",
+      "author": "Legislative Department, Ministry of Law and Justice",
+      "discipline": "Statutory Legal Terminology",
+      "context": "Lists 'rejoinder' exclusively for S1/S2 reply senses and 're-entry' (s. 65A(e), T.P. Act) as 'पुनः प्रवेश'; confirms zero Hindi statutory equivalent for S4",
+      "usage_type": "Official Indian legal glossary (indexed excerpt)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508251865097049.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": "पुनः समावेश",
+    "proposal_status": "Proposed provisionally (no CSTT, statutory, dictionary, or academic Hindi equivalent attested for US patent-law rejoinder)"
+  },
+  "terminology_status": "PROPOSED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "United States Patent and Trademark Office (USPTO, mirrored on BitLaw)",
+      "title": "MPEP § 821.04 — Rejoinder (Rev. 01.2024, Nov 2024); §§ 821.04(a), 821.04(b)",
+      "url": "https://www.bitlaw.com/source/mpep/821-04.html",
+      "source_type": "Primary patent examination manual (mirror)",
+      "claim_supported": "Establishes authoritative definition, trigger ('in condition for allowance'), 37 CFR § 1.104 examination rule, In re Ziegler § 121 consequence, and uncountable syntactic usage",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "United States Patent and Trademark Office (USPTO)",
+      "title": "MPEP § 821 — Treatment of Claims Held To Be Drawn to Nonelected Inventions",
+      "url": "https://www.uspto.gov/web/offices/pac/mpep/s821.html",
+      "source_type": "Primary official government manual",
+      "claim_supported": "Confirms official USPTO heading '821.04-Rejoinder', 37 CFR § 1.142(b) withdrawal framework, and form paragraph 8.45",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "rejoinder — Wiktionary, the free dictionary (edited Nov 19, 2026)",
+      "url": "https://en.wiktionary.org/wiki/rejoinder",
+      "source_type": "Secondary crowd-sourced English dictionary",
+      "claim_supported": "Attests S4 US patent-law noun gloss (noting 'typically after the allowance' shorthand refined by MPEP § 821.04)",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Intellectual Property India (CGPDTM)",
+      "title": "बौद्धिक न्यायवृत्त (IP LEX, Aug 2026) & GI Application 1058",
+      "url": "https://ipindia.gov.in/resource/bouddhik-nyayavritt-ip-lex/docs/842",
+      "source_type": "Official Indian IP portal",
+      "claim_supported": "Confirms Indian IP portals use 'rejoinder' exclusively in S1 (reply pleading/affidavit), with no S4 claim-rejoinder attestation",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Legislative Department, Official Languages Wing",
+      "title": "Vidhi Shabdavali PDF (202508251865097049.pdf)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2025/08/202508251865097049.pdf",
+      "source_type": "Official Indian statutory glossary PDF",
+      "claim_supported": "Attests 'rejoinder : उत्तर ; प्रत्युत्तर' (S1/S2 only) and 're-entry : पुनः प्रवेश' (T.P. Act s. 65A(e))",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "पुनःस्थापन, प्रवेश, समावेश, दावा (headword audit)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-puna-sthaapan",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine Sanskrit noun पुनःस्थापन (संज्ञा, पुल्लिंग), definitions of प्रवेश/समावेश, and flags Hindwi's gender conflation on दावा (meaning-of-daavaa-1)",
+      "verification_status": "Verified (पुनःस्थापन opened live; प्रवेश/समावेश/दावा indexed snippets)"
+    },
+    {
+      "author_or_institution": "IIST / CSTT Biology Terminology & Hindi Wiktionary",
+      "title": "Glossary of Cell and Molecular Biology (IIST) & कृषि शब्दावली (Hindi Wiktionary)",
+      "url": "https://www.iist.ac.in/sites/default/files/2025-07/Cell%20and%20Molecular%20Biology.pdf",
+      "source_type": "Academic/scientific glossary PDF",
+      "claim_supported": "Verifies पुनर्योजन as standard equivalent of 'recombination', documenting false-friend collision risk in genetics patents",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Patenevo (Indian Patent Law Commentary)",
+      "title": "Divisional Patent Application in India: Section 16 Explained (June 2026)",
+      "url": "https://patenevo.in/divisional-patent-application-in-india-section-16-unity-of-invention-and-the-post-boehringer-and-syngenta-legal-landscape/",
+      "source_type": "Indian IP legal commentary",
+      "claim_supported": "Documents Section 16 of Patents Act, 1970 (divisional applications on lack of unity) contrasting Indian practice with US restriction/rejoinder",
+      "verification_status": "Verified (indexed snippet)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Entry ID reconciliation required: Deep Research report assigns HAT-031 (5 senses) whereas earlier notebook draft assigned HAT-016 (2 senses)",
+    "No CSTT, Legislative Department Vidhi Shabdavali, IP India, or Hindi dictionary equivalent exists for US patent-law rejoinder; expert panel review by Indian/US bilingual patent attorneys is required to approve or replace provisional 'पुनः समावेश'",
+    "Direct visual check of USPTO MPEP § 821.04 page (uspto.gov) alongside BitLaw mirror to verify exact latest revision number",
+    "Confirm whether any Hindi WIPO/PCT training manuals or translated IP treatises coin a dedicated equivalent for US rejoinder practice",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-21",
+      "change": "Initial research record synthesized from HAT-031 Deep Research report with independent live USPTO MPEP § 821.04 verification"
+    }
+  ],
+  "last_research_date": "2026-12-21",
+  "verification_status": "Draft"
+}
