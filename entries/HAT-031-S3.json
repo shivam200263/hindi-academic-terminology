@@ -1,0 +1,364 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-031",
+  "sense_id": "HAT-031-S3",
+  "english_term": "rejoinder",
+  "discipline": [
+    "Rhetoric",
+    "Literature",
+    "Communication Studies"
+  ],
+  "subdiscipline": [
+    "Literary Criticism",
+    "Pragmatics and Dialogue",
+    "Stylistics and Satire"
+  ],
+  "definition_english": "A quick, pointed, ironic, or witty verbal or written counter-remark responding to a question, taunt, review, or criticism.",
+  "definition_hindi": "किसी प्रश्न, ताने, समीक्षा अथवा आलोचना के उत्तर में दी जाने वाली त्वरित, पैनी, व्यंग्यात्मक या वाक्पटु मौखिक अथवा लिखित प्रति-टिप्पणी।",
+  "preferred_hindi_equivalent": "प्रत्युत्तर",
+  "alternative_hindi_equivalents": [
+    "तीखा जवाब",
+    "चुटीला जवाब",
+    "मुँहतोड़ जवाब"
+  ],
+  "english_lexical_cluster": [
+    "retort",
+    "riposte",
+    "comeback",
+    "repartee",
+    "quip",
+    "counter"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रत्युत्तर",
+    "तीखा जवाब",
+    "चुटीला जवाब",
+    "मुँहतोड़ जवाब",
+    "पलटवार",
+    "हाज़िरजवाबी"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रत्युत्तर",
+      "transliteration": "pratyuttar",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Directly attested for S3 on Shabdkosh ('a quick reply... especially a witty or critical one') and in literary/NCERT dialogue (e.g., ihga109.pdf)"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "तीखा जवाब",
+      "transliteration": "tīkhā javāb",
+      "relationship": "Contextual idiomatic equivalent (sharp/biting tone)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Not listed under 'rejoinder' in Shabdkosh/Hindwi; independently attested in NCERT (hhdv110.pdf) and Hindwi literary prose for sharp verbal replies"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "चुटीला जवाब",
+      "transliteration": "cuṭīlā javāb",
+      "relationship": "Contextual idiomatic equivalent (witty/stinging tone)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Not listed under 'rejoinder' in Shabdkosh/Hindwi; figurative rhetorical sense of चुटीला ('लगनेवाला/चुभनेवाला, वाक्प्रहार बड़ा चुटीला था') is attested in Hindi Shabdsagar"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "मुँहतोड़ जवाब",
+      "transliteration": "muṁhtoṛ javāb",
+      "relationship": "Contextual idiomatic equivalent (crushing/combative tone)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Listed under 'retort' (as मुंहतोड़ जवाब) in Shabdkosh, not 'rejoinder'; PIB pairs मुँहतोड़ जवाब with 'befitting reply/response'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "तीखा जवाब",
+      "difference": "प्रत्युत्तर is the formal, tone-neutral Sanskrit tatsama noun requiring modifiers (e.g., पैना/चुटीला/तीखा प्रत्युत्तर) to foreground wit or bite, whereas तीखा जवाब (Perso-Arabic जवाब + tadbhava तीखा) explicitly encodes sharpness or acerbic edge in everyday and literary dialogue."
+    },
+    {
+      "term_a": "चुटीला जवाब",
+      "term_b": "मुँहतोड़ जवाब",
+      "difference": "चुटीला जवाब foregrounds incisive, stinging wit (चुभनेवाला वाक्प्रहार per Hindi Shabdsagar), whereas मुँहतोड़ जवाब denotes a crushing, silencing, or combative counterblow closer to English 'retort' or 'befitting reply' (cf. PIB PRID=2324965/2324966)."
+    },
+    {
+      "term_a": "प्रत्युत्तर (S3)",
+      "term_b": "प्रत्युत्तर शपथ पत्र (S1)",
+      "difference": "In rhetoric and live dialogue (S3), प्रत्युत्तर denotes a swift, witty, or critical counter-remark, whereas प्रत्युत्तर शपथ पत्र is strictly a sworn courtroom rejoinder affidavit (S1) and produces a cross-sense error outside litigation."
+    },
+    {
+      "term_a": "rejoinder",
+      "term_b": "retort",
+      "difference": "Per Merriam-Webster, rejoinder can be a quick or clever reply to an argument, remark, or objection, whereas retort specifically reacts to a charge, criticism, or attack with a countercharge or counterattack (cf. Shabdkosh listing मुंहतोड़ जवाब under retort, not rejoinder)."
+    },
+    {
+      "term_a": "rejoinder",
+      "term_b": "riposte / repartee",
+      "difference": "Riposte extends fencing terminology to a rapid verbal counter-thrust (Shabdkosh: जवाबी प्रहार), and repartee denotes a sustained exchange of witty remarks (related to हाज़िरजवाबी / प्रत्युत्पन्नमति), whereas S3 rejoinder denotes a single quick, sharp, or witty counter-remark."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "पलटवार",
+      "difference": "पलटवार literally denotes a retaliatory counterattack by a defending side (Hindwi: प्रतिरक्षी दल द्वारा आक्रमण) extended figuratively to political/media rhetoric, whereas प्रत्युत्तर covers verbal/written counter-remarks without requiring an aggressive attack frame."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable noun ([formal] per Collins COBUILD and Cambridge; [usually singular] in Oxford Advanced American Dictionary), generalized from mid-15th-century Law French nominalized infinitive rejoindre (Latin iungere, PIE *yeug-) into educated rhetoric, satire, and criticism. Frequently co-occurs with evaluative adjectives ('sharp', 'witty', 'biting', 'incisive', 'wry', 'pithy', 'comic', 'stinging', 'smart-aleck rejoinder') and selects 'to'/'for' ('rejoinder to/for any question', Cambridge).",
+    "hindi": "The head equivalent प्रत्युत्तर is a Sanskrit tatsama masculine consonant-ending noun (प्रति- + उत्तर, yan sandhi; अकारान्त पुल्लिंग, oblique pl. प्रत्युत्तरों). In S3 it frequently pairs with evaluative adjectives (तीखा, चुटीला, पैना, व्यंग्यात्मक प्रत्युत्तर). Contextual idioms pair masculine Perso-Arabic जवाब (संज्ञा, पुल्लिंग per Hindwi) with inflectional ā-stem adjectives तीखा (f. तीखी) and चुटीला (f. चुटीली; printed चुटिली in Shabdsagar) or invariable compound adjective मुँहतोड़ (normalized with chandrabindu मुँह- vs Shabdkosh मुंहतोड़). Recipient persons take dative को (आलोचकों को तीखा जवाब दिया) and transitive light verbs (देना, लिखना, उछालना) trigger ergative ने in perfective clauses."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "rejoinder",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "register_label": "formal (COBUILD, Cambridge, Oxford)",
+      "inflections": [
+        "rejoinders",
+        "rejoinder's",
+        "rejoinders'"
+      ],
+      "collocations": [
+        "sharp rejoinder",
+        "witty rejoinder",
+        "biting rejoinder",
+        "incisive rejoinder",
+        "stinging rejoinder",
+        "pithy rejoinder"
+      ],
+      "syntactic_patterns": [
+        "draw/deliver/write a (sharp/witty) rejoinder to/for NP",
+        "rejoinder from NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रत्युत्तर",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक / जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग; जवाब in contextual phrases is also masculine पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct sg./pl. & oblique sg.: प्रत्युत्तर; oblique pl.: प्रत्युत्तरों); adjectives तीखा/चुटीला inflect for gender/number (m. sg. तीखा/चुटीला, f. तीखी/चुटीली), मुँहतोड़ invariable",
+      "postpositions": [
+        "का",
+        "के",
+        "की",
+        "पर",
+        "में",
+        "को (recipient)",
+        "की ओर से"
+      ],
+      "light_verbs": [
+        "देना",
+        "लिखना",
+        "जारी करना",
+        "उछालना"
+      ],
+      "ergative_ne_behavior": "takes_ne_with_transitive_light_verbs",
+      "morphology": {
+        "lexical_stratum": "Tatsama (alternatives combine Tadbhava/Hindi adjectives तीखा, चुटीला, मुँहतोड़ with Perso-Arabic जवाब)",
+        "prefix": "प्रति-",
+        "root": "उत्तर",
+        "sandhi": "यण संधि (प्रति + उत्तर = प्रत्युत्तर)"
+      }
+    }
+  },
+  "conceptual_analysis": "In rhetoric, satire, journalism, and live debate, S3 names a prompt, sharp, ironic, or witty verbal turn that counters a question, taunt, or criticism. Unlike S2 (calm, neutral, point-by-point follow-up) and S1 (formal legal pleading), S3 depends on pragmatic tone and immediacy—making Hindi lexical selection sensitive to register: formal prose prefers modified प्रत्युत्तर (चुटीला/पैना/तीखा प्रत्युत्तर), literary and journalistic dialogue naturally accepts तीखा जवाब or चुटीला जवाब, and crushing political/polemical counter-punches lean toward मुँहतोड़ जवाब (though closer to retort/befitting reply).",
+  "existing_usage": [
+    {
+      "term": "प्रत्युत्तर (masc)",
+      "publication": "Shabdkosh English-Hindi Dictionary",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / Rhetoric",
+      "context": "Defines S3 as 'a quick reply to a question or remark (especially a witty or critical one)' with example 'it brought a sharp rejoinder from the teacher' (note: shared WordNet synset with retort and riposte; does not list तीखा/चुटीला/मुँहतोड़ जवाब under rejoinder)",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi"
+    },
+    {
+      "term": "लक्ष्मण के प्रत्युत्तर",
+      "publication": "आरोह / अंतरा (NCERT Hindi Textbook: तुलसीदास, ihga109.pdf)",
+      "author": "NCERT",
+      "discipline": "Hindi Literature",
+      "context": "Satirical/taunting dialogue context pairing 'व्यंग्य वचनों से देते हैं' with 'लक्ष्मण के प्रत्युत्तर पर चिंता, गर्व, हँसी...'",
+      "usage_type": "Academic school textbook usage",
+      "url": "https://ncert.nic.in/textbook/pdf/ihga109.pdf"
+    },
+    {
+      "term": "तीखा जवाब दिया",
+      "publication": "दूर्वा (NCERT Hindi Textbook, पाठ 10: बस की सैर, p. 68, Reprint 2024–25)",
+      "author": "NCERT",
+      "discipline": "Hindi Literature / Education",
+      "context": "“हाँ, मैं अकेली जा रही हूँ। मेरे पास मेरा टिकट है।” उसने अकड़ कर तीखा जवाब दिया।",
+      "usage_type": "Academic school textbook usage (monolingual Hindi idiom)",
+      "url": "https://ncert.nic.in/textbook/pdf/hhdv110.pdf"
+    },
+    {
+      "term": "तीखा जवाब दिया था",
+      "publication": "टिकट-अलबम (Story by Sundara Ramaswamy)",
+      "author": "Hindwi",
+      "discipline": "Hindi Fiction",
+      "context": "'घमंडी कहीं का', राजप्पा बड़बड़ाया था। फिर उसने तीखा जवाब दिया था...",
+      "usage_type": "Literary Hindi usage",
+      "url": "https://www.hindwi.org/story/tikat-albam-sundara-ramaswamy-story"
+    },
+    {
+      "term": "चुटीला (figurative rhetorical sense)",
+      "publication": "हिंदी शब्दसागर (via Hindi Wiktionary)",
+      "author": "नागरीप्रचारिणी सभा",
+      "discipline": "Historical Lexicography",
+      "context": "'२. लगनेवाला । चुभनेवाला । जैसे,—उनका वाक्प्रहार बड़ा चुटीला था ।'",
+      "usage_type": "Classical Hindi dictionary attestation",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%9A%E0%A5%81%E0%A4%9F%E0%A5%80%E0%A4%B2%E0%A4%BE"
+    },
+    {
+      "term": "मुँहतोड़ जवाब देंगे (paired English: 'give a befitting reply / response')",
+      "publication": "PIB Press Release PRID=2324966 (Hindi) & PRID=2324965 (English), 18 Oct 2026",
+      "author": "Press Information Bureau, Ministry of Home Affairs",
+      "discipline": "Political Rhetoric",
+      "context": "Demonstrates combative political register: Hindi 'प्रदेशवासी इसका मुँहतोड़ जवाब देंगे' pairs with English 'befitting reply/response', not 'rejoinder'",
+      "usage_type": "Bilingual official press audit (tone/scope caveat)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324965&reg=3&lang=1"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "rejoinder; retort; riposte - Meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies S3 English definition, teacher example, प्रत्युत्तर (masc.), and shows मुंहतोड़ जवाब listed under retort (not rejoinder) and जवाबी प्रहार under riposte",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Collins English Dictionary",
+      "title": "REJOINDER definition and meaning (COBUILD & Collins)",
+      "url": "https://www.collinsdictionary.com/dictionary/english/rejoinder",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms '[formal]' label and quick/witty/critical S3 definition plus literary example sentences ('clever rejoinder', 'pithy rejoinder')",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Cambridge Dictionary",
+      "title": "REJOINDER | English meaning",
+      "url": "https://dictionary.cambridge.org/dictionary/english/rejoinder",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms '[ C ] formal', 'quick and often angry or humorous answer', and 'rejoinder to/for' preposition pattern",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Oxford Advanced American Dictionary",
+      "title": "rejoinder noun",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/rejoinder",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms '[usually singular] (formal)' label, quick/critical/amusing sense, and synonym 'retort'",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "Rejoinder Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/rejoinder",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Verifies Synonym Chooser contrast between 'rejoinder' and 'retort' plus recent critical/comic S3 citations",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "WordReference",
+      "title": "rejoinder - WordReference.com Dictionary of English",
+      "url": "https://www.wordreference.com/definition/rejoinder",
+      "source_type": "English dictionary & cross-reference",
+      "claim_supported": "Confirms 'clever rejoinder' usage and cross-references 'comeback, retort, touché'",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "नागरीप्रचारिणी सभा (via Hindi Wiktionary)",
+      "title": "चुटीला - विक्षनरी (हिंदी शब्दसागर)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%9A%E0%A5%81%E0%A4%9F%E0%A5%80%E0%A4%B2%E0%A4%BE",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Corrects PDF omission by verifying figurative rhetorical sense 'लगनेवाला । चुभनेवाला । जैसे,—उनका वाक्प्रहार बड़ा चुटीला था ।'",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "चुटीला, तीखा, मुँहतोड़, जवाब, हाजिरजवाब, पलटवार & टिकट-अलबम",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-munhtod",
+      "source_type": "Monolingual Hindi dictionary & literary portal",
+      "claim_supported": "Verifies POS/definitions for तीखा, चुटीला (omitting figurative rhetorical sense), मुँहतोड़, जवाब (masc.), पलटवार, and literary तीखा जवाब",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "दूर्वा, पाठ 10: बस की सैर (hhdv110.pdf, p. 68, Reprint 2024–25) & तुलसीदास (ihga109.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/hhdv110.pdf",
+      "source_type": "Official school textbook PDFs",
+      "claim_supported": "Attests 'तीखा जवाब दिया' in dialogue (hhdv110.pdf) and 'लक्ष्मण के प्रत्युत्तर' in satirical/taunting verse context (ihga109.pdf)",
+      "verification_status": "Verified (hhdv110.pdf opened live; ihga109.pdf indexed snippet)"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Ministry of Home Affairs",
+      "title": "PRID=2324965 (English) & PRID=2324966 (Hindi), 18 Oct 2026",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2324965&reg=3&lang=1",
+      "source_type": "Bilingual official press release pair",
+      "claim_supported": "Documents that 'मुँहतोड़ जवाब देंगे' maps to English 'befitting reply/response' rather than witty 'rejoinder'",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "CSTT & Shabd Portal check (no standalone entry retrieved)",
+      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
+      "source_type": "Official CSTT glossary PDF (mirror)",
+      "claim_supported": "No standalone rhetorical S3 entry retrieved on cstt.education.gov.in or shabd.education.gov.in; 2016 PDF OCR remains garbled",
+      "verification_status": "Partially verified (headword only)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Entry ID reconciliation required: Deep Research report assigns HAT-031 (5 senses) whereas earlier notebook draft assigned HAT-016 (2 senses)",
+    "CSTT verification: no standalone S3 rhetorical entry verified on cstt.education.gov.in or shabd.education.gov.in",
+    "Corpus frequency and register distribution comparing प्रत्युत्तर, तीखा जवाब, चुटीला जवाब, and मुँहतोड़ जवाब across Hindi literary criticism, journalism, and dialogue",
+    "Standardization decision on whether मुँहतोड़ जवाब belongs strictly under 'retort' rather than 'rejoinder'",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-21",
+      "change": "Initial research record synthesized from HAT-031 Deep Research report with independent live verification and audit of prior HAT-016-S2 draft"
+    }
+  ],
+  "last_research_date": "2026-12-21",
+  "verification_status": "Draft"
+}
