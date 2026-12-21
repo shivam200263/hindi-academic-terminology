@@ -1,0 +1,414 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-031",
+  "sense_id": "HAT-031-S2",
+  "english_term": "rejoinder",
+  "discipline": [
+    "Public Administration",
+    "Communication Studies",
+    "General Academic"
+  ],
+  "subdiscipline": [
+    "Official Correspondence",
+    "Media Relations and Public Clarification",
+    "Academic Publishing and Discourse"
+  ],
+  "definition_english": "A neutral subsequent statement, letter, objection-response, or analytical reply addressing a preceding reply, claim, report, or communication, without necessarily carrying wit or sharpness.",
+  "definition_hindi": "किसी पूर्ववर्ती उत्तर, दावे, रिपोर्ट अथवा संवाद के संदर्भ में बिना अनिवार्य रूप से वाक्चातुर्य या तीखेपन के दिया जाने वाला एक तटस्थ अनुवर्ती कथन, पत्र, आपत्ति-समाधान या विश्लेषणात्मक उत्तर।",
+  "preferred_hindi_equivalent": "प्रत्युत्तर",
+  "alternative_hindi_equivalents": [
+    "उत्तर",
+    "जवाब",
+    "प्रतिउत्तर"
+  ],
+  "english_lexical_cluster": [
+    "reply",
+    "response",
+    "answer",
+    "counterreply",
+    "follow-up",
+    "rebuttal"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रत्युत्तर",
+    "उत्तर",
+    "जवाब",
+    "उत्तर-प्रत्युत्तर",
+    "प्रतिक्रिया",
+    "प्रतिउत्तर"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रत्युत्तर",
+      "transliteration": "pratyuttar",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested across PIB, Lok Sabha, NCERT Naveen Shabdawali, IGNOU eGyanKosh, e-PG Pathshala, Hindwi, Shabdkosh, and Hindi Shabdsagar (note: Hindi official prose also uses it for English 'response')"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "उत्तर",
+      "transliteration": "uttar",
+      "relationship": "Hypernymic / general alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi bilingual and Shabdkosh; broader than 'rejoinder' because it covers primary answers as well as follow-on replies"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "जवाब",
+      "transliteration": "javāb",
+      "relationship": "General register alternative (Perso-Arabic)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi bilingual and monolingual; accessible in general/journalistic prose but underspecified for sequential follow-on replies"
+    },
+    {
+      "english_term": "rejoinder",
+      "hindi_equivalent": "प्रतिउत्तर",
+      "transliteration": "pratiuttar",
+      "relationship": "Orthographic variant (non-sandhi)",
+      "semantic_accuracy": "High",
+      "usage_status": "Cross-referenced to प्रत्युत्तर in Hindi Shabdsagar Vol. 6 (DJVU 438); non-standard relative to sandhi-fused प्रत्युत्तर"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "उत्तर",
+      "difference": "उत्तर denotes any primary answer or reply to a question or statement, whereas प्रत्युत्तर explicitly marks a follow-on reply addressing a prior reply, claim, or report (जवाब का जवाब)."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "जवाब",
+      "difference": "प्रत्युत्तर is the formal Sanskrit tatsama equivalent suited to academic, parliamentary, and official correspondence, whereas जवाब is a general Perso-Arabic word covering ordinary answers and tit-for-tat reactions."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "प्रतिउत्तर",
+      "difference": "Both combine प्रति- and उत्तर, but प्रत्युत्तर applies Sanskrit yan sandhi and is the standard dictionary and institutional form, whereas प्रतिउत्तर is a non-sandhi cross-reference in Hindi Shabdsagar Vol. 6 (DJVU 438)."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "उत्तर-प्रत्युत्तर",
+      "difference": "प्रत्युत्तर refers to a single subsequent reply (countable noun), whereas उत्तर-प्रत्युत्तर (attested in Hindwi and e-PG Pathshala HND_P5_M35) refers to a sustained dialectical exchange or conversational turn-taking."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "तीखा / चुटीला जवाब",
+      "difference": "प्रत्युत्तर stays tone-neutral and covers measured official or scholarly follow-ups (S2), whereas तीखा/चुटीला जवाब encodes sharp edge or wit (S3) and distorts neutral analytical discourse."
+    },
+    {
+      "term_a": "प्रत्युत्तर",
+      "term_b": "प्रत्युत्तर शपथ पत्र",
+      "difference": "प्रत्युत्तर serves unsworn official, media, and scholarly replies (S2), whereas प्रत्युत्तर शपथ पत्र denotes a sworn courtroom rejoinder affidavit in judicial proceedings (S1)."
+    },
+    {
+      "term_a": "rejoinder",
+      "term_b": "response",
+      "difference": "English 'response' spans verbal, written, and non-verbal reactions (matching PIB's 'Responding to a tweet' and Lok Sabha's 'in response to'), whereas S2 'rejoinder' specifically denotes a verbal or written reply following a prior reply, article, or claim; Hindi प्रत्युत्तर covers both."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable noun generalized from mid-15th-century Law French nominalized infinitive rejoindre (Latin iungere, PIE *yeug-) into educated administrative, journalistic, and academic prose ('an answer to a reply; a reply', Merriam-Webster & American Heritage/Random House). Pluralizes regularly ('rejoinders'; possessives 'rejoinder's', 'rejoinders'') and occurs neutrally in phrases such as 'publish a rejoinder', 'official rejoinder to a news item', and 'scholarly rejoinder to comments'. Distinct from British/COBUILD emphasis on witty retorts (S3).",
+    "hindi": "Sanskrit tatsama masculine noun प्रत्युत्तर (प्रति- 'against, back, matching' + उत्तर 'reply', fused by yan sandhi i + u -> yu). Consonant-ending (अकारान्त पुल्लिंग): invariable in direct singular/plural and oblique singular (प्रत्युत्तर), with regular oblique plural प्रत्युत्तरों. In official and academic Hindi, English 'rejoinder to X' maps idiomatically to 'X का प्रत्युत्तर' (e.g., तर्कों का प्रत्युत्तर) or 'X के प्रत्युत्तर में' (e.g., रिपोर्ट/आरोपों/ट्वीट के प्रत्युत्तर में), avoiding awkward 'X को प्रत्युत्तर'. Hindi प्रत्युत्तर exhibits wider functional coverage than English rejoinder, translating English 'response'/'responding to' in PIB and Lok Sabha releases as well as situational responses in IGNOU (संघर्ष के प्रत्युत्तर में)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "rejoinder",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "rejoinders",
+        "rejoinder's",
+        "rejoinders'"
+      ],
+      "syntactic_patterns": [
+        "issue/publish/send a rejoinder to NP",
+        "rejoinder on NP (Indian official press usage)",
+        "rejoinder from NP"
+      ]
+    },
+    "hindi": {
+      "lemma": "प्रत्युत्तर",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक / जातिवाचक संज्ञा",
+      "gender": "masculine (पुल्लिंग)",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अकारान्त पुल्लिंग (direct sg./pl. & oblique sg.: प्रत्युत्तर; oblique pl.: प्रत्युत्तरों)",
+      "postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "पर",
+        "के लिए",
+        "के प्रत्युत्तर में",
+        "की ओर से"
+      ],
+      "light_verbs": [
+        "देना",
+        "भेजना",
+        "जारी करना",
+        "प्रस्तुत करना",
+        "प्रकाशित करना"
+      ],
+      "ergative_ne_behavior": "takes_ne_with_transitive_light_verbs",
+      "morphology": {
+        "lexical_stratum": "Tatsama",
+        "prefix": "प्रति-",
+        "root": "उत्तर",
+        "sandhi": "यण संधि (प्रति + उत्तर = प्रत्युत्तर)"
+      }
+    }
+  },
+  "conceptual_analysis": "In general educated, administrative, journalistic, and scholarly communication, S2 captures a calm, substantive, or official reply directed back at a prior statement, report, review, letter, or claim—such as government press clarifications on news reports (PIB) or peer-reviewed academic exchanges (NCERT Indian Educational Review, IGNOU). Translators must separate this tone-neutral S2 reply both from formal courtroom pleadings (S1, प्रत्युत्तर शपथ पत्र) and from witty, ironic, or biting retorts (S3, तीखा/चुटीला जवाब), while noting that Hindi प्रत्युत्तर also stretches to cover non-verbal or generic English 'response' in Indian institutional prose.",
+  "existing_usage": [
+    {
+      "term": "Rejoinder (official press clarification — English S2)",
+      "publication": "PIB Press Release (PRID=2222656, 03 Feb 2026) & PRID=2128730 (14 May 2025)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Communication",
+      "context": "'Rejoinder on News Item relating to purported malfunction...' and 'Rejoinder regarding Cartoon Published in The Times of India'",
+      "usage_type": "Official government press usage (English S2)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222656&reg=3&lang=1"
+    },
+    {
+      "term": "इसके प्रत्युत्तर में",
+      "publication": "PIB Hindi Press Release (PRID=2320419, 07 Oct 2026)",
+      "author": "Press Information Bureau / Ministry of Social Justice & Empowerment",
+      "discipline": "Public Administration",
+      "context": "Used for DFS's formal directive responding to NCSC Secretary's official letter: 'इसके प्रत्युत्तर में, वित्तीय सेवा विभाग ने 5 अक्टूबर, 2026 को... निर्देश जारी किए।'",
+      "usage_type": "Official government Hindi usage (non-paired English check pending)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320419"
+    },
+    {
+      "term": "ट्वीट के प्रत्युत्तर में (paired English: 'Responding to a tweet')",
+      "publication": "PIB Hindi PRID=1899394 (15 Feb 2023) vs English PRID=1899373",
+      "author": "Prime Minister's Office / Press Information Bureau",
+      "discipline": "Public Communication",
+      "context": "Illustrates broader Hindi scope: Hindi 'नितिन कामथ के ट्वीट के प्रत्युत्तर में' pairs with English 'Responding to a tweet', not 'rejoinder'",
+      "usage_type": "Bilingual parallel audit (scope caveat)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1899394"
+    },
+    {
+      "term": "आरोपों के प्रत्युत्तर में (paired English: 'in response to allegations')",
+      "publication": "Lok Sabha Unstarred Question No. 3242 (16 Dec 2024)",
+      "author": "Ministry of Finance / Lok Sabha Secretariat",
+      "discipline": "Parliamentary Discourse",
+      "context": "Hindi question reads 'आरोपों के प्रत्युत्तर में सरकार द्वारा क्या कार्रवाई की गई है' while paired English annex reads 'in response to allegations'",
+      "usage_type": "Bilingual parliamentary audit (scope caveat)",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AU3242_r897ag.pdf?source=lsapps"
+    },
+    {
+      "term": "उत्तर-प्रत्युत्तर / तर्कों का प्रत्युत्तर",
+      "publication": "e-PG Pathshala Hindi Linguistics (P5 M35) & Literature (P12 M15)",
+      "author": "INFLIBNET / MHRD (University Curriculum)",
+      "discipline": "Linguistics / Literary Criticism",
+      "context": "Academic modules attest 'उत्तर-प्रत्युत्तर' for conversational turn-taking and 'तर्कों का प्रत्युत्तर' for scholarly refutation of arguments",
+      "usage_type": "University Hindi courseware",
+      "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000018HI/P001757/M026132/ET/1515145196HND_P5_M35_ProktiEvamPathVishleshan.pdf"
+    },
+    {
+      "term": "भारतीय बुद्धिजीवियों के प्रत्युत्तर / publish this rejoinder",
+      "publication": "IGNOU eGyanKosh (Unit-1.pdf; Block-4.pdf Office Reports; BPSM-162 Block-1.pdf)",
+      "author": "Indira Gandhi National Open University",
+      "discipline": "Sociology / Communication / Political Science",
+      "context": "Attests Hindi academic 'भारतीय बुद्धिजीवियों के प्रत्युत्तर और प्रतिक्रियाएँ' and English S2 'request you to publish this rejoinder' and 'Functionalism in Politics: A Rejoinder [with A Reply]'",
+      "usage_type": "University OER usage",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124748/1/Unit-1.pdf"
+    },
+    {
+      "term": "प्रत्युत्तर, जवाब, उत्तर",
+      "publication": "Hindwi English-Hindi Dictionary (Beta) & Hindwi Monolingual",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Lexicography",
+      "context": "Lists noun senses 'जवाब, उत्तर' alongside '(क़ानून) प्रत्युत्तर'; monolingual pages confirm masculine gender for all three",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-rejoinder"
+    },
+    {
+      "term": "प्रत्युत्तर (संज्ञा पुं॰)",
+      "publication": "हिंदी शब्दसागर भाग 6 (DJVU 462) & Hindi Wiktionary",
+      "author": "नागरीप्रचारिणी सभा (via Hindi Wikisource)",
+      "discipline": "Historical Lexicography",
+      "context": "'उत्तर मिलने पर दिया हुआ उत्तर । जवाब का जवाब ।'; Wiktionary example: 'उसने मेरे प्रश्न का स्पष्ट प्रत्युत्तर दिया।'",
+      "usage_type": "Classical Hindi dictionary",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_6.djvu/%E0%A5%AA%E0%A5%AC%E0%A5%A8"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT, mirrored on LPAI/MHA)",
+      "title": "Glossary of Administrative Terms (English-Hindi), 2016",
+      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
+      "source_type": "Official CSTT glossary PDF (mirror)",
+      "claim_supported": "Headword 'rejoinder' appears before 'rejuvenation', though Hindi equivalent could not be extracted due to garbled OCR",
+      "verification_status": "Partially verified (headword only)"
+    },
+    {
+      "author_or_institution": "NCERT Hindi Cell",
+      "title": "परिशिष्ट के रूप में सामान्य शब्दावली (Naveen Shabdawali, p. 10)",
+      "url": "https://ncert.nic.in/cells/hc/pdf/naveen%20shabdawali.pdf",
+      "source_type": "Official educational glossary PDF",
+      "claim_supported": "Maps 'Rejoinder — प्रत्युत्तर' (p. 10 via search index; direct browse returned pp. 1–7)",
+      "verification_status": "Partially verified"
+    },
+    {
+      "author_or_institution": "NCERT",
+      "title": "Indian Educational Review, Vol. 40, No. 2 (July 2004)",
+      "url": "https://ncert.nic.in/pdf/publication/journalsandperiodicals/indianeducationalreview/IER_July_2004.pdf",
+      "source_type": "Official educational journal (English S2)",
+      "claim_supported": "Attests academic English S2 usage: 'Rejoinder to Lewis's reinterpretation of parental firm control effects'",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "PRID=2222656 (03 Feb 2026) & PRID=2128730 (14 May 2025)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2222656&reg=3&lang=1",
+      "source_type": "Official government press release (English S2)",
+      "claim_supported": "Attests official government English S2 'Rejoinder' for clarifications to news reports and cartoons",
+      "verification_status": "Verified (indexed snippet)"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "PRID=2320419 (07 Oct 2026)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2320419",
+      "source_type": "Official government press release (Hindi)",
+      "claim_supported": "Attests 'इसके प्रत्युत्तर में' for official inter-departmental action replying to a commission letter",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Prime Minister's Office / PIB",
+      "title": "PRID=1899394 (Hindi) & PRID=1899373 (English), 15 Feb 2023",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1899394",
+      "source_type": "Bilingual official press release pair",
+      "claim_supported": "Documents scope caveat: Hindi 'ट्वीट के प्रत्युत्तर में' pairs with English 'Responding to a tweet' rather than 'rejoinder'",
+      "verification_status": "Verified (Hindi opened live; English via search index)"
+    },
+    {
+      "author_or_institution": "Lok Sabha Secretariat (Digital Sansad)",
+      "title": "Unstarred Question No. 3242 (16 Dec 2024, Hindi & English Annex)",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/qhindi/183/AU3242_r897ag.pdf?source=lsapps",
+      "source_type": "Official parliamentary question (bilingual pair)",
+      "claim_supported": "Corrects 'Isapps' typo in PDF; verifies Hindi 'आरोपों के प्रत्युत्तर में' paired with English 'in response to allegations'",
+      "verification_status": "Verified (Hindi opened live; English via search index)"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "Unit-1.pdf (भारत में समाजशास्त्र); Block-4.pdf (Office Reports); BPSM-162 Block-1.pdf; Handle 77651",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124748/1/Unit-1.pdf",
+      "source_type": "University open educational resources",
+      "claim_supported": "Attests Hindi academic 'भारतीय बुद्धिजीवियों के प्रत्युत्तर', broader situational 'संघर्ष के प्रत्युत्तर में', and English S2 'publish this rejoinder' / 'A Rejoinder [with A Reply]'",
+      "verification_status": "Verified (indexed snippets)"
+    },
+    {
+      "author_or_institution": "e-PG Pathshala (INFLIBNET)",
+      "title": "HND P5 M35 (प्रोक्ति एवं पाठ) & HND P12 M15 (सरहपा 2)",
+      "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000018HI/P001757/M026132/ET/1515145196HND_P5_M35_ProktiEvamPathVishleshan.pdf",
+      "source_type": "University postgraduate courseware",
+      "claim_supported": "Attests 'उत्तर-प्रत्युत्तर' (conversational turn-taking; pp. 1–3 opened live, snippet for target phrase) and 'तर्कों का प्रत्युत्तर' (scholarly argument response)",
+      "verification_status": "Verified (indexed snippets & partial PDF open)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्रत्युत्तर, उत्तर, जवाब, उत्तर-प्रत्युत्तर & Bilingual rejoinder (Beta)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pratyuttar",
+      "source_type": "Monolingual & bilingual Hindi dictionaries",
+      "claim_supported": "Confirms masculine gender (संज्ञा, पुल्लिंग) for प्रत्युत्तर, उत्तर, and जवाब, plus Hindwi definition of उत्तर-प्रत्युत्तर",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "rejoinder - Meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/rejoinder/rejoinder-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Lists उत्तर, प्रत्युत्तर (masc.), and flags corrupted MT phrasal matches to exclude from NLP datasets",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "नागरीप्रचारिणी सभा (via Hindi Wikisource)",
+      "title": "हिंदी शब्दसागर भाग 6 (DJVU 462 & 438)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_6.djvu/%E0%A5%AA%E0%A5%AC%E0%A5%A8",
+      "source_type": "Historical Hindi dictionary scan",
+      "claim_supported": "Confirms 'उत्तर मिलने पर दिया हुआ उत्तर । जवाब का जवाब ।' and cross-references प्रतिउत्तर on DJVU 438",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary",
+      "title": "प्रत्युत्तर - विक्षनरी",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0",
+      "source_type": "Wiki dictionary",
+      "claim_supported": "Provides example 'उसने मेरे प्रश्न का स्पष्ट प्रत्युत्तर दिया।' and reproduces Hindi Shabdsagar definition",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "Rejoinder Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/rejoinder",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Verifies neutral S2 sense ('2 : reply; specifically : an answer to a reply')",
+      "verification_status": "Verified (opened live)"
+    },
+    {
+      "author_or_institution": "Collins English Dictionary / Dictionary.com",
+      "title": "rejoinder (COBUILD, Collins, Webster's New World & Random House)",
+      "url": "https://www.collinsdictionary.com/dictionary/english/rejoinder",
+      "source_type": "Monolingual English dictionaries",
+      "claim_supported": "Confirms neutral American S2 sense vs British/COBUILD formal rhetorical S3 framing and '[formal]' register label",
+      "verification_status": "Verified (opened live)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Entry ID reconciliation required: Deep Research report assigns HAT-031 (5 senses) whereas earlier notebook draft assigned HAT-016 (2 senses)",
+    "CSTT verification: manually inspect scanned 'rejoinder' entry in CSTT Glossary of Administrative Terms (2016) and perform live lookup on shabd.education.gov.in",
+    "Paired Hindi check for English PIB 'Rejoinder' releases (PRID=2222656, PRID=2128730) to confirm whether official Hindi editions use प्रत्युत्तर, खंडन, or जवाब",
+    "Full direct PDF inspection of page 10 of NCERT Naveen Shabdawali",
+    "Academic corpus frequency comparison across प्रत्युत्तर, उत्तर, जवाब, and प्रतिउत्तर in aligned official and scholarly prose",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-21",
+      "change": "Initial research record synthesized from HAT-031 Deep Research report with independent live verification"
+    }
+  ],
+  "last_research_date": "2026-12-21",
+  "verification_status": "Draft"
+}
