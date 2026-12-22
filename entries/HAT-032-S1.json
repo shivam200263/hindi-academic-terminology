@@ -1,0 +1,344 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-032",
+  "sense_id": "HAT-032-S1",
+  "english_term": "corrigendum",
+  "discipline": [
+    "Publishing",
+    "Scholarly Editing"
+  ],
+  "subdiscipline": [
+    "Copyediting",
+    "Scholarly Communication",
+    "Academic Publishing",
+    "Textual Criticism"
+  ],
+  "definition_english": "A discrete typographical, factual, textual, or substantive error discovered in a published book, report, or scholarly article after release that requires rectification, often conventionally attributed to the author rather than the publisher's production process.",
+  "definition_hindi": "किसी प्रकाशित पुस्तक, प्रतिवेदन या शोध-लेख के जारी होने के पश्चात् उसमें पाई गई कोई विशिष्ट मुद्रणगत, तथ्यात्मक, पाठगत या विषयगत अशुद्धि, जिसका सुधार आवश्यक हो और जिसे प्रकाशन परंपरा में प्रायः प्रकाशक की उत्पादन-प्रक्रिया के बजाय लेखक से हुई भूल माना जाता है।",
+  "preferred_hindi_equivalent": "अशुद्धि",
+  "alternative_hindi_equivalents": [
+    "त्रुटि",
+    "भूल",
+    "चूक"
+  ],
+  "english_lexical_cluster": [
+    "erratum",
+    "misprint",
+    "typo",
+    "typographical error",
+    "factual error",
+    "textual error"
+  ],
+  "hindi_lexical_cluster": [
+    "त्रुटि",
+    "भूल",
+    "चूक",
+    "मुद्रण-अशुद्धि",
+    "तथ्यात्मक त्रुटि",
+    "दोष"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "अशुद्धि",
+      "transliteration": "aśuddhi",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (context-disambiguated; lacks inherent author-attribution or gerundive obligation)",
+      "usage_status": "Monolingually established for textual/printing errors; direct EN-HI S1 mapping unverified"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "त्रुटि",
+      "transliteration": "truṭi",
+      "relationship": "Alternative",
+      "semantic_accuracy": "High (especially for factual, numerical, and proofreading errors)",
+      "usage_status": "Attested in academic, judicial, and government Hindi for textual/factual errors"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "भूल",
+      "transliteration": "bhūla",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Moderate (broader, slightly less formal oversight or mistake)",
+      "usage_status": "Attested in dictionaries and editorial reviews (e.g., प्रूफ संबंधी भूलें)"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "चूक",
+      "transliteration": "cūka",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Moderate (emphasizes inadvertence or omission)",
+      "usage_status": "Listed as synonym of त्रुटि and भूल in Hindwi"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धिपत्र",
+      "transliteration": "śuddhipatra",
+      "relationship": "Incorrect for this sense (cross-sense S2/S3)",
+      "semantic_accuracy": "Low for S1 (designates the correcting notice/sheet, never the raw error)",
+      "usage_status": "Established for S2/S3 only; avoid when translating S1"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "corrigendum (S1)",
+      "term_b": "corrigendum (S2/S3)",
+      "difference": "English exhibits regular metonymy: S1 names the discrete error awaiting correction inside the published text, whereas S2 and S3 name the separate slip, list, or formal notice supplying the correction."
+    },
+    {
+      "term_a": "corrigendum (S1)",
+      "term_b": "erratum",
+      "difference": "In scholarly publishing policies (e.g., Elsevier), corrigendum denotes an author-introduced error in the accepted manuscript while erratum denotes a publisher-introduced production or typesetting error; dictionaries such as Merriam-Webster and Shabdkosh frequently blur or merge the two."
+    },
+    {
+      "term_a": "अशुद्धि",
+      "term_b": "शुद्धिपत्र",
+      "difference": "अशुद्धि (feminine) designates the erroneous textual item itself (S1), whereas शुद्धिपत्र (masculine) designates the correcting document announcing the fix (S2/S3); Hindi never merges the two into one noun."
+    },
+    {
+      "term_a": "अशुद्धि",
+      "term_b": "त्रुटि",
+      "difference": "अशुद्धि centers on incorrectness in form, spelling, or text (also carrying a non-editorial sense of impurity), while त्रुटि emphasizes deficiency, omission, or factual/logical inaccuracy; both overlap extensively in Hindi editing prose."
+    },
+    {
+      "term_a": "अशुद्धि",
+      "term_b": "भूल",
+      "difference": "अशुद्धि is formal and standard in grammar, typography, and editorial diagnostics; भूल is broader and slightly more general-register, encompassing carelessness, oversight, and inadvertent slips."
+    },
+    {
+      "term_a": "अशुद्धि",
+      "term_b": "अशुद्धिपत्र",
+      "difference": "अशुद्धि names the raw error (S1), whereas अशुद्धिपत्र is a rare unverified compound imitating an errata sheet and lacks a full Hindwi entry or inspected official .gov.in headings."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Unadapted borrowing from Latin corrigendum (nominative neuter singular of corrigendus, the future passive participle/gerundive of corrigere 'to straighten, correct', from assimilated com- + regere 'to lead straight'). Classical grammar treats it strictly as a gerundive ('that which is to be corrected'), although Dictionary.com mislabels it a 'neuter gerund'. First-attestation dates vary by inclusion criteria: 1718 (Etymonline), 1823 (Merriam-Webster), and 1840s / a1850 A. Judson (OED). Singular corrigendum; standard plural corrigenda. Metonymy links S1 (the error) to S2/S3 (the correction slip or notice).",
+    "hindi": "अशुद्धि (aśuddhi) is a Sanskrit tatsama abstract noun formed from the negative prefix a- + śuddhi (√śudh + -ti, 'purity, correctness'), yielding 'impurity, incorrectness, error'. Nearby alternatives include त्रुटि (tatsama feminine noun, 'shortcoming, omission, lapse, error'), भूल (tadbhava feminine noun from भूलना, 'oversight, mistake'), and चूक (tadbhava feminine noun, 'inadvertent lapse, omission'). Hindi has no single-word noun that fuses the Latin gerundive sense ('requiring correction') with author-vs-publisher attribution; modifiers such as मुद्रणगत, तथ्यात्मक, or लेखकीय and relative clauses supply that precision. Its general sense of ritual/physical impurity (अपवित्रता, अशौच) is filtered out by publishing context."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindwi, Hindi Wiktionary (Hindi Shabdsagar extracts), Merriam-Webster, Cambridge, Etymonline, and OED",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable",
+      "number_forms": {
+        "singular": "corrigendum",
+        "plural": "corrigenda"
+      },
+      "pronunciation_uk": "/ˌkɒ.rɪˈdʒen.dəm/",
+      "pronunciation_us": "/ˌkɔːr.əˈdʒen.dəm/",
+      "register": "formal; specialized (publishing and scholarly editing)",
+      "typical_prepositions": [
+        "in a text/book/article",
+        "corrigendum to"
+      ],
+      "etymology_source": "Latin corrigendum, neuter singular gerundive of corrigere"
+    },
+    "hindi": {
+      "part_of_speech": "noun (संज्ञा)",
+      "gender": "feminine (स्त्रीलिंग)",
+      "declension_class": "i-ending feminine (इकारान्त स्त्रीलिंग)",
+      "number_forms": {
+        "direct_singular": "अशुद्धि",
+        "direct_plural": "अशुद्धियाँ",
+        "oblique_singular": "अशुद्धि",
+        "oblique_plural": "अशुद्धियों"
+      },
+      "etymological_stratum": "tatsama (तत्सम)",
+      "postpositions": [
+        "की",
+        "में",
+        "से",
+        "को",
+        "पर",
+        "के कारण"
+      ],
+      "common_collocations": [
+        "मुद्रणगत अशुद्धि",
+        "वर्तनी की अशुद्धि",
+        "तथ्यात्मक अशुद्धि",
+        "अशुद्धि सुधारना",
+        "अशुद्धि शोधन"
+      ],
+      "register": "formal; editorial, grammatical, and academic",
+      "nearby_term_genders": {
+        "त्रुटि": "feminine",
+        "भूल": "feminine",
+        "चूक": "feminine",
+        "शुद्धिपत्र": "masculine",
+        "परिशिष्ट": "masculine"
+      }
+    }
+  },
+  "conceptual_analysis": "S1 captures the raw-error pole of English corrigendum's metonymy: an erroneous word, figure, citation, or omission discovered in a released work. Because Hindi enforces a strict lexical split between the defect (अशुद्धि / त्रुटि / भूल, all feminine) and the document rectifying it (शुद्धिपत्र, masculine), English S1 sentences cannot be translated by शुद्धिपत्र without causing a cross-sense error. Moreover, neither अशुद्धि nor त्रुटि natively encodes the Western journal distinction between author error (corrigendum) and publisher production error (erratum), so academic translators must supply contextual modifiers (e.g., लेखकीय अशुद्धि vs. मुद्रण-त्रुटि) where responsibility matters. Separately, Shabdkosh's machine-translated compounds (प्रशीतन, प्रशीतनिका, कोर्रिग्रिंडम) are erroneous noise and must be blocklisted, and शुद्धिपत्र's archaic Shukraniti ritual-purification sense must stay isolated from EN-HI mappings.",
+  "existing_usage": [
+    {
+      "term": "अशुद्धि",
+      "source": "IGNOU eGyanKosh, Unit 4 (अनुवाद पुनरीक्षण)",
+      "context": "Uses अशुद्धि for textual/contextual errors in translation revision ('यह अशुद्धि संदर्भ अथवा कथ्यागत अपर्याप्तता के कारण...').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/101506/1/Unit-4.pdf",
+      "usage_type": "Academic Hindi courseware"
+    },
+    {
+      "term": "अशुद्धि",
+      "source": "Central Hindi Training Institute (Rajbhasha), Circular (11 Sept 2017)",
+      "context": "Uses वर्तनी की प्रत्येक अशुद्धि and टाइप की प्रत्येक पूरी अशुद्धि for typing and orthographic errors.",
+      "url": "https://chti.rajbhasha.gov.in/pdf/circular11092017.pdf",
+      "usage_type": "Official government rule circular"
+    },
+    {
+      "term": "अशुद्धि / त्रुटि",
+      "source": "IGNOU eGyanKosh, Unit 20 (अशुद्धि शोधन) & Block 2 (समीक्षा की विशेषताएँ)",
+      "context": "Treats अशुद्धि and प्रूफ संबंधी भूलें / त्रुटियाँ for language, proofreading, and printing errors in publications.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/63998/1/Block-2.pdf",
+      "usage_type": "Academic Hindi courseware"
+    },
+    {
+      "term": "तथ्यात्मक त्रुटि",
+      "source": "High Court of Chhattisgarh, WP(C) 3754/21 (5 July 2022) & PIB (23 March 2026)",
+      "context": "Attests तथ्यात्मक त्रुटि / तथ्यात्मक त्रुटियों for factual errors in documents and exam question papers.",
+      "url": "https://highcourt.cg.gov.in/hcbspjudgement/judgements_web_hindi/WP(C)3754_21(05.07.22).pdf",
+      "usage_type": "Judicial and official government Hindi"
+    },
+    {
+      "term": "corrigendum",
+      "source": "CSTT Fundamental Administrative Terminology (English–Kannada PDF)",
+      "context": "Confirms corrigendum is an indexed headword in CSTT's FAT series (English–Hindi row unverified live).",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "usage_type": "Official CSTT glossary series"
+    },
+    {
+      "term": "corrigendum (vs. erratum)",
+      "source": "Elsevier Connect — Retractions in scientific publishing (22 July 2025)",
+      "context": "Distinguishes corrigenda (author errors) from errata (publisher errors) in scholarly publishing.",
+      "url": "https://www.elsevier.com/en-in/connect/retractions-in-scientific-publishing-why-they-happen-and-why-they-matter",
+      "usage_type": "International scholarly publishing policy"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Kannada) [corrigendum headword presence; EN-HI pending]",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Department of Official Language, Government of India",
+      "title": "संसदीय कार्य शब्दावली (corrigendum → शुद्धिपत्र, contrasting with S1)",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi)",
+      "title": "अशुद्धि, त्रुटि, भूल, चूक, and शुद्धिपत्र dictionary entries",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-ashuddhi",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Nagari Pracharini Sabha (Hindi Shabdsagar via Hindi Wiktionary)",
+      "title": "त्रुटि, भूल, and शुद्धिपत्र lexical entries (CC BY-SA 4.0 mirror)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%81%E0%A4%9F%E0%A4%BF",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Shabdkosh",
+      "title": "corrigendum (English–Hindi) [flagging narrowed gloss and MT corruption]",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/corrigendum/corrigendum-meaning-in-hindi",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Merriam-Webster",
+      "title": "corrigendum definition, etymology, and first known use (1823)",
+      "url": "https://www.merriam-webster.com/dictionary/corrigendum",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Cambridge University Press",
+      "title": "corrigendum (Cambridge Advanced Learner's Dictionary)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/corrigendum",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "corrigendum etymology and 1718 attestation",
+      "url": "https://www.etymonline.com/word/corrigendum",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Oxford University Press (OED)",
+      "title": "corrigendum, n. (a1850; 0.02 occurrences/million)",
+      "url": "https://www.oed.com/dictionary/corrigendum_n",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Elsevier",
+      "title": "Retractions in scientific publishing: corrigenda vs. errata",
+      "url": "https://www.elsevier.com/en-in/connect/retractions-in-scientific-publishing-why-they-happen-and-why-they-matter",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "IGNOU (eGyanKosh)",
+      "title": "Unit 4 (अनुवाद पुनरीक्षण), Unit 18 (मुद्रण 'प्रति संपादन'), Unit 20 (अशुद्धि शोधन), Block 2 (समीक्षा)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/101506/1/Unit-4.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Press Information Bureau (PIB)",
+      "title": "संघ लोक सेवा आयोग परीक्षाओं में पारदर्शिता (PRID 2243952, तथ्यात्मक त्रुटियों)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2243952",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: locate and inspect the English–Hindi print/PDF edition of Fundamental Administrative Terminology (2015) and interactive shabd.education.gov.in entry for corrigendum and erratum",
+    "Hindi Shabdsagar verification: inspect the primary alphabetical headword entry for अशुद्धि (not yet recovered on Hindi Wiktionary/Wikisource)",
+    "Hindi scholarly publishing practice: check peer-reviewed Hindi-medium journals to confirm whether editorial policies separate author-introduced errors (corrigendum) from publisher errors (erratum)",
+    "Academic corpus frequency: quantify अशुद्धि vs. त्रुटि vs. भूल specifically in scholarly editing and book-errata contexts",
+    "Hindi IPA pronunciation verification and source-level commercial reuse clearance",
+    "Expert review by a Hindi linguist and publishing editor"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-22",
+  "verification_status": "Draft"
+}
