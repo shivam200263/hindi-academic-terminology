@@ -1,0 +1,450 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-032",
+  "sense_id": "HAT-032-S3",
+  "english_term": "corrigendum",
+  "discipline": [
+    "Public Administration",
+    "Law",
+    "Public Procurement"
+  ],
+  "subdiscipline": [
+    "Legislative and Gazette Drafting",
+    "Regulatory Governance",
+    "Administrative Procedure",
+    "Tender and Recruitment Notices"
+  ],
+  "definition_english": "A formal written notice issued by a government ministry, gazette authority, statutory regulator, legislature, university, or procuring agency to rectify an error—or, in common Indian institutional practice, to modify limited details such as dates, rates, or clauses—in a prior notification, order, advertisement, regulation, or tender while keeping remaining terms unchanged.",
+  "definition_hindi": "किसी पूर्व-प्रकाशित राजपत्र, अधिसूचना, आदेश, विनियम, निविदा या विज्ञापन में प्रविष्ट अशुद्धि को सुधारने—अथवा प्रचलित भारतीय प्रशासनिक व्यवहार में तिथि, दर या खंड जैसे सीमित विवरण परिवर्तित करने—हेतु सक्षम प्राधिकारी द्वारा जारी औपचारिक लिखित सूचना, जिसके अधीन शेष नियम एवं शर्तें यथावत् रहती हैं।",
+  "preferred_hindi_equivalent": "शुद्धिपत्र",
+  "alternative_hindi_equivalents": [
+    "शुद्धि-पत्र",
+    "शुद्धि पत्र",
+    "भूल-सुधार"
+  ],
+  "english_lexical_cluster": [
+    "corrigendum notification",
+    "errata",
+    "amendment",
+    "addendum",
+    "clarification",
+    "partial modification"
+  ],
+  "hindi_lexical_cluster": [
+    "शुद्धि-पत्र",
+    "शुद्धि पत्र",
+    "भूल-सुधार",
+    "संशोधन",
+    "परिशिष्ट",
+    "स्पष्टीकरण"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धिपत्र",
+      "transliteration": "śuddhipatra",
+      "relationship": "Preferred (official standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Standardized in Vidhi Shabdavali (8th ed., 2026), DoL संसदीय कार्य शब्दावली, Lok Sabha debates, Income Tax India, NCERT, ICMR, CACP, SEEPZ, SAI, and IIT BHU"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धि-पत्र",
+      "transliteration": "śuddhi-patra",
+      "relationship": "Orthographic variant (hyphenated)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in SEBI Regulations (Jan 2026), ISRO URSC tenders (May/Oct 2026), NCCS (Dec 2026), Indian Railways NCR सरल प्रशासनिक शब्दावली, and scanned glossary p. 80"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धि पत्र",
+      "transliteration": "śuddhi patra",
+      "relationship": "Orthographic variant (spaced)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Gazette of India Extraordinary (MoRTH S.O. 2610(E), 13 June 2025) and DGLL tenders (2025–2026)"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "भूल-सुधार",
+      "transliteration": "bhūla-sudhāra",
+      "relationship": "Alternative (less formal / legacy administrative)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Indian Railways NCR सरल प्रशासनिक शब्दावली ('भूल सुधार'), TRAI (2004), ICMR ('भूल-सुधार'), and scanned glossary p. 80; absent from central gazette headings"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "संशोधन",
+      "transliteration": "saṃśodhana",
+      "relationship": "Distinct concept (institutional drift only — avoid for pure error fixes)",
+      "semantic_accuracy": "Low for clerical/typographical fixes",
+      "usage_status": "Legally distinct from corrigendum per Bhanwarlal v. State (2001) & Piara Singh; co-occurs in Indian agency drift (e.g., NCCS/SEEPZ 'आंशिक संशोधन', KV Neemuch 'शुद्धिपत्र / संशोधन पत्र')"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "अशुद्धि",
+      "transliteration": "aśuddhi",
+      "relationship": "Incorrect for this sense (cross-sense S1)",
+      "semantic_accuracy": "Low for S3 (designates the raw error itself, never the formal corrective notice)",
+      "usage_status": "Reserved strictly for S1 raw-error reading"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "corrigendum (S3)",
+      "term_b": "corrigendum (S1/S2)",
+      "difference": "S3 names a formal administrative, statutory, regulatory, parliamentary, or procurement notice revising a prior official instrument, whereas S1 names a raw error in a published text and S2 names a bibliographic slip or journal correction list."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "शुद्धि-पत्र / शुद्धि पत्र",
+      "difference": "Identical meaning across all three spellings. Closed शुद्धिपत्र dominates Vidhi Shabdavali (2026), DoL, Parliament, and central university headers; SEBI and ISRO favour hyphenated शुद्धि-पत्र; MoRTH eGazette S.O. 2610(E) and DGLL (2025–2026) use spaced शुद्धि पत्र."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "संशोधन",
+      "difference": "Doctrinally, संशोधन (amendment, masc.) alters substantive policy, eligibility, or rights prospectively, whereas शुद्धिपत्र (corrigendum, masc.) only rectifies clerical or typographical errors retrospectively (Bhanwarlal v. State, 2001, quoting Piara Singh; s. 152 CPC / s. 154 Income Tax Act). In practice, however, Indian agencies routinely extend deadlines or alter conditions via शुद्धिपत्र labeled आंशिक संशोधन."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "परिशिष्ट / अनुशेष",
+      "difference": "परिशिष्ट (addendum, masc. per Hindi Shabdsagar) appends omitted or new supplementary provisions (cf. Kandoi Kabliwala), whereas शुद्धिपत्र corrects erroneous text already issued. DU college notices routinely pair परिशिष्ट / शुद्धिपत्र or rarer अनुशेष / शुद्धिपत्र (Wiktionary parliamentary/administrative glossaries: addendum → अनुशेष)."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "स्पष्टीकरण",
+      "difference": "स्पष्टीकरण (clarification, masc. per Vidhi Shabdavali 2026, Hindwi & Hindi Shabdsagar) removes ambiguity without changing issued wording, whereas शुद्धिपत्र replaces erroneous figures, dates, or wording in the prior instrument."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "भूल-सुधार",
+      "difference": "शुद्धिपत्र is the authoritative statutory and gazette standard; भूल-सुधार ('mistake rectification') surfaces in Indian Railways' सरल प्रशासनिक शब्दावली, TRAI (2004), ICMR, and scanned glossary p. 80, but is unsuitable as a formal gazette or legislative heading."
+    },
+    {
+      "term_a": "corrigendum",
+      "term_b": "errata",
+      "difference": "Scholarly publishing assigns corrigendum to author errors and erratum to production errors; Indian administrative practice neutralizes the distinction in joint headings such as Legislative Department's 'CORRIGENDUM / ERRATA / शुद्धिपत्र' (and courts bar using errata to strip vested rights, e.g., Citadel Fine Pharmaceuticals)."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "अशुद्धि / अशुद्धिपत्र",
+      "difference": "अशुद्धि (fem.) names the erroneous item itself (S1), never the corrective notice (S3). Compound अशुद्धिपत्र returned zero .gov.in hits in live search and lacks a full Hindwi definition."
+    },
+    {
+      "term_a": "शुद्धिपत्र (EN-HI S3)",
+      "term_b": "शुद्धिपत्र (Shukraniti ritual sense)",
+      "difference": "Archaic Sanskritic Hindi dictionaries (Hindwi, Hindi Shabdsagar) record शुद्धिपत्र as a priest-issued certificate of ritual purification after penance (प्रायश्चित्त); English corrigendum never carries this meaning, so it must stay isolated from EN-HI pipelines."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Unadapted borrowing from Latin corrigendum (nominative neuter singular of the future passive participle/gerundive corrigendus, 'that which is to be corrected', from corrigere < assimilated com- + regere 'to guide straight'). Although Dictionary.com mislabels it a 'neuter gerund', classical grammar defines it strictly as a gerundive. First-attestation dates vary: 1718 (Etymonline), 1823 (Merriam-Webster), and 1840s / a1850 A. Judson (OED). Rare in general prose (~0.02 per million words, OED) but pervasive in parliaments (Europarl, Hansard, Lok Sabha) and South Asian statutory, tender, and recruitment administration. Plural: corrigenda.",
+    "hindi": "शुद्धिपत्र (śuddhipatra) is a Sanskrit tatsama endocentric tatpuruṣa compound joining feminine शुद्धि ('purity, correctness', √śudh + -ti) and masculine पत्र ('sheet, document'); head-final gender assignment yields masculine अकारान्त पुल्लिंग (direct sg./pl. & oblique sg.: शुद्धिपत्र; oblique pl.: शुद्धिपत्रों). Orthographic variants are closed शुद्धिपत्र, hyphenated शुद्धि-पत्र, and spaced शुद्धि पत्र (with DGLL's Oct 2024 stray-comma typo 'शुद्धि, पत्र' isolated as noise). Syntactically, S3 heads bilingual titles (शुद्धिपत्र / CORRIGENDUM), governs का/के/की, के संबंध में, and हेतु, and serves as the object of जारी करना, प्रकाशित करना, or प्रस्तुत करना (Vidhi Shabdavali 2026: 'corrigendum may be put up : शुद्धिपत्र प्रस्तुत करें'). Official S3 notices follow three formulaic templates: reading-replacement ('... के स्थान पर ... पढ़ा जाए', NCERT/IIT BHU), gazette substitution ('... को ... से प्रस्थापित किया जाए', MoRTH S.O. 2610(E)), and preservation ('अन्य सभी नियम एवं शर्तें यथावत् रहेंगी', alternating with non-halant 'यथावत')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Vidhi Shabdavali (8th ed., 2026), eGazette S.O. 2610(E), Hindwi, Hindi Shabdsagar (via Hindi Wiktionary), and Indian Kanoon",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable",
+      "number_forms": {
+        "singular": "corrigendum",
+        "plural": "corrigenda"
+      },
+      "pronunciation_uk": "/ˌkɒ.rɪˈdʒen.dəm/",
+      "pronunciation_us": "/ˌkɔːr.əˈdʒen.dəm/",
+      "register": "high-formal; official, statutory, regulatory, and procurement",
+      "typical_prepositions": [
+        "corrigendum to",
+        "in a/the corrigendum",
+        "by way of a corrigendum",
+        "by means of a corrigendum",
+        "corrigendum regarding"
+      ],
+      "etymology_source": "Latin corrigendum (plural corrigenda), neuter singular gerundive of corrigere"
+    },
+    "hindi": {
+      "part_of_speech": "noun (संज्ञा)",
+      "gender": "masculine (पुल्लिंग)",
+      "declension_class": "a-ending masculine (अकारान्त पुल्लिंग)",
+      "number_forms": {
+        "direct_singular": "शुद्धिपत्र",
+        "direct_plural": "शुद्धिपत्र",
+        "oblique_singular": "शुद्धिपत्र",
+        "oblique_plural": "शुद्धिपत्रों"
+      },
+      "etymological_stratum": "tatsama (तत्सम)",
+      "morphology": {
+        "compound_type": "tatpuruṣa (तत्पुरुष समास)",
+        "modifier": "शुद्धि (feminine, 'correctness, purity')",
+        "head": "पत्र (masculine, 'sheet, document')"
+      },
+      "postpositions": [
+        "का",
+        "के",
+        "की",
+        "के संबंध में",
+        "हेतु",
+        "में",
+        "द्वारा",
+        "के स्थान पर (reading clause)",
+        "को ... से (substitution clause)"
+      ],
+      "light_verbs": [
+        "जारी करना",
+        "प्रकाशित करना",
+        "प्रस्तुत करना",
+        "अधिसूचित करना",
+        "अपलोड करना"
+      ],
+      "formulaic_clauses": [
+        "[पुराना पाठ] के स्थान पर [नया पाठ] पढ़ा जाए।",
+        "[पुराना पाठ] को [नया पाठ] से प्रस्थापित किया जाए।",
+        "उक्त विज्ञापन/परिपत्र के अन्य सभी नियम एवं शर्तें यथावत् रहेंगी।"
+      ],
+      "register": "high-formal; neutral, statutory, administrative, and technical",
+      "nearby_term_genders": {
+        "पत्र": "masculine",
+        "शुद्धि": "feminine",
+        "संशोधन": "masculine",
+        "परिशिष्ट": "masculine",
+        "स्पष्टीकरण": "masculine",
+        "अशुद्धि": "feminine",
+        "त्रुटि": "feminine",
+        "भूल": "feminine"
+      }
+    }
+  },
+  "conceptual_analysis": "S3 is the core Indian institutional sense of corrigendum, covering statutory gazettes, parliamentary papers, regulatory directives, recruitment advertisements, and e-tenders. Unlike S1 (the raw error) and S2 (a bibliographic insert), S3 acts as an authoritative legal-administrative instrument linking back to a prior order or notification—hence its characteristic substitution ('को ... से प्रस्थापित किया जाए'), reading ('के स्थान पर ... पढ़ा जाए'), and preservation ('अन्य सभी नियम एवं शर्तें यथावत् रहेंगी') clauses, plus occasional English-supremacy disclaimers (e.g., J.C. Bose University, 2026). Crucially, Indian judicial doctrine (Bhanwarlal v. State, 2001; Piara Singh) restricts a corrigendum strictly to clerical/typographical errors and forbids substantive amendments (संशोधन) or addenda (परिशिष्ट), even as everyday agency notices stretch शुद्धिपत्र to extend tender dates or revise clauses. For NLP hygiene, isolate Shabdkosh's machine-translation corruption (प्रशीतन, प्रशीतनिका, कोर्रिग्रिंडम, कॉरिजेन्डम, कोररिगेंडम, कोर्रिगेंडम, कॉर्रिगेंडम), DGLL's typo 'शुद्धि, पत्र', and Hindi-only Shukraniti ritual usage.",
+  "existing_usage": [
+    {
+      "term": "शुद्धिपत्र",
+      "source": "Legislative Department, Ministry of Law and Justice — विधि शब्दावली / Legal Glossary (8th ed., 2026)",
+      "context": "Standardizes 'corrigendum : शुद्धिपत्र' and 'corrigendum may be put up : शुद्धिपत्र प्रस्तुत करें' (distinct from 'correction slip : संशोधन पर्ची' and 'clarification : स्पष्टीकरण').",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "usage_type": "Authoritative statutory legal glossary"
+    },
+    {
+      "term": "शुद्धिपत्र",
+      "source": "Department of Official Language, GoI — संसदीय कार्य शब्दावली",
+      "context": "Official glossary row mapping English 'corrigendum' to closed 'शुद्धिपत्र' (matches notebook Kruti Dev 'kqn~f/ki=).",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "usage_type": "Official government glossary"
+    },
+    {
+      "term": "शुद्धि पत्र",
+      "source": "Gazette of India Extraordinary — MoRTH S.O. 2610(E) / का.आ. 2610(अ) (13 June 2025)",
+      "context": "Bilingual gazette notice substituting a survey number: 'अनुक्रमणिका क्रमांक ४ में भूमि की सर्वेक्षण संख्या २४९ को २४० से प्रस्थापित किया जाए।'",
+      "url": "https://egazette.gov.in/WriteReadData/2025/263801.pdf",
+      "usage_type": "Extraordinary Gazette notification"
+    },
+    {
+      "term": "शुद्धि-पत्र",
+      "source": "SEBI Regulations (7 Jan 2026) & ISRO URSC Tenders (22 May 2026 / 21 Oct 2026)",
+      "context": "Hyphenated regulatory/tender headers: '... विनियम, 2025 के संबंध में शुद्धि-पत्र' and 'शुद्धि-पत्र संख्या Corrigendum No. 01'.",
+      "url": "https://www.sebi.gov.in/hindi/legal/regulations/jan-2026/corrigendum-to-the-securities-and-exchange-board-of-india-registrars-to-an-issue-and-share-transfer-agents-regulations-2025_98961.html",
+      "usage_type": "Statutory regulator & space-agency procurement"
+    },
+    {
+      "term": "शुद्धिपत्र",
+      "source": "Lok Sabha Official Debates — 2 Dec 2024 (18th LS, Sess. 3) & 5 Feb 2024 (17th LS, Sess. 15)",
+      "context": "Bilingual parliamentary papers laid on the Table pairing 'Corrigendum thereto' with 'जिसका एक शुद्धिपत्र' / 'शुद्धिपत्र जो दिनांक...'.",
+      "url": "https://sansad.in/ls/debates/view-debate?ls=18&session=3&dbslno=1206",
+      "usage_type": "Parliamentary proceeding"
+    },
+    {
+      "term": "शुद्धिपत्र / भूल सुधार",
+      "source": "Indian Railways (NCR) — सरल प्रशासनिक शब्दावली",
+      "context": "Official railway bilingual glossary mapping 'corrigendum (n)' to 'शुद्धि-पत्र, भूल सुधार' (OCR print: शुवि-पत्र, भूल सुधार).",
+      "url": "https://ncr.indianrailways.gov.in/ncr-view/HQ/Head%20Quarter/1608201801248-Dictionary.pdf",
+      "usage_type": "Departmental administrative glossary"
+    },
+    {
+      "term": "शुद्धि-पत्र (शुद्धिपत्र) / आंशिक संशोधन",
+      "source": "NCCS, Ministry of Communications (15 Dec 2026) & SEEPZ (14 Oct 2026)",
+      "context": "Illustrates contemporary institutional drift where date-extension and vacancy corrigenda refer to 'आंशिक संशोधन करते हुए' while keeping other terms unchanged.",
+      "url": "https://nccs.gov.in/public/vacancy/Corrigendum%20(DAte%20of%20Extension)%20for%20JE(T)%20Telecom%20Assistant%20and%20LDC.pdf",
+      "usage_type": "Central ministry recruitment corrigendum"
+    },
+    {
+      "term": "शुद्धिपत्र (reading-replacement & preservation templates)",
+      "source": "NCERT/CIET (27 Oct 2026) & IIT BHU (Sept 2026)",
+      "context": "Uses '... के स्थान पर ... पढ़ा जाए।' and 'उपर्युक्त कार्यालय ज्ञापन के अन्य सभी नियम एवं शर्तें यथावत रहेंगी।' (also attested at ICMR, CACP, SAI).",
+      "url": "https://ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/Corrigendum_Diksha_PAB.pdf",
+      "usage_type": "Academic/autonomous institution notice"
+    },
+    {
+      "term": "परिशिष्ट / शुद्धिपत्र & अनुशेष / शुद्धिपत्र",
+      "source": "University of Delhi (JDMC, 19 May 2025 & 31 July 2025)",
+      "context": "Pairs 'कोई भी परिशिष्ट / शुद्धिपत्र' with 'Any addendum/corrigendum', and 'यदि कोई अनुशेष / शुद्धिपत्र होगा तो' in bilingual recruitment advertisements.",
+      "url": "https://www.du.ac.in/uploads/new-web/19052025-jdmc-Advertisement%20various.pdf",
+      "usage_type": "Central university recruitment notice"
+    },
+    {
+      "term": "corrigendum (vs. amendment / addendum / errata)",
+      "source": "Rajasthan High Court — Bhanwarlal v. State and Ors. (23 April 2001)",
+      "context": "Quoting Supreme Court's Piara Singh: 'corrigendum can be used only to rectify a mistake of clerical or typographical error... in case it amounts to amendment, the corrigendum is not permissible' (cf. s. 152 CPC / s. 154 IT Act).",
+      "url": "https://indiankanoon.org/doc/252661/",
+      "usage_type": "Judicial precedent (English)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "institution": "Legislative Department, Ministry of Law and Justice, GoI (Official Languages Wing)",
+      "title": "विधि शब्दावली / Legal Glossary (8th ed., 2026; ISBN 978-81-987017-70, P.L.D. No. 239(D))",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "access_type": "Front-matter browsed live; headword entries verified via PDF search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Department of Official Language, GoI",
+      "title": "संसदीय कार्य शब्दावली (corrigendum → शुद्धिपत्र)",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Ministry of Road Transport and Highways (Gazette of India Extraordinary)",
+      "title": "S.O. 2610(E) / का.आ. 2610(अ) — शुद्धि पत्र (13 June 2025)",
+      "url": "https://egazette.gov.in/WriteReadData/2025/263801.pdf",
+      "access_type": "Full PDF browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Securities and Exchange Board of India (SEBI)",
+      "title": "Registrars to an Issue and Share Transfer Agents Regulations 2025 — शुद्धि-पत्र (7 Jan 2026)",
+      "url": "https://www.sebi.gov.in/hindi/legal/regulations/jan-2026/corrigendum-to-the-securities-and-exchange-board-of-india-registrars-to-an-issue-and-share-transfer-agents-regulations-2025_98961.html",
+      "access_type": "Web page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Indian Space Research Organisation (ISRO / URSC)",
+      "title": "Corrigendum No. 01 (22 May 2026) & Corrigendum-02 (21 Oct 2026)",
+      "url": "https://www.isro.gov.in/media_isro/pdf/Tenders/2026/ISFA202506759EOI_26052026.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Lok Sabha Secretariat (Parliament of India)",
+      "title": "Official Debates, 18th LS Sess. 3 (2 Dec 2024) & 17th LS Sess. 15 (5 Feb 2024)",
+      "url": "https://sansad.in/ls/debates/view-debate?ls=18&session=3&dbslno=1206",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Legislative Department, GoI",
+      "title": "Joint heading notices: CORRIGENDUM / ERRATA / शुद्धिपत्र (July 2025)",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/cc4c40a170a7265dbce77f1d29ac06ec.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Income Tax Department, GoI",
+      "title": "Corrigendum to Order under Section 119, Income-tax Act, 1961 & Notification No. 20/2026",
+      "url": "https://www.incometaxindia.gov.in/hi/w/corrigendum-to-order-under-section-119-of-the-income-tax-act-1961-for-exercising-power-of-intrusive-or-coercive-action-for-recovery-of-tax-demand-by-assessing-officers-or-tax-recovery-officers-2",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Rajasthan High Court (via Indian Kanoon)",
+      "title": "Bhanwarlal v. State and Ors. (23 April 2001, 2002(1)WLN333)",
+      "url": "https://indiankanoon.org/doc/252661/",
+      "access_type": "Full judgment browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "North Central Railway (Indian Railways)",
+      "title": "सरल प्रशासनिक शब्दावली (corrigendum → शुद्धि-पत्र, भूल सुधार)",
+      "url": "https://ncr.indianrailways.gov.in/ncr-view/HQ/Head%20Quarter/1608201801248-Dictionary.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Telecom Regulatory Authority of India (TRAI) & ICMR",
+      "title": "TRAI Third Amendment Regulation (2004, भूल सुधार) & ICMR Consultant Advt. (भूल-सुधार)",
+      "url": "https://www.trai.gov.in/sites/default/files/2024-11/Regulation_OSA_3rd_Amd_17062004.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "National Centre for Communication Security (NCCS), DoT & SEEPZ",
+      "title": "Date-extension / partial-modification corrigenda (Dec 2026 & Oct 2026)",
+      "url": "https://nccs.gov.in/public/vacancy/Corrigendum%20(DAte%20of%20Extension)%20for%20JE(T)%20Telecom%20Assistant%20and%20LDC.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Commission for Agricultural Costs and Prices (CACP), SAI, NCERT & IIT BHU",
+      "title": "2026 recruitment/tender corrigenda (reading-replacement & preservation templates)",
+      "url": "https://cacp.da.gov.in/Document/HindiReports/Corrigendum%20vacancy%20circular%20Hindi_20261126112933009.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "University of Delhi (JDMC) & J.C. Bose University / Bose Institute",
+      "title": "Bilingual recruitment advertisements (परिशिष्ट/शुद्धिपत्र, अनुशेष/शुद्धिपत्र & English-prevails clause)",
+      "url": "https://jcbose.ac.in/uploads/ADVT/26/p_14_up_3.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Directorate General of Lighthouses and Lightships (DGLL)",
+      "title": "Ponnani Lift (Oct 2024 typo: शुद्धि, पत्र) & NAVTEX/Kavaratti tenders (2025–2026: शुद्धि पत्र)",
+      "url": "https://dgll.gov.in/sites/default/files/2026-11/Corrigendum3%20with%20Second%20Prebid%20queries.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Nagari Pracharini Sabha (Hindi Shabdsagar via Hindi Wiktionary) & Hindwi",
+      "title": "परिशिष्ट, संशोधन, स्पष्टीकरण, and अनुशेष glossary/dictionary entries",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F",
+      "access_type": "Full page browsed live (परिशिष्ट); search excerpts for संशोधन, स्पष्टीकरण & अनुशेष",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Kannada) [corrigendum headword presence; EN-HI pending]",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: locate and inspect the English–Hindi print/PDF edition of Fundamental Administrative Terminology (2015) and interactive shabd.education.gov.in entry for corrigendum and erratum",
+    "Vidhi Shabdavali 8th ed. (2026): visually inspect the exact Hindi equivalents printed beside addendum and errata/erratum (truncated or absent in search snippets)",
+    "Corpus quantification: measure closed शुद्धिपत्र vs. hyphenated शुद्धि-पत्र vs. spaced शुद्धि पत्र across eGazette and central ministry archives, and quantify how often Indian शुद्धिपत्र notices enact substantive संशोधन rather than clerical fixes",
+    "Notebook provenance: identify the exact source publication, edition, and year of the uploaded Kruti Dev glossary excerpt and scanned p. 80 ('corrigendum → शुद्धि-पत्र, भूल सुधार')",
+    "Verify Hindi IPA pronunciation and clear source-level commercial-reuse licensing per institution",
+    "Expert review by a legislative drafting specialist and Hindi terminologist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-22",
+  "verification_status": "Draft"
+}
