@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-032",
+  "sense_id": "HAT-032-S2",
+  "english_term": "corrigendum",
+  "discipline": [
+    "Publishing",
+    "Library and Information Science"
+  ],
+  "subdiscipline": [
+    "Bibliography",
+    "Scholarly Publishing",
+    "Book Production",
+    "Editorial Operations"
+  ],
+  "definition_english": "A separate printed slip, inserted sheet, or published list—often pluralized as corrigenda—that identifies errors discovered in a released book, periodical, or scholarly publication and supplies the corrected text.",
+  "definition_hindi": "किसी प्रकाशित पुस्तक, पत्रिका या शोध-प्रकाशन में सामने आई अशुद्धियों को चिह्नित करके उनके स्थान पर सही पाठ प्रस्तुत करने वाला पृथक मुद्रित पत्रक, संलग्न पर्ची या प्रकाशित सूची—जिसे अंग्रेज़ी में प्रायः बहुवचन 'corrigenda' के रूप में प्रयुक्त किया जाता है।",
+  "preferred_hindi_equivalent": "शुद्धिपत्र",
+  "alternative_hindi_equivalents": [
+    "शुद्धि-पत्र",
+    "शुद्धि पत्र",
+    "भूल-सुधार",
+    "ग़लतनामा"
+  ],
+  "english_lexical_cluster": [
+    "corrigenda",
+    "erratum",
+    "errata slip",
+    "correction slip",
+    "correction list",
+    "addendum"
+  ],
+  "hindi_lexical_cluster": [
+    "शुद्धि-पत्र",
+    "शुद्धि पत्र",
+    "भूल-सुधार",
+    "ग़लतनामा",
+    "सुधार पर्ची",
+    "अशुद्धि-शोधन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धिपत्र",
+      "transliteration": "śuddhipatra",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Standard closed form attested in DoL संसदीय कार्य शब्दावली, Hindwi, Hindi Shabdsagar (via Wiktionary), Shabdkosh, and MNIT Jaipur's peer-reviewed Hindi journal अभिरुचि"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धि-पत्र",
+      "transliteration": "śuddhi-patra",
+      "relationship": "Orthographic variant (hyphenated)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in scanned glossary p. 80 (notebook), Hindwi Dictionary (Beta), Hindi Wiktionary H-E mirror, and IGNCA's scholarly monograph सार्थवाह"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "शुद्धि पत्र",
+      "transliteration": "śuddhi patra",
+      "relationship": "Orthographic variant (spaced)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Shabdkosh (under corrigenda), Hindwi (under शुद्धि), and official book-notice prose (e.g., Bhopal Draft Plan 2047 book)"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "भूल-सुधार",
+      "transliteration": "bhūla-sudhāra",
+      "relationship": "Alternative (less formal / editorial)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Listed beside शुद्धि-पत्र on scanned glossary p. 80 (notebook), mapped to 'errata' in Hindi Wiktionary H-E mirror, and used in Publications Division's बाल भारती (June 1989); rare in formal statutory headings"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "ग़लतनामा",
+      "transliteration": "ġalatanāmā",
+      "relationship": "Alternative (literary / Perso-Arabic)",
+      "semantic_accuracy": "High",
+      "usage_status": "Defined in Hindwi (headword without nukta: गलतनामा) and Hindi Shabdsagar as 'अशुद्धियों का विवरण या परिशिष्ट, शुद्धिपत्र'; Hindwi literary text attests nukta spelling ग़लतनामे"
+    },
+    {
+      "english_term": "corrigendum",
+      "hindi_equivalent": "अशुद्धि",
+      "transliteration": "aśuddhi",
+      "relationship": "Incorrect for this sense (cross-sense S1)",
+      "semantic_accuracy": "Low for S2 (names the raw error itself, never the correcting sheet)",
+      "usage_status": "Reserved strictly for S1 raw-error reading"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "corrigendum (S2)",
+      "term_b": "corrigendum (S1)",
+      "difference": "S2 designates the separate physical slip, inserted sheet, or published list presenting corrections, whereas S1 designates the raw erroneous word, figure, or passage inside the published work itself."
+    },
+    {
+      "term_a": "corrigendum (S2)",
+      "term_b": "corrigendum (S3)",
+      "difference": "S2 covers bibliographic and scholarly publishing corrections to released books, monographs, and journals, whereas S3 covers formal administrative, statutory, tender, and gazette notices (where Indian institutions also stretch the term to modify dates, rates, or eligibility clauses)."
+    },
+    {
+      "term_a": "corrigendum",
+      "term_b": "erratum",
+      "difference": "In scholarly publishing guidelines, corrigendum typically corrects an author-introduced error while erratum corrects a publisher or production error; general dictionaries (Collins, Dictionary.com) and Shabdkosh frequently treat the two as interchangeable."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "शुद्धि-पत्र / शुद्धि पत्र",
+      "difference": "Identical meaning across closed, hyphenated, and spaced forms; closed शुद्धिपत्र dominates DoL glossaries and modern university/journal headings, while hyphenated and spaced variants persist as attested aliases in dictionaries and books."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "अशुद्धि",
+      "difference": "शुद्धिपत्र (masculine) is the correcting sheet or published notice (S2/S3), whereas अशुद्धि (feminine) is the mistaken textual item itself (S1); Hindi keeps the two strictly lexicalized apart."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "परिशिष्ट",
+      "difference": "शुद्धिपत्र replaces erroneous text already printed in a work, whereas परिशिष्ट (addendum/appendix, masculine) appends omitted or supplementary material that adds new content without fixing prior errors."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "भूल-सुधार",
+      "difference": "शुद्धिपत्र is the standard formal term across official glossaries, Hindi Shabdsagar, and academic journals; भूल-सुधार ('mistake rectification') is more transparent and appears in scanned glossary p. 80 and magazines (e.g., बाल भारती), where it can even show informal feminine agreement."
+    },
+    {
+      "term_a": "शुद्धिपत्र",
+      "term_b": "ग़लतनामा",
+      "difference": "Both name a book's errata/corrigenda sheet accurately; शुद्धिपत्र is the standard Sanskrit tatsama term preferred in modern publishing and administration, whereas ग़लतनामा is a Perso-Arabic literary/classical equivalent."
+    },
+    {
+      "term_a": "शुद्धिपत्र (EN-HI S2)",
+      "term_b": "शुद्धिपत्र (Shukraniti ritual sense)",
+      "difference": "Hindwi and Hindi Shabdsagar preserve an archaic sense of शुद्धिपत्र denoting a priest-issued certificate of ritual purification after penance (प्रायश्चित्त); English corrigendum never carries this meaning, so it must be isolated from EN-HI mappings."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable noun borrowed unadapted from Latin corrigendum (nominative neuter singular gerundive of corrigere 'to correct', from com- + regere 'to guide straight'), pluralized in bibliographic usage as corrigenda ('a list of corrections of errors in a book or other publication', Collins & Dictionary.com). First-attestation dates range from 1718 (Etymonline) to 1823 (Merriam-Webster) and 1840s / a1850 (OED). In S2, corrigendum names the physical slip or standalone notice inserted into a book or printed in a journal issue rather than the raw error inside the text (S1).",
+    "hindi": "शुद्धिपत्र (śuddhipatra) is a Sanskrit tatsama endocentric tatpuruṣa compound combining शुद्धि (feminine, 'purification, correctness', √śudh + -ti) and पत्र (masculine, 'leaf, sheet, letter, document'). Gender is governed by the final head noun पत्र, making शुद्धिपत्र strictly masculine (अकारान्त पुल्लिंग: direct sg./pl. and oblique sg. शुद्धिपत्र; oblique pl. शुद्धिपत्रों). Attested orthographic variants are closed शुद्धिपत्र, hyphenated शुद्धि-पत्र, and spaced शुद्धि पत्र. Perso-Arabic synonym ग़लतनामा (Arabic ġalat + Persian nāma; headword बिना नुक़्ता 'गलतनामा' on Hindwi, literary 'ग़लतनामे' with nukta) is likewise masculine. Informal alternative भूल-सुधार combines feminine भूल with masculine सुधार (exhibiting feminine agreement 'प्रकाशित की है' in 1989 बाल भारती magazine prose, though standard head-final compound gender is masculine)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindwi, Hindi Wiktionary (Hindi Shabdsagar), scanned glossary p. 80, Collins, Dictionary.com, Merriam-Webster, Oxford Learner's, and MNIT अभिरुचि",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable",
+      "number_forms": {
+        "singular": "corrigendum",
+        "plural": "corrigenda"
+      },
+      "pronunciation_uk": "/ˌkɒ.rɪˈdʒen.dəm/",
+      "pronunciation_us": "/ˌkɔːr.əˈdʒen.dəm/",
+      "register": "formal; specialized (publishing, bibliography, scholarly journals)",
+      "typical_prepositions": [
+        "corrigendum to",
+        "corrigendum in",
+        "corrigenda inside",
+        "by way of a corrigendum"
+      ],
+      "etymology_source": "Latin corrigendum (plural corrigenda), neuter gerundive of corrigere"
+    },
+    "hindi": {
+      "part_of_speech": "noun (संज्ञा)",
+      "gender": "masculine (पुल्लिंग)",
+      "declension_class": "a-ending masculine (अकारान्त पुल्लिंग)",
+      "number_forms": {
+        "direct_singular": "शुद्धिपत्र",
+        "direct_plural": "शुद्धिपत्र",
+        "oblique_singular": "शुद्धिपत्र",
+        "oblique_plural": "शुद्धिपत्रों"
+      },
+      "etymological_stratum": "tatsama (तत्सम)",
+      "morphology": {
+        "compound_type": "tatpuruṣa (तत्पुरुष समास)",
+        "modifier": "शुद्धि (feminine, 'correctness, purity')",
+        "head": "पत्र (masculine, 'sheet, document')"
+      },
+      "postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "पर",
+        "के साथ",
+        "के माध्यम से"
+      ],
+      "light_verbs": [
+        "जारी करना",
+        "प्रकाशित करना",
+        "संलग्न करना",
+        "रखना",
+        "जोड़ना"
+      ],
+      "common_collocations": [
+        "मुद्रित शुद्धिपत्र",
+        "पृथक शुद्धिपत्र",
+        "संलग्न शुद्धिपत्र",
+        "शुद्धिपत्र जारी करना",
+        "शुद्धिपत्र प्रकाशित करना"
+      ],
+      "register": "formal; editorial, bibliographic, and academic",
+      "nearby_term_genders": {
+        "पत्र": "masculine",
+        "शुद्धि": "feminine",
+        "ग़लतनामा": "masculine",
+        "परिशिष्ट": "masculine",
+        "शोधन": "masculine",
+        "सुधार": "masculine",
+        "अशुद्धि": "feminine",
+        "भूल": "feminine"
+      }
+    }
+  },
+  "conceptual_analysis": "S2 bridges English corrigendum's raw-error reading (S1) and its bureaucratic/statutory notice reading (S3), focusing strictly on bibliographic and scholarly publishing artifacts—inserted slips, errata leaves, and post-publication journal notices (often pluralized corrigenda). In Hindi, शुद्धिपत्र fits S2 cleanly and transparently, matching both Hindi Shabdsagar's definition and contemporary Hindi journal policy (MNIT अभिरुचि). Dataset designers must keep three hygiene rules: (1) block S1 raw-error nouns (अशुद्धि, त्रुटि) from substituting for S2 sheets; (2) isolate शुद्धिपत्र's archaic Shukraniti ritual-purification sense from EN-HI pipelines; and (3) quarantine Shabdkosh's machine-translated noise (प्रशीतन, प्रशीतनिका, कोर्रिग्रिंडम, कोर्रिगांडा, कोर्रिगाण्ड, कोर्रिगेंडा) from training corpora.",
+  "existing_usage": [
+    {
+      "term": "शुद्धिपत्र",
+      "source": "MNIT Jaipur Rajbhasha Cell — अभिरुचि - वैज्ञानिक पत्रिका",
+      "context": "Peer-reviewed Hindi research journal policy: 'यदि पांडुलिपि पहले ही प्रकाशित हो चुकी है, तो पत्रिका के संपादक द्वारा अनुमोदित किसी भी लेखकत्व परिवर्तन अनुरोध के परिणामस्वरूप शुद्धिपत्र जारी किया जाएगा।'",
+      "url": "https://mnit.ac.in/hindicell/journal-abhiruchi.php",
+      "usage_type": "Peer-reviewed Hindi scholarly journal guideline"
+    },
+    {
+      "term": "शुद्धि-पत्र",
+      "source": "IGNCA Archive — Motichandra, सार्थवाह (Asi_data/6870.pdf)",
+      "context": "Scholarly monograph preface apologizing for spelling variants of foreign names and referencing an extended printed शुद्धि-पत्र ('शुद्धि-पत्र भी बड़ा हो...').",
+      "url": "https://ignca.gov.in/Asi_data/6870.pdf",
+      "usage_type": "Scholarly Hindi monograph"
+    },
+    {
+      "term": "शुद्धि पत्र",
+      "source": "District Bhopal Portal (M.P. Government, 25 Sept 2026)",
+      "context": "Published draft planning book notice: 'भोपाल विकास योजना 2047 (प्रारूप) की पुस्तक के संबंध मे शुद्धि पत्र'.",
+      "url": "https://bhopal.nic.in/%E0%A4%AD%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%B2-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE-2047-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%82-3/",
+      "usage_type": "Official government publication notice"
+    },
+    {
+      "term": "भूल सुधार",
+      "source": "Publications Division, GoI — बाल भारती (June 1989)",
+      "context": "Editorial apology for printing errors in an earlier biography article: 'हमने मार्च 1989 के बाल भारती के पृष्ठ 20 में भूल सुधार प्रकाशित की है।' (note feminine verb agreement in magazine prose).",
+      "url": "https://www.publicationsdivision.nic.in/journals/Journalarchives/BalBharti/BalBharti-Hindi/1989/June/BalBharti_1989_June_pdf.pdf",
+      "usage_type": "Government Hindi periodical"
+    },
+    {
+      "term": "शुद्धिपत्र",
+      "source": "Department of Official Language — संसदीय कार्य शब्दावली",
+      "context": "Official bilingual glossary mapping English 'corrigendum' to closed 'शुद्धिपत्र' (also mirrored in Kruti Dev notebook list as 'kqn~f/ki=).",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "usage_type": "Official government glossary"
+    },
+    {
+      "term": "शुद्धि-पत्र, भूल सुधार",
+      "source": "Uploaded notebook scanned glossary image, p. 80 (exact publication metadata unconfirmed)",
+      "context": "Prints headword 'corrigendum' beside 'शुद्धि-पत्र, भूल सुधार' between 'corresponding' and 'corroborate' (with 'correction slip — सुधार पर्ची' and 'correction list — सुधार सूची' directly above).",
+      "url": null,
+      "usage_type": "Notebook scanned glossary (provenance pending)"
+    },
+    {
+      "term": "शुद्धिपत्र",
+      "source": "Hindwi (monolingual) & Hindi Shabdsagar (via Hindi Wiktionary)",
+      "context": "Defines masculine noun शुद्धिपत्र as 'वह पत्र जिसमें छपने के समय पुस्तक में रही हुई अशुद्धियाँ बतलाई गई हों, वह पत्र जिससे सूचित हो कि कहाँ क्या अशुद्धि है।'",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-shuddhipatr",
+      "usage_type": "Authoritative dictionary definition"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Kannada) [corrigendum headword presence; EN-HI pending]",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Department of Official Language, Government of India",
+      "title": "संसदीय कार्य शब्दावली (corrigendum → शुद्धिपत्र)",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi)",
+      "title": "शुद्धिपत्र monolingual entry & गलतनामा / सुधार / पत्र entries",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-shuddhipatr",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "corrigendum meaning in Hindi (शुद्धि-पत्र)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-corrigendum",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Nagari Pracharini Sabha (Hindi Shabdsagar via Hindi Wiktionary)",
+      "title": "शुद्धिपत्र, परिशिष्ट, शोधन, सुधार, and शुद्धि entries (CC BY-SA 4.0 mirror)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B6%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Hindi Wiktionary (Hindi–English dictionary mirror)",
+      "title": "श-ष (शुद्धि-पत्र: corrigendum; errata) & फ-ब-भ (भूल-सुधार: correction; rectification; errata)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6_:_%E0%A4%B6-%E0%A4%B7",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Shabdkosh",
+      "title": "corrigenda (English–Hindi) [flagging MT transliteration noise कोर्रिगांडा / कोर्रिगाण्ड / कोर्रिगेंडा]",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/corrigenda/corrigenda-meaning-in-hindi",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "MNIT Jaipur (Rajbhasha Cell)",
+      "title": "अभिरुचि - वैज्ञानिक पत्रिका (journal editorial guidelines)",
+      "url": "https://mnit.ac.in/hindicell/journal-abhiruchi.php",
+      "access_type": "Full page browsed live",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Indira Gandhi National Centre for the Arts (IGNCA)",
+      "title": "Motichandra — सार्थवाह (Asi_data/6870.pdf)",
+      "url": "https://ignca.gov.in/Asi_data/6870.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Publications Division, Government of India",
+      "title": "बाल भारती (June 1989 issue — भूल सुधार editorial note)",
+      "url": "https://www.publicationsdivision.nic.in/journals/Journalarchives/BalBharti/BalBharti-Hindi/1989/June/BalBharti_1989_June_pdf.pdf",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "District Bhopal, Government of Madhya Pradesh",
+      "title": "भोपाल विकास योजना 2047 (प्रारूप) की पुस्तक के संबंध मे शुद्धि पत्र (25 Sept 2026)",
+      "url": "https://bhopal.nic.in/%E0%A4%AD%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%B2-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8-%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8%E0%A4%BE-2047-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A5%82-3/",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "HarperCollins (Collins English Dictionary)",
+      "title": "corrigenda / corrigendum (inserted slip & list of corrections)",
+      "url": "https://www.collinsdictionary.com/dictionary/english/corrigenda",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "Dictionary.com",
+      "title": "corrigendum / corrigenda definition",
+      "url": "https://www.dictionary.com/browse/corrigendum",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    },
+    {
+      "institution": "English Wiktionary",
+      "title": "corrigendum (pronunciation, Latin gerundive, journal usage note)",
+      "url": "https://en.wiktionary.org/wiki/corrigendum",
+      "access_type": "Search excerpt",
+      "verified_date": "2026-12-22"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: confirm the English–Hindi print/PDF edition of Fundamental Administrative Terminology (2015) and interactive shabd.education.gov.in entry for corrigendum and erratum",
+    "Notebook provenance: identify the exact title, publisher, and edition year of the scanned glossary p. 80 uploaded in the notebook ('corrigendum → शुद्धि-पत्र, भूल सुधार')",
+    "Hindi scholarly publishing policy: verify whether additional peer-reviewed Hindi-medium journals beyond MNIT अभिरुचि explicitly separate author-error corrigenda from publisher-error errata",
+    "Academic corpus frequency: quantify closed शुद्धिपत्र vs. hyphenated शुद्धि-पत्र vs. spaced शुद्धि पत्र vs. भूल-सुधार vs. ग़लतनामा in Hindi publishing and library catalogs",
+    "Verify Hindi IPA pronunciation and source-level commercial reuse licensing (including Hindwi/Shabdkosh/journal guidelines)",
+    "Expert review by a Hindi linguist and scholarly publishing editor"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-22",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-22",
+  "verification_status": "Draft"
+}
