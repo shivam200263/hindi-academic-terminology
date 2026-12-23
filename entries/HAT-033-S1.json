@@ -1,0 +1,386 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S1",
+ "english_term": "recess",
+ "discipline": [
+  "Law",
+  "Political Science and Governance"
+ ],
+ "subdiscipline": [
+  "Constitutional Law",
+  "Parliamentary Procedure",
+  "Judicial Procedure"
+ ],
+ "definition_english": "A formally declared or scheduled interval during which a legislature, court, committee, or other deliberative body temporarily suspends sittings or official proceedings before resuming business.",
+ "definition_hindi": "किसी विधानमंडल, न्यायालय, समिति अथवा अन्य विचार-विमर्श निकाय द्वारा कार्यवाही पुनः आरंभ करने से पूर्व अपनी बैठकें या औपचारिक कार्यवाही अस्थायी रूप से निलंबित रखने की औपचारिक रूप से घोषित या निर्धारित अवधि।",
+ "preferred_hindi_equivalent": "विश्रांतिकाल",
+ "alternative_hindi_equivalents": [
+  "मध्यावकाश",
+  "विश्रांति",
+  "विराम काल",
+  "विराम"
+ ],
+ "english_lexical_cluster": [
+  "adjournment",
+  "prorogation",
+  "intermission",
+  "abeyance",
+  "respite",
+  "deferral"
+ ],
+ "hindi_lexical_cluster": [
+  "मध्यावकाश",
+  "विश्रांति",
+  "विराम काल",
+  "स्थगन",
+  "सत्रावसान",
+  "अनध्याय"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "विश्रांतिकाल",
+   "transliteration": "viśrāntikāl",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Constitution of India (Articles 123 & 213 Hindi), Rajya Sabha Secretariat Ch. 6 ('विश्रांतिकाल (रिसेस)'), Hindwi Beta, and Hindi Wiktionary constitutional glossary mirror"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "मध्यावकाश",
+   "transliteration": "madhyāvakāś",
+   "relationship": "Alternative (intra-session / midday break)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in PIB PRID 1814584 (Budget Session 2022 mid-session break), Hindwi Beta, and Shabdkosh; administrative court letters also use it for midday breaks"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "विश्रांति",
+   "transliteration": "viśrānti",
+   "relationship": "Alternative (secondary glossary / dictionary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta, Shabdkosh (duplicated as विश्रान्ति), and Hindi Wiktionary Vidhik Shabdavali mirror ('recess : विश्रांति'); broader meaning covers rest/repose"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "विराम काल",
+   "transliteration": "virām kāl",
+   "relationship": "Alternative (dictionary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta ('विराम, विराम काल') for temporary pause/interval"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "विराम",
+   "transliteration": "virām",
+   "relationship": "Alternative (general pause/break)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta and Hindi Shabdsagar ('किसी क्रिया या व्यापार का कुछ देर के लिये बंद होना')"
+  },
+  {
+   "english_term": "parliamentary recess",
+   "hindi_equivalent": "संसदीय मध्यावकाश",
+   "transliteration": "saṃsadīya madhyāvakāś",
+   "relationship": "Low-authority aggregator listing",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Found on ShabdKhoj (HinKhoj) only; uncorroborated by Constitution Articles 123/213 or Rajya Sabha Ch. 6, which reserve विश्रांतिकाल for inter-session recess"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "विश्रांतिकाल",
+   "term_b": "मध्यावकाश",
+   "difference": "In constitutional and Rajya Sabha usage, विश्रांतिकाल designates the inter-session interval between prorogation and reassembly (Articles 123 and 213), whereas मध्यावकाश designates an intra-session break such as the mid-Budget session recess (PIB PRID 1814584) or a midday break."
+  },
+  {
+   "term_a": "विश्रांतिकाल",
+   "term_b": "स्थगन",
+   "difference": "विश्रांतिकाल refers to the period between two separate parliamentary sessions following prorogation, whereas स्थगन (adjournment) temporarily suspends a sitting within an ongoing session until a specified date or sine die (अनियत तिथि के लिए स्थगन)."
+  },
+  {
+   "term_a": "विश्रांतिकाल",
+   "term_b": "सत्रावसान",
+   "difference": "सत्रावसान (prorogation) is the formal Presidential order terminating a session of Parliament, whereas विश्रांतिकाल (recess) is the resulting period during which the Houses are not in session until reassembled."
+  },
+  {
+   "term_a": "विश्रांतिकाल",
+   "term_b": "विश्रांति",
+   "difference": "विश्रांतिकाल (masculine compound: विश्रांति + काल) specifically denotes a bounded institutional recess period, whereas simplex feminine विश्रांति denotes rest, repose, relaxation, or general cessation."
+  },
+  {
+   "term_a": "विश्रांतिकाल (HAT-033-S1)",
+   "term_b": "मध्यावकाश (HAT-033-S2)",
+   "difference": "HAT-033-S1 covers formal suspension of sittings or proceedings in legislatures, courts, or committees, whereas HAT-033-S2 covers short timetabled breaks in schools, training schedules, or workplaces for meals or recreation."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; plural: recesses), borrowed in the early 16th century (Merriam-Webster: 1531) from Latin recessus ('act of going back, withdrawal; secluded spot; indentation'), formed from the past-participle stem of recedere ('to go back, withdraw') + action-noun suffix -tus (with -dt- > -ss- assimilation). In legal and constitutional English it appears frequently in the prepositional frame 'in/during recess' (e.g., Article 123: 'during recess of Parliament'), with zero article in 'in recess' and definite/modified phrases such as 'the winter recess' or 'a brief recess'.",
+  "hindi": "विश्रांतिकाल (viśrāntikāl; also spaced as विश्रांति काल in Hindwi) is a masculine Sanskrit tatsama tatpuruṣa compound combining the feminine action noun विश्रांति (viśrānti, वि- + श्रम् + -ति, 'rest, cessation'; tagged संज्ञा स्त्रीलिंग in Hindwi and Hindi Shabdsagar) with the masculine head noun काल (kāl, 'time, period'), yielding masculine compound gender per standard Hindi head-right rules. It is invariant in direct singular/plural and forms oblique plural विश्रांतिकालों before postpositions (विश्रांतिकाल में, विश्रांतिकाल के दौरान). Intra-session alternative मध्यावकाश (madhyāvakāś; मध्य + अवकाश, dīrgha sandhi) is likewise a masculine tatsama compound (tagged nm in Hindi Wiktionary, with अवकाश tagged संज्ञा पुं॰ in Hindi Shabdsagar), and विराम (virām; वि- + रम् + -अ) is tagged संज्ञा पुं॰ in Hindwi and Hindi Shabdsagar. Official constitutional texts sometimes retain halant संसद् ('संसद् के विश्रांतिकाल में'), alternating with modern un-halanted संसद."
+ },
+ "grammatical_metadata": {
+  "status": "Verified",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable (also zero-article in 'in recess' / 'during recess')",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "recess",
+    "recesses",
+    "recess's",
+    "recesses'"
+   ],
+   "derivations": [
+    "recede",
+    "recession",
+    "recessive",
+    "recessional"
+   ],
+   "syntactic_patterns": [
+    "be in recess (until NP)",
+    "during recess of Parliament / the legislature",
+    "declare/take/schedule a recess (for + duration)",
+    "reassemble after the recess"
+   ],
+   "collocations": [
+    "recess of Parliament",
+    "during recess",
+    "budget session recess",
+    "declare a recess",
+    "winter recess"
+   ]
+  },
+  "hindi": {
+   "lemma": "विश्रांतिकाल",
+   "orthographic_variants": [
+    "विश्रांतिकाल",
+    "विश्रांति काल",
+    "विश्रान्तिकाल"
+   ],
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "भाववाचक एवं कालवाचक यौगिक संज्ञा",
+   "gender": "masculine (पुल्लिंग, head-right compound with काल; simplex विश्रांति is feminine, स्त्रीलिंग; मध्यावकाश, विराम, अवकाश are masculine)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "अकारान्त/व्यंजनान्त पुल्लिंग (direct sg./pl.: विश्रांतिकाल; oblique sg.: विश्रांतिकाल; oblique pl.: विश्रांतिकालों)",
+   "postpositions": [
+    "में",
+    "के",
+    "की",
+    "का",
+    "के दौरान",
+    "के बाद",
+    "से",
+    "तक",
+    "हेतु",
+    "के लिए"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "compound_structure": "विश्रांति (वि- + श्रम् + -ति, f.) + काल (m.)",
+    "alternative_sandhi": "मध्यावकाश = मध्य + अवकाश (dīrgha sandhi, m.)"
+   },
+   "collocations": [
+    "संसद् के विश्रांतिकाल में",
+    "विधानमंडल के विश्रांतिकाल में",
+    "मध्यावकाश के लिए स्थगित",
+    "संक्षिप्त मध्यावकाश",
+    "विश्रांतिकाल घोषित करना"
+   ]
+  }
+ },
+ "conceptual_analysis": "In constitutional, parliamentary, and judicial usage (HAT-033-S1), 'recess' marks a bounded, formally authorized suspension of sittings or official proceedings that preserves institutional continuity until business resumes—distinct from a session-ending order itself (prorogation / सत्रावसान) or dissolution (विघटन). Indian constitutional Hindi distinguishes cleanly between the inter-session constitutional recess triggering ordinance-making powers under Articles 123 and 213 (विश्रांतिकाल) and the intra-session mid-Budget break (मध्यावकाश), while administrative court documents apply मध्यावकाश primarily to scheduled midday breaks rather than formal judicial adjournments.",
+ "existing_usage": [
+  {
+   "term": "विश्रांतिकाल (संसद् के विश्रांतिकाल में)",
+   "source": "Constitution of India (Hindi), Article 123 — Survey of India hosted PDF",
+   "year": "2015",
+   "url": "https://surveyofindia.gov.in/documents/coi-hindi.pdf",
+   "context": "Heading: '123 संसद् के विश्रांतिकाल में अध्यादेश प्रख्यापित करने की राष्ट्रपति की शक्ति' (paired with English 'Power of President to promulgate Ordinances during recess of Parliament')."
+  },
+  {
+   "term": "विश्रांतिकाल (विधान मण्डल के विश्रांतिकाल में)",
+   "source": "Lok Bhavan Uttarakhand & Governor of Bihar — Constitutional Role Portals (Article 213)",
+   "year": null,
+   "url": "https://governoruk.gov.in/hi/%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A5%88%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%AD%E0%A5%82%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%BE/",
+   "context": "Cites Article 213: 'विधान मण्डल के विश्रांतिकाल में अध्यादेश प्रखयापित करने की राज्यपाल की...' (minor source typo 'प्रखयापित')."
+  },
+  {
+   "term": "विश्रांतिकाल (रिसेस)",
+   "source": "Rajya Sabha Secretariat — Chapter 6: राज्य सभा के सत्र",
+   "year": "2022",
+   "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+   "context": "Defines inter-session recess verbatim: 'संसद् के सत्रावसान और नए सत्र में उसके पुन: समवेत होने की अवधि को विश्रांतिकाल (रिसेस)...'"
+  },
+  {
+   "term": "मध्यावकाश (मध्यावकाश के लिए स्थगित)",
+   "source": "Press Information Bureau (PIB), Government of India — PRID 1814584",
+   "year": "2022",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1814584",
+   "context": "Official Hindi press release (7 Apr 2022) on Budget Session 2022 referring to the intra-session break as 'मध्यावकाश के लिए स्थगित किया गया था'."
+  },
+  {
+   "term": "मध्यावकाश (court administrative schedule)",
+   "source": "District Court Administrative Circular PDF (S3waas Gov.in, April 2024)",
+   "year": "2024",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2024/04/2024041991.pdf",
+   "context": "Administrative note mentioning 'मध्यावकाश हेतु भिन्न-भिन्न समय निर्धारित कर सकते हैं।' (midday break timing, not formal adjournment)."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Government of India (hosted by Survey of India)",
+   "title": "भारत का संविधान (Constitution of India in Hindi — Article 123)",
+   "url": "https://surveyofindia.gov.in/documents/coi-hindi.pdf",
+   "claim_supported": "Attests 'संसद् के विश्रांतिकाल में' as the official constitutional Hindi rendering of 'during recess of Parliament'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Legislative Department, Ministry of Law and Justice",
+   "title": "The Constitution of India (As modified up to 1st May, 2025) — Article 123",
+   "url": "https://www.legislative.gov.in/static/uploads/2025/08/c78ce4e13be9942f8011d79b6044b875.pdf",
+   "claim_supported": "Confirms English Article 123 wording 'Power of President to promulgate Ordinances during recess of Parliament'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Lok Bhavan Uttarakhand",
+   "title": "संवैधानिक भूमिका — अनुच्छेद 213",
+   "url": "https://governoruk.gov.in/hi/%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A5%88%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%95-%E0%A4%AD%E0%A5%82%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%BE/",
+   "claim_supported": "Attests 'विधान मण्डल के विश्रांतिकाल में' under Article 213.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "राज्य सभा के सत्र (Chapter 6, Hindi)",
+   "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+   "claim_supported": "Defines inter-session period after prorogation as 'विश्रांतिकाल (रिसेस)' and distinguishes adjournment sine die ('अनियत तिथि के लिए स्थगन').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Press Information Bureau (PIB), Government of India",
+   "title": "संसद का बजट सत्र, 2022 अनिश्चित काल के लिए स्थगित किया गया (PRID 1814584)",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1814584",
+   "claim_supported": "Attests 'मध्यावकाश के लिए स्थगित' for the intra-session mid-Budget break.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Confirms 'Recess' appears as an English headword with corrupted/unreadable Hindi font glyphs; no readable CSTT Hindi equivalent verified (shabd.education.gov.in returned no indexed entry).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "District Court Administrative Office (S3waas Gov.in)",
+   "title": "Administrative Circular PDF (April 2024)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2024/04/2024041991.pdf",
+   "claim_supported": "Documents 'मध्यावकाश' in court administrative midday break scheduling (not formal adjournment).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists 'विश्रांतिकाल', 'मध्यावकाश', 'विराम', and 'विराम काल' under recess (no gender tags; Beta disclaimer).",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "विश्रांति, विराम, मध्यावकाश entries",
+   "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-vishraanti",
+   "claim_supported": "Confirms feminine gender ('संज्ञा, स्त्रीलिंग') and Sanskrit origin of विश्रांति (paired with vishraanti Beta entry showing 'विश्रांति काल = recess, interval').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess - रिसेस / रीसेस का अर्थ (English–Hindi)",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Verifies gender tags for अवकाश(पु∘), मध्यावकाश(पु∘), विश्राम(पु∘), and English definition 'a state of abeyance or suspended business'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (secondary glossary mirrors & Hindi Shabdsagar)",
+   "title": "विक्षनरी:संवैधानिक शब्दावली & विधिक शब्दावली (Q-S)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A5%88%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+   "claim_supported": "Secondary mirror attesting 'Recess of Parliament — संसद का विश्रांतिकाल' (paired Vidhik mirror lists 'recess : विश्रांति').",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "विराम, अवकाश, विश्रांति, अनध्याय — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%AE",
+   "claim_supported": "Confirms masculine tags (संज्ञा पुं॰) for विराम, अवकाश, and अनध्याय, and feminine (संज्ञा स्त्री॰) for विश्रांति.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "ShabdKhoj (HinKhoj)",
+   "title": "Meaning of Parliamentary recess in Hindi",
+   "url": "https://dict.hinkhoj.com/parliamentary%20recess-meaning-in-hindi.words",
+   "claim_supported": "Identifies low-authority source of 'parliamentary recess = संसदीय मध्यावकाश' previously unattributed in notebook records.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Verifies 1531 noun attestation, Latin recessus etymology, and legal definition 'a temporary adjournment of a trial, hearing, or legislative session'.",
+   "verification_status": "Verified"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess & recessus",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Verifies RP/GA pronunciations, government sense definition, and Latin recessus (recēdō + -tus) derivation.",
+   "verification_status": "Verified"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and Unicode-clean CSTT Administrative/Legal PDF glossaries to confirm whether CSTT lists विश्रांतिकाल or मध्यावकाश for 'recess'",
+  "Primary Legislative Department Vidhi Shabdavali PDF inspection for exact 'recess' entry (verified only via secondary Hindi Wiktionary mirror so far)",
+  "Corpus frequency comparison of विश्रांतिकाल vs. मध्यावकाश vs. विराम across Parliament debates, High Court Hindi judgments, and university political-science textbooks",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
