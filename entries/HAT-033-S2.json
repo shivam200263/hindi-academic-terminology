@@ -1,0 +1,443 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S2",
+ "english_term": "recess",
+ "discipline": [
+  "Education",
+  "Workplace Administration"
+ ],
+ "subdiscipline": [
+  "School Scheduling",
+  "Training Programmes",
+  "Office and Workplace Routines"
+ ],
+ "definition_english": "A short timetabled break within a school day, training programme, or workday during which instruction or routine work pauses for rest, meals, or recreation.",
+ "definition_hindi": "विद्यालयी दिनचर्या, प्रशिक्षण कार्यक्रम या कार्यदिवस के भीतर निर्धारित वह संक्षिप्त अंतराल जिसमें शिक्षण या नियमित कार्य विश्राम, भोजन अथवा मनोरंजन के लिए रुकता है।",
+ "preferred_hindi_equivalent": "मध्यावकाश",
+ "alternative_hindi_equivalents": [
+  "भोजनावकाश",
+  "अल्पावकाश",
+  "विश्राम",
+  "अवकाश"
+ ],
+ "english_lexical_cluster": [
+  "break",
+  "interval",
+  "intermission",
+  "pause",
+  "playtime",
+  "lunch break"
+ ],
+ "hindi_lexical_cluster": [
+  "भोजनावकाश",
+  "अल्पावकाश",
+  "विश्राम",
+  "अवकाश",
+  "विश्रांति",
+  "अनध्याय"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "मध्यावकाश",
+   "transliteration": "madhyāvakāś",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in CBSE (ch5-2.pdf; Class 10 Hindi), MPBSE (PPTC2010.pdf), NHM UP Shamli (May 2022), DISHA (19 May 2025), NCERT Maithili edition (emtmm112.pdf), Hindwi Beta, and Shabdkosh"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "भोजनावकाश",
+   "transliteration": "bhojanāvakāś",
+   "relationship": "Alternative (meal / lunch break)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in CBSE (paired as 'भोजनावकाश अथवा मध्यावकाश') and NARAKAS Rajbhasha training timetable ('1.00–2.00 भोजनावकाश')"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "अल्पावकाश",
+   "transliteration": "alpāvakāś",
+   "relationship": "Alternative (short tea / mid-morning break; domain warning)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in NARAKAS Rajbhasha timetable ('10.45–11.00 अल्पावकाश'); caution: glossed as 'Short Leave' (individual employee leave) in a Tis Hazari Court Delhi filing"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "विश्राम",
+   "transliteration": "viśrām",
+   "relationship": "Alternative (dictionary; rest break)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi (explicitly covering breaks for workers and students) and Shabdkosh (masculine); broader than timetabled school recess"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "अवकाश",
+   "transliteration": "avakāś",
+   "relationship": "Alternative (broader hypernym)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta and Shabdkosh (masculine); routinely covers full-day holidays and personal leave unless qualified"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "अनध्याय",
+   "transliteration": "anadhyāya",
+   "relationship": "Related concept (traditional / literary)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Listed in Shabdkosh for traditional suspension of study; archaic/high-register for modern school or office breaks"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "मध्यावकाश",
+   "term_b": "भोजनावकाश",
+   "difference": "मध्यावकाश designates a general mid-day or mid-schedule break in schools and offices (paired in CBSE ch5-2.pdf), whereas भोजनावकाश specifically designates a meal or lunch break (such as 1.00–2.00 भोजनावकाश in the NARAKAS timetable)."
+  },
+  {
+   "term_a": "अल्पावकाश (Training)",
+   "term_b": "भोजनावकाश (Training)",
+   "difference": "In NARAKAS Rajbhasha training schedules, अल्पावकाश marks a short 15-minute interval (10.45–11.00), whereas भोजनावकाश marks the longer one-hour lunch break (1.00–2.00)."
+  },
+  {
+   "term_a": "अल्पावकाश (HAT-033-S2 Break)",
+   "term_b": "अल्पावकाश (Short Leave)",
+   "difference": "In training timetables, अल्पावकाश is a collective, scheduled short break for all participants, whereas in the Tis Hazari Court Delhi administrative filing it is glossed as 'Short Leave' (individual employee leave)."
+  },
+  {
+   "term_a": "मध्यावकाश (HAT-033-S2)",
+   "term_b": "मध्यावकाश (Mediastinum)",
+   "difference": "Same Hindi compound across unrelated domains: a temporal school or workday break in education/administration versus the central thoracic compartment ('मध्यस्थानिका मध्यावकाश') in Hindi Wiktionary's Ayurvijñāna Śabdāvalī."
+  },
+  {
+   "term_a": "मध्यावकाश (HAT-033-S2)",
+   "term_b": "विश्रांतिकाल (HAT-033-S1)",
+   "difference": "मध्यावकाश in S2 denotes a short timetabled break within a school day, training programme, or workday, whereas विश्रांतिकाल in S1 denotes the formal inter-session interval of Parliament or a state legislature after prorogation."
+  },
+  {
+   "term_a": "मध्यावकाश",
+   "term_b": "अवकाश",
+   "difference": "मध्यावकाश isolates a brief pause in the middle of an active schedule, whereas simplex अवकाश spans full-day holidays, personal leave, and leisure time unless qualified."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Noun (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; Hindwi /rɪˈses/, Shabdkosh rɪsɛs) derived from Latin recessus ('act of going back, withdrawal; secluded spot; indentation'), formed from re- + cedere ('to go') + -tus with -dt- > -ss- assimilation (attested from 1510–20 per WordReference / 1531 per Merriam-Webster). In S2, it is characteristically uncountable in US school usage ('at recess', 'during recess', 'after recess') and countable when naming discrete scheduled breaks in timetables or institutions ('a fifteen-minute recess', 'short recesses').",
+  "hindi": "मध्यावकाश (madhyāvakāś) is a masculine Sanskrit tatsama compound formed by dīrgha sandhi (मध्य + अवकाश, a + a → ā). Shabdkosh explicitly tags मध्यावकाश, अवकाश, and विश्राम as masculine (पु∘), and Hindwi confirms masculine gender for विश्राम; parallel compounds भोजनावकाश (भोजन + अवकाश) and अल्पावकाश (अल्प + अवकाश) inherit masculine gender via head-right अवकाश compounding. Direct singular and plural coincide for these consonant-final masculine nouns (एक मध्यावकाश / दो मध्यावकाश), taking oblique plural -ओं before postpositions (मध्यावकाशों में). Feminine tatsama alternative विश्रांति (वि- + श्रम् + -ति; obl. pl. विश्रांतियों) appears in labour-policy rest discourse (e.g., IGNOU 'श्रम एवं विश्रांति विषयक निर्णय')."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (Shabdkosh, Hindwi, CBSE, MPBSE, NARAKAS); direct Hindi Shabdsagar check pending",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "uncountable (especially US school 'at recess'); also countable for discrete scheduled breaks ('a short recess', 'short recesses')",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "recess",
+    "recesses",
+    "recess's",
+    "recesses'"
+   ],
+   "derivations": [
+    "recede",
+    "recession",
+    "recessive",
+    "recessional"
+   ],
+   "syntactic_patterns": [
+    "at recess / during recess / after recess",
+    "take a short recess (at + time)",
+    "schedule/announce a [duration] recess (for + tea/lunch)",
+    "go out for recess"
+   ],
+   "collocations": [
+    "school recess",
+    "morning recess",
+    "midday recess",
+    "short recess",
+    "recess for lunch",
+    "recess for tea"
+   ]
+  },
+  "hindi": {
+   "lemma": "मध्यावकाश",
+   "orthographic_variants": [
+    "मध्यावकाश"
+   ],
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "कालवाचक यौगिक संज्ञा",
+   "gender": "masculine (पुल्लिंग; Shabdkosh tags मध्यावकाश, अवकाश, and विश्राम as पु∘; भोजनावकाश and अल्पावकाश follow masculine head-right अवकाश morphology)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "अकारान्त पुल्लिंग (direct sg./pl.: मध्यावकाश; oblique sg.: मध्यावकाश; oblique pl.: मध्यावकाशों)",
+   "postpositions": [
+    "में",
+    "के दौरान",
+    "के समय",
+    "के बाद",
+    "के पहले",
+    "के लिए",
+    "हेतु",
+    "को",
+    "तक",
+    "से"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "compound_structure": "मध्य + अवकाश (dīrgha sandhi, m.)",
+    "parallel_compounds": [
+     "भोजनावकाश = भोजन + अवकाश (m.)",
+     "अल्पावकाश = अल्प + अवकाश (m.)"
+    ]
+   },
+   "collocations": [
+    "विद्यालय के मध्यावकाश के दौरान",
+    "संक्षिप्त मध्यावकाश",
+    "भोजनावकाश अथवा मध्यावकाश",
+    "चाय के लिए अल्पावकाश",
+    "मध्यावकाश के समय"
+   ]
+  }
+ },
+ "conceptual_analysis": "In education, training, and workplace schedules (HAT-033-S2), 'recess' denotes a short, recurring, collective pause built into a daily timetable for rest, refreshments, meals, or recreation. Hindi partitions this slot cleanly across neutral tatsama compounds of अवकाश: मध्यावकाश serves as the default general term across schools and offices, भोजनावकाश specifies meal/lunch intervals, and अल्पावकाश specifies brief tea or mid-morning breaks in training timetables—while requiring careful disambiguation from individual employee leave (Tis Hazari Court 'अल्पावकाश = Short Leave'), inter-session legislative recess (HAT-033-S1 विश्रांतिकाल), full-day public holidays (सार्वजनिक अवकाश / छुट्टी), and the unrelated anatomical term मध्यस्थानिका मध्यावकाश ('mediastinum').",
+ "existing_usage": [
+  {
+   "term": "भोजनावकाश अथवा मध्यावकाश",
+   "source": "Central Board of Secondary Education (CBSE) — Academic Archive (ch5-2.pdf)",
+   "year": null,
+   "url": "https://cbseacademic.nic.in/web_material/publication/archive/ch5-2.pdf",
+   "context": "Official CBSE educational publication pairing 'भोजनावकाश अथवा मध्यावकाश' for school recess."
+  },
+  {
+   "term": "मध्यावकाश",
+   "source": "CBSE Class 10 Hindi Model Paper (10_hindi_085.pdf) & MPBSE PPTC 2010",
+   "year": "2017",
+   "url": "https://www.cbse.gov.in/curric~1/model2017/10/10_hindi_085.pdf",
+   "context": "Standard school-level Hindi usage of 'मध्यावकाश' for midday school recess (corroborated by MPBSE at mpbse.nic.in/PPTC2010.pdf)."
+  },
+  {
+   "term": "अल्पावकाश vs. भोजनावकाश",
+   "source": "NARAKAS (Nagar Rajbhasha Karyanvayan Samiti) — Training Schedule PDF (3420032.pdf)",
+   "year": null,
+   "url": "https://narakas.rajbhasha.gov.in/pdf/342/3420032.pdf",
+   "context": "Distinguishes '10.45–11.00 अल्पावकाश' (15-minute short break) from '1.00–2.00 भोजनावकाश' (one-hour lunch break) in an official Rajbhasha training schedule."
+  },
+  {
+   "term": "मध्यावकाश (school mid-day meal context)",
+   "source": "National Health Mission (NHM), Uttar Pradesh — Shamli DLVMC Minutes (May 2022)",
+   "year": "2022",
+   "url": "https://nhm.up.gov.in/Uploads/Shamli/2022-23/May/2022-May-13-dlvmc-Shamli.pdf",
+   "context": "Official government district proceedings using 'मध्यावकाश' in the context of school mid-day meals."
+  },
+  {
+   "term": "मध्यावकाश",
+   "source": "DISHA Proceedings (19 May 2025)",
+   "year": "2025",
+   "url": "https://erp.disha.gov.in/Disha_Attachment/POM_24242819052025Disha%20Karyvarat%20Date%2019-05-2025.compressed.pdf",
+   "context": "Recent official Hindi proceedings using 'मध्यावकाश'."
+  },
+  {
+   "term": "मध्यावकाश (Maithili edition note)",
+   "source": "NCERT — emtmm112.pdf (Maithili textbook)",
+   "year": null,
+   "url": "https://www.ncert.nic.in/textbook/pdf/emtmm112.pdf",
+   "context": "Maithili-language NCERT textbook (not Hindi) illustrating shared tatsama vocabulary 'मध्यावकाश'."
+  },
+  {
+   "term": "अल्पावकाश = Short Leave (cross-domain caveat)",
+   "source": "Tis Hazari Court, Delhi — Administrative Filing PDF (April 2023)",
+   "year": "2023",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/04/2023041195.pdf",
+   "context": "Explicitly glosses 'अल्पावकाश' as 'Short Leave' (individual administrative employee leave), demonstrating polysemy hazard against training-schedule recess."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Central Board of Secondary Education (CBSE)",
+   "title": "Publication Archive — ch5-2.pdf",
+   "url": "https://cbseacademic.nic.in/web_material/publication/archive/ch5-2.pdf",
+   "claim_supported": "Pairs 'भोजनावकाश अथवा मध्यावकाश' for school recess.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Central Board of Secondary Education (CBSE)",
+   "title": "Class 10 Hindi Model Question Paper (10_hindi_085.pdf)",
+   "url": "https://www.cbse.gov.in/curric~1/model2017/10/10_hindi_085.pdf",
+   "claim_supported": "Attests 'मध्यावकाश' in CBSE Class 10 Hindi school usage.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Madhya Pradesh Board of Secondary Education (MPBSE)",
+   "title": "PPTC 2010 PDF",
+   "url": "https://mpbse.nic.in/PPTC2010.pdf",
+   "claim_supported": "Attests 'मध्यावकाश' in state-board school documentation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "NARAKAS (Official Rajbhasha Training)",
+   "title": "Training Schedule PDF (3420032.pdf)",
+   "url": "https://narakas.rajbhasha.gov.in/pdf/342/3420032.pdf",
+   "claim_supported": "Contrasts '10.45–11.00 अल्पावकाश' (15-min break) with '1.00–2.00 भोजनावकाश' (1-hr lunch).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "National Health Mission (NHM), Uttar Pradesh",
+   "title": "Shamli DLVMC Proceedings (May 2022)",
+   "url": "https://nhm.up.gov.in/Uploads/Shamli/2022-23/May/2022-May-13-dlvmc-Shamli.pdf",
+   "claim_supported": "Attests 'मध्यावकाश' paired with school mid-day meal context.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "DISHA (District Development Coordination and Monitoring Committee)",
+   "title": "Proceedings PDF (19 May 2025)",
+   "url": "https://erp.disha.gov.in/Disha_Attachment/POM_24242819052025Disha%20Karyvarat%20Date%2019-05-2025.compressed.pdf",
+   "claim_supported": "Attests 'मध्यावकाश' in May 2025 government proceedings.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+   "title": "emtmm112.pdf (Maithili Edition)",
+   "url": "https://www.ncert.nic.in/textbook/pdf/emtmm112.pdf",
+   "claim_supported": "Documents shared tatsama 'मध्यावकाश' in Maithili (flagged as non-Hindi).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Tis Hazari Court, Delhi (S3waas Gov.in)",
+   "title": "Administrative Court Filing PDF (April 2023)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0238ed162a0dbef7b3fe0f628aa08b/uploads/2023/04/2023041195.pdf",
+   "claim_supported": "Glosses 'अल्पावकाश' as 'Short Leave' (individual leave, not timetabled recess).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "राज्य सभा के सत्र (Chapter 6, Hindi)",
+   "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+   "claim_supported": "Contrasts S1 'विश्रांतिकाल (रिसेस)' and mid-Budget 'मध्यावकाश'; notes absence of 'अल्पावकाश'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Documents absence of a readable CSTT Hindi equivalent for standalone 'recess' (English–Kannada PDF lists Kannada only).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists 'अवकाश', 'मध्यावकाश', 'विश्रांति', and 'विराम' (no gender tags; Beta disclaimer).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "विश्राम (vishraam) meaning in Hindi",
+   "url": "https://www.hindwidictionary.com/meaning-of-vishraam",
+   "claim_supported": "Confirms masculine gender and worker/student break sense of 'विश्राम'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess (रिसेस / रीसेस) — Hindi Interface",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Provides masculine gender tags for अवकाश(पु∘), मध्यावकाश(पु∘), विश्राम(पु∘), plus अनध्याय and विश्रांति.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess time (unpopulated stub)",
+   "url": "https://www.shabdkosh.com/dictionary/english-hindi/recess%20time/recess%20time-meaning-in-hindi",
+   "claim_supported": "Confirms compound phrase page lacks populated Hindi equivalents.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary",
+   "title": "आयुर्विज्ञान शब्दावली (नवीन, भाग-३)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8,_%E0%A4%AD%E0%A4%BE%E0%A4%97-%E0%A5%A9)",
+   "claim_supported": "Attests anatomical homonym hazard 'mediastinum = मध्यस्थानिका मध्यावकाश'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "Unit 10 PDF (श्रम एवं विश्रांति विषयक निर्णय)",
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/104471/3/Unit%2010.pdf",
+   "claim_supported": "Attests 'विश्रांति' in labour and rest-policy discourse.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Confirms RP/GA pronunciations, uncountable US school usage ('at recess'), and Latin recessus etymology.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Confirms 1531 noun attestation and break/intermission senses.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Dates Latin borrowing 1510–20 and notes -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Cambridge Dictionary",
+   "title": "recess (English–Portuguese)",
+   "url": "https://dictionary.cambridge.org/dictionary/english-portuguese/recess",
+   "claim_supported": "Provides UK/US pronunciations and school/break usage context.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and readable CSTT Education/Administrative English–Hindi PDFs to check for standalone 'recess' equivalents",
+  "Direct standalone Hindi Shabdsagar verification for मध्यावकाश, भोजनावकाश, and अल्पावकाश (not retrieved in the Deep Research pass)",
+  "Corpus frequency comparison of मध्यावकाश vs. भोजनावकाश vs. अल्पावकाश vs. विश्राम across NCERT Hindi-medium textbooks, state school circulars, and corporate HR manuals",
+  "Re-fetching and checking quoted line excerpts for MPBSE, CBSE, NHM UP, DISHA, and NARAKAS URLs in a live-search verification pass (no fresh search executed in this turn)",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
