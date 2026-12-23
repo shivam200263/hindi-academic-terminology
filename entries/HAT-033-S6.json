@@ -1,0 +1,381 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S6",
+ "english_term": "recess",
+ "discipline": [
+  "Architecture",
+  "Manufacturing Engineering"
+ ],
+ "subdiscipline": [
+  "Masonry and Interior Construction",
+  "Carpentry and Joinery",
+  "Machining and Toolmaking"
+ ],
+ "definition_english": "To set an object back from a surrounding surface, mount it inside an indentation, or cut a slot, groove, or niche into a solid material.",
+ "definition_hindi": "किसी वस्तु को बाहरी सतह से पीछे या भीतर की ओर बैठाना, अथवा किसी ठोस सामग्री में खाँचा, कोटरिका या आला बनाना।",
+ "preferred_hindi_equivalent": "खाँचा बनाना",
+ "alternative_hindi_equivalents": [
+  "खाँचा काटना",
+  "आला बनाना",
+  "गड्ढा बनाना",
+  "कोटरिका में रखना"
+ ],
+ "english_lexical_cluster": [
+  "inset",
+  "indent",
+  "notch",
+  "mortise",
+  "rebate",
+  "set back"
+ ],
+ "hindi_lexical_cluster": [
+  "खाँचा काटना",
+  "आला बनाना",
+  "गड्ढा बनाना",
+  "कोटरिका बनाना",
+  "गड्ढे में रखना",
+  "कोटरिका में रखना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "खाँचा बनाना",
+   "transliteration": "khām̐cā banānā",
+   "relationship": "Preferred (preliminary — general cutting/forming verb)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Hindwi Beta under transitive verb ('गड्ढा (खाँचा, कोटरिका) बनाना'); aligns with nominal खाँचा (HAT-033-S3, HAT-014-S3)"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "खाँचा काटना",
+   "transliteration": "khām̐cā kāṭnā",
+   "relationship": "Alternative (official vocational — machining/tooling)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in DGT / Bharat Skills Fitter Trade Theory Binder ('खाँचा काट दिया जाता है' paired with '(Recess)'); preferred over rough exam gloss 'कट लगना'"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "आला बनाना",
+   "transliteration": "ālā banānā",
+   "relationship": "Alternative (architectural wall niche)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Hindwi Beta (transitive verb) and Shabdkosh (misplaced under noun section)"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "गड्ढा बनाना",
+   "transliteration": "gaḍḍhā banānā",
+   "relationship": "Alternative (dictionary — general hollowing)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta under transitive verb ('गड्ढा (खाँचा, कोटरिका) बनाना'); broader than precision joinery"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कोटरिका में रखना",
+   "transliteration": "koṭarikā meṃ rakhnā",
+   "relationship": "Alternative (dictionary — mounting/seating inside cavity)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta ('गड्ढे या कोटरिका में रखना'); covers placing an object inside an indentation rather than carving one"
+  },
+  {
+   "english_term": "cut recess",
+   "hindi_equivalent": "कट लगना",
+   "transliteration": "kaṭ lagnā",
+   "relationship": "Flagged rough exam translation (error)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Found in DGT CITS AICET Fitter Question Bank; intransitive/involuntary phrasing ('to sustain a cut') — prefer 'खाँचा काटना'"
+  },
+  {
+   "english_term": "recessed (participial adj., sunken)",
+   "hindi_equivalent": "अवसन्न",
+   "transliteration": "avasanna",
+   "relationship": "Flagged dictionary error (false friend)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Erroneously listed on Shabdkosh under 'recessed' (sunken); means emotionally dejected/depressed — prefer 'धँसा हुआ'"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "खाँचा बनाना",
+   "term_b": "खाँचा काटना",
+   "difference": "खाँचा बनाना is the general transitive verb for creating a slot, groove, or recess by molding, casting, framing, or machining (Hindwi Beta), whereas खाँचा काटना specifically profiles subtractive cutting or milling into solid metal or wood (DGT Fitter Trade Theory)."
+  },
+  {
+   "term_a": "खाँचा बनाना / खाँचा काटना",
+   "term_b": "आला बनाना",
+   "difference": "खाँचा बनाना and खाँचा काटना denote forming mechanical slots, tool clearances, or joinery notches, whereas आला बनाना specifically denotes building an indented niche into a brick, stone, or plaster wall."
+  },
+  {
+   "term_a": "खाँचा बनाना (create a cavity)",
+   "term_b": "गड्ढे / कोटरिका में रखना (seat an object)",
+   "difference": "खाँचा बनाना profiles modifying the host surface itself to form an indentation, whereas गड्ढे में रखना or कोटरिका में रखना profiles placing or mounting a separate object (such as a fixture or junction box) inside an existing or prepared hollow."
+  },
+  {
+   "term_a": "खाँचा काटना (transitive, S6)",
+   "term_b": "कट लगना (CITS exam error)",
+   "difference": "खाँचा काटना is an intentional transitive machining action (taking ergative ने in perfective aspect), whereas कट लगना (DGT CITS Fitter Question Bank) is an involuntary intransitive expression meaning 'to get cut / suffer a nick'."
+  },
+  {
+   "term_a": "खाँचा बनाना (HAT-033-S6)",
+   "term_b": "स्थगित करना (HAT-033-S7)",
+   "difference": "HAT-033-S6 is a physical architectural and manufacturing verb (cutting a slot or setting an object back into a surface, postposition में), whereas HAT-033-S7 is a chiefly US legal/legislative verb meaning 'to suspend or adjourn proceedings' (postposition को)."
+  },
+  {
+   "term_a": "धँसा हुआ (recessed, adj.)",
+   "term_b": "अवसन्न (Shabdkosh false friend)",
+   "difference": "Participial adjective 'recessed' describes a physically sunken or set-back surface or fixture (धँसा हुआ, आले के समान), whereas अवसन्न means emotionally dejected or depressed."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Transitive verb (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; inflections: recesses, recessed, recessing) derived by conversion from the noun 'recess' (< Latin recessus, from reced- + -tus with -dt- > -ss- assimilation, PIE *ked-). Merriam-Webster dates transitive sense 2 ('to make a recess in') to 1809, while the adjacent verb entry indexed on Etymonline's 'recession' page cites 1845. It operates across two core argument frames: cutting/modifying a host surface ('recess the metal plate / wall') and mounting an object inside a surface ('recess the junction box into the wall'). Its past participle 'recessed' functions widely as a prenominal modifier ('recessed lighting', 'recessed panel').",
+  "hindi": "Hindi realizes verbal 'recess' analytically via transitive conjunct/light-verb constructions rather than a single synthetic verb: masculine ā-stem nouns खाँचा (khām̐cā; tagged पुं॰ in Wiktionary/Shabdsagar, < खाँचना) and आला (ālā; tagged पु∘ in Shabdkosh) or गड्ढा (gaḍḍhā; m. ā-stem) pair with transitive बनाना ('to make') or काटना ('to cut'), while object-placement frames pair locative postpositional phrases (गड्ढे में, कोटरिका में; feminine -ikā tatsama कोटरिका) with transitive रखना ('to place/keep'). In perfective aspect, all of these transitive verbs trigger ergative ने on the agent; finite agreement tracks the unmarked masculine singular object (खाँचा बनाया / खाँचा काटा / आला बनाया; pl. खाँचे बनाए) or defaults to masculine singular रखा when the external patient noun carries को (जंक्शन बॉक्स को गड्ढे में रखा). The host material or surface takes locative में (or पर for edges), contrasting sharply with S7 स्थगित करना (which marks suspended proceedings with को)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (Hindwi Beta, DGT Fitter TT Binder, Shabdkosh, Wiktionary, Merriam-Webster, Etymonline)",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive",
+   "inflections": [
+    "recess",
+    "recesses",
+    "recessed",
+    "recessing"
+   ],
+   "derivations": [
+    "recessed (participial adjective)",
+    "recessing (gerund/participle)"
+   ],
+   "syntactic_patterns": [
+    "recess + [wall/plate/panel] (for + NP)",
+    "recess + [object] + into/inside + [surface/wall]",
+    "recess + [component] + by + [measurement]"
+   ],
+   "collocations": [
+    "recess a wall",
+    "recess a metal plate",
+    "recess a junction box",
+    "recessed panel",
+    "recessed lighting",
+    "cut a recess"
+   ]
+  },
+  "hindi": {
+   "lemma": "खाँचा बनाना",
+   "orthographic_variants": [
+    "खाँचा बनाना",
+    "खाँचा काटना",
+    "आला बनाना",
+    "गड्ढे में रखना",
+    "कोटरिका में रखना"
+   ],
+   "part_of_speech": [
+    "सकर्मक क्रिया"
+   ],
+   "verb_type": "conjunct_transitive_light_verb",
+   "transitivity": "transitive",
+   "ergative_ne_behavior": "takes_ne_in_perfective",
+   "gender": "no_inherent_gender_agrees_with_unmarked_object",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "agreement_pattern": "In perfective aspect, agent takes ने; finite verb agrees with unmarked masculine object खाँचा/आला/गड्ढा (बनाया/काटा; pl. बनाए/काटे) or defaults to m. sg. रखा when a separate patient noun is marked with को.",
+   "postpositions": [
+    "में",
+    "पर",
+    "के भीतर",
+    "के लिए",
+    "को",
+    "से"
+   ],
+   "morphology": {
+    "lexical_stratum": "Hybrid / Tadbhava (खाँचा, बनाना, काटना, गड्ढा, रखना) & Perso-Arabic (आला)",
+    "incorporated_nominals": [
+     "खाँचा (m. ā-stem; obl. sg./dir. pl. खाँचे)",
+     "आला (m. ā-stem; obl. sg./dir. pl. आले)",
+     "गड्ढा (m. ā-stem; obl. sg. गड्ढे)",
+     "कोटरिका (f. -ikā tatsama; pl. कोटरिकाएँ)"
+    ],
+    "light_verbs": [
+     "बनाना (tr.)",
+     "काटना (tr.)",
+     "रखना (tr.)"
+    ]
+   },
+   "collocations": [
+    "प्लेट में खाँचा बनाना",
+    "धातु में खाँचा काटना",
+    "दीवार में आला बनाना",
+    "गड्ढे में रखना",
+    "कोटरिका में रखना"
+   ]
+  }
+ },
+ "conceptual_analysis": "Verbal 'recess' in architecture and manufacturing (HAT-033-S6) unifies two closely linked physical operations: modifying a solid wall, panel, or metal part to create a concave slot, groove, or niche, and seating an external fixture or box backward inside such a cavity so its front sits flush with the surrounding plane. Hindi makes this internal distinction explicit by separating cavity-forming conjunct verbs (खाँचा बनाना, खाँचा काटना, आला बनाना, गड्ढा बनाना) from object-seating phrases (गड्ढे में रखना, कोटरिका में रखना), while maintaining strict syntactic separation from US legal/parliamentary 'recess' (स्थगित करना, HAT-033-S7), rejecting involuntary exam gloss कट लगना, and avoiding Shabdkosh's false friend अवसन्न ('dejected') for participial 'recessed'.",
+ "existing_usage": [
+  {
+   "term": "गड्ढा (खाँचा, कोटरिका) बनाना; आला बनाना; गड्ढे या कोटरिका में रखना",
+   "source": "Hindwi Dictionary (Rekhta Foundation) — 'recess' (Beta Version)",
+   "year": null,
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "context": "Lists all core S6 equivalents under transitive verb (सकर्मक क्रिया), alongside US legal sense '(U.S.) स्थगित करना, काम रोकना'."
+  },
+  {
+   "term": "खाँचा काट दिया जाता है / (Recess)",
+   "source": "Directorate General of Training (DGT) / Bharat Skills — Fitter Trade Theory Binder (CTS 34, Hindi)",
+   "year": null,
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/34/Hindi/TT/FITTER%20TT%20BINDER.pdf",
+   "context": "Vocational machining manual using 'खाँचा काट दिया जाता है' paired with '(Recess)' for cutting a mechanical recess."
+  },
+  {
+   "term": "कट लगना (flagged suboptimal translation of 'Cut recess')",
+   "source": "DGT / Bharat Skills — CITS AICET Fitter Question Bank",
+   "year": null,
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CITS/153/AICET/Fitter.pdf",
+   "context": "Rough exam rendering of 'Cut recess' as involuntary 'कट लगना'; flagged as suboptimal relative to 'खाँचा काटना'."
+  },
+  {
+   "term": "आला बनाना (POS-misplaced dictionary listing)",
+   "source": "Shabdkosh — 'recess' (रिसेस / रीसेस, Hindi Interface)",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "context": "Attests 'आला बनाना' inside the noun section (documented POS-tagging noise)."
+  },
+  {
+   "term": "धँसा हुआ / आले के समान vs. erroneous अवसन्न",
+   "source": "Shabdkosh — 'recessed' (रिसेस्ट / रीसेस्ट, Hindi Interface)",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recessed/recessed-meaning-in-hindi",
+   "context": "Lists participial 'recessed' equivalents 'धँसा हुआ' and 'आले के समान' under both noun and adjective headings, alongside false friend 'अवसन्न' ('dejected') under 'sunken'."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists transitive verb glosses 'गड्ढा (खाँचा, कोटरिका) बनाना', 'आला बनाना', and 'गड्ढे या कोटरिका में रखना' (Beta disclaimer; no gender tags).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "Fitter Trade Theory Binder (CTS 34, Hindi)",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/34/Hindi/TT/FITTER%20TT%20BINDER.pdf",
+   "claim_supported": "Attests 'खाँचा काट दिया जाता है' paired with '(Recess)' in vocational machining instruction.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "CITS AICET Fitter Question Bank",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CITS/153/AICET/Fitter.pdf",
+   "claim_supported": "Documents suboptimal rough translation 'कट लगना' for 'Cut recess'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess (रिसेस / रीसेस) — Hindi Interface",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Attests 'आला बनाना' (misplaced inside noun section) and gender tags आला(पु∘), ताक(पु∘).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recessed (रिसेस्ट / रीसेस्ट) — Hindi & English Interfaces",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recessed/recessed-meaning-in-hindi",
+   "claim_supported": "Attests 'धँसा हुआ' and 'आले के समान' alongside POS noise and erroneous 'अवसन्न' ('dejected') under 'sunken' (mirrored at shabdkosh.com/dictionary/english-hindi/recessed/recessed-meaning-in-hindi).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Documents absence of any readable CSTT Hindi equivalent for standalone 'recess' (English–Kannada PDF lists Kannada only; shabd.education.gov.in not queried).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "खाँचा — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%96%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A4%BE",
+   "claim_supported": "Confirms masculine gender (पुं॰) of 'खाँचा' (< खाँचना); excerpt covers basket sense 1 only.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "Unit 2 PDF (Temple Architecture — nominal base 'आले')",
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/104254/1/Unit%202.pdf",
+   "claim_supported": "Contextual noun-base attestation of plural 'आले' ('चार आले बने हैं'); does not attest verbal 'recess'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Dates transitive verb sense 2 ('to make a recess in') to 1809.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recession (contains adjacent 'recess' verb entry)",
+   "url": "https://www.etymonline.com/word/recession",
+   "claim_supported": "Dates transitive verb 'recess' ('make a recess in') to 1845.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Verifies RP/GA pronunciations, verb inflections, and Latin recessus derivation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Confirms Latin borrowing date (1510–20) and -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and Unicode-clean CSTT Civil/Mechanical Engineering glossaries for verbal 'to recess' (cut a slot / set back)",
+  "University engineering and architecture textbook corpus verification in Hindi for verbal 'to recess' (खाँचा बनाना vs. खाँचा काटना vs. आला बनाना vs. भीतर बैठाना)",
+  "Reconciliation of Merriam-Webster's 1809 date versus Etymonline's 1845 date for transitive verb 'recess' against Oxford English Dictionary citations",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
