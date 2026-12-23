@@ -1,0 +1,433 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S3",
+ "english_term": "recess",
+ "discipline": [
+  "Architecture",
+  "Mechanical Engineering",
+  "Civil Engineering"
+ ],
+ "subdiscipline": [
+  "Heritage and Interior Architecture",
+  "Carpentry and Joinery",
+  "Machining and Tool Design"
+ ],
+ "definition_english": "An indented, hollowed, or cut-back space in a wall plane, workpiece edge, or mechanical component designed to house, seat, or clear another fitting part.",
+ "definition_hindi": "किसी दीवार के तल, कार्यखंड के किनारे अथवा यांत्रिक घटक में भीतर की ओर बनाया गया वह गड्ढा, आलेनुमा स्थान या खाँचा, जिसमें कोई अन्य भाग बैठता, टिका रहता या सुरक्षित रहता है।",
+ "preferred_hindi_equivalent": "आला",
+ "alternative_hindi_equivalents": [
+  "ताक़",
+  "खाँचा",
+  "रेसेस",
+  "झिरी"
+ ],
+ "english_lexical_cluster": [
+  "niche",
+  "alcove",
+  "slot",
+  "groove",
+  "rebate",
+  "cavity"
+ ],
+ "hindi_lexical_cluster": [
+  "ताक़",
+  "खाँचा",
+  "झिरी",
+  "कटाव",
+  "पताम",
+  "कोटरिका"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "आला",
+   "transliteration": "ālā",
+   "relationship": "Preferred (preliminary — architectural wall niche)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in IGNOU eGyanKosh Unit 2 ('आले', temple architecture), Hindwi Beta, and Shabdkosh (पु∘); homograph alert against Perso-Arabic 'supreme' and Marathi verb 'came'"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "ताक़",
+   "transliteration": "tāq",
+   "relationship": "Alternative (architectural wall niche)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested in Hindwi (standalone 'ताक़', m., wall niche/recess, idiom 'ताक़ पर धरना'; variant 'ताक' on recess Beta page) and Shabdkosh (पु∘); Braj/Garhwali 'ताख' and Garhwali 'जाळु' are regional variants"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "खाँचा",
+   "transliteration": "khām̐cā",
+   "relationship": "Alternative (official vocational — mechanical cutout / joinery cavity)",
+   "semantic_accuracy": "High",
+   "usage_status": "Directly attested alongside '(Recess)' in DGT / Bharat Skills Fitter Trade Theory, parallel HAT-014-S3 ('rebate'), Hindwi Beta, and Wiktionary technical glossaries ('खाँचा मशीन')"
+  },
+  {
+   "english_term": "cross-recess (Phillips)",
+   "hindi_equivalent": "रेसेस",
+   "transliteration": "reses",
+   "relationship": "Alternative (transliterated loanword in CTS tool discourse)",
+   "semantic_accuracy": "High",
+   "usage_status": "Attested as 'क्रॉस-रेसेस' in DGT CTS Question Banks (Mechanic Auto Electrical & Electronics; Pump Operator Cum Mechanic); contrasts with Shabdkosh spelling 'रिसेस'"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "झिरी",
+   "transliteration": "jhirī",
+   "relationship": "Alternative (narrow slit / groove)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta; narrower than full wall niches or wide pockets"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कटाव",
+   "transliteration": "kaṭāv",
+   "relationship": "Alternative (machined or eroded cut-back)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta and standalone 'कटाव' entry (m., 'erosion; recess; trim')"
+  },
+  {
+   "english_term": "cut recess",
+   "hindi_equivalent": "कट लगना",
+   "transliteration": "kaṭ lagnā",
+   "relationship": "Flagged rough exam translation",
+   "semantic_accuracy": "Low",
+   "usage_status": "Appears in DGT CITS Fitter Question Bank; suboptimal phrasing — prefer 'खाँचा काटना'"
+  },
+  {
+   "english_term": "recessed (sunken)",
+   "hindi_equivalent": "अवसन्न",
+   "transliteration": "avasanna",
+   "relationship": "Flagged dictionary error (false friend)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Erroneously listed by Shabdkosh under 'recessed' (sunken); 'अवसन्न' means emotionally dejected/depressed, not physically set back (prefer 'धँसा हुआ')"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "आला / ताक़",
+   "term_b": "खाँचा / झिरी",
+   "difference": "आला and ताक़ designate indented architectural wall niches built to hold lamps, vessels, or sculptures (IGNOU Unit 2; Hindwi), whereas खाँचा designates a cut mechanical slot, tool clearance, or joinery notch (DGT Fitter TT Binder) and झिरी denotes a narrower slit or groove."
+  },
+  {
+   "term_a": "खाँचा (recess, HAT-033-S3)",
+   "term_b": "पताम (rebate, HAT-014-S3)",
+   "difference": "खाँचा serves broadly across mechanical pockets, slots, and joinery cutouts for both 'recess' and 'rebate', whereas पताम is a specialized North Indian carpentry term specifically denoting the open-sided L-shaped edge step in a door or window frame (चौखट)."
+  },
+  {
+   "term_a": "आला (wall niche, Hindi noun)",
+   "term_b": "आला ('supreme', adj.) / आला (Marathi verb)",
+   "difference": "Three distinct homographs: masculine Hindi/Perso-Arabic noun आला (wall niche), Perso-Arabic adjective आला ('supreme', e.g., अफ़सरे आला, हाकिमे आला), and Marathi finite verb आला ('came', requiring filtering in eGyanKosh corpora)."
+  },
+  {
+   "term_a": "आला / खाँचा (HAT-033-S3)",
+   "term_b": "मध्यावकाश / विश्रांतिकाल (HAT-033-S2 / S1)",
+   "difference": "HAT-033-S3 denotes a physical architectural niche or cut mechanical cavity, whereas मध्यावकाश (S2) and विश्रांतिकाल (S1) denote temporal breaks or legislative inter-session intervals."
+  },
+  {
+   "term_a": "धँसा हुआ (recessed)",
+   "term_b": "अवसन्न (Shabdkosh trap)",
+   "difference": "Participial 'recessed' describes physically set-back or sunken surfaces (धँसा हुआ, आले के समान), whereas अवसन्न means emotionally dejected or depressed."
+  },
+  {
+   "term_a": "रेसेस (DGT CTS)",
+   "term_b": "रिसेस (Shabdkosh)",
+   "difference": "DGT CTS vocational question banks standardize the mechanical screwdriver loanword as क्रॉस-रेसेस (Cross-Recess), whereas Shabdkosh transcribes English 'recess' phonetically as रिसेस / रीसेस."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable concrete noun (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; plural: recesses) derived from Latin recessus ('act of going back, withdrawal; secluded spot; recessed part, indentation'; reced- + -tus with -dt- > -ss- assimilation), attested in English from 1510–20 (WordReference) / 1531 (Merriam-Webster). In S3 it occurs frequently in spatial locative phrases ('a recess in the wall', 'recess along the edge'), compound modifiers ('cross-recess screwdriver'), and participial 'recessed' ('recessed lighting', 'recessed pocket').",
+  "hindi": "आला (ālā) is a masculine ā-stem noun (आकारान्त पुल्लिंग; tagged पु∘ in Shabdkosh), inflecting to आले in oblique singular and direct plural (छोटे आले में; IGNOU: चार आले बने हैं) and आलों in oblique plural. ताक़ (tāq; Perso-Arabic loanword, precomposed nukta क़, orthographic variant ताक) is an invariant consonant-final masculine noun (tagged पुल्लिंग/पु∘ in Hindwi and Shabdkosh; obl. sg. ताक़, obl. pl. ताक़ों). खाँचा (khām̐cā; tagged पुं॰ in Wiktionary/Shabdsagar and derived from खाँचना) is likewise a masculine ā-stem noun (obl. sg./dir. pl. खाँचे, obl. pl. खाँचों). Feminine alternatives include झिरी (jhirī, -ī stem, pl. झिरियाँ) and कोटरिका (koṭarikā, tatsama, pl. कोटरिकाएँ). कटाव (kaṭāv) is a masculine consonant-final noun (tagged पुल्लिंग in Hindwi), while loanword रेसेस (reses) is used as a masculine noun in DGT tool compounds (क्रॉस-रेसेस)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (IGNOU Unit 2, DGT Bharat Skills, Hindwi, Shabdkosh, Wiktionary) and HAT-014-S3 notebook record; direct Hindi Shabdsagar wall-niche check pending",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "recess",
+    "recesses",
+    "recess's",
+    "recesses'"
+   ],
+   "derivations": [
+    "recessed",
+    "recessing",
+    "recede",
+    "recession"
+   ],
+   "syntactic_patterns": [
+    "a recess in/along NP",
+    "cut/mill/carve a recess into/along NP",
+    "cross-recess / cross-shaped recess",
+    "place/seat NP inside a recess"
+   ],
+   "collocations": [
+    "wall recess",
+    "arched recess",
+    "narrow recess",
+    "shallow recess",
+    "precision recess",
+    "cross-recess screwdriver"
+   ]
+  },
+  "hindi": {
+   "lemma": "आला",
+   "orthographic_variants": [
+    "आला",
+    "ताक़",
+    "ताक",
+    "खाँचा",
+    "रेसेस"
+   ],
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक एवं मूर्त स्थानवाचक संज्ञा",
+   "gender": "masculine (पुल्लिंग; Shabdkosh tags आला, ताक as पु∘, Hindwi tags ताक़ and कटाव as पुल्लिंग, Wiktionary tags खाँचा as पुं॰; झिरी and कोटरिका are feminine, स्त्रीलिंग)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "आकारान्त पुल्लिंग (आला: direct sg. आला, obl. sg./dir. pl. आले, obl. pl. आलों; खाँचा: खाँचा/खाँचे/खाँचों; ताक़: व्यंजनान्त पुल्लिंग, obl. pl. ताक़ों)",
+   "postpositions": [
+    "में",
+    "पर",
+    "के किनारे पर",
+    "के भीतर",
+    "के अंदर",
+    "का",
+    "की",
+    "के",
+    "से"
+   ],
+   "morphology": {
+    "lexical_stratum": "Perso-Arabic / Tadbhava / Hybrid loanword",
+    "stem_patterns": [
+     "आला (ā-stem, m.)",
+     "ताक़ (Perso-Arabic consonant-stem, m.)",
+     "खाँचा (< खाँचना, ā-stem, m.)",
+     "रेसेस (English loanword, m.)"
+    ],
+    "regional_variants": [
+     "ताख (Braj / Garhwali, m.)",
+     "जाळु (Garhwali)"
+    ]
+   },
+   "collocations": [
+    "दीवार में बना आला",
+    "मेहराबदार ताक़",
+    "सँकरा खाँचा काटना",
+    "क्रॉस-रेसेस पेचकस",
+    "खाँचा मशीन"
+   ]
+  }
+ },
+ "conceptual_analysis": "In architecture, carpentry, and mechanical engineering (HAT-033-S3), 'recess' names a concave, hollowed, or cut-back cavity intentionally built into a wall or solid component to shelter, seat, interlock, or clear another object—without piercing all the way through like a window or through-hole. Hindi splits this concrete domain across two dominant masculine lemmas: आला (and synonym ताक़) for architectural wall niches holding lamps, vessels, or sculptures, and खाँचा (with workshop loanword रेसेस for Phillips screw heads) for machined metal pockets, slots, and joinery cutouts (overlapping with L-shaped edge 'rebate' in HAT-014-S3). Careful filtering is required against the homographs आला ('supreme' / Marathi 'came') and Shabdkosh's mistranslation अवसन्न for 'recessed'.",
+ "existing_usage": [
+  {
+   "term": "आले (plural of आला)",
+   "source": "Indira Gandhi National Open University (IGNOU) — eGyanKosh Unit 2",
+   "year": null,
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/104254/1/Unit%202.pdf",
+   "context": "Temple architecture prose: 'सीढ़ियों के निकट चारों ओर चार आले बने हैं। इनमें विलक्षण मूर्तियाँ लगी हैं।'"
+  },
+  {
+   "term": "खाँचा / (Recess)",
+   "source": "Directorate General of Training (DGT) / Bharat Skills — Fitter Trade Theory Binder (Hindi)",
+   "year": null,
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/34/Hindi/TT/FITTER%20TT%20BINDER.pdf",
+   "context": "Mechanical cutout and tool-body specification pairing 'खाँचा काट दिया जाता है' and '(Recess)'."
+  },
+  {
+   "term": "क्रॉस-रेसेस (Cross-Recess)",
+   "source": "DGT / Bharat Skills — CTS Question Banks (Mechanic Auto Electrical & Electronics; Pump Operator Cum Mechanic)",
+   "year": "2025",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CTS/14/Hindi%20&%20English/Mechanic%20Auto%20Electrical%20and%20Electronics%20-%20(Set%20-%201)%20(2504).pdf",
+   "context": "Uses loanword 'क्रॉस-रेसेस' for 'Cross-Recess(Phillips)screw driver' (corroborated in Pump Operator Cum Mechanic Set-1, 2504)."
+  },
+  {
+   "term": "कट लगना (suboptimal exam rendering)",
+   "source": "DGT / Bharat Skills — CITS AICET Fitter Question Bank",
+   "year": null,
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CITS/153/AICET/Fitter.pdf",
+   "context": "Rough exam translation of 'Cut recess' as 'कट लगना'; flagged as suboptimal relative to 'खाँचा काटना'."
+  },
+  {
+   "term": "खाँचा / पताम (parallel carpentry rebate attestation)",
+   "source": "DGT / NIMI Wood Work Technician (NSQF 2022, Hindi) & DSSSB Asst. Architect 39/12 (via HAT-014-S3 notebook)",
+   "year": "2022",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/54/Hindi/TP/WWT%20-%201st%20Year%20-%20TP%20-%20NSQF%202022%20-%20HINDI.pdf",
+   "context": "Parallel carpentry attestation of 'खाँचा' and 'खाँचा बनाना' for joinery edge recesses ('rebate')."
+  },
+  {
+   "term": "ताक़ (wall niche/recess)",
+   "source": "Hindwi Dictionary (Rekhta Foundation) — meaning-of-taaq",
+   "year": null,
+   "url": "https://www.hindwidictionary.com/meaning-of-taaq",
+   "context": "Masculine noun defining wall recess/niche, with idiom 'ताक़ पर धरना'."
+  },
+  {
+   "term": "खाँचा मशीन (mortising machine)",
+   "source": "Hindi Wiktionary — आयुर्विज्ञान शब्दावली (नवीन, भाग-३) & नाट्यशास्त्र फिल्म एवं टेलीविज़न परिभाषा कोश",
+   "year": null,
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8,_%E0%A4%AD%E0%A4%BE%E0%A4%97-%E0%A5%A9)",
+   "context": "Technical glossary attesting 'खाँचा मशीन = mortising machine'; paired drama glossary attests open-topped slot/holder sense of 'खाँचा'."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Limited",
+ "evidence_strength": "Moderate",
+ "references": [
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "Unit 2 PDF (Temple Architecture)",
+   "url": "https://www.egyankosh.ac.in/bitstream/123456789/104254/1/Unit%202.pdf",
+   "claim_supported": "Attests architectural plural 'आले' ('चार आले बने हैं') for recessed wall niches.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "Fitter Trade Theory Binder (CTS 34, Hindi)",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/34/Hindi/TT/FITTER%20TT%20BINDER.pdf",
+   "claim_supported": "Pairs mechanical 'खाँचा' ('खाँचा काट दिया जाता है') directly with '(Recess)'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "CTS Question Bank — Mechanic Auto Electrical and Electronics (Set 1, 2504)",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CTS/14/Hindi%20&%20English/Mechanic%20Auto%20Electrical%20and%20Electronics%20-%20(Set%20-%201)%20(2504).pdf",
+   "claim_supported": "Attests transliterated loanword 'क्रॉस-रेसेस' for 'Cross-Recess(Phillips)screw driver'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "CTS Question Bank — Pump Operator Cum Mechanic (Set 1, 2504)",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CTS/20/Hindi%20&%20English/Pump%20Operator%20Cum%20Mechanic%20-%20(Set%20-%201)%20(2504).pdf",
+   "claim_supported": "Corroborates 'क्रॉस-रेसेस' for 'Cross-Recess(Phillips)screw driver'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) / Bharat Skills",
+   "title": "CITS AICET Fitter Question Bank",
+   "url": "https://bharatskills.gov.in/pdf/QuestionBank/CITS/153/AICET/Fitter.pdf",
+   "claim_supported": "Documents suboptimal rough translation 'कट लगना' for 'Cut recess'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Directorate General of Training (DGT) & NIMI",
+   "title": "Wood Work Technician — Trade Practical (NSQF 2022, Hindi)",
+   "url": "https://bharatskills.gov.in/pdf/E_Books/CTS/54/Hindi/TP/WWT%20-%201st%20Year%20-%20TP%20-%20NSQF%202022%20-%20HINDI.pdf",
+   "claim_supported": "Parallel HAT-014-S3 attestation of 'खाँचा' and 'रबेट' for woodworking edge-recess joints.",
+   "verification_status": "Referenced from notebook source HAT-014-S3 (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Delhi Subordinate Services Selection Board (DSSSB)",
+   "title": "Assistant Architect Recruitment Exam Paper (Post Code 39/12)",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/universal-tab/asst_architect_39-12.pdf",
+   "claim_supported": "Parallel HAT-014-S3 attestation of 'खाँचा बनाना' in architectural/joinery exam Hindi.",
+   "verification_status": "Referenced from notebook source HAT-014-S3 (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Confirms no readable CSTT Hindi equivalent retrieved for standalone 'recess' (font corruption).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta) & standalone ताक़, ताख, जाळु, कटाव entries",
+   "url": "https://www.hindwidictionary.com/meaning-of-taaq",
+   "claim_supported": "Verifies 'ताक़' (m., wall niche, 'ताक़ पर धरना'); paired pages verify 'ताख', 'जाळु', 'कटाव', and S3 noun glosses 'आला', 'ताक', 'खाँचा', 'झिरी', 'कोटरिका', 'गड्ढा'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess & recessed — Hindi Interface",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Verifies masculine tags for आला(पु∘) and ताक(पु∘); paired recessed page flags erroneous 'अवसन्न' for 'sunken' and POS noise.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recessed — Hindi Interface (error audit)",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recessed/recessed-meaning-in-hindi",
+   "claim_supported": "Documents 'धँसा हुआ' and 'आले के समान' alongside erroneous 'अवसन्न' ('dejected') under 'sunken'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (Shabdsagar & technical glossaries)",
+   "title": "खाँचा, आला, अफसर, हाकिम & आयुर्विज्ञान / नाट्यशास्त्र glossaries",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%96%E0%A4%BE%E0%A4%81%E0%A4%9A%E0%A4%BE",
+   "claim_supported": "Attests masculine 'खाँचा' (< खाँचना), homonym 'अफसरे आला', and technical slot/mortising senses ('खाँचा मशीन').",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Verifies 1531 noun attestation and architectural/cavity definitions.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Verifies RP/GA pronunciations, Latin recessus etymology, and cavity/niche senses.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Dates Latin borrowing 1510–20 and notes -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and Unicode-clean CSTT Civil/Mechanical Engineering glossaries for 'recess' (niche/slot)",
+  "Direct standalone Hindi Shabdsagar verification for आला (wall-niche sense), ताक़/ताक, and खाँचा (mechanical slot/notch sense beyond basket sense 1)",
+  "Standardization preference between खाँचा and पताम in CPWD Hindi specifications (shared with HAT-014-S3)",
+  "Corpus frequency comparison of आला vs. ताक़ in Hindi architectural/heritage prose and खाँचा vs. रेसेस in Indian engineering manuals",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
