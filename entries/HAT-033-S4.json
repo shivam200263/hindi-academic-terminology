@@ -1,0 +1,418 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S4",
+ "english_term": "recess",
+ "discipline": [
+  "Medicine",
+  "Human Anatomy"
+ ],
+ "subdiscipline": [
+  "Gross Anatomy",
+  "Thoracic and Pharyngeal Anatomy",
+  "Diagnostic Radiology and Spine Imaging"
+ ],
+ "definition_english": "A small pouch-like pocket, cleft, depression, or extension branching off a body cavity, serous lining, canal, or pharyngeal wall.",
+ "definition_hindi": "किसी शारीरिक गुहा, झिल्ली, नलिका अथवा ग्रसनी-भित्ति से भीतर या बाहर की ओर निकला हुआ छोटा कोटर, झिरीनुमा कोष्ठ या गर्त।",
+ "preferred_hindi_equivalent": "कोटरिका",
+ "alternative_hindi_equivalents": [
+  "कोटर",
+  "गुहिका",
+  "दरी",
+  "रिसेस"
+ ],
+ "english_lexical_cluster": [
+  "fossa",
+  "sinus",
+  "pocket",
+  "cleft",
+  "depression",
+  "pouch"
+ ],
+ "hindi_lexical_cluster": [
+  "कोटर",
+  "गुहिका",
+  "दरी",
+  "गर्त",
+  "कोष्ठ",
+  "झिरी"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कोटरिका",
+   "transliteration": "koṭarikā",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Dictionary candidate in Hindwi Beta and Shabdkosh (no gender tag on headword entries; unattested in Indian medical textbooks or readable CSTT PDFs)"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कोटर",
+   "transliteration": "koṭar",
+   "relationship": "Alternative (dictionary hollow)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindi Wiktionary/Shabdsagar (masculine Sanskrit tatsama) primarily for tree or organic hollows; morphologically productive base of कोटरिका"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "गुहिका",
+   "transliteration": "guhikā",
+   "relationship": "Alternative (scientific cavity diminutive)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in IGNOU eGyanKosh Unit-6 for geological cavity-filling deposits ('गुहिका और स्थानान्तरण निक्षेप'), not directly verified in human anatomy texts"
+  },
+  {
+   "english_term": "pharyngeal / pleural recess",
+   "hindi_equivalent": "दरी",
+   "transliteration": "darī",
+   "relationship": "Unverified aggregator candidate",
+   "semantic_accuracy": "Low",
+   "usage_status": "Listed on Hindwi Beta under 'recess' and in HinKhoj compounds ('ग्रसनी दरी', 'परिफुप्फुस दरी'); lacks CSTT or Indian medical-textbook corroboration"
+  },
+  {
+   "english_term": "lateral / pleural recess",
+   "hindi_equivalent": "रिसेस",
+   "transliteration": "rises",
+   "relationship": "Alternative (transliterated loan / code-mixed retention)",
+   "semantic_accuracy": "High",
+   "usage_status": "Shabdkosh phonetic transcription of English 'recess'; bilingual MBBS teaching notes and clinical studies routinely retain English 'recess' rather than translating it"
+  },
+  {
+   "english_term": "pharyngeal recess",
+   "hindi_equivalent": "अवकाश",
+   "transliteration": "avakāś",
+   "relationship": "Flagged aggregator error (cross-sense contamination)",
+   "semantic_accuracy": "Low",
+   "usage_status": "Erroneously listed on hinkhojdictionary.com for 'pharyngeal recess', importing temporal-break meaning (S1/S2) into anatomy"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "कोटरिका",
+   "term_b": "कोटर",
+   "difference": "कोटरिका (feminine diminutive: कोटर + -इका) profiles a small pouch-like anatomical pocket or cleft, whereas masculine कोटर (attested in Hindi Shabdsagar) profiles a larger hollow such as a tree cavity."
+  },
+  {
+   "term_a": "कोटरिका",
+   "term_b": "गुहिका",
+   "difference": "कोटरिका is the bilingual dictionary candidate specifically listed under English 'recess' (Hindwi Beta, Shabdkosh), whereas गुहिका (attested in IGNOU eGyanKosh Unit-6 for geology) translates general 'cavity' in physical science."
+  },
+  {
+   "term_a": "कोटरिका",
+   "term_b": "दरी (HinKhoj)",
+   "difference": "कोटरिका is a morphologically transparent Sanskritic diminutive of 'hollow', whereas HinKhoj's anatomical compounds 'ग्रसनी दरी' and 'परिफुप्फुस दरी' rely on दरी ('cleft/gorge/rug') without CSTT or medical-textbook backing."
+  },
+  {
+   "term_a": "कोटरिका (recess)",
+   "term_b": "अवकाश (HinKhoj error)",
+   "difference": "कोटरिका denotes a physical anatomical pouch or cleft, whereas HinKhoj's 'pharyngeal recess = अवकाश' commits a severe cross-sense error by importing a temporal break/leave term into anatomy."
+  },
+  {
+   "term_a": "कोटरिका (recess)",
+   "term_b": "मध्यस्थानिका मध्यावकाश (mediastinum)",
+   "difference": "In Hindi Wiktionary's Ayurvijñāna Śabdāvalī, 'मध्यस्थानिका मध्यावकाश' designates the mediastinum (central thoracic compartment), NOT an anatomical 'recess' and NOT a temporal midday/mid-session break (HAT-033-S1/S2)."
+  },
+  {
+   "term_a": "कोटरिका (HAT-033-S4)",
+   "term_b": "आला / ताक़ / खाँचा (HAT-033-S3)",
+   "difference": "HAT-033-S4 denotes a natural anatomical pocket or cleft inside a living body, whereas आला, ताक़, and खाँचा (S3) denote constructed architectural wall niches or cut mechanical/joinery cavities."
+  },
+  {
+   "term_a": "recess (English, pl. recesses)",
+   "term_b": "recessus (Medical Latin, pl. recessus)",
+   "difference": "Standard English medical prose uses countable 'recess' (plural 'recesses'), whereas formal Latin anatomical nomenclature uses invariant fourth-declension 'recessus' (plural 'recessus')."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; plural: recesses), borrowed in the early 16th century (WordReference: 1510–20; Merriam-Webster: 1531) from Latin recessus ('act of going back; secluded spot; indentation', reced- + -tus with -dt- > -ss- assimilation). In medical English it typically occurs inside anatomical noun-phrase compounds naming specific pockets or extensions (pleural recess, costodiaphragmatic recess, costomediastinal recess, pharyngeal recess, lateral recess); Latin medical nomenclature retains recessus with invariant plural recessus.",
+  "hindi": "कोटरिका (koṭarikā) is a Sanskrit tatsama feminine diminutive formed by suffixing -इका (-ikā) to masculine कोटर (koṭar, tagged पुं॰ in Hindi Wiktionary/Shabdsagar). Neither Hindwi Beta nor Shabdkosh prints a gender tag on their 'recess' headword listings for कोटरिका, so feminine gender follows standard -ikā tatsama morphology (direct sg. कोटरिका, direct/oblique pl. कोटरिकाएँ / कोटरिकाओं). Parallel diminutive गुहिका (guhikā, from गुहा 'cavity/cave' + -इका) shares the same feminine paradigm. Unverified candidate दरी (darī) is a feminine -ī stem (pl. दरियाँ / दरियों), while loanword रिसेस (rises) behaves as an invariant masculine noun in code-mixed medical speech. Prepositional/locative English frames ('in the pleural recess', 'narrowing of the lateral recess') translate with locative में and genitive का/की/के (agreeing with the head noun such as संकीर्णन m. or जाँच f.)."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (morphology standard; headword gender tags absent on Hindwi Beta/Shabdkosh 'recess', CSTT Hindi unreadable)",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "recess",
+    "recesses",
+    "recess's",
+    "recesses'"
+   ],
+   "derivations": [
+    "recessus (Medical Latin, invariant pl. recessus)"
+   ],
+   "syntactic_patterns": [
+    "[anatomical modifier] + recess (e.g., pleural/lateral/pharyngeal recess)",
+    "recesses of [body cavity] (e.g., recesses of pleura)",
+    "narrowing/stenosis of the lateral recess",
+    "fluid collects in the [anatomical] recess"
+   ],
+   "collocations": [
+    "pleural recess",
+    "costodiaphragmatic recess",
+    "costomediastinal recess",
+    "pharyngeal recess",
+    "lateral recess",
+    "lateral recess stenosis"
+   ]
+  },
+  "hindi": {
+   "lemma": "कोटरिका",
+   "orthographic_variants": [
+    "कोटरिका"
+   ],
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक पारिभाषिक संज्ञा (शारीरिक रचना)",
+   "gender": "feminine (स्त्रीलिंग, standard -इका tatsama morphology; no explicit tag printed in Hindwi Beta/Shabdkosh 'recess' listings; कोटर is masculine पुं॰ in Wiktionary/Shabdsagar, गुहिका and दरी are feminine)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "आकारान्त तत्सम स्त्रीलिंग (direct sg.: कोटरिका; oblique sg.: कोटरिका; direct pl.: कोटरिकाएँ; oblique pl.: कोटरिकाओं)",
+   "postpositions": [
+    "में",
+    "के",
+    "की",
+    "का",
+    "से",
+    "के भीतर",
+    "के अंदर"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama",
+    "suffix_pattern": "कोटर (m., 'hollow') + -इका (feminine diminutive suffix)",
+    "parallel_tatsama": "गुहिका = गुहा (f.) + -इका"
+   },
+   "collocations": [
+    "परिफुप्फुस कोटरिका",
+    "ग्रसनी कोटरिका",
+    "पार्श्व कोटरिका",
+    "पार्श्व कोटरिका का संकीर्णन",
+    "कोस्टोडायाफ्रामैटिक कोटर"
+   ]
+  }
+ },
+ "conceptual_analysis": "In gross anatomy, thoracic medicine, ENT, and spinal imaging (HAT-033-S4), 'recess' denotes a functional pocket, cleft, or reserve pouch extending off a larger body cavity or canal—such as the pleural recesses that accommodate lung expansion or the spinal lateral recess traversed by nerve roots. In Indian practice, bilingual teaching and clinical publications overwhelmingly retain English 'recess' rather than adopting a Hindi coinage, while CSTT's English–Odia–Hindi medical glossary suffers legacy font corruption that prevents verification of any official equivalent. Accordingly, कोटरिका is retained here strictly as a preliminary dictionary-backed candidate (with कोटर and गुहिका as morphological neighbours), while rejecting HinKhoj's uncorroborated दरी compounds and outright cross-sense error अवकाश, and keeping anatomical 'recess' distinct from the Ayurvijñāna Śabdāvalī term मध्यस्थानिका मध्यावकाश ('mediastinum').",
+ "existing_usage": [
+  {
+   "term": "Recess (corrupted Hindi/Odia font glyphs)",
+   "source": "CSTT — Common Medical Terms & Phrases (English–Odia–Hindi)",
+   "year": null,
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "context": "Indexes English headword 'Recess' alongside 'Recession' and 'Recessive', but non-Unicode font encoding garbles the Hindi and Odia glyphs."
+  },
+  {
+   "term": "कोटरिका / दरी (dictionary noun glosses)",
+   "source": "Hindwi Dictionary (Beta) & Shabdkosh — 'recess'",
+   "year": null,
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "context": "Both Hindwi Beta (20 noun glosses, including कोटरिका and दरी) and Shabdkosh (listing कोटरिका) offer candidates without gender tags or clinical examples."
+  },
+  {
+   "term": "ग्रसनी दरी / परिफुप्फुस दरी (unverified aggregator)",
+   "source": "HinKhoj / ShabdKhoj — pharyngeal recess & pleural recess",
+   "year": null,
+   "url": "https://dict.hinkhoj.com/pharyngeal%20recess-meaning-in-hindi.words",
+   "context": "Maps pharyngeal recess to 'ग्रसनी दरी' (paired URL maps pleural recess to 'परिफुप्फुस दरी'); uncorroborated by CSTT or medical textbooks."
+  },
+  {
+   "term": "अवकाश (flagged erroneous aggregator gloss)",
+   "source": "HinKhoj Dictionary — pharyngeal recess",
+   "year": null,
+   "url": "https://hinkhojdictionary.com/english-hindi/pharyngeal%20recess-meaning-in-hindi",
+   "context": "Erroneously renders 'pharyngeal recess' as temporal-break term 'अवकाश', a severe cross-sense error."
+  },
+  {
+   "term": "मध्यस्थानिका मध्यावकाश (mediastinum homonym hazard)",
+   "source": "Hindi Wiktionary — आयुर्विज्ञान शब्दावली (नवीन, भाग-३)",
+   "year": null,
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8,_%E0%A4%AD%E0%A4%BE%E0%A4%97-%E0%A5%A9)",
+   "context": "Renders 'mediastinum' as 'मध्यस्थानिका मध्यावकाश', documenting non-temporal medical polysemy of मध्यावकाश."
+  },
+  {
+   "term": "गुहिका (geological cavity)",
+   "source": "IGNOU eGyanKosh — Unit-6.pdf",
+   "year": null,
+   "url": "https://egyankosh.ac.in/bitstream/123456789/83100/1/Unit-6.pdf",
+   "context": "Uses 'गुहिका' for hydrothermal cavity-filling deposits ('गुहिका और स्थानान्तरण निक्षेप'), illustrating related scientific vocabulary outside human anatomy."
+  },
+  {
+   "term": "lateral recess / pleural recess (English retained)",
+   "source": "PMC13740931, AJNR (24/3/348/F2), JOCR (Nov 2026), & B.D. Chaurasia bilingual MBBS lectures",
+   "year": "2026",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740931/",
+   "context": "Clinical imaging papers and Hindi/bilingual MBBS notes keep anatomical recess names in English; the Hindi questionnaire text inside the Nov 2026 JOCR study was not extracted."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Moderate",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Indexes 'Recess' near 'Recession'/'Recessive', but legacy font encoding corrupts Hindi/Odia glyphs (no readable CSTT equivalent verified).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists 'कोटरिका' and 'दरी' among 20 noun glosses (no gender tags; Beta disclaimer).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess (रिसेस / रीसेस) — Hindi Interface",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Lists 'कोटरिका' (without gender tag) and phonetic transcription 'रिसेस / रीसेस'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (Shabdsagar)",
+   "title": "कोटर — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%95%E0%A5%8B%E0%A4%9F%E0%A4%B0",
+   "claim_supported": "Attests masculine Sanskrit tatsama 'कोटर' ('hollow', base of कोटरिका).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary",
+   "title": "आयुर्विज्ञान शब्दावली (नवीन, भाग-३)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%A8%E0%A4%B5%E0%A5%80%E0%A4%A8,_%E0%A4%AD%E0%A4%BE%E0%A4%97-%E0%A5%A9)",
+   "claim_supported": "Documents 'mediastinum = मध्यस्थानिका मध्यावकाश' homonym hazard.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+   "title": "Unit-6.pdf (Geology)",
+   "url": "https://egyankosh.ac.in/bitstream/123456789/83100/1/Unit-6.pdf",
+   "claim_supported": "Attests 'गुहिका' for geological cavity-filling deposits.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "HinKhoj / ShabdKhoj (low-reliability aggregator)",
+   "title": "pharyngeal recess meaning in Hindi",
+   "url": "https://dict.hinkhoj.com/pharyngeal%20recess-meaning-in-hindi.words",
+   "claim_supported": "Lists unverified 'ग्रसनी दरी' without textbook or CSTT corroboration.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "HinKhoj / ShabdKhoj (low-reliability aggregator)",
+   "title": "pleural recess meaning in Hindi",
+   "url": "https://dict.hinkhoj.com/pleural%20recess-meaning-in-hindi.words",
+   "claim_supported": "Lists unverified 'परिफुप्फुस दरी' without textbook or CSTT corroboration.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "HinKhoj Dictionary (sister domain — error audit)",
+   "title": "pharyngeal recess meaning in Hindi",
+   "url": "https://hinkhojdictionary.com/english-hindi/pharyngeal%20recess-meaning-in-hindi",
+   "claim_supported": "Documents erroneous cross-sense mapping 'pharyngeal recess = अवकाश'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "PubMed Central (PMC)",
+   "title": "PMC13740931",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740931/",
+   "claim_supported": "Attests clinical English 'lateral recess' usage.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "American Journal of Neuroradiology (AJNR)",
+   "title": "Imaging grading of lateral recess stenosis (24/3/348/F2)",
+   "url": "https://www.ajnr.org/content/24/3/348/F2",
+   "claim_supported": "Attests radiological 'lateral recess' terminology.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Journal of Orthopaedic Case Reports (JOCR)",
+   "title": "Cross-cultural adaptation and validation of the Hindi version of the Fukushima Lumbar Spinal Stenosis Scale-25 (Nov 2026)",
+   "url": "https://jocr.co.in/wp/2026/11/cross-cultural-adaptation-and-validation-of-the-hindi-version-of-the-fukushima-lumbar-spinal-stenosis-scale-25-in-indian-patients-with-lumbar-spinal-stenosis-a-cross-sectional-psychometric-study/",
+   "claim_supported": "English intro uses 'lateral recess'; translated Hindi questionnaire items were not extracted.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "YouTube Medical Lectures (B.D. Chaurasia notes; JohariMBBS)",
+   "title": "Thorax & Pleural Recess revision notes",
+   "url": "https://www.youtube.com/watch?v=Vp2PfxqHCao",
+   "claim_supported": "Illustrates retention of English anatomical names ('costomediastinal recess', 'costodiaphragmatic recess', 'pleural recess') in Hindi-described MBBS notes (paired with yvKYzGKsOMo and kM6DR7n6PWk).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Cambridge Dictionary",
+   "title": "recessus (English–Spanish)",
+   "url": "https://dictionary.cambridge.org/dictionary/english-spanish/recessus",
+   "claim_supported": "Confirms medical Latin 'recessus' with invariant plural 'recessus'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Verifies 1531 noun attestation and anatomical cavity/depression senses.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Verifies RP/GA pronunciations, Latin recessus etymology, and anatomy senses.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Dates Latin borrowing 1510–20 and notes -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct inspection of Unicode-clean CSTT Medical Terminology glossaries and shabd.education.gov.in to recover the garbled Hindi equivalent opposite 'Recess' in Common Medical Terms & Phrases",
+  "Retrieval of the translated Hindi scale items inside the November 2026 JOCR Fukushima LSS-25 validation study to check how 'lateral recess' is rendered for Hindi-speaking patients",
+  "Verification by an anatomist / Hindi medical lexicographer on whether कोटरिका, कोटर, गुहिका, दरी, or transliterated रिसेस should serve as the recommended term for pleural, costodiaphragmatic, pharyngeal, and lateral recesses",
+  "Direct Hindi Shabdsagar verification for कोटरिका and दरी (anatomical sense) and corpus audit of Hindi-medium MBBS/nursing textbooks",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
