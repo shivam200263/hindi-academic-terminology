@@ -1,0 +1,371 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S5",
+ "english_term": "recess",
+ "discipline": [
+  "Geography",
+  "Literature",
+  "Cultural Studies"
+ ],
+ "subdiscipline": [
+  "Physical Seclusion and Natural Shelters",
+  "Coastal Geography",
+  "Literary and Figurative Usage"
+ ],
+ "definition_english": "A secluded, sheltered, hidden, or innermost place—such as a nook, cave, or coastal inlet—or, figuratively, an obscure depth of the mind, memory, or history.",
+ "definition_hindi": "कोई एकांत, सुरक्षित, छिपा हुआ या सबसे भीतरी स्थान—जैसे कोना, खोह, गुफ़ा अथवा तटीय धँसाव—अथवा लाक्षणिक रूप से मन, स्मृति या इतिहास की कोई गूढ़ गहराई।",
+ "preferred_hindi_equivalent": "एकांत स्थान",
+ "alternative_hindi_equivalents": [
+  "गुप्त स्थान",
+  "खोह",
+  "गुफ़ा",
+  "कोना"
+ ],
+ "english_lexical_cluster": [
+  "retreat",
+  "nook",
+  "cranny",
+  "hideaway",
+  "sanctum",
+  "inlet"
+ ],
+ "hindi_lexical_cluster": [
+  "गुप्त स्थान",
+  "गुप्तवास",
+  "खोह",
+  "गुफ़ा",
+  "कोना",
+  "खाली जगह"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "एकांत स्थान",
+   "transliteration": "ekānt sthān",
+   "relationship": "Preferred (preliminary)",
+   "semantic_accuracy": "High",
+   "usage_status": "Dictionary-attested in Hindwi Beta ('एकांत स्थान') and Shabdkosh ('एकान्त स्थान', पु∘); no CSTT or academic corpus verification"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "गुप्त स्थान",
+   "transliteration": "gupt sthān",
+   "relationship": "Alternative (dictionary — hidden place)",
+   "semantic_accuracy": "High",
+   "usage_status": "Dictionary-attested in Shabdkosh (पु∘); emphasizes concealment and secrecy over mere solitude"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "खोह",
+   "transliteration": "khoh",
+   "relationship": "Alternative (dictionary — cavern/hollow; gender caveat)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Dictionary-attested in Shabdkosh (tagged पु∘, though everyday Hindi typically treats खोह as feminine); no direct Hindi Shabdsagar check"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "गुफ़ा",
+   "transliteration": "gufā",
+   "relationship": "Alternative (dictionary — cave/sheltered hollow)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Dictionary-attested in Hindwi Beta ('गुफ़ा') and Shabdkosh ('गुफा', स्त्री∘); normalized here with precomposed nukta फ़"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कोना",
+   "transliteration": "konā",
+   "relationship": "Alternative (dictionary — nook / figurative inner depth)",
+   "semantic_accuracy": "High",
+   "usage_status": "Dictionary-attested in Shabdkosh; idiomatic in figurative mental/historical depth collocations (e.g., 'मन के सबसे गहरे कोने में')"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "गुप्तवास",
+   "transliteration": "guptavās",
+   "relationship": "Alternative (literary / archaic)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Dictionary-attested in Shabdkosh; literary/archaic compound denoting secret residence or concealment rather than a place"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "खाली जगह",
+   "transliteration": "khālī jagah",
+   "relationship": "Broader dictionary gloss",
+   "semantic_accuracy": "Low",
+   "usage_status": "Listed on Shabdkosh (स्त्री∘); too broad ('empty space') to capture seclusion, shelter, or innermost depth"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "एकांत स्थान",
+   "term_b": "गुप्त स्थान",
+   "difference": "एकांत स्थान profiles solitude, quietness, and remoteness from crowds (a secluded retreat), whereas गुप्त स्थान profiles concealment and secrecy from observation (a hidden spot or hideaway)."
+  },
+  {
+   "term_a": "गुफ़ा",
+   "term_b": "खोह",
+   "difference": "Both name natural rocky hollows or shelters; गुफ़ा is the neutral standard feminine noun for a cave or cavern, whereas खोह typically evokes a deep, dark, or narrow hollow/den and carries a dictionary gender discrepancy (tagged पु∘ in Shabdkosh vs. feminine in everyday Hindi)."
+  },
+  {
+   "term_a": "एकांत स्थान (seclusion)",
+   "term_b": "तटीय धँसाव (coastal inlet)",
+   "difference": "English dictionary/literary definitions apply 'recess' to a coastal inlet (an arm of water between rocky headlands), for which consulted Hindi dictionaries supply no single lexicalized equivalent; descriptive तटीय धँसाव separates that geographic sub-sense from land-based seclusion terms like एकांत स्थान."
+  },
+  {
+   "term_a": "एकांत स्थान / गुफ़ा / कोना (HAT-033-S5)",
+   "term_b": "आला / ताक़ / खाँचा (HAT-033-S3)",
+   "difference": "HAT-033-S5 denotes natural secluded spots, shelters, caves, or figurative depths of mind and history, whereas HAT-033-S3 denotes constructed architectural wall niches or cut mechanical/joinery cavities."
+  },
+  {
+   "term_a": "गुफ़ा / खोह (HAT-033-S5)",
+   "term_b": "कोटरिका (HAT-033-S4)",
+   "difference": "गुफ़ा and खोह designate macro-scale natural rock shelters or caverns (S5), whereas कोटरिका is a preliminary dictionary candidate for small anatomical pouches or clefts inside a body (S4)."
+  },
+  {
+   "term_a": "एकांत स्थान (HAT-033-S5)",
+   "term_b": "विश्रांतिकाल / मध्यावकाश (HAT-033-S1 / S2)",
+   "difference": "HAT-033-S5 is strictly spatial or figuratively interior (hidden places, depths of memory), whereas S1 (विश्रांतिकाल) and S2 (मध्यावकाश) denote temporal breaks in institutions, schools, or workplaces."
+  },
+  {
+   "term_a": "गुप्त स्थान",
+   "term_b": "गुप्तवास",
+   "difference": "गुप्त स्थान is a neutral concrete noun phrase naming a hidden physical spot, whereas गुप्तवास (Shabdkosh) is a literary or archaic compound denoting the state or period of living in hiding."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Countable noun (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; plural: recesses; Hindwi /rɪˈses/, Shabdkosh rɪsɛs) borrowed in the early 16th century (WordReference: 1510–20; Merriam-Webster: 1531) from Latin recessus ('act of going back, withdrawal; secluded or secret spot; indentation'; reced- + -tus with -dt- > -ss- assimilation). Secluded and interior senses ('place of retirement, secret part') and coastal-inlet usage appear in 17th-century literary prose (Milton, Dryden, per Definitions.net). In S5, singular and plural locative frames dominate ('in a quiet recess of the forest', 'in the deepest recesses of memory/history').",
+  "hindi": "एकांत स्थान (ekānt sthān; anusvāra variant एकान्त स्थान in Shabdkosh) is a masculine Sanskrit tatsama noun phrase combining adjective एकांत ('solitary, secluded') with consonant-final masculine head noun स्थान (tagged पु∘ in Shabdkosh; direct sg./pl. एकांत स्थान, oblique pl. एकांत स्थानों). Synonym गुप्त स्थान (gupt sthān) shares the same masculine head-right pattern. गुफ़ा (gufā; precomposed nukta फ़, variant गुफा in Shabdkosh) is a feminine -ā stem noun (tagged स्त्री∘ in Shabdkosh; pl. गुफ़ाएँ / गुफ़ाओं). कोना (konā) is a masculine ā-stem noun (direct sg. कोना, obl. sg./dir. pl. कोने, obl. pl. कोनों), behaving productively in figurative locative phrases ('मन के सबसे गहरे कोने में'). खोह (khoh) is tagged masculine (पु∘) on Shabdkosh, yet everyday Standard Hindi commonly treats it as feminine (e.g., गहरी खोह में), leaving standard dictionary gender unverified pending direct Hindi Shabdsagar inspection. Literary/archaic compound गुप्तवास (गुप्त + वास) is masculine by tatsama head-right morphology."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (Hindwi Beta, Shabdkosh; खोह gender discrepancy unresolved pending direct Hindi Shabdsagar check)",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "noun"
+   ],
+   "countability": "countable",
+   "number": [
+    "singular",
+    "plural"
+   ],
+   "inflections": [
+    "recess",
+    "recesses",
+    "recess's",
+    "recesses'"
+   ],
+   "derivations": [
+    "recede",
+    "recession",
+    "recessive",
+    "recessional"
+   ],
+   "syntactic_patterns": [
+    "in a quiet/hidden/sheltered recess of NP",
+    "shelter/hide inside a recess",
+    "in the deepest recess(es) of memory / mind / history",
+    "a rocky recess between cliffs (coastal inlet)"
+   ],
+   "collocations": [
+    "quiet recess",
+    "hidden recess",
+    "sheltered recess",
+    "deepest recess of the mind",
+    "recesses of history",
+    "coastal recess"
+   ]
+  },
+  "hindi": {
+   "lemma": "एकांत स्थान",
+   "orthographic_variants": [
+    "एकांत स्थान",
+    "एकान्त स्थान"
+   ],
+   "part_of_speech": [
+    "संज्ञा"
+   ],
+   "noun_type": "जातिवाचक संज्ञा पदबंध (स्थानवाचक एवं लाक्षणिक)",
+   "gender": "masculine (पुल्लिंग; Shabdkosh tags एकान्त स्थान and गुप्त स्थान as पु∘, गुफा as स्त्री∘, and खोह as पु∘ [disputed against everyday feminine usage]; कोना is masculine ā-stem)",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "declension": "व्यंजनान्त पुल्लिंग पदबंध (direct sg./pl.: एकांत स्थान; oblique sg.: एकांत स्थान; oblique pl.: एकांत स्थानों); गुफ़ा (pl. गुफ़ाएँ / गुफ़ाओं); कोना (obl. sg./dir. pl. कोने; obl. pl. कोनों)",
+   "postpositions": [
+    "में",
+    "के अंदर",
+    "के भीतर",
+    "से",
+    "का",
+    "की",
+    "के"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama (एकांत स्थान, गुप्त स्थान, गुप्तवास) / Hindi & Perso-Arabic-influenced (गुफ़ा, खोह, कोना)",
+    "phrase_structure": "एकांत (adj.) + स्थान (m. noun); गुप्त (adj.) + स्थान (m. noun)",
+    "adjacent_shabdsagar_lemmas": [
+     "दरबा (wall/tree nesting cavity)",
+     "खोड़ (decayed wood cavity, < Skt. कोटर)"
+    ]
+   },
+   "collocations": [
+    "शांत एकांत स्थान",
+    "जंगल का गुप्त स्थान",
+    "सूखी गुफ़ा में",
+    "मन के सबसे गहरे कोने में",
+    "इतिहास के धुँधले कोने"
+   ]
+  }
+ },
+ "conceptual_analysis": "Sense S5 preserves the classical Latin sense of recessus ('a secluded, secret, or withdrawn spot') alongside its figurative extension to innermost mental, mnemonic, or historical depth and the peripheral geographic sense of a coastal inlet. Because Hindi has no single polysemous word uniting remote forest retreats, rocky caves, coastal inlets, and hidden depths of memory, translators must select by referent class: एकांत स्थान for quiet solitude, गुप्त स्थान for concealment, गुफ़ा (or खोह, noting the gender conflict) for rock shelters, कोना (obl. कोने) for nooks and figurative depths of mind or history, and descriptive तटीय धँसाव for coastal inlets. In register, गुप्तवास sits at the literary/archaic pole while the other equivalents remain neutral.",
+ "existing_usage": [
+  {
+   "term": "एकांत स्थान / गुफ़ा (dictionary noun glosses)",
+   "source": "Hindwi Dictionary (Rekhta Foundation) — 'recess' (Beta Version)",
+   "year": null,
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "context": "Lists 'एकांत स्थान' and 'गुफ़ा' among 20 noun glosses (no gender tags; Beta disclaimer; misspells obsolete 'कार्य-निवृत्ति' as 'कार्य-निवृति' and includes unverified 'अंतरपत्र')."
+  },
+  {
+   "term": "एकान्त स्थान / गुप्त स्थान / गुप्तवास / खोह / गुफा / कोना / खाली जगह",
+   "source": "Shabdkosh — 'recess' (रिसेस / रीसेस, Hindi Interface)",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "context": "Supplies gender tags: एकान्त स्थान(पु∘), गुप्त स्थान(पु∘), खोह(पु∘ — disputed vs. everyday f.), गुफा(स्त्री∘), खाली जगह(स्त्री∘); exhibits POS noise by listing verb phrases inside noun section."
+  },
+  {
+   "term": "दरबा / खोड़ (adjacent organic-cavity Shabdsagar lemmas)",
+   "source": "Hindi Wiktionary (reproducing Hindi Shabdsagar) — दरबा & खोड़",
+   "year": null,
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%A6%E0%A4%B0%E0%A4%AC%E0%A4%BE",
+   "context": "Attests 'दरबा' (wall/tree cavity for birds/animals); paired entry 'खोड़' attests decayed wood cavity (< Skt. कोटर)."
+  },
+  {
+   "term": "recess (17th-c. literary seclusion & coastal inlet)",
+   "source": "Definitions.net — 17th-century literary quotations (Milton, Dryden)",
+   "year": null,
+   "url": "https://www.definitions.net/definition/recess",
+   "context": "Attests English literary senses 'place of retirement, secret part' and coastal 'inlet' (arm of water between rocky headlands); no Hindi dictionary match retrieved for 'inlet'."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "UNDER STANDARDISATION",
+ "linguistic_validity": "Moderate",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists 'एकांत स्थान' and 'गुफ़ा' (no gender tags; Beta disclaimer; notes typo 'कार्य-निवृति' and unverified 'अंतरपत्र').",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess (रिसेस / रीसेस) — Hindi Interface",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Lists 'कोना', 'खोह' (पु∘), 'गुफा' (स्त्री∘), 'गुप्तवास', 'गुप्त स्थान' (पु∘), 'एकान्त स्थान' (पु∘), and 'खाली जगह' (स्त्री∘), alongside POS/duplication noise.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Confirms no readable CSTT Hindi equivalent retrieved for standalone 'recess' (English–Kannada PDF lists Kannada only; shabd.education.gov.in not queried).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "दरबा — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%A6%E0%A4%B0%E0%A4%AC%E0%A4%BE",
+   "claim_supported": "Attests adjacent sheltered-cavity lemma 'दरबा' (wall/tree cavity for birds/animals).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Hindi Wiktionary (reproducing Hindi Shabdsagar)",
+   "title": "खोड़ — विक्षनरी (शब्दसागर)",
+   "url": "https://hi.wiktionary.org/wiki/%E0%A4%96%E0%A5%8B%E0%A4%A1%E0%A4%BC",
+   "claim_supported": "Attests adjacent masculine lemma 'खोड़' (decayed wood cavity, < Skt. कोटर).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Verifies 1531 noun attestation and secluded/innermost-place definitions.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Verifies RP/GA pronunciations, Latin recessus etymology, and secluded/hidden-spot definitions.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Definitions.net",
+   "title": "recess — Definition & Historical Quotations",
+   "url": "https://www.definitions.net/definition/recess",
+   "claim_supported": "Provides 17th-c. literary citations (Milton, Dryden) for secluded spot and coastal 'inlet' sense.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Dates Latin borrowing 1510–20 and documents -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recess",
+   "url": "https://www.etymonline.com/word/recess",
+   "claim_supported": "Provides brief Latin recessus extract (full page extraction unavailable).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Cambridge Dictionary",
+   "title": "recess (English–Portuguese)",
+   "url": "https://dictionary.cambridge.org/dictionary/english-portuguese/recess",
+   "claim_supported": "Corroborates UK/US pronunciations and general noun usage context.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Verification of standard dictionary grammatical gender for खोह (tagged masculine पु∘ in Shabdkosh vs. feminine in everyday Hindi usage) via standalone Hindi Shabdsagar",
+  "Direct live querying of shabd.education.gov.in and Unicode-clean CSTT Geography glossaries for a standardized Hindi equivalent to coastal 'inlet' / 'recess'",
+  "Direct standalone Hindi Shabdsagar verification for एकांत स्थान, गुप्त स्थान, गुप्तवास, गुफ़ा, कोना, and Hindwi Beta's unverified gloss अंतरपत्र",
+  "Literary and academic Hindi corpus attestation for figurative 'recess(es) of mind/memory/history' (e.g., कोना vs. गहराई)",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
