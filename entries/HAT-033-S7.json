@@ -1,0 +1,341 @@
+{
+ "schema_version": "1.2",
+ "record_type": "term",
+ "lang_pair": "en-hi",
+ "entry_id": "HAT-033",
+ "sense_id": "HAT-033-S7",
+ "english_term": "recess",
+ "discipline": [
+  "Law",
+  "Political Science and Governance"
+ ],
+ "subdiscipline": [
+  "Legislative Procedure",
+  "Judicial Procedure",
+  "Administrative and Classroom Proceedings"
+ ],
+ "definition_english": "To temporarily suspend an official proceeding, legislative sitting, hearing, or class for a break (transitive), or for a court, legislature, or meeting to break off proceedings for a rest interval (intransitive), chiefly in US English.",
+ "definition_hindi": "मुख्यतः अमेरिकी अंग्रेज़ी में, किसी आधिकारिक कार्यवाही, विधायी बैठक, सुनवाई या कक्षा को विराम के लिए अस्थायी रूप से रोक देना (सकर्मक), अथवा किसी न्यायालय, विधानमंडल या बैठक का विश्राम-अंतराल के लिए रुक जाना (अकर्मक)।",
+ "preferred_hindi_equivalent": "स्थगित करना",
+ "alternative_hindi_equivalents": [
+  "स्थगित होना",
+  "काम रोकना",
+  "कार्य बंद करना"
+ ],
+ "english_lexical_cluster": [
+  "adjourn",
+  "suspend",
+  "break up",
+  "pause",
+  "interrupt",
+  "defer"
+ ],
+ "hindi_lexical_cluster": [
+  "स्थगित होना",
+  "काम रोकना",
+  "कार्य बंद करना",
+  "आस्थगित रखना",
+  "निलंबित करना",
+  "विराम देना"
+ ],
+ "equivalence_mapping": [
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "स्थगित करना",
+   "transliteration": "sthagit karnā",
+   "relationship": "Preferred (preliminary — transitive verb)",
+   "semantic_accuracy": "High",
+   "usage_status": "Dictionary-attested in Hindwi Beta as '(U.S.) स्थगित करना, काम रोकना' (transitive); aligns with Indian parliamentary/judicial स्थगन/स्थगित terminology for adjourning sittings"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "स्थगित होना",
+   "transliteration": "sthagit honā",
+   "relationship": "Alternative (intransitive counterpart)",
+   "semantic_accuracy": "High",
+   "usage_status": "Standard Hindi intransitive counterpart pairing with English intransitive 'recess' (omitted by Hindwi Beta's transitive-only listing)"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "काम रोकना",
+   "transliteration": "kām roknā",
+   "relationship": "Alternative (dictionary — transitive)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Hindwi Beta ('(U.S.) स्थगित करना, काम रोकना'); neutral for halting ongoing committee or session work briefly"
+  },
+  {
+   "english_term": "recess",
+   "hindi_equivalent": "कार्य बंद करना",
+   "transliteration": "kārya band karnā",
+   "relationship": "Alternative (dictionary — POS-misplaced listing)",
+   "semantic_accuracy": "Moderate",
+   "usage_status": "Attested in Shabdkosh (printed 'कार्य बन्द करना' inside the noun section); normalized here to 'कार्य बंद करना' — requires duration context so it is not read as permanent closure"
+  }
+ ],
+ "pairwise_comparison": [
+  {
+   "term_a": "स्थगित करना (सकर्मक)",
+   "term_b": "स्थगित होना (अकर्मक)",
+   "difference": "स्थगित करना is transitive, takes a direct object (often marked with को), and triggers ergative ने in perfective aspect (न्यायाधीश ने न्यायालय स्थगित किया), whereas स्थगित होना is intransitive and never takes ने (समिति कल सुबह तक स्थगित हुई)."
+  },
+  {
+   "term_a": "स्थगित करना (recess, S7)",
+   "term_b": "खाँचा बनाना / खाँचा काटना (recess, S6)",
+   "difference": "HAT-033-S7 is a chiefly US legal, legislative, and classroom verb for temporarily suspending proceedings (object takes को), whereas HAT-033-S6 is a physical architectural and manufacturing verb for cutting a slot/niche or seating an object inside a cavity (location takes में)."
+  },
+  {
+   "term_a": "स्थगित करना (recess — temporary pause)",
+   "term_b": "रद्द करना / निरस्त करना (rescind — permanent revocation)",
+   "difference": "To recess (स्थगित करना) pauses a sitting, hearing, or class temporarily with resumption expected, whereas to rescind (रद्द करना / निरस्त करना; cf. HAT-018) permanently cancels or revokes an order, circular, or resolution so it ceases to have effect."
+  },
+  {
+   "term_a": "स्थगन / स्थगित करना (adjourn / recess)",
+   "term_b": "सत्रावसान (prorogation) vs. विघटन (dissolution)",
+   "difference": "In Rajya Sabha Secretariat Ch. 6 terminology, स्थगन pauses sittings within a session (or अनियत तारीख के लिए स्थगन, sine die), सत्रावसान terminates an entire session by Presidential order under Article 85, and विघटन dissolves the Lok Sabha (never the permanent Rajya Sabha) and lapses specified pending bills."
+  },
+  {
+   "term_a": "स्थगित करना (recess)",
+   "term_b": "निलंबित करना (suspend)",
+   "difference": "स्थगित करना breaks off a proceeding, hearing, or meeting for a rest, meal, or overnight interval, whereas निलंबित करना suspends a rule, official's status, or operation (often pending inquiry or disciplinary review)."
+  },
+  {
+   "term_a": "स्थगित करना (recess / stay)",
+   "term_b": "अपास्त करना (vacate / set aside)",
+   "difference": "स्थगित करना temporarily halts proceedings or operation (cf. HAT-018-S3-SEN-008), whereas अपास्त करना permanently vacates or sets aside a prior judicial order or decree."
+  }
+ ],
+ "linguistic_analysis": {
+  "english": "Regular verb (/rɪˈsɛs/, /ˈriːsɛs/ in RP; /ˈriˌsɛs/, /rəˈsɛs/, /riˈsɛs/ in General American; inflections: recesses, recessed, recessing), converted from the noun 'recess' (< Latin recessus, from reced- + -tus with -dt- > -ss- assimilation, PIE *ked-). Marked chiefly US in Merriam-Webster, English Wiktionary, and Hindwi Beta for both transitive ('recess the court/hearing/class') and intransitive ('the committee recessed until Monday') uses. Online Etymology Dictionary's 'recession' entry dates the intransitive sense ('take a recess, adjourn for a short time') to 1893 (contrasting with 1845 for transitive 'make a recess in' and Merriam-Webster's 1809 date for S6). A rare informal US verb use ('to make a recess appointment in respect of someone') falls outside S7.",
+  "hindi": "स्थगित करना (sthagit karnā) and स्थगित होना (sthagit honā) are Sanskritic tatsama conjunct verbs (संयुक्त क्रियाएँ) pairing the indeclinable past-participle adjective स्थगित (sthagit, 'postponed, adjourned, suspended') with transitive light verb करना or intransitive होना. Because स्थगित never inflects for gender or number, all verbal agreement rests on करना/होना: transitive perfective clauses take ergative ने and agree with an unmarked object (न्यायाधीश ने न्यायालय स्थगित किया m. sg.; न्यायाधीश ने सुनवाई स्थगित की f. sg.) or default to masculine singular किया when the object takes को (सुनवाई को स्थगित किया). Intransitive होना never takes ने and agrees directly with the grammatical subject (समिति स्थगित हुई f. sg.; सदन स्थगित हुआ m. sg.). Alternatives काम रोकना (m. sg. काम) and कार्य बंद करना (m. sg. कार्य; Shabdkosh orthographic variant: कार्य बन्द करना) are likewise transitive conjunct verbs triggering ergative ने."
+ },
+ "grammatical_metadata": {
+  "status": "Verified from Deep Research report (Hindwi Beta, Shabdkosh, Rajya Sabha Ch. 6 context, Merriam-Webster, English Wiktionary, Etymonline)",
+  "english": {
+   "lemma": "recess",
+   "part_of_speech": [
+    "verb"
+   ],
+   "transitivity": "transitive and intransitive (labile alternation)",
+   "regional_variety": "chiefly US English",
+   "inflections": [
+    "recess",
+    "recesses",
+    "recessed",
+    "recessing"
+   ],
+   "derivations": [
+    "recess (noun, S1/S2)",
+    "recession",
+    "recessive"
+   ],
+   "syntactic_patterns": [
+    "Agent + recess + [court/hearing/session/class] + (for + duration / until + time)",
+    "[court/Senate/committee/panel] + recess + (for + duration / until + time)",
+    "Agent + recess + work + (for + duration)"
+   ],
+   "collocations": [
+    "recess the court for lunch",
+    "recess the hearing",
+    "recess until Monday",
+    "recess for fifteen minutes",
+    "recess the session",
+    "recess work"
+   ]
+  },
+  "hindi": {
+   "lemma": "स्थगित करना",
+   "orthographic_variants": [
+    "स्थगित करना",
+    "स्थगित होना",
+    "काम रोकना",
+    "कार्य बंद करना",
+    "कार्य बन्द करना"
+   ],
+   "part_of_speech": [
+    "सकर्मक क्रिया",
+    "अकर्मक क्रिया"
+   ],
+   "verb_type": "conjunct_light_verb (transitive करना / intransitive होना)",
+   "transitivity": "transitive (स्थगित करना, काम रोकना, कार्य बंद करना) and intransitive (स्थगित होना)",
+   "ergative_ne_behavior": "करना / रोकना take ने in perfective aspect; होना never takes ने",
+   "gender": "no_inherent_gender_agrees_with_unmarked_object_or_subject",
+   "number": [
+    "एकवचन",
+    "बहुवचन"
+   ],
+   "agreement_pattern": "स्थगित stays indeclinable; करना inflects to किया/की/किए (agrees with unmarked object, or defaults to m. sg. किया when marked by को); होना inflects to हुआ/हुई/हुए (agrees with subject, zero ने).",
+   "postpositions": [
+    "को",
+    "के लिए",
+    "तक",
+    "से",
+    "के बाद",
+    "के दौरान",
+    "हेतु"
+   ],
+   "morphology": {
+    "lexical_stratum": "Tatsama (स्थगित) + Tadbhava light verbs (करना, होना); Tadbhava (काम रोकना); Tatsama + Perso-Arabic/Tadbhava (कार्य बंद करना)",
+    "participle_base": "स्थगित (indeclinable)",
+    "light_verbs": [
+     "करना (tr.)",
+     "होना (intr.)",
+     "रोकना (tr.)"
+    ]
+   },
+   "collocations": [
+    "न्यायालय स्थगित करना",
+    "सुनवाई को स्थगित करना",
+    "कल सुबह तक स्थगित होना",
+    "बैठक स्थगित करना",
+    "काम रोक देना"
+   ]
+  }
+ },
+ "conceptual_analysis": "Chiefly in US legal, legislative, and educational English, verbal 'recess' (HAT-033-S7) turns the institutional pause concept of S1/S2 into an action verb designating either a presiding officer's directive suspending a sitting, hearing, or class (transitive) or the body's own breaking off for an interval (intransitive). Because Indian legislative and judicial Hindi relies on स्थगन/स्थगित for pausing sittings (distinct from सत्रावसान 'prorogation' and विघटन 'dissolution' in Rajya Sabha Ch. 6) and avoids verbalizing English 'recess' directly, Hindwi Beta maps transitive 'recess' to स्थगित करना and काम रोकना, while standard Hindi syntax supplies स्थगित होना for intransitive usage. Translators must distinguish this temporary pause from permanent cancellation (रद्द करना / निरस्त करना, 'rescind'), permanent vacating (अपास्त करना), and the unrelated physical-cavity verb of S6 (खाँचा बनाना).",
+ "existing_usage": [
+  {
+   "term": "(U.S.) स्थगित करना, काम रोकना",
+   "source": "Hindwi Dictionary (Rekhta Foundation) — 'recess' (Beta Version)",
+   "year": null,
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "context": "Lists '(U.S.) स्थगित करना, काम रोकना' under transitive verb (सकर्मक क्रिया); omits intransitive US usage."
+  },
+  {
+   "term": "कार्य बन्द करना (POS-misplaced dictionary listing)",
+   "source": "Shabdkosh — 'recess' (रिसेस / रीसेस, Hindi Interface)",
+   "year": null,
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "context": "Lists verb phrase 'कार्य बन्द करना' inside the noun section (normalized to 'कार्य बंद करना' in this record)."
+  },
+  {
+   "term": "स्थगन / अनियत तारीख के लिए स्थगन (contextual parliamentary base)",
+   "source": "Rajya Sabha Secretariat — Chapter 6: राज्य सभा के सत्र",
+   "year": "2022",
+   "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+   "context": "Attests nominal 'स्थगन' and 'अनियत तारीख के लिए स्थगन' (sine die) in contrast with 'सत्रावसान' and 'विघटन'; does not attest verbal English 'recess'."
+  },
+  {
+   "term": "recess (tr./intr. verb, 1893 intransitive attestation)",
+   "source": "Online Etymology Dictionary ('recession' page) & Merriam-Webster (updated 18 Nov 2026)",
+   "year": "2026",
+   "url": "https://www.etymonline.com/word/recession",
+   "context": "Dates intransitive verb 'take a recess, adjourn for a short time' to 1893; Merriam-Webster tags legal/legislative verb usage."
+  }
+ ],
+ "proposed_terminology": {
+  "term": null,
+  "proposal_status": "No new equivalent proposed"
+ },
+ "terminology_status": "ATTESTED",
+ "linguistic_validity": "Strong",
+ "academic_acceptance": "Unverified",
+ "evidence_strength": "Limited",
+ "references": [
+  {
+   "author_or_institution": "Hindwi Dictionary (Rekhta Foundation)",
+   "title": "recess meaning in Hindi (Beta Version)",
+   "url": "https://www.hindwidictionary.com/hindi-meaning-of-recess",
+   "claim_supported": "Lists '(U.S.) स्थगित करना, काम रोकना' under transitive verb (omits intransitive US usage; Beta disclaimer).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Shabdkosh",
+   "title": "recess (रिसेस / रीसेस) — Hindi & English Interfaces",
+   "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/recess/recess-meaning-in-hindi",
+   "claim_supported": "Lists 'कार्य बन्द करना' misplaced inside noun section (mirrored at shabdkosh.com/dictionary/english-hindi/recess/recess-meaning-in-hindi).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Rajya Sabha Secretariat",
+   "title": "राज्य सभा के सत्र (Chapter 6, Hindi)",
+   "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+   "claim_supported": "Distinguishes 'स्थगन' / 'अनियत तारीख के लिए स्थगन' (adjournment / sine die) from 'सत्रावसान' (prorogation) and 'विघटन' (dissolution).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+   "title": "Common Medical Terms & Phrases (English–Odia–Hindi) & Fundamental Administrative Terminology (English–Kannada)",
+   "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+   "claim_supported": "Documents absence of any readable CSTT Hindi equivalent for standalone 'recess' (English–Kannada PDF lists Kannada only; shabd.education.gov.in not queried).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Merriam-Webster",
+   "title": "recess — Definition & Meaning (updated 18 Nov 2026)",
+   "url": "https://www.merriam-webster.com/dictionary/recess",
+   "claim_supported": "Confirms transitive and intransitive legal/legislative verb senses of 'recess'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "English Wiktionary",
+   "title": "recess",
+   "url": "https://en.wiktionary.org/wiki/recess",
+   "claim_supported": "Confirms chiefly US transitive/intransitive verb usage, RP/GA pronunciations, and peripheral rare US recess-appointment verb sense.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "recession (adjacent 'recess' verb entry)",
+   "url": "https://www.etymonline.com/word/recession",
+   "claim_supported": "Dates intransitive 'recess' ('take a recess, adjourn for a short time') to 1893 (tr. S6 'make a recess in': 1845).",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Online Etymology Dictionary",
+   "title": "adjourn (Century Dictionary note)",
+   "url": "https://www.etymonline.com/word/adjourn",
+   "claim_supported": "Includes Century Dictionary distinction between 'adjourn' and 'recess'.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Definitions.net",
+   "title": "recess — Definition & Historical Quotations",
+   "url": "https://www.definitions.net/definition/recess",
+   "claim_supported": "Contextual 17th-c. prose citations (Bacon, Charles I, Hale) for temporal suspension of official business.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "WordReference",
+   "title": "recess",
+   "url": "https://www.wordreference.com/definition/recess",
+   "claim_supported": "Confirms Latin recessus borrowing (1510–20) and -dt- > -ss- assimilation.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  },
+  {
+   "author_or_institution": "Cambridge Dictionary",
+   "title": "recess (English–Portuguese)",
+   "url": "https://dictionary.cambridge.org/dictionary/english-portuguese/recess",
+   "claim_supported": "Provides UK/US pronunciations and general legislative/break usage context.",
+   "verification_status": "Verified in Deep Research report (not re-fetched this turn)"
+  }
+ ],
+ "licensing_information": {
+  "content_licence": "CC BY 4.0",
+  "status": "Original text by project author"
+ },
+ "translation_memory_metadata": {
+  "status": null
+ },
+ "nlp_metadata": {
+  "status": null
+ },
+ "educational_metadata": {
+  "status": null
+ },
+ "unresolved_questions": [
+  "Direct live querying of shabd.education.gov.in and Unicode-clean CSTT Administrative/Legal PDF glossaries to confirm whether CSTT lists 'recess (v.)' separately from 'adjourn (v.)'",
+  "Whether official Hindi press/diplomatic translations of US Congressional and US court proceedings consistently distinguish 'recess (v.)' (स्थगित करना / विराम लेना) from 'adjourn (v.)' (स्थगित करना)",
+  "Direct standalone Hindi Shabdsagar check for 'स्थगित' and Hindwi omission of intransitive US verbal usage",
+  "Expert review"
+ ],
+ "reviewer_feedback": [],
+ "revision_history": [
+  {
+   "version": "0.1.0",
+   "date": "2026-12-23",
+   "change": "Initial research record"
+  }
+ ],
+ "last_research_date": "2026-12-23",
+ "verification_status": "Draft"
+}
