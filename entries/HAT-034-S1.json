@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-034",
+  "sense_id": "HAT-034-S1",
+  "english_term": "addendum",
+  "discipline": [
+    "Publishing",
+    "Library and Information Science",
+    "Academic Writing"
+  ],
+  "subdiscipline": [
+    "Editorial Production",
+    "Document Design",
+    "Scholarly Publishing"
+  ],
+  "definition_english": "A separately headed section, note, table, or block of text appended, ordinarily at the end, to a completed or published book, article, monograph, or report to supply omitted, newly obtained, or explanatory material without treating the standing text as erroneous.",
+  "definition_hindi": "किसी पूर्ण या प्रकाशित पुस्तक, लेख, विनिबंध या रिपोर्ट के प्रायः अंत में जोड़ा गया एक पृथक शीर्षकयुक्त खंड, टिप्पणी, तालिका या पाठांश, जो पूर्ववर्ती मूल पाठ को त्रुटिपूर्ण माने बिना छूटी हुई, नवप्राप्त या व्याख्यात्मक सामग्री प्रदान करता है।",
+  "preferred_hindi_equivalent": "परिशिष्ट",
+  "alternative_hindi_equivalents": [
+    "अनुपूरक",
+    "अनुशेष",
+    "ज़मीमा"
+  ],
+  "english_lexical_cluster": [
+    "appendix",
+    "supplement",
+    "postscript",
+    "afterword",
+    "erratum",
+    "corrigendum"
+  ],
+  "hindi_lexical_cluster": [
+    "परिशिष्ट",
+    "अनुपूरक",
+    "अनुशेष",
+    "ज़मीमा",
+    "पूरक",
+    "शुद्धिपत्र"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "परिशिष्ट",
+      "transliteration": "pariśiṣṭa",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (broader than English because it also covers appendix and supplement)",
+      "usage_status": "Attested in dictionaries (Hindwi Beta, Hindi Shabdsagar, Shabdkosh) and IGNOU eGyanKosh courseware"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अनुपूरक",
+      "transliteration": "anupūraka",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Moderate (emphasizes filling a gap or deficiency; often adjectival)",
+      "usage_status": "Attested in Hindwi and IGNOU report-structure prose ('अनुपूरक भाग')"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अनुशेष",
+      "transliteration": "anuśeṣa",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Moderate (carries severe Marathi false-friend risk meaning 'backlog')",
+      "usage_status": "Attested in Shabdkosh and secondary Hindi Wiktionary glossary mirrors; absent from Hindwi/Shabdsagar indexed results"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "ज़मीमा",
+      "transliteration": "zamīmā",
+      "relationship": "Literary/Urdu alternative",
+      "semantic_accuracy": "High for book/literary supplements",
+      "usage_status": "Attested as Urdu synonym of परिशिष्ट in Hindwi Beta and (without nukta, जमीमा) in Hindi Shabdsagar"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "addendum",
+      "term_b": "appendix",
+      "difference": "An appendix is normally planned reference back-matter built into a work during composition, whereas an addendum is typically appended after completion or publication; Hindi 'परिशिष्ट' merges both."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "supplement",
+      "difference": "A supplement supplies material to remedy a deficiency or forms a companion issue, whereas an addendum appends specific post-completion notes or additions to a finished work."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "corrigendum",
+      "difference": "An addendum ('परिशिष्ट') appends omitted or newly available material without faulting the standing text, whereas a corrigendum ('शुद्धिपत्र') corrects errors already printed in the issued text."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "postscript",
+      "difference": "A postscript is ordinarily a brief remark added after a signed letter or personal note, whereas an addendum is a formal textual supplement appended to a book, article, monograph, or report."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुशेष",
+      "difference": "Both occur for addendum, but 'परिशिष्ट' is broadly attested in Hindwi Beta, Hindi Shabdsagar, Shabdkosh, and IGNOU eGyanKosh, whereas 'अनुशेष' collides with Marathi administrative 'अनुशेष' meaning unfilled arrears or recruitment backlog."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुपूरक",
+      "difference": "'परिशिष्ट' is the canonical standalone masculine noun for an appended section or chapter, whereas 'अनुपूरक' is primarily adjectival or denotes a gap-filling supplementary division (e.g., 'अनुपूरक भाग')."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "ज़मीमा",
+      "difference": "'परिशिष्ट' is the Sanskritic tatsama standard for academic Hindi publishing, whereas 'ज़मीमा' is its Perso-Arabic/Urdu literary counterpart."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुबंध",
+      "difference": "Although Hindwi Dictionary Beta lists 'addendum' under 'अनुबंध', 'अनुबंध' standardly denotes a legal 'contract' or 'agreement' in Indian statutory and examination Hindi and must not be used for S1 book supplements."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Unadapted learned borrowing from Latin 'addendum', nominative/accusative/vocative neuter singular of 'addendus' ('that which is to be added'), the gerundive of 'addere' ('to add to, join, attach'). Shares this gerundive paradigm with 'corrigendum' and the engineering coinage 'dedendum'. First English attestation varies across dictionaries: Merriam-Webster cites 1664, Penguin Random House/Dictionary.com cite 1785-95, and Etymonline gives 1794 (plural 'addenda' from 1794). In S1 publishing, classical plural 'addenda' predominates and frequently takes singular verb agreement when treated collectively as a single appended list or section.",
+    "hindi": "'परिशिष्ट' is a Sanskritic tatsama formation ('परि-' + 'शिष्ट', past participle of √शिष्, 'remaining/left over') tagged as Sanskrit in origin in both Hindi Shabdsagar and Hindwi Beta. 'अनुशेष' ('अनु-' + 'शेष') and 'अनुपूरक' ('अनु-' + 'पूरक') likewise follow Sanskritic tatsama morphology, while 'ज़मीमा' is a Perso-Arabic/Urdu borrowing (spelled जमीमा without nukta in Hindi Shabdsagar). Note that Shabdkosh prints unstable transliterations ('अडेडम / अडेन्डम', omitting the nasal in the first variant) alongside 'एडेंडम' in compound previews, and embeds corrupted footer strings; these transliterations are not preferred for S1 publishing."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S1",
+    "english": {
+      "lemma": "addendum",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_rp_ga": "/əˈdɛn.dəm/",
+      "plural_forms": [
+        "addenda (standard in S1 publishing)",
+        "addendums (occasional regularized variant)"
+      ],
+      "collective_agreement": "Plural form 'addenda' often takes singular verb agreement when construed as one appended list or section (e.g., 'The addenda in the back of the book runs to thirty pages').",
+      "typical_prepositions": [
+        "addendum to",
+        "addendum in",
+        "addendum at the end of",
+        "as an addendum to"
+      ],
+      "register": "Formal written publishing, editorial, scholarly, and institutional reporting"
+    },
+    "hindi": {
+      "lemma": "परिशिष्ट",
+      "part_of_speech": [
+        "noun",
+        "adjective (secondary classical/lexical sense: remaining, left over)"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit origin)",
+      "gender": "masculine",
+      "stem_class": "akārānta pulliṅga (consonant/inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "परिशिष्ट",
+        "direct_plural": "परिशिष्ट",
+        "oblique_singular": "परिशिष्ट",
+        "oblique_plural": "परिशिष्टों"
+      },
+      "number_marking": "Direct singular and plural are homophonous; number is marked via determiners, modifiers, and verb agreement (e.g., 'एक परिशिष्ट जोड़ा गया' vs. 'कई परिशिष्ट जोड़े गए').",
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "पर",
+        "के लिए",
+        "के रूप में"
+      ],
+      "typical_light_verbs": [
+        "जोड़ना",
+        "छापना",
+        "शामिल करना",
+        "तैयार करना",
+        "संलग्न करना"
+      ],
+      "orthography_note": "Use standard Devanagari 'परिशिष्ट' (NFC); consistently write nukta in 'ज़मीमा' (noting Hindi Shabdsagar prints 'जमीमा' without nukta)."
+    }
+  },
+  "conceptual_analysis": "HAT-034-S1 isolates the editorial and document-supplement sense from three neighboring senses: S2 (post-issuance legal, statutory, contractual, or tender instruments), S3 (gear-tooth and screw-thread radial geometry in mechanical engineering), and S4 (casual general additions outside formal publishing). Within Hindi, 'परिशिष्ट' collapses English 'addendum', 'appendix', and often 'supplement' into a single headword, creating an N:1 convergence that requires contextual cues (such as 'post-publication', 'newly obtained data', or contrast with 'corrigendum') for fine-grained word-sense disambiguation and back-translation.",
+  "existing_usage": [
+    {
+      "source": "CSTT Commerce Glossary PDF",
+      "observation": "No standalone 'addendum' or 'addenda' entry; lists only the compound 'addenda payment' with no Hindi equivalent verified in the snippet (p. 20 per prior PDF check).",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_tier": "Official (CSTT — negative/compound check)"
+    },
+    {
+      "source": "Hindwi Dictionary Beta",
+      "observation": "Lists 'परिशिष्ट' (Sanskrit origin) with publishing definition for material added at the end of a book, English glosses 'an addendum', 'a supplement', 'addenda', 'appendix', and Urdu synonym 'ज़मीमा' (carries beta disclaimer).",
+      "url": "https://www.hindwidictionary.com/meaning-of-parishisht",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Hindi Shabdsagar (via Hindi Wiktionary)",
+      "observation": "Records 'परिशिष्ट ^२ संज्ञा पुं॰ [सं॰]' for omitted or explanatory sections at the end of a book/treatise (e.g., 'छांदोग्य-परिशिष्ट', 'गृह्यपरिशिष्ट'), synonym 'जमीमा' (no nukta).",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F",
+      "source_tier": "Dictionary (secondary Wiktionary mirror)"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary",
+      "observation": "Maps 'addendum' (plural 'addenda') to 'परिशिष्ट (पु∘)', 'जोड़', 'जोड़ी हुई वस्तु', 'अनुशेष', and 'जो कुछ जोड़ा गया हो', with WordNet gloss 'textual matter that is added onto a publication; usually at the end.' (notes unstable transliteration 'अडेडम / अडेन्डम' and footer noise).",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "source_tier": "Dictionary (bilingual aggregator)"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Unit-12, Business Report Writing)",
+      "observation": "Places 'परिशिष्ट' / 'परिशिष्टों' inside the 'अनुपूरक भाग' at the end of a formal report ('उचित शीर्षक व क्रम संख्या के साथ परिशिष्ट के रूप में रिपोर्ट में शामिल की जाती है').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/76075/1/Unit-12.pdf",
+      "source_tier": "Academic (university courseware)"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Block-1 & Unit-4, Nirukta)",
+      "observation": "Describes the final two chapters of Yaska's treatise as 'परिशिष्ट' ('अन्त में दो अध्याय परिशिष्ट के रूप में दिये गये हैं').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/94639/1/Block-1.pdf",
+      "source_tier": "Academic (university courseware)"
+    },
+    {
+      "source": "Hindi Wiktionary mirror of Parliamentary Glossary (संसदीय शब्दावली)",
+      "observation": "Secondary mirror maps 'addendum — अनुशेष'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6%E0%A5%80%E0%A4%AF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "source_tier": "Secondary glossary mirror"
+    },
+    {
+      "source": "Testbook (Rajasthan CET Senior Secondary solution table, updated Nov 2026)",
+      "observation": "Maps 'Addendum' to 'परिशिष्ट / संवर्धन' in contrast with 'Corrigendum' -> 'शुद्धिपत्र'.",
+      "url": "https://testbook.com/question-answer/%E0%A4%A8%E0%A4%BF%E0%A4%AE%E0%A5%8D%E0%A4%A8%E0%A4%B2%E0%A4%BF%E0%A4%96%E0%A4%BF%E0%A4%A4-%E0%A4%AE%E0%A5%87%E0%A4%82-corrigen--6ae073af60e5ebc83690e7e7",
+      "source_tier": "Competitive exam prep (secondary)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Commerce Glossary (PDF)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Checked live via search snippet: contains 'addenda payment' only; no standalone 'addendum' or 'addenda' entry found."
+    },
+    {
+      "title": "Glossary of Administrative Terms (Prashasnik Sabdawali, English-Hindi)",
+      "publisher": "Land Ports Authority of India (mirror)",
+      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
+      "note": "Checked live via search snippet: headword 'addendum' visible without readable Hindi column."
+    },
+    {
+      "title": "परिशिष्ट के हिंदी अर्थ (parishishT)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-parishisht",
+      "note": "Verified live: Sanskrit origin, publishing definition, English glosses, Urdu synonym 'ज़मीमा', beta disclaimer."
+    },
+    {
+      "title": "परिशिष्ट (Hindi Shabdsagar excerpt)",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%9F",
+      "note": "Verified live: 'संज्ञा पुं॰ [सं॰]', treatise/book supplement definition, 'जमीमा'."
+    },
+    {
+      "title": "addendum meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "note": "Verified live: 'परिशिष्ट(पु∘)', 'अनुशेष', 'जोड़', plural 'addenda', unstable transliteration, footer noise."
+    },
+    {
+      "title": "अनुबंध के हिंदी अर्थ (anubandh)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-anubandh",
+      "note": "Verified live: lists 'contract; addendum; appendage; stipulation; suffix' (documents false-friend source)."
+    },
+    {
+      "title": "पूरक के हिंदी अर्थ (puurak)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-puurak",
+      "note": "Verified live: 'supplement, addendum' appears under Maithili section, not Hindi-English glosses."
+    },
+    {
+      "title": "इकाई 12 व्यवसायिक रिपोर्ट लिखने की प्रक्रिया (Unit-12.pdf)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/76075/1/Unit-12.pdf",
+      "note": "Verified live: uses 'परिशिष्ट'/'परिशिष्टों' and 'अनुपूरक भाग' for report back-matter."
+    },
+    {
+      "title": "खण्ड 1 निरुक्त प्रथम अध्याय (Block-1.pdf)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/94639/1/Block-1.pdf",
+      "note": "Verified live: uses 'परिशिष्ट' for appended concluding chapters of a treatise."
+    },
+    {
+      "title": "Addendum — Merriam-Webster Dictionary",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/addendum",
+      "note": "Verified live: sense 2 'a supplement to a book', 1664 first known use, Latin etymology, collective singular note."
+    },
+    {
+      "title": "ADDENDUM — Cambridge Dictionary",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/addendum",
+      "note": "Verified live: 'noun [ C ] publishing specialized', plural 'addenda', IPA."
+    },
+    {
+      "title": "ADDENDUM — Collins English Dictionary",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/addendum",
+      "note": "Verified live: COBUILD, British, and Random House entries (1785-95, '-da' vs '-dums')."
+    },
+    {
+      "title": "addenda — WordReference Random House Unabridged Dictionary",
+      "publisher": "WordReference / Random House (2026)",
+      "url": "https://www.wordreference.com/definition/addenda",
+      "note": "Verified live: collective singular verb example ('runs to thirty pages')."
+    },
+    {
+      "title": "Addendum — Etymonline",
+      "publisher": "Online Etymology Dictionary",
+      "url": "https://www.etymonline.com/word/addendum",
+      "note": "Verified live: 1794 dating for addendum/addenda and Latin gerundive derivation."
+    },
+    {
+      "title": "SEBC Reservation Recruitment Resolution (Marathi false-friend check)",
+      "publisher": "Maharashtra Police / Government of Maharashtra",
+      "url": "https://www.mahapolice.gov.in/pdfs/recruitment/sebc_%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%20%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A3%E0%A4%AF.pdf",
+      "note": "Verified live: Marathi administrative 'अनुशेष' means unfilled vacancy/recruitment backlog."
+    },
+    {
+      "title": "निम्नलिखित में 'Corrigendum' के लिए उपयुक्त हिन्दी शब्द है",
+      "publisher": "Testbook (updated Nov 26, 2026)",
+      "url": "https://testbook.com/question-answer/%E0%A4%A8%E0%A4%BF%E0%A4%AE%E0%A5%8D%E0%A4%A8%E0%A4%B2%E0%A4%BF%E0%A4%96%E0%A4%BF%E0%A4%A4-%E0%A4%AE%E0%A5%87%E0%A4%82-corrigen--6ae073af60e5ebc83690e7e7",
+      "note": "Verified live: secondary exam-prep reference mapping Addendum -> परिशिष्ट / संवर्धन."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: query shabd.education.gov.in interactively and inspect clean print/PDF editions of CSTT's Glossary of Administrative Terms and Library Science Glossary for any standalone 'addendum' entry and any Hindi equivalent for 'addenda payment'.",
+    "Direct Hindi Shabdsagar check: inspect the original scan/Wikisource edition of Hindi Shabdsagar for 'परिशिष्ट' and confirm whether 'अनुशेष' has a standalone headword entry.",
+    "Academic corpus frequency: measure how Hindi-medium publishing manuals and university monographs distinguish post-publication 'addendum' from planned 'appendix' across 'परिशिष्ट', 'अनुपूरक', 'अनुशेष', and 'ज़मीमा'.",
+    "Expert review by a scholarly editor and Hindi lexicographer."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-24",
+  "verification_status": "Draft"
+}
