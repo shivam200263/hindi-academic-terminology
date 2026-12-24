@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-034",
+  "sense_id": "HAT-034-S4",
+  "english_term": "addendum",
+  "discipline": [
+    "General Discourse",
+    "Lexicography"
+  ],
+  "subdiscipline": [
+    "Everyday Communication",
+    "Informal Documentation and Lists",
+    "General Writing"
+  ],
+  "definition_english": "Any supplementary remark, item, increment, or attachment added to an existing statement, list, presentation, or body of content outside formal book production, law, or machinery.",
+  "definition_hindi": "औपचारिक पुस्तक-प्रकाशन, विधि या यांत्रिकी के क्षेत्र से बाहर किसी विद्यमान कथन, सूची, प्रस्तुति या विषय-सामग्री में जोड़ी गई कोई भी अतिरिक्त टिप्पणी, वस्तु, वृद्धि या संलग्न सामग्री।",
+  "preferred_hindi_equivalent": "जोड़",
+  "alternative_hindi_equivalents": [
+    "परिशिष्ट",
+    "परिवर्धन",
+    "जोड़ी हुई वस्तु",
+    "अनुशेष"
+  ],
+  "english_lexical_cluster": [
+    "addition",
+    "extension",
+    "postscript",
+    "sequel",
+    "supplement",
+    "afterword"
+  ],
+  "hindi_lexical_cluster": [
+    "जोड़",
+    "परिशिष्ट",
+    "परिवर्धन",
+    "जोड़ी हुई वस्तु",
+    "अनुशेष",
+    "ज़मीमा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "जोड़",
+      "transliteration": "joṛ",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate (captures everyday 'added piece/addition' cleanly outside formal publishing/law, though broadly polysemous with arithmetic sum, joint, and pair)",
+      "usage_status": "Attested in Shabdkosh (EN-HI & HI), Hindi Shabdsagar (via Hindi Wiktionary: 'added piece' sense), and HinKhoj (noisy aggregator)"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "परिशिष्ट",
+      "transliteration": "pariśiṣṭa",
+      "relationship": "Formal alternative",
+      "semantic_accuracy": "High for structured presentations or documents; somewhat stiff or overly formal in casual everyday remarks and lists",
+      "usage_status": "Attested in Hindwi Beta, Shabdkosh, and Hindi Shabdsagar; primarily anchors S1 and S2"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "परिवर्धन",
+      "transliteration": "parivardhana",
+      "relationship": "Alternative (abstract augmentation/addition)",
+      "semantic_accuracy": "Moderate (emphasizes enlargement, increase, or augmentation of size/quantity/facts rather than a discrete appended note)",
+      "usage_status": "Attested in Hindwi (hindwi.org and Beta: 'augmentation, addition, enlargement')"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "जोड़ी हुई वस्तु",
+      "transliteration": "joṛī huī vastu",
+      "relationship": "Descriptive alternative",
+      "semantic_accuracy": "Moderate (transparent gloss for physical or list items; awkward for spoken remarks)",
+      "usage_status": "Attested verbatim in Shabdkosh (EN-HI & HI; also paraphrases 'जो कुछ जोड़ा गया हो')"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अनुशेष",
+      "transliteration": "anuśeṣa",
+      "relationship": "Alternative (caution: severe Marathi false-friend risk)",
+      "semantic_accuracy": "Low-to-moderate in casual discourse (administrative register; collides with Marathi 'backlog')",
+      "usage_status": "Attested in Shabdkosh and HinKhoj; absent from indexed Hindwi and Hindi Shabdsagar results"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "addendum",
+      "term_b": "postscript",
+      "difference": "A postscript typically follows the signature of a letter or brief personal note, whereas an S4 addendum can be tacked onto any statement, list, presentation, tour, documentary, or recipe card."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "addition",
+      "difference": "'Addition' is the neutral, unmarked everyday hypernym for anything added or incorporated, whereas 'addendum' is slightly more formal and highlights that the extra item was appended afterward to an already assembled body of content."
+    },
+    {
+      "term_a": "जोड़ (HAT-034-S4)",
+      "term_b": "परिशिष्ट (HAT-034-S1/S2)",
+      "difference": "'जोड़' fits informal everyday lists, messages, and remarks outside formal institutions, whereas 'परिशिष्ट' is the formal tatsama standard for published books, reports, contracts, statutory notifications, and tenders."
+    },
+    {
+      "term_a": "जोड़ (S4 addition)",
+      "term_b": "जोड़ (arithmetic sum / joint / pair)",
+      "difference": "In Hindi Shabdsagar, 'जोड़' is highly polysemous, also denoting arithmetic sum/total ('योगफल'), a physical seam or anatomical joint ('संधि स्थान'), a matching pair ('जोड़ा'), and manipulative scheming in 'जोड़-तोड़'; surrounding context is essential for disambiguation."
+    },
+    {
+      "term_a": "जोड़",
+      "term_b": "परिवर्धन",
+      "difference": "'जोड़' names a discrete added remark, item, or piece, whereas 'परिवर्धन' denotes the more abstract process or result of enlargement, augmentation, or quantitative increase."
+    },
+    {
+      "term_a": "जोड़",
+      "term_b": "अनुशेष",
+      "difference": "'जोड़' is natural in everyday Hindi, whereas 'अनुशेष' is stiffly administrative and poses a severe cross-language false-friend hazard with Marathi 'अनुशेष' ('backlog of unfilled vacancies or arrears')."
+    },
+    {
+      "term_a": "जोड़",
+      "term_b": "अनुबंध",
+      "difference": "Although Hindwi Dictionary Beta lists 'addendum' under 'अनुबंध', 'अनुबंध' standardly means 'contract' or 'agreement' in Indian legal and official Hindi and must not replace 'जोड़' in general discourse."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Broad general-use sense of Latin 'addendum' ('that which is to be added', neuter singular gerundive of 'addere'), attested as early as 1664 in Merriam-Webster (Sense 1: 'a thing added : addition'), 1785-95 in Penguin Random House/Dictionary.com, and 1794 in Etymonline. Contemporary journalism and media (e.g., Variety and Entertainment Weekly in Nov. 2026; IndieWire Oct. 2026; WSJ July 2026; BBC Oct. 2024) extend 'addendum' to concert tours, documentaries, lists, recipes, and casual remarks, where classical 'addenda' coexists with regularized 'addendums'.",
+    "hindi": "Correction to prior report: although the Deep Research PDF labeled 'जोड़' (joṛ) simply 'native Hindi', live verification of Hindi Shabdsagar (via Hindi Wiktionary) explicitly tags 'जोड़' as 'संज्ञा पुं॰ [सं॰ योग]' — a masculine tadbhava noun descended from Sanskrit 'योग' (with a homonym tagged 'संज्ञा पुं॰ [सं॰] बंधन'). It carries strong polysemy (sum, joint, added patch/piece, pair, 'जोड़-तोड़'). Among alternatives, 'परिशिष्ट' ('परि-' + 'शिष्ट'), 'परिवर्धन' ('परि-' + 'वर्धन'), and 'अनुशेष' ('अनु-' + 'शेष') are Sanskritic tatsama nouns, 'जोड़ी हुई वस्तु' is a transparent analytical phrase (parallel to Shabdkosh's 'जो कुछ जोड़ा गया हो'), and 'ज़मीमा' is Perso-Arabic/Urdu. Bilingual aggregators introduce notable noise: Shabdkosh mixes 'अडेडम / अडेन्डम' with 'एडेंडम' and footer corruption, while HinKhoj displays crowdsourced/MT errors ('अडडेन्डूम', ungrammatical sentences, and 'ADDENDUM ANGLE = ऐडेण्डम कोण')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindi Shabdsagar, Hindwi, Shabdkosh, and English dictionaries for S4",
+    "english": {
+      "lemma": "addendum",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_rp_ga": "/əˈdɛn.dəm/",
+      "ipa_aus": "/əˈden.dəm/",
+      "plural_forms": [
+        "addenda (classical plural, common in formal and edited prose)",
+        "addendums (increasingly common regularized plural in journalism and casual general use)"
+      ],
+      "collective_agreement": "Plural 'addenda' can occasionally take singular verb agreement when viewed as one collective added list or batch of notes.",
+      "typical_prepositions": [
+        "addendum to (a list / message / talk / plan)",
+        "addendum at the bottom of",
+        "as an addendum to",
+        "addendum about"
+      ],
+      "register": "Semi-formal to formal general prose; slightly elevated or playful when applied to everyday lists, recipes, and conversations"
+    },
+    "hindi": {
+      "lemma": "जोड़",
+      "part_of_speech": [
+        "noun"
+      ],
+      "lexical_stratum": "Tadbhava (derived from Sanskrit 'योग' per Hindi Shabdsagar)",
+      "gender": "masculine",
+      "stem_class": "akārānta pulliṅga (consonant/inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "जोड़",
+        "direct_plural": "जोड़",
+        "oblique_singular": "जोड़",
+        "oblique_plural": "जोड़ों*"
+      },
+      "number_marking": "Direct singular and plural are homophonous; number is signaled via determiners, adjectives, and verb agreement (e.g., 'एक छोटा जोड़ लिखा' vs. 'पेंसिल से लिखे गए जोड़ ... भर गए').",
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "पर",
+        "से",
+        "के रूप में"
+      ],
+      "typical_light_verbs": [
+        "करना",
+        "लिखना",
+        "भेजना",
+        "लगाना",
+        "जोड़ना",
+        "देना"
+      ],
+      "orthography_note": "Use precomposed Devanagari nukta characters consistently in Unicode NFC ('जोड़', 'ज़मीमा', 'मेज़बान'). Forms marked * are regular Hindi paradigm inflections not quoted verbatim in dictionary excerpts."
+    }
+  },
+  "conceptual_analysis": "HAT-034-S4 captures everyday, cross-domain additions outside formal publishing (S1), statutory/contractual drafting (S2), and mechanical-engineering geometry (S3). Because English 'addendum' retains a slightly learned Latinate tone even in casual contexts (shopping lists, recipes, live Q&A remarks, concert tours), translating it into Hindi triggers a register trade-off: 'जोड़' preserves naturalness outside bureaucracy but introduces polysemy with arithmetic sums and physical joints, whereas 'परिशिष्ट' protects precision at the cost of sounding stiffly bookish. Context words specifying textual/communicative anchors ('list', 'message', 'slide', 'recipe card', 'remarks') are critical for WSD.",
+  "existing_usage": [
+    {
+      "source": "CSTT Commerce Glossary PDF",
+      "observation": "Live check confirms only 'addenda payment' appears (p. 20 per Deep Research report); no standalone 'addendum' or 'addenda' entry exists.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_tier": "Official (CSTT — negative standalone check)"
+    },
+    {
+      "source": "CSTT Glossary of Administrative Terms (2016 scanned sample p. 21 in project notebook)",
+      "observation": "Lists neighboring headwords 'append' ('1. साथ लगाना 2. जोड़ना'), 'appendage' ('संलग्नक'), and 'appendix' ('परिशिष्ट'); does not include the 'addendum' alphabetical span.",
+      "url": null,
+      "source_tier": "Official (CSTT scanned pages — neighboring-term check)"
+    },
+    {
+      "source": "Shabdkosh English-Hindi & Hindi-English Dictionary",
+      "observation": "Maps 'addendum' (plural 'addenda', IPA 'ədɛndəm', transliteration 'अडेडम / अडेन्डम') to 'परिशिष्ट (पु∘)', 'जोड़', 'जोड़ी हुई वस्तु', 'अनुशेष', and 'जो कुछ जोड़ा गया हो', plus compound table including 'addendum thereto → इसमें जोड़ें'.",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "source_tier": "Dictionary (bilingual aggregator — live verified)"
+    },
+    {
+      "source": "Hindi Shabdsagar (via Hindi Wiktionary: जोड़)",
+      "observation": "Tags 'जोड़' as 'संज्ञा पुं॰ [सं॰ योग]' (masculine, Sanskrit-derived tadbhava) and records the added-piece sense ('वह टुकड़ा जो किसी चीज में जोड़ा जाय') alongside sum, joint, match, and 'जोड़-तोड़'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%9C%E0%A5%8B%E0%A4%A1%E0%A4%BC",
+      "source_tier": "Dictionary (secondary Wiktionary mirror — live verified)"
+    },
+    {
+      "source": "Hindwi Dictionary (hindwi.org & Beta: परिवर्धन)",
+      "observation": "Defines 'परिवर्धन' as enlargement/increase in size, measure, quantity, or facts, glossed in English as 'augmentation, addition, enlargement'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-parivardhan",
+      "source_tier": "Dictionary (live verified)"
+    },
+    {
+      "source": "HinKhoj Dictionary (flagged noisy aggregator)",
+      "observation": "Lists 'परिशिष्ट', 'जोड़', and 'अनुशेष' for 'addendum', but contains garbled transliterations ('अडडेन्डूम'), ungrammatical examples ('आप इसके जोड़ करते हैं?'), and wrong technical glosses ('ADDENDUM ANGLE = ऐडेण्डम कोण').",
+      "url": "https://dict.hinkhoj.com/addendum-meaning-in-hindi.words",
+      "source_tier": "Crowdsourced aggregator (flagged noisy — do not mine examples)"
+    },
+    {
+      "source": "Merriam-Webster Dictionary & Thesaurus",
+      "observation": "Attests Sense 1 ('a thing added : addition', 1664), 'increase'/'addition' synonym cluster, and 2026 web usage extending to concert tours, documentaries, and TV spinoffs ('addendums').",
+      "url": "https://www.merriam-webster.com/dictionary/addendum",
+      "source_tier": "English dictionary (live verified)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "Commerce Glossary (PDF)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Checked live via search snippet: 'addenda payment' only; no standalone 'addendum' entry."
+    },
+    {
+      "title": "addendum - अडेडम / अडेन्डम का अर्थ (HI & EN pages)",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "note": "Verified live: 'परिशिष्ट (पु∘)', 'जोड़', 'जोड़ी हुई वस्तु', 'अनुशेष', 'जो कुछ जोड़ा गया हो', compound table, and footer corruption."
+    },
+    {
+      "title": "जोड़ (Hindi Shabdsagar excerpt)",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%9C%E0%A5%8B%E0%A4%A1%E0%A4%BC",
+      "note": "Verified live: 'संज्ञा पुं॰ [सं॰ योग]', 'added piece' sense, and polysemous senses (sum, joint, match, pair)."
+    },
+    {
+      "title": "परिवर्धन के हिंदी अर्थ (parivardhan)",
+      "publisher": "Hindwi Dictionary Beta / hindwi.org",
+      "url": "https://www.hindwidictionary.com/meaning-of-parivardhan",
+      "note": "Verified live: 'augmentation, addition, enlargement', Urdu 'इज़ाफ़ा / बढ़ोतरी'."
+    },
+    {
+      "title": "परिशिष्ट के हिंदी अर्थ (parishisht)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-parishisht",
+      "note": "Verified live: Sanskrit origin, 'an addendum', 'a supplement', 'addenda', 'appendix', Urdu 'ज़मीमा'."
+    },
+    {
+      "title": "Addendum meaning in Hindi (flagged noisy source)",
+      "publisher": "HinKhoj",
+      "url": "https://dict.hinkhoj.com/addendum-meaning-in-hindi.words",
+      "note": "Verified live as noisy crowdsourced aggregator: documents 'जोड़'/'अनुशेष' alongside erroneous prose and geometry glosses."
+    },
+    {
+      "title": "ADDENDUM Definition & Meaning",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/addendum",
+      "note": "Verified live: Sense 1 'a thing added : addition', 1664 dating, 2026 media citations including 'addendums'."
+    },
+    {
+      "title": "ADDENDUM Synonyms & Antonyms",
+      "publisher": "Merriam-Webster Thesaurus",
+      "url": "https://www.merriam-webster.com/thesaurus/addendum",
+      "note": "Verified live: 'as in increase' cluster, antonyms 'introduction, preface, foreword, prologue'."
+    },
+    {
+      "title": "ADDENDUM Definition & Meaning",
+      "publisher": "Dictionary.com (Penguin Random House)",
+      "url": "https://www.dictionary.com/browse/addendum",
+      "note": "Verified live: general-addition sense, BBC (2024) and WSJ (2026) 'addendums', Kingsolver 'addenda'."
+    },
+    {
+      "title": "ADDENDUM definition and meaning (UK & US)",
+      "publisher": "Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/addendum",
+      "note": "Verified live: 'something added; an addition', '1785-95', '-da' vs '-dums', Salley Vickers quote."
+    },
+    {
+      "title": "Addendum — Etymology, Origin & Meaning",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/addendum",
+      "note": "Verified live: 1794 dating, Latin gerundive derivation from 'addere'."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: query shabd.education.gov.in interactively to confirm whether any general-use 'addendum' or 'addenda payment' Hindi equivalent exists.",
+    "Direct Hindi Shabdsagar check: inspect original print/Wikisource scan of 'जोड़' to verify the Sanskrit etymology tag and confirm 'परिवर्धन' grammatical gender tagging.",
+    "Corpus & register study: test how native Hindi writers and parallel corpora translate informal S4 'addendum' across 'जोड़', 'परिशिष्ट', 'अतिरिक्त बात/टिप्पणी', and 'परिवर्धन' (since 'जोड़' can collide with arithmetic sum or physical joint).",
+    "Expert review by a Hindi lexicographer and bilingual translator."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-24",
+  "verification_status": "Draft"
+}
