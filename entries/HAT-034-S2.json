@@ -1,0 +1,402 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-034",
+  "sense_id": "HAT-034-S2",
+  "english_term": "addendum",
+  "discipline": [
+    "Law",
+    "Public Administration",
+    "Public Procurement"
+  ],
+  "subdiscipline": [
+    "Statutory Drafting",
+    "Contract Law",
+    "Regulatory Notifications and Tenders"
+  ],
+  "definition_english": "A formal written instrument issued after or attached to a contract, statutory rule, regulatory filing, notification, guideline, or tender document to add new clauses, exemptions, schedules, or policy terms without targeting textual errors as a corrigendum does.",
+  "definition_hindi": "किसी संविदा, सांविधिक नियम, विनियामक फाइलिंग, अधिसूचना, दिशानिर्देश या निविदा दस्तावेज़ के बाद जारी या उसके साथ संलग्न किया गया ऐसा औपचारिक लिखित प्रपत्र, जो शुद्धिपत्र की भाँति पाठगत त्रुटियों को सुधारने के बजाय नए खंड, छूट, अनुसूचियाँ या नीतिगत शर्तें जोड़ता है।",
+  "preferred_hindi_equivalent": "परिशिष्ट",
+  "alternative_hindi_equivalents": [
+    "युक्तिका",
+    "संलग्नक",
+    "अनुपूरक",
+    "अनुशेष"
+  ],
+  "english_lexical_cluster": [
+    "rider",
+    "codicil",
+    "annexure",
+    "supplement",
+    "corrigendum",
+    "amendment"
+  ],
+  "hindi_lexical_cluster": [
+    "परिशिष्ट",
+    "युक्तिका",
+    "संलग्नक",
+    "अनुपूरक",
+    "उपाबंध",
+    "शुद्धिपत्र"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "परिशिष्ट",
+      "transliteration": "pariśiṣṭa",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (widely understood across legal, administrative, and tender Hindi; overlaps with appendix/supplement)",
+      "usage_status": "Listed second in Legal Glossary / विधि शब्दावली (2026 PDF excerpt, OCR-damaged); attested in PIB PRID=1610586, DU recruitment notices (SBSC 2024, JDMC 2025, IGIPES 2022), Hindwi Beta, Shabdkosh, and Testbook"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "युक्तिका",
+      "transliteration": "yuktikā",
+      "relationship": "Statutory/parliamentary alternative",
+      "semantic_accuracy": "High in statutory/Companies Act and parliamentary filings; low transparency for non-specialists",
+      "usage_status": "Listed first in Legal Glossary / विधि शब्दावली (2026 PDF excerpt, OCR: युिक्तका) citing s. 217(3), Companies Act; attested in eGazette 2015, Lok Sabha Papers Laid, parliamentary bulletin mirror, and S3waas tender PDF (2023)"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "संलग्नक",
+      "transliteration": "saṃlagnaka",
+      "relationship": "Alternative (enclosure/attachment overlap)",
+      "semantic_accuracy": "Moderate (standardly denotes enclosure or attachment rather than an appended substantive instrument)",
+      "usage_status": "Listed third in Legal Glossary / विधि शब्दावली (2026 PDF excerpt); paired with 'addendum to the ESG' in eGazette 2025 excerpt"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अनुपूरक",
+      "transliteration": "anupūraka",
+      "relationship": "Alternative (gap-filling/regulatory register)",
+      "semantic_accuracy": "Moderate (primarily adjectival 'supplementary')",
+      "usage_status": "Directly aligned with 'an addendum' ('कोई अनुपूरक') in eGazette 2026 excerpt; co-occurs in eGazette 2023 ('अनुपूरकों') and 2025"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अनुशेष",
+      "transliteration": "anuśeṣa",
+      "relationship": "Alternative (caution: severe Marathi false-friend risk)",
+      "semantic_accuracy": "Moderate in Hindi administrative notices; unsafe in Hindi-Marathi parallel corpora where Marathi means 'backlog'",
+      "usage_status": "Attested in DU notices (JDMC 2024, 2026), Shabdkosh, and secondary Hindi Wiktionary mirrors of administrative/parliamentary glossaries; absent from indexed Hindwi and Hindi Shabdsagar entries"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "addendum",
+      "term_b": "corrigendum",
+      "difference": "An addendum ('परिशिष्ट') appends omitted clauses, schedules, or new policy terms while typically preserving standing valid text; a corrigendum ('शुद्धिपत्र') rectifies clerical, typographical, or accidental errors already present in issued text (consistent with Bhanwarlal v. State, Rajasthan HC 2001, citing SC Piara Singh)."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "amendment",
+      "difference": "An addendum supplements an existing instrument without rewriting valid prior clauses, whereas an amendment ('संशोधन') substitutes, deletes, or substantively alters existing legal terms or vested rights."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "annexure",
+      "difference": "An annexure ('उपाबंध') or enclosure ('संलग्नक') is typically a supporting document or schedule attached to a principal filing, whereas an addendum is issued after or attached to add fresh binding clauses, exemptions, or terms."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "युक्तिका",
+      "difference": "'परिशिष्ट' (masc.) is broadly intelligible across legal, tender, and academic Hindi, whereas 'युक्तिका' (fem.) is authentic statutory/parliamentary Hindi (listed first in विधि शब्दावली 2026 excerpt) but opaque to lay readers and prone to OCR/tokenization confusion with 'युक्ति का' ('of a device/stratagem')."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "संलग्नक",
+      "difference": "'संलग्नक' maps more tightly to 'enclosure' or 'attachment', whereas 'परिशिष्ट' captures an appended substantive textual or statutory instrument."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "उपाबंध",
+      "difference": "'उपाबंध' standardly translates 'annexure', whereas 'परिशिष्ट' denotes an added supplementary clause sheet or post-issuance addendum."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुशेष",
+      "difference": "Both appear in Delhi University recruitment notices, but 'परिशिष्ट' is backed by Hindwi Beta, Hindi Shabdsagar, विधि शब्दावली excerpts, and exams, whereas 'अनुशेष' collides with Marathi administrative 'अनुशेष' meaning unfilled arrears or recruitment backlog."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुपूरक",
+      "difference": "'अनुपूरक' functions primarily as an invariable adjective ('supplementary', e.g., Supplementary Demands for Grants), whereas 'परिशिष्ट' is the canonical standalone masculine noun for the issued instrument."
+    },
+    {
+      "term_a": "परिशिष्ट",
+      "term_b": "अनुबंध",
+      "difference": "Although Hindwi Dictionary Beta lists 'addendum' under 'अनुबंध', Indian statutory, contract, procurement, and examination Hindi standardly assigns 'अनुबंध' to 'contract' or 'agreement'; substituting it for S2 creates severe legal ambiguity."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Unadapted learned borrowing from Latin 'addendum', neuter singular gerundive of 'addere' ('that which is to be added'), parallel to 'corrigendum' ('to be corrected') and 'mutatis mutandis' ('mūtandīs'). First English attestation ranges from 1664 (Merriam-Webster) to 1785-95 (Penguin Random House / Dictionary.com) and 1794 (Etymonline). In S2 legal, regulatory, and tender drafting, classical plural 'addenda' predominates, though regularized 'addendums' appears in recent journalism (BBC Oct. 2024; WSJ July 2026 per Deep Research report). Tender and guideline addenda occasionally issue clarifications alongside new clauses, creating practical overlap with 'corrigendum' and 'amendment'.",
+    "hindi": "'परिशिष्ट' (masc., 'परि-' + 'शिष्ट'), 'अनुशेष' (masc., 'अनु-' + 'शेष'), 'अनुपूरक' (masc./adj., 'अनु-' + 'पूरक'), 'संलग्नक' (masc., 'संलग्न' + '-क'), and 'युक्तिका' (fem., 'युक्ति' + '-का') are all Sanskritic tatsama formations. Critically, 'युक्तिका' breaks the masculine akārānta pattern of the rest of the cluster, triggering feminine agreement (e.g., 'समाचार भाग-1 की युक्तिका', 'एक युक्तिका जारी की गई'). Three corpus-hygiene hazards affect S2: (1) Marathi administrative 'अनुशेष' denotes unfilled vacancy/amenity backlog; (2) OCR damage in विधि शब्दावली (2026) and eGazette PDFs corrupts glyphs ('युिक्तका', 'परशष्ट', 'पररजिष्ट', 'संिोधि') and splits 'युक्तिका' into 'युक्ति का'; and (3) unverified 'जोड़पत्र' appears only in a user-uploaded Scribd glossary."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report and notebook records for S2",
+    "english": {
+      "lemma": "addendum",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_rp_ga": "/əˈdɛn.dəm/",
+      "ipa_aus": "/əˈden.dəm/",
+      "plural_forms": [
+        "addenda (standard in S2 statutory, contractual, and tender prose)",
+        "addendums (occasional regularized variant in journalism)"
+      ],
+      "collective_agreement": "Plural 'addenda' may take singular verb agreement when treated collectively as one issued schedule or list.",
+      "typical_prepositions": [
+        "addendum to (a contract/notification/tender/RFP)",
+        "addendum in",
+        "addendum on",
+        "as an addendum to"
+      ],
+      "register": "High-formal written legal, statutory, contractual, regulatory, and public-procurement drafting"
+    },
+    "hindi": {
+      "lemma": "परिशिष्ट",
+      "part_of_speech": [
+        "noun",
+        "adjective (secondary lexical sense)"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit origin)",
+      "gender": "masculine (note competing statutory equivalent 'युक्तिका' is feminine)",
+      "stem_class": "akārānta pulliṅga (परिशिष्ट, अनुशेष, संलग्नक, अनुपूरक); ākārānta strīliṅga (युक्तिका)",
+      "inflectional_paradigm": {
+        "direct_singular": "परिशिष्ट (युक्तिका)",
+        "direct_plural": "परिशिष्ट (युक्तिकाएँ*)",
+        "oblique_singular": "परिशिष्ट (युक्तिका)",
+        "oblique_plural": "परिशिष्टों* (युक्तिकाओं*)"
+      },
+      "number_marking": "Direct singular and plural coincide for masculine a-ending nouns; number is signaled by determiners and verb concord ('एक परिशिष्ट जारी किया गया' vs. 'कई परिशिष्ट जारी किए गए').",
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "पर",
+        "को",
+        "के लिए",
+        "के संबंध में",
+        "के साथ"
+      ],
+      "typical_light_verbs": [
+        "जारी करना",
+        "जोड़ना",
+        "संलग्न करना",
+        "प्रस्तुत करना",
+        "प्रकाशित करना"
+      ],
+      "orthography_note": "Use clean Unicode NFC 'परिशिष्ट', 'युक्तिका', 'संलग्नक', 'अनुपूरक', 'दस्तावेज़' (precomposed nukta ज़); manually re-key legacy PDF OCR corruptions ('युिक्तका', 'परशष्ट', 'पररजिष्ट')."
+    }
+  },
+  "conceptual_analysis": "HAT-034-S2 isolates formal post-issuance legal, statutory, contractual, regulatory, and tender instruments from S1 (published book/report supplements), S3 (mechanical-engineering gear-tooth geometry), and S4 (casual general additions). In Indian institutional practice, statutory and parliamentary drafting occasionally selects feminine 'युक्तिका' while government press releases, university notices, and competitive exams overwhelmingly favor masculine 'परिशिष्ट' (paired with 'शुद्धिपत्र' for 'addendum/corrigendum'). Careful translators must resist merging 'addendum' with 'corrigendum' ('शुद्धिपत्र'), 'amendment' ('संशोधन'), 'contract' ('अनुबंध'), or the HR-notice malapropism 'dedendum' observed in VPCI Delhi University (2022).",
+  "existing_usage": [
+    {
+      "source": "CSTT Commerce Glossary PDF",
+      "observation": "Opened in Deep Research report: no standalone 'addendum' or 'addenda' entry; lists only 'addenda payment' on p. 20 with no Hindi equivalent.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_tier": "Official (CSTT — negative/compound check)"
+    },
+    {
+      "source": "Legal Glossary / विधि शब्दावली (8th ed., 2026 PDF excerpt; ISBN 978-81-987017-70 per notebook HAT-032-S3)",
+      "observation": "Indexed search excerpt (OCR-damaged: 'युिक्तका', 'परशष्ट') lists three equivalents in order: युक्तिका ; परिशिष्ट ; संलग्नक, citing s. 217(3), Companies Act.",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_tier": "Official (Legislative Department — search excerpt only)"
+    },
+    {
+      "source": "Gazette of India (eGazette 2015 PDF excerpt)",
+      "observation": "Indexed excerpt attests feminine 'युक्तिका' ('उसकी कोई युक्तिका') in statutory Hindi.",
+      "url": "https://egazette.gov.in/WriteReadData/2015/165030.pdf",
+      "source_tier": "Official (Gazette — search excerpt only)"
+    },
+    {
+      "source": "PIB Hindi Press Release (PRID=1610586)",
+      "observation": "Indexed excerpt attests 'परिशिष्ट' paired with 'Addendum Document'. (Note: PRID=1613210 is Marathi, not Hindi.)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1610586",
+      "source_tier": "Official (PIB — search excerpt only)"
+    },
+    {
+      "source": "Gazette of India (eGazette 2025 PDF excerpt, SEBI)",
+      "observation": "Indexed excerpt directly pairs 'संलग्नक' with 'addendum to the ESG'.",
+      "url": "https://egazette.gov.in/WriteReadData/2025/262627.pdf",
+      "source_tier": "Official (Gazette — search excerpt only)"
+    },
+    {
+      "source": "Gazette of India (eGazette 2026 PDF excerpt)",
+      "observation": "Indexed excerpt directly aligns 'कोई अनुपूरक' with 'an addendum'.",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278556.pdf",
+      "source_tier": "Official (Gazette — search excerpt only)"
+    },
+    {
+      "source": "Lok Sabha Debates (17th LS, Session 7, Papers Laid)",
+      "observation": "Indexed excerpt attests 'युक्तिका' in parliamentary Papers Laid usage.",
+      "url": "https://sansad.in/ls/debates/view-debate?ls=17&session=7&dbslno=7568",
+      "source_tier": "Official (Parliament — search excerpt only)"
+    },
+    {
+      "source": "S3waas Government Tender PDF (2023)",
+      "observation": "Indexed excerpt attests 'युक्तिका' in public tender documentation.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0158191d2a914c6dae66371c9dcdc9/uploads/2023/08/2023080246.pdf",
+      "source_tier": "Official (Tender — search excerpt only)"
+    },
+    {
+      "source": "Delhi University Recruitment Notices (SBSC 2024; JDMC 2025 & 2026)",
+      "observation": "Indexed excerpts pair 'addendum/corrigendum' with 'परिशिष्ट / शुद्धिपत्र' (SBSC 2024, JDMC 2025) and 'अनुशेष / शुद्धिपत्र' (JDMC 2024, 2026, masculine verb 'होगा').",
+      "url": "https://www.du.ac.in/uploads/new-web/19052025-jdmc-Advertisement%20various.pdf",
+      "source_tier": "Academic / University administration (search excerpt only)"
+    },
+    {
+      "source": "Bhanwarlal v. State and Ors. (Rajasthan HC, 23 April 2001, notebook HAT-032-S3)",
+      "observation": "Confirms doctrinally (quoting SC Piara Singh) that a corrigendum fixes clerical/accidental errors only, never substantive terms, and cites Kandoi Kabliwala on addendum vs. corrigendum.",
+      "url": "https://indiankanoon.org/doc/252661/",
+      "source_tier": "Judicial decision (verified in notebook HAT-032-S3)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Commerce Glossary (PDF)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Opened in Deep Research report: no standalone 'addendum'/'addenda' entry; 'addenda payment' on p. 20 without Hindi equivalent."
+    },
+    {
+      "title": "Glossary of Administrative Terms (Prashasnik Sabdawali, English-Hindi)",
+      "publisher": "Land Ports Authority of India (mirror of CSTT 2016)",
+      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf",
+      "note": "Search excerpt only: headword 'addendum' visible without readable Hindi column."
+    },
+    {
+      "title": "Legal Glossary / विधि शब्दावली (8th ed., 2026 PDF)",
+      "publisher": "Legislative Department, Ministry of Law and Justice",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "note": "Search excerpt only (OCR-damaged): lists युक्तिका ; परिशिष्ट ; संलग्नक citing s. 217(3), Companies Act. Bibliographic metadata (8th ed., ISBN 978-81-987017-70, P.L.D. No. 239(D)) corroborated via notebook HAT-032-S3."
+    },
+    {
+      "title": "The Gazette of India (Extraordinary / Regulatory PDF, 2015)",
+      "publisher": "Government of India (eGazette)",
+      "url": "https://egazette.gov.in/WriteReadData/2015/165030.pdf",
+      "note": "Search excerpt only: attests feminine 'युक्तिका'."
+    },
+    {
+      "title": "The Gazette of India (SEBI Notification, 2025)",
+      "publisher": "Government of India (eGazette)",
+      "url": "https://egazette.gov.in/WriteReadData/2025/262627.pdf",
+      "note": "Search excerpt only: pairs 'संलग्नक' with 'addendum to the ESG'."
+    },
+    {
+      "title": "The Gazette of India (2026 PDF)",
+      "publisher": "Government of India (eGazette)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278556.pdf",
+      "note": "Search excerpt only: aligns 'कोई अनुपूरक' with 'an addendum'."
+    },
+    {
+      "title": "Press Information Bureau Hindi Release (PRID=1610586)",
+      "publisher": "PIB, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1610586",
+      "note": "Search excerpt only: attests 'परिशिष्ट' with 'Addendum Document'."
+    },
+    {
+      "title": "Lok Sabha Debates, 17th LS, Session 7 (Papers Laid)",
+      "publisher": "Parliament of India (Sansad)",
+      "url": "https://sansad.in/ls/debates/view-debate?ls=17&session=7&dbslno=7568",
+      "note": "Search excerpt only: attests 'युक्तिका'."
+    },
+    {
+      "title": "S3waas Government Tender Document (2023)",
+      "publisher": "Government of India (S3waas)",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3ec0158191d2a914c6dae66371c9dcdc9/uploads/2023/08/2023080246.pdf",
+      "note": "Search excerpt only: attests 'युक्तिका' in tender context."
+    },
+    {
+      "title": "Recruitment Advertisements & Notices (SBSC 2024; JDMC 2025; JDMC 2026; VPCI 2022)",
+      "publisher": "University of Delhi",
+      "url": "https://www.du.ac.in/uploads/new-web/19052025-jdmc-Advertisement%20various.pdf",
+      "note": "Search excerpts only: SBSC 2024 / JDMC 2025 use 'परिशिष्ट / शुद्धिपत्र'; JDMC 2024 / 2026 use 'अनुशेष / शुद्धिपत्र'; VPCI 2022 erroneously prints 'dedendum'."
+    },
+    {
+      "title": "Bhanwarlal v. State and Ors. (23 April 2001)",
+      "publisher": "Rajasthan High Court (via Indian Kanoon)",
+      "url": "https://indiankanoon.org/doc/252661/",
+      "note": "Verified in notebook HAT-032-S3: legal boundary of corrigendum vs. substantive amendment, citing Kandoi Kabliwala on addendum vs. corrigendum."
+    },
+    {
+      "title": "Kandoi Kabliwala vs. Asstt. Commercial Taxes Officer",
+      "publisher": "Indian Kanoon",
+      "url": "https://indiankanoon.org/doc/552764/",
+      "note": "Attempted in Deep Research report; unreadable — cited only as unresolved primary holding pending full retrieval."
+    },
+    {
+      "title": "विक्षनरी: संसदीय पत्रों में प्रयुक्त सामान्य पदावली",
+      "publisher": "Hindi Wiktionary (secondary mirror)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6%E0%A5%80%E0%A4%AF_%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%82_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4_%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "note": "Search excerpt only: attests feminine phrase 'समाचार भाग-1 की युक्तिका'."
+    },
+    {
+      "title": "परिशिष्ट के हिंदी अर्थ (parishisht)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-parishisht",
+      "note": "Opened in Deep Research report: Sanskrit origin, Masc. Noun, addendum/supplement/appendix glosses."
+    },
+    {
+      "title": "अनुबंध के हिंदी अर्थ (anubandh)",
+      "publisher": "Hindwi Dictionary Beta",
+      "url": "https://www.hindwidictionary.com/meaning-of-anubandh",
+      "note": "Search excerpt only: documents misleading 'addendum' gloss alongside 'contract'."
+    },
+    {
+      "title": "addendum meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "note": "Opened in Deep Research report: परिशिष्ट (masc.), अनुशेष, unstable transliteration, footer noise."
+    },
+    {
+      "title": "Marathi PIB Release (PRID=1613210)",
+      "publisher": "PIB, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1613210",
+      "note": "Search excerpt only: Marathi false-friend reference to filter out of Hindi corpora."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: query shabd.education.gov.in interactively and inspect clean print/PDF editions of CSTT's Glossary of Administrative Terms and any newer Commerce Glossary listing for 'addenda payment'.",
+    "Full-page inspection of Legal Glossary / विधि शब्दावली (8th ed., 2026) and NCERT Naveen Shabdawali to verify page numbers, row alignment, and clean Unicode typography for 'युक्तिका ; परिशिष्ट ; संलग्नक' and 'अनुशेष'.",
+    "Full judicial citation and verbatim holding of Kandoi Kabliwala (indiankanoon.org/doc/552764/ unreadable in Deep Research check).",
+    "Direct Hindi Shabdsagar check for whether 'युक्तिका' or 'अनुशेष' hold standalone headwords.",
+    "Academic and statutory corpus frequency comparison across परिशिष्ट, युक्तिका, संलग्नक, अनुपूरक, and अनुशेष in S2 legal/procurement texts.",
+    "Expert review by a Hindi legal draftsman and procurement translator."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-24",
+  "verification_status": "Draft"
+}
