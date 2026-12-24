@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-034",
+  "sense_id": "HAT-034-S3",
+  "english_term": "addendum",
+  "discipline": [
+    "Mechanical Engineering",
+    "Manufacturing Engineering"
+  ],
+  "subdiscipline": [
+    "Gear-Tooth Geometry",
+    "Screw-Thread Metrology",
+    "Power Transmission and Machine Design"
+  ],
+  "definition_english": "On a toothed gear, the radial distance a tooth projects from the pitch circle (or pitch line on a rack) to its tip, outward on external gears and inward on internal gears, or, on an external screw thread, the radial distance between the major cylinder and pitch cylinder.",
+  "definition_hindi": "किसी दाँतेदार गियर पर वह त्रिज्य दूरी जितनी एक दाँता पिच वृत्त (या रैक पर पिच रेखा) से अपने सिरे तक बाहर की ओर (बाहरी गियर में) या भीतर की ओर (आंतरिक गियर में) निकला होता है, अथवा किसी बाहरी पेंच चूड़ी पर मुख्य बेलन और पिच बेलन के बीच की त्रिज्य दूरी।",
+  "preferred_hindi_equivalent": "एडेंडम",
+  "alternative_hindi_equivalents": [
+    "अडेन्डम",
+    "अडेडम"
+  ],
+  "english_lexical_cluster": [
+    "addendum circle",
+    "dedendum",
+    "pitch circle",
+    "tooth tip",
+    "major cylinder",
+    "addendums"
+  ],
+  "hindi_lexical_cluster": [
+    "एडेंडम",
+    "एडेंडम सर्किल",
+    "अडेन्डम",
+    "अडेडम",
+    "पिच वृत्त"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "एडेंडम",
+      "transliteration": "eḍeṃḍam",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate (phonological loanword preserving engineering precision; lacks native semantic transparency)",
+      "usage_status": "Provisional standardization from Shabdkosh compound previews ('एडेंडम सर्किल' for 'addendum circle', plus 'एडेंडम युक्त', 'एडेंडम दिनांकित'); no CSTT Mechanical Engineering Glossary verification"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अडेन्डम",
+      "transliteration": "aḍenḍam",
+      "relationship": "Alternative transliteration (non-preferred)",
+      "semantic_accuracy": "Moderate (phonetically intelligible but orthographically inconsistent with compound 'एडेंडम सर्किल')",
+      "usage_status": "Attested on opened Shabdkosh headword page for 'addendum'"
+    },
+    {
+      "english_term": "addendum",
+      "hindi_equivalent": "अडेडम",
+      "transliteration": "aḍeḍam",
+      "relationship": "Unstable orthographic variant (nasal-dropped)",
+      "semantic_accuracy": "Low (omits medial nasal, distorting pronunciation and risking mismatch in terminology checks)",
+      "usage_status": "Attested on opened Shabdkosh headword page for 'addendum'; avoid in standardized engineering prose"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "addendum",
+      "term_b": "dedendum",
+      "difference": "On a toothed gear, 'addendum' projects from the pitch circle or rack pitch line to the tooth tip (outward on external gears, inward on internal gears), whereas 'dedendum' extends in the opposite radial direction from the pitch circle or line to the tooth root. Printing 'dedendum' in HR recruitment notices (VPCI DU 2022) is a malapropism."
+    },
+    {
+      "term_a": "addendum",
+      "term_b": "addendum circle",
+      "difference": "'Addendum' denotes a linear radial projection distance on a gear tooth or screw thread, whereas 'addendum circle' ('एडेंडम सर्किल') denotes the imaginary circle touching the tips of the gear teeth."
+    },
+    {
+      "term_a": "एडेंडम (HAT-034-S3)",
+      "term_b": "परिशिष्ट (HAT-034-S1/S2)",
+      "difference": "'एडेंडम' is the provisional loanword for mechanical gear-tooth and screw-thread radial geometry (English plural usually 'addendums'), whereas 'परिशिष्ट' renders publishing and legal document supplements (English plural usually 'addenda') and is semantically invalid on mechanical blueprints."
+    },
+    {
+      "term_a": "एडेंडम",
+      "term_b": "अडेडम / अडेन्डम",
+      "difference": "'एडेंडम' preserves the medial nasal and aligns with Shabdkosh's engineering compound 'एडेंडम सर्किल', whereas 'अडेन्डम' uses initial 'अ' with explicit half-nasal 'न्' and 'अडेडम' erroneously drops the nasal."
+    },
+    {
+      "term_a": "एडेंडम (HAT-034-S3)",
+      "term_b": "जोड़ (HAT-034-S4)",
+      "difference": "'एडेंडम' specifies a measurable radial projection on a gear or thread, whereas 'जोड़' denotes a casual addition (S4) or, in shop-floor Hindi, a physical joint or seam."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Specialized mechanical-engineering extension of Latin 'addendum' (neuter singular gerundive of 'addere', 'that which is to be added'), paired with the later engineering coinage 'dedendum'. Merriam-Webster dates general English 'addendum' to 1664, Penguin Random House / Dictionary.com to 1785-95, and Etymonline to 1794. Crucially, Random House and Collins dictionary excerpts assign the regularized plural 'addendums' specifically to the S3 machinery sense, contrasting with classical 'addenda' dominating S1, S2, and S4.",
+    "hindi": "'एडेंडम' (eḍeṃḍam) is an unadapted phonological borrowing (āgata / loanword transliteration) with no verified native Sanskritic tatsama or tadbhava equivalent in CSTT, NCERT, IGNOU, or authoritative Hindi dictionaries checked in the Deep Research report. Transliteration across Shabdkosh is unstable: compound previews use 'एडेंडम' ('एडेंडम सर्किल'), whereas the opened headword page lists 'अडेडम / अडेन्डम' (dropping the nasal in the first variant) alongside corrupted footer strings. Pending verification in CSTT's Mechanical Engineering Glossary, standardize on 'एडेंडम' (Unicode NFC) and treat parallel engineering descriptors such as 'पिच वृत्त' and 'डिडेंडम' as unverified descriptive/loan labels rather than attested official terms."
+  },
+  "grammatical_metadata": {
+    "status": "Provisional (no CSTT or authoritative Hindi dictionary entry verified for S3)",
+    "english": {
+      "lemma": "addendum",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_rp_ga": "/əˈdɛn.dəm/",
+      "ipa_aus": "/əˈden.dəm/",
+      "plural_forms": [
+        "addendums (specifically assigned to S3 machinery by Random House / Collins)",
+        "addenda (rare in mechanical-engineering usage)"
+      ],
+      "typical_prepositions": [
+        "addendum of (a gear / tooth / thread)",
+        "addendum on (an external screw thread)"
+      ],
+      "register": "Specialized technical, mechanical-engineering, metrology, and CAD/gear-design drafting"
+    },
+    "hindi": {
+      "lemma": "एडेंडम",
+      "part_of_speech": [
+        "noun"
+      ],
+      "lexical_stratum": "Loanword transliteration (āgata, from English 'addendum')",
+      "gender": "masculine (provisional default for consonant-ending borrowed engineering nouns; unattested in Hindi dictionaries)",
+      "stem_class": "akārānta pulliṅga (provisional)",
+      "inflectional_paradigm": {
+        "direct_singular": "एडेंडम",
+        "direct_plural": "एडेंडम",
+        "oblique_singular": "एडेंडम",
+        "oblique_plural": "एडेंडमों* (regular paradigm form; unattested in corpus)"
+      },
+      "number_marking": "Direct singular and plural coincide; plural reference is marked via surrounding determiners and verb agreement (e.g., 'एडेंडम ... निकला होता है' vs. 'एडेंडम ... निकले होते हैं').",
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "में",
+        "से",
+        "पर",
+        "तक"
+      ],
+      "typical_light_verbs": [
+        "मापना",
+        "जाँचना",
+        "निर्धारित करना",
+        "सत्यापन करना",
+        "होना"
+      ],
+      "orthography_note": "Standardize provisionally on 'एडेंडम' (Unicode NFC, anusvara before ड), rejecting nasal-dropped 'अडेडम' and inconsistent 'अडेन्डम'."
+    }
+  },
+  "conceptual_analysis": "HAT-034-S3 occupies an isolated physical-geometry domain completely distinct from S1 (published book/report supplements), S2 (legal/statutory/tender instruments), and S4 (general additions). Because no authoritative Hindi technical term has been attested in CSTT's Mechanical Engineering Glossary or peer-reviewed Hindi engineering textbooks checked so far, MT systems and bilingual aggregators frequently suffer cross-sense failures—substituting 'परिशिष्ट' (publishing/legal supplement), 'अनुशेष' (administrative gloss / Marathi backlog), or 'जोड़' (general addition / mechanical joint). Retaining 'एडेंडम' as a conservative placeholder preserves technical accuracy until CSTT verification and expert engineering review resolve whether a standardized Sanskritic coinage exists. Descriptive geometry terms co-occurring in definitions and sentences ('पिच वृत्त', 'डिडेंडम') likewise remain unverified against CSTT.",
+  "existing_usage": [
+    {
+      "source": "Shabdkosh ('addend' English-Hindi & Hindi pages — compound previews)",
+      "observation": "Deep Research report excerpt records transliterated compound 'एडेंडम सर्किल' ('addendum circle'), alongside 'एडेंडम युक्त' and 'एडेंडम दिनांकित'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addend/addend-meaning-in-hindi",
+      "source_tier": "Dictionary aggregator (search excerpt only — compound preview)"
+    },
+    {
+      "source": "Shabdkosh ('addendum' headword page)",
+      "observation": "Opened in Deep Research report: prints headword transliterations 'अडेडम / अडेन्डम' (IPA ədɛndəm; nasal omitted in first variant) and corrupted footer strings ('aadaddaddeaddenaddendaddendu', 'mumdumndumendumdendumddendum'). No gear-tooth definition attested.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "source_tier": "Dictionary aggregator (opened in Deep Research report)"
+    },
+    {
+      "source": "CSTT Commerce Glossary PDF",
+      "observation": "Opened in Deep Research report: no standalone 'addendum' or S3 entry; lists only 'addenda payment' on p. 20 without Hindi equivalent.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_tier": "Official (CSTT — negative check; wrong domain for S3)"
+    },
+    {
+      "source": "Vallabhbhai Patel Chest Institute, University of Delhi (2022 recruitment notice)",
+      "observation": "Deep Research report excerpt records malapropism 'addendum/dedendum/corrigendum', erroneously importing mechanical-engineering 'dedendum' into HR boilerplate.",
+      "url": "https://www.du.ac.in/uploads/new-web/Advt-2021/30122022_vpci-advt-various%20departments_compressed.pdf",
+      "source_tier": "University administration (search excerpt — malapropism check)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "Commerce Glossary (PDF)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Opened in Deep Research report: negative standalone check; records 'addenda payment' only (p. 20)."
+    },
+    {
+      "title": "addendum meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addendum/addendum-meaning-in-hindi",
+      "note": "Opened in Deep Research report: attests unstable headword transliterations 'अडेडम / अडेन्डम' and footer noise."
+    },
+    {
+      "title": "addend meaning in Hindi (EN-HI & HI interfaces)",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/addend/addend-meaning-in-hindi",
+      "note": "Search excerpt in Deep Research report: attests compound preview 'एडेंडम सर्किल' ('addendum circle')."
+    },
+    {
+      "title": "ADDENDUM Definition & Meaning",
+      "publisher": "Dictionary.com (Penguin Random House)",
+      "url": "https://www.dictionary.com/browse/addendum",
+      "note": "Search excerpt in Deep Research report: S3 machinery definition, 1785-95 dating, 'addendums' plural note."
+    },
+    {
+      "title": "ADDENDUM definition and meaning (UK & US)",
+      "publisher": "Collins English Dictionary / Random House",
+      "url": "https://www.collinsdictionary.com/us/dictionary/english/addendum",
+      "note": "Search excerpt in Deep Research report: gear-tooth and screw-thread geometry, 'addendums' specifically assigned to S3 machinery."
+    },
+    {
+      "title": "addendum — Wiktionary",
+      "publisher": "English Wiktionary",
+      "url": "https://en.wiktionary.org/wiki/addendum",
+      "note": "Search excerpt in Deep Research report: external/internal gear addendum geometry and Australian IPA /əˈden.dəm/."
+    },
+    {
+      "title": "Addendum — Etymonline",
+      "publisher": "Online Etymology Dictionary",
+      "url": "https://www.etymonline.com/word/addendum",
+      "note": "Search excerpt in Deep Research report: Latin gerundive etymology and 1794 attestation date."
+    },
+    {
+      "title": "VPCI Recruitment Advertisement (30 Dec 2022)",
+      "publisher": "University of Delhi",
+      "url": "https://www.du.ac.in/uploads/new-web/Advt-2021/30122022_vpci-advt-various%20departments_compressed.pdf",
+      "note": "Search excerpt in Deep Research report: documents 'dedendum' malapropism in HR notices."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: inspect clean print/PDF editions of CSTT's Mechanical Engineering Glossary and query shabd.education.gov.in directly for S3 'addendum', 'dedendum', 'addendum circle', and 'pitch circle' (no live web search run in this turn).",
+    "Hindi engineering textbook corpus check: locate peer-reviewed Hindi-medium mechanical-engineering textbooks, IIT/AICTE translations, or BIS (Bureau of Indian Standards) gear terminology standards to test whether a Hindi technical equivalent exists beyond 'एडेंडम'.",
+    "Grammatical gender verification: confirm corpus gender agreement for loanword 'एडेंडम' (treated provisionally as masculine) and oblique plural usage.",
+    "Standardize orthography for parallel transliteration 'डिडेंडम' (dedendum) and descriptive phrase 'पिच वृत्त' against CSTT.",
+    "Expert review by a Hindi mechanical-engineering terminologist and metrology educator."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-24",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-24",
+  "verification_status": "Draft"
+}
