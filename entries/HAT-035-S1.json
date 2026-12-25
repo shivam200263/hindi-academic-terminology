@@ -1,0 +1,436 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-035",
+  "sense_id": "HAT-035-S1",
+  "english_term": "lien",
+  "discipline": [
+    "Law",
+    "Commerce",
+    "Banking"
+  ],
+  "subdiscipline": [
+    "Contract Law",
+    "Bailment Law",
+    "Sale of Goods Law",
+    "Banking Law"
+  ],
+  "definition_english": "A legally recognized right allowing a creditor, bailee, banker, carrier, or unpaid seller to retain physical possession of another party's goods, instruments, or securities until a specific service charge or general account balance owed is paid.",
+  "definition_hindi": "किसी लेनदार, उपनिहिती, बैंकर, वाहक या असंदत्त विक्रेता का वह विधिमान्य अधिकार, जिसके अंतर्गत वह देय विशिष्ट सेवा-शुल्क या सामान्य खाता-बकाया के भुगतान तक दूसरे पक्ष के माल, लिखतों या प्रतिभूतियों का भौतिक कब्ज़ा अपने पास बनाए रख सकता है।",
+  "preferred_hindi_equivalent": "धारणाधिकार",
+  "alternative_hindi_equivalents": [
+    "ग्रहणाधिकार",
+    "लियन",
+    "प्रतिधारण का अधिकार"
+  ],
+  "english_lexical_cluster": [
+    "particular lien",
+    "general lien",
+    "banker's lien",
+    "bailee's lien",
+    "unpaid seller's lien",
+    "pledge"
+  ],
+  "hindi_lexical_cluster": [
+    "ग्रहणाधिकार",
+    "विशिष्ट धारणाधिकार",
+    "साधारण धारणाधिकार",
+    "असंदत्त विक्रेता का धारणाधिकार",
+    "गिरवी",
+    "प्रतिधारण"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "धारणाधिकार",
+      "transliteration": "dhāraṇādhikār",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (morphologically transparent 'holding/retention right'; aligns with ICA ss. 170-171 and SOGA ss. 47-49, 54 Hindi bare-act hosts, Vidhi Shabdavali mirrors, and BAWS Vol. 24)",
+      "usage_status": "Attested across bare-act hosts, Vidhi Shabdavali mirrors, RBI Citizen's Charter Item 201, RBI Id=1192/5904, and CBS Law College notes"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "ग्रहणाधिकार",
+      "transliteration": "grahaṇādhikār",
+      "relationship": "Alternative (institutional banking/portal variant)",
+      "semantic_accuracy": "High (functionally synonymous in Indian legal and banking Hindi, though root 'grahaṇ' emphasizes taking/receiving rather than ongoing retention)",
+      "usage_status": "Attested on incometaxindia.gov.in ICA ss. 170-171 Hindi pages and RBI notifications Id=1192 and Id=5904"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "लियन",
+      "transliteration": "liyan",
+      "relationship": "Alternative (English loanword)",
+      "semantic_accuracy": "Moderate (lacks native semantic transparency and attracts homophone/OCR confusion; RBI also prints 'लिएन' and 'लीन')",
+      "usage_status": "Attested in Drishti Judiciary ICA notes and CBS Law College study material"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "प्रतिधारण का अधिकार",
+      "transliteration": "pratidhāraṇ kā adhikār",
+      "relationship": "Alternative (explanatory statutory phrase)",
+      "semantic_accuracy": "High (captures the core right-to-retain action without naming the doctrinal label)",
+      "usage_status": "Attested inside statutory text of Indian Contract Act s. 170 on vidhijudicial.com"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "ग्रहणाधिकार",
+      "difference": "Functionally synonymous across S1 commercial and banking law, differing by institutional preference: धारणाधिकार dominates Vidhi Shabdavali mirrors, indianemployees.com/vidhijudicial.com ICA ss. 170-171, SOGA ss. 47-49/54, and BAWS Vol. 24, whereas ग्रहणाधिकार dominates incometaxindia.gov.in ICA ss. 170-171 and most RBI notifications; do not alternate both in a single document (unlike RBI Id=1192 and Id=5904)."
+    },
+    {
+      "term_a": "lien (S1)",
+      "term_b": "lien (S2/S3)",
+      "difference": "S1 is a possessory commercial right to retain physical goods, instruments, or securities already held; S2 is a non-possessory charge or encumbrance (e.g., tax, judgment, or maritime lien) enforceable without holding possession; S3 is an Indian service-law substantive right or title to hold or return to a regular government post."
+    },
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "गिरवी",
+      "difference": "Under ICA ss. 170-171 vs. s. 172, गिरवी (pledge) delivers goods by agreement specifically as security for a loan or promise with a statutory power of sale on default (s. 176), whereas a possessory lien retains goods already lawfully held for unpaid service charges or a general balance and confers no ordinary power of sale (as contrasted in BAWS Hindi Vol. 24)."
+    },
+    {
+      "term_a": "विशिष्ट धारणाधिकार",
+      "term_b": "साधारण धारणाधिकार",
+      "difference": "Particular lien (ICA s. 170) entitles a bailee to retain only the specific goods improved by labour or skill for unpaid remuneration on those goods; general lien (ICA s. 171) entitles bankers, factors, wharfingers, High Court attorneys, and policy-brokers to retain any bailed goods as security for a general balance of account."
+    },
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "लियन",
+      "difference": "धारणाधिकार is the formal Sanskritic tatsama standard for statutes, judicial opinions, and academic prose; लियन (with RBI spelling variants लिएन and लीन) is an English loanword circulating in judiciary-coaching guides, banking parentheticals, and informal operational usage."
+    },
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "स्वत्व",
+      "difference": "धारणाधिकार confers a limited right to retain possession until payment and does not transfer ownership; स्वत्व denotes ownership or proprietary title and is a false friend when used for S1 lien."
+    },
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "तिल्ली",
+      "difference": "तिल्ली corresponds to unrelated homograph S4 (anatomical 'spleen', from Latin liēn), not legal S1 'lien'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Legal 'lien' entered English in the 1530s via Anglo-French 'lien, loyen' and Old/Middle French 'lien' ('band, tie', 12c.), from Latin 'ligamen' ('bond, tie, bandage'), formed from 'ligare' ('to bind, tie') + '-men', tentatively traced by Etymonline to PIE '*leig-' ('to tie, bind'). Unrelated to anatomical 'lien' (S4, Latin 'liēn', spleen) and archaic verb 'lien' (S5, variant of 'lain' from Old English 'liċġan'). Middle English literal 'fetter, bond' and 1530s figurative 'moral restraint' are obsolete.",
+    "hindi": "'धारणाधिकार' (dhāraṇādhikār) is a Sanskrit tatsama tatpuruṣa compound of 'धारण' (masc., holding/bearing/retaining, verified on Hindwi) + 'अधिकार' (masc., right/authority, verified on Hindwi Beta) via savarṇa-dīrgha sandhi. 'ग्रहणाधिकार' (grahaṇādhikār) parallels it with 'ग्रहण' (masc., taking/grasping/receiving, verified on Hindwi) + 'अधिकार'. Both are a-ending masculine nouns; 'लियन' (plus RBI variants 'लिएन' and 'लीन') is an unassimilated English loanword lacking morphosemantic transparency. Unreliable web glosses corrupt 'lien'/'liens' into 'ग्रह' (planets), 'एलियंस' (aliens), 'लाइन्स' (lines), 'गहन' (deep), and 'जेनरल लीन' (on Shabdkosh's 'general lien' page)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindwi, Hindwi Beta, Shabdkosh, Merriam-Webster, Cambridge, Etymonline, and Hindi bare-act hosts",
+    "english": {
+      "lemma": "lien",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "liens"
+      ],
+      "ipa_uk": "/ˈliː.ən/",
+      "ipa_us": "/ˈliː.ən/",
+      "mw_pronunciation": "ˈlēn, ˈlē-ən",
+      "typical_prepositions": [
+        "lien on",
+        "lien over",
+        "lien against",
+        "lien upon",
+        "under a lien"
+      ],
+      "common_collocations": [
+        "hold a lien",
+        "have a lien",
+        "claim a lien",
+        "exercise a lien",
+        "retain under a particular/general lien",
+        "lose a lien"
+      ],
+      "register": "Formal, specialized commercial, contract, bailment, and banking law"
+    },
+    "hindi": {
+      "lemma": "धारणाधिकार",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक/जातिवाचक संज्ञा",
+      "lexical_stratum": "तत्सम (tatsama)",
+      "gender": "masculine (पुल्लिंग)",
+      "stem_class": "akārānta pulliṅga (अकारान्त पुल्लिंग)",
+      "inflectional_paradigm": {
+        "direct_singular": "धारणाधिकार",
+        "direct_plural": "धारणाधिकार",
+        "oblique_singular": "धारणाधिकार",
+        "oblique_plural": "धारणाधिकारों"
+      },
+      "postpositions": [
+        "पर",
+        "का",
+        "के",
+        "की",
+        "के अधीन",
+        "के अंतर्गत",
+        "से"
+      ],
+      "typical_light_verbs": [
+        "रखना",
+        "बनाए रखना",
+        "प्रयोग करना",
+        "दावा करना",
+        "खो देना"
+      ],
+      "orthography_note": "Standardize on Devanagari 'धारणाधिकार' (no nukta) and precomposed nukta consistently in borrowed nouns (e.g., 'दर्ज़ी', 'कब्ज़े'); do not confuse with 'धारणाधिकर' (typo found in CBS Law College notes)."
+    }
+  },
+  "conceptual_analysis": "HAT-035-S1 isolates the classical common-law possessory lien codified in India primarily under the Indian Contract Act, 1872 (s. 170 particular lien of bailees; s. 171 general lien of bankers, factors, wharfingers, High Court attorneys, and policy-brokers) and the Sale of Goods Act, 1930 (ss. 47-49, 54 unpaid seller's lien). Possession is constitutive: voluntarily surrendering goods without reserving disposal rights terminates the lien (SOGA s. 49). Unlike US law—which stretches 'lien' to cover mortgages and non-possessory security interests—Indian statutory Hindi keeps possessory lien ('धारणाधिकार'/'ग्रहणाधिकार') distinct from pledge ('गिरवी', ICA s. 172), mortgage ('बंधक'), and charge ('भार'). Furthermore, 'lienor' and 'lienee' invert across jurisdictions (e.g., US/Wikipedia vs. older Commonwealth wool-lien statutes), so translators must verify the governing instrument rather than using unverified calques.",
+  "existing_usage": [
+    {
+      "term": "विशिष्ट धारणाधिकार / साधारण धारणाधिकार",
+      "publication": "Indian Contract Act, 1872 (ss. 170-171) — Hindi & English text",
+      "author": "Indian Employees (handbook host) & Vidhi Judicial (Ch. 9 bare-act host)",
+      "discipline": "Contract & Bailment Law",
+      "context": "s. 170 'उपनिहिती का विशिष्ट धारणाधिकार' (jeweller diamond & tailor coat illustrations) and s. 171 'बैंककारों, फैक्टरों, घाटवालों, अटार्नियों और बीमा-दलालों का साधारण धारणाधिकार' (Vidhi Judicial prints typo 'घाटबालों').",
+      "url": "https://www.indianemployees.com/handbook/article/1104-bailee-s-particular-lien",
+      "usage_type": "Secondary statutory bare-act host"
+    },
+    {
+      "term": "विशेष ग्रहणाधिकार / सामान्य ग्रहणाधिकार",
+      "publication": "Indian Contract Act, 1872 (ss. 170-171) — Hindi pages",
+      "author": "Income Tax Department Portal (incometaxindia.gov.in)",
+      "discipline": "Contract & Banking Law",
+      "context": "Prints s. 170 'अमानतदार का विशेष ग्रहणाधिकार' and s. 171 'बैंकरों, फैक्टरों, वारफिंगरों, वकीलों और पॉलिसी दलालों का सामान्य ग्रहणाधिकार' (differs lexically from Vidhi Shabdavali mirrors; authorship notice not visible in excerpt).",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-171-76",
+      "usage_type": "Government portal statutory text"
+    },
+    {
+      "term": "विक्रेता का धारणाधिकार / धारणाधिकार का पर्यवसान",
+      "publication": "Sale of Goods Act, 1930 (ss. 45-54)",
+      "author": "Vidhi Judicial (Ch. 5 bare-act host)",
+      "discipline": "Sale of Goods Law",
+      "context": "ss. 47-49 & 54 covering unpaid seller's lien, part delivery ('धारणाधिकार के अधित्यजन का करार'), and termination of lien upon unconditional delivery.",
+      "url": "https://vidhijudicial.com/%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE-45-%E0%A4%B8%E0%A5%87-54-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF-5-%E0%A4%AE%E0%A4%BE%E0%A4%B2-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AF-%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE,-1930.html",
+      "usage_type": "Secondary statutory bare-act host"
+    },
+    {
+      "term": "धारणाधिकार / ग्रहणाधिकार / लिएन / लीन",
+      "publication": "RBI Hindi Notifications (Id=1192, Id=5904) & Citizen's Charter (Item 201)",
+      "author": "Reserve Bank of India (RBI)",
+      "discipline": "Banking Regulation",
+      "context": "Id=1192 mixes 'धारणाधिकार (Lien)' and 'ग्रहणाधिकार (लिएन)'; Id=5904 mixes 'धारणाधिकार (लीन)' and 'ग्रहणाधिकार'; Citizen's Charter Item 201 uses 'गिरवी / धारणाधिकार'.",
+      "url": "https://rbi.org.in/hindi/scripts/FS_Notification.aspx?Id=5904&fn=2750&Mode=",
+      "usage_type": "Official regulatory Hindi"
+    },
+    {
+      "term": "धारणाधिकारी",
+      "publication": "Dr. Babasaheb Ambedkar: Writings and Speeches, Hindi Vol. 24 (PDF segment 119)",
+      "author": "Dr. B. R. Ambedkar (BAWS portal)",
+      "discipline": "Property & Transfer Law",
+      "context": "Contrasts lien-holder against mortgagee and pledgee: 'बंधकी एवं गिरवीदार दोनो बेच सकते हैंः धारणाधिकारी नहीं बेच सकता।'",
+      "url": "https://baws.in/books/baws/HI/Volume_24/pdf/119",
+      "usage_type": "Scholarly/authoritative legal Hindi"
+    },
+    {
+      "term": "उपनिहिती का विशिष्ट धारणाधिकार",
+      "publication": "विक्षनरी: विधिक शब्दावली (अंग्रेजी-हिन्दी) — A-B and O-P",
+      "author": "Hindi Wiktionary (secondary mirror of Vidhi Shabdavali)",
+      "discipline": "Legal Lexicography",
+      "context": "Secondary mirror mapping 'bailee's particular lien' [s. 170, ICA] to 'उपनिहिती का विशिष्ट धारणाधिकार' and 'particular lien' to 'विशिष्ट धारणाधिकार'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80)/A-B",
+      "usage_type": "Secondary glossary mirror"
+    },
+    {
+      "term": "लियन (सामान्य लियन / विशिष्ट लियन)",
+      "publication": "भारतीय संविदा अधिनियम के तहत लियन (20 Nov 2024)",
+      "author": "Drishti Judiciary",
+      "discipline": "Legal Education",
+      "context": "Judiciary-exam exposition using 'लियन', 'सामान्य लियन', 'विशिष्ट लियन', and 'लियन धारक' for ICA ss. 170-171.",
+      "url": "https://www.drishtijudiciary.com/hin/ttp-indian-contract-act/lien-under-indian-contract-act",
+      "usage_type": "Secondary legal-education Hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Commerce Glossary (PDF) — confirms English headwords 'general lien', 'particular lien', 'first lien' (legacy Hindi glyphs unreadable in extraction)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Presence of lien compounds in CSTT Commerce Glossary; clean Devanagari rendering remains unverified",
+      "verification_status": "Verified (search excerpt; Hindi font unreadable)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English-Kannada PDF)",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "source_type": "Official CSTT glossary (non-Hindi target)",
+      "claim_supported": "Bare headword 'lien' appears in CSTT FAT series; no English-Hindi equivalent provided here",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Income Tax Department, Government of India",
+      "title": "धारा - 170 & धारा - 171 (Indian Contract Act, 1872, Hindi & English)",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-170-76",
+      "source_type": "Government portal statutory text",
+      "claim_supported": "Attests 'विशेष ग्रहणाधिकार' (s. 170) and paired with section-171-76 'सामान्य ग्रहणाधिकार'",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Income Tax Department, Government of India",
+      "title": "धारा - 171 (Hindi) & Section - 171 (English), Indian Contract Act, 1872",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-171-76",
+      "source_type": "Government portal statutory text",
+      "claim_supported": "Attests 'बैंकरों, फैक्टरों, वारफिंगरों, वकीलों और पॉलिसी दलालों का सामान्य ग्रहणाधिकार'",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "Notification Id=1192 (Hindi)",
+      "url": "https://m.rbi.org.in/commonman/Hindi/scripts/Notification.aspx?Id=1192",
+      "source_type": "Official regulatory notification",
+      "claim_supported": "Documents internal mixing of 'धारणाधिकार (Lien)' and 'ग्रहणाधिकार (लिएन)'",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "Notification Id=5904 (Oct 9, 2017, Hindi)",
+      "url": "https://rbi.org.in/hindi/scripts/FS_Notification.aspx?Id=5904&fn=2750&Mode=",
+      "source_type": "Official regulatory notification",
+      "claim_supported": "Documents internal mixing of 'धारणाधिकार (लीन)' and 'ग्रहणाधिकार'",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "नागरिकों का अधिकार (Citizen's Charter, Item 201)",
+      "url": "https://m.rbi.org.in/hindi/Scripts/CitiChart.aspx",
+      "source_type": "Official regulatory charter",
+      "claim_supported": "Attests 'गिरवी / धारणाधिकार का पंजीकरण/प्रतिसंहरण / लागू' for Sovereign Gold Bonds",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Dr. B. R. Ambedkar Writings and Speeches (BAWS)",
+      "title": "संक्रामणों के अन्य रूपों से बंधक की तुलना, Hindi Vol. 24 (PDF segment 119)",
+      "url": "https://baws.in/books/baws/HI/Volume_24/pdf/119",
+      "source_type": "Authoritative scholarly legal Hindi",
+      "claim_supported": "Attests 'धारणाधिकारी' and contrasts non-saleable possessory lien with mortgage ('बंधकी') and pledge ('गिरवीदार')",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Indian Employees (handbook host)",
+      "title": "Indian Contract Act, 1872 ss. 170 & 171 Hindi-English",
+      "url": "https://www.indianemployees.com/handbook/article/1104-bailee-s-particular-lien",
+      "source_type": "Secondary bare-act host",
+      "claim_supported": "Attests 'उपनिहिती का विशिष्ट धारणाधिकार' (s. 170, diamond & tailor illustrations) and with article/1105 'साधारण धारणाधिकार' (s. 171)",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Vidhi Judicial",
+      "title": "धारा 148 से 181 अध्याय 9 भारतीय संविदा अधिनियम, 1872",
+      "url": "https://vidhijudicial.com/%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE-148-%E0%A4%B8%E0%A5%87-181-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF-9-%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%AF-%E0%A4%B8%E0%A4%82%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BE-%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE,-1872.html",
+      "source_type": "Secondary bare-act host",
+      "claim_supported": "Statutory Hindi wording for ss. 170-179 contrasting 'धारणाधिकार' with 'गिरवी' (notes typo 'घाटबालों')",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Vidhi Judicial",
+      "title": "धारा 45 से 54 अध्याय 5 माल-विक्रय अधिनियम, 1930",
+      "url": "https://vidhijudicial.com/%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE-45-%E0%A4%B8%E0%A5%87-54-%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF-5-%E0%A4%AE%E0%A4%BE%E0%A4%B2-%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B0%E0%A4%AF-%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE,-1930.html",
+      "source_type": "Secondary bare-act host",
+      "claim_supported": "SOGA ss. 47-49 & 54 terminology ('असंदत्त विक्रेता', 'धारणाधिकार का पर्यवसान', 'अधित्यजन')",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (Vidhi Shabdavali mirror)",
+      "title": "विधिक शब्दावली (अंग्रेजी-हिन्दी) A-B, O-P, J-N",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80)/O-P",
+      "source_type": "Secondary glossary mirror",
+      "claim_supported": "Maps 'particular lien' [s. 170, ICA] to 'विशिष्ट धारणाधिकार'",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Drishti Judiciary",
+      "title": "भारतीय संविदा अधिनियम के तहत लियन (20 Nov 2024)",
+      "url": "https://www.drishtijudiciary.com/hin/ttp-indian-contract-act/lien-under-indian-contract-act",
+      "source_type": "Legal exam-prep article",
+      "claim_supported": "Attests 'लियन', 'सामान्य लियन', 'विशिष्ट लियन', and 'लियन धारक' for ICA ss. 170-171",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Hindwi / Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "धारण, ग्रहण, and अधिकार entries",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-dhaaran",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Component semantics and masculine grammatical gender for 'धारण' (paired with 'ग्रहण' and Hindwi Beta 'अधिकार')",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "lien, right of lien, and general lien (English-Hindi) + धारणाधिकार (Hindi-English)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/right%20of%20lien/right%20of%20lien-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Maps 'right of lien' to 'धारणाधिकार / पुनर्ग्रहणाधिकार'; flags 'general lien -> जेनरल लीन' and cross-sense S3/S4 clutter",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "lien — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/lien",
+      "source_type": "Etymological dictionary",
+      "claim_supported": "1530s legal attestation, French 'lien' < Latin 'ligamen' < PIE '*leig-', obsolete ME senses",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "lien — Legal Definition & Pronunciation",
+      "url": "https://www.merriam-webster.com/dictionary/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "Pronunciation ('lēn, 'lē-ən) and doctrinal subtypes (common-law, carrier's, factor's, general, retaining lien)",
+      "verification_status": "Verified (search excerpt)"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "LIEN — Cambridge Dictionary (Law & Business English)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "Countable noun tag [C], IPA /ˈliː.ən/, prepositions (on/over/against), and possessory repairer examples",
+      "verification_status": "Verified (search excerpt)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: inspect rendered Hindi glyphs in commerce-glossary.pdf for 'general lien', 'particular lien', and 'particular banker's lien', and check shabd.education.gov.in directly when accessible.",
+    "Official Legislative Department bare-act PDFs: verify enacted Hindi Gazette wording for Indian Contract Act ss. 170-171 and Sale of Goods Act ss. 47-49/54 to adjudicate 'धारणाधिकार' vs. incometaxindia.gov.in 'ग्रहणाधिकार' (and confirm Taxmann/copyright status of incometaxindia.gov.in pages).",
+    "Hindi Shabdsagar check: inspect primary alphabetical headword scans for 'धारणाधिकार', 'ग्रहणाधिकार', and 'अधिकार'.",
+    "Academic corpus frequency: quantify 'धारणाधिकार' vs. 'ग्रहणाधिकार' vs. 'लियन' in Indian commercial judgments and banking law textbooks, plus expert review by a legal lexicographer."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-25",
+  "verification_status": "Draft"
+}
