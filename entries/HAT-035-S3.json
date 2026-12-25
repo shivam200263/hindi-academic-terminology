@@ -1,0 +1,454 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-035",
+  "sense_id": "HAT-035-S3",
+  "english_term": "lien",
+  "discipline": [
+    "Public Administration",
+    "Law"
+  ],
+  "subdiscipline": [
+    "Service Law",
+    "Civil Service Personnel Management",
+    "Establishment and HR Rules"
+  ],
+  "definition_english": "The substantive right or title of a permanently or regularly appointed employee who is not on probation to hold or return to a regular post, either immediately or after deputation, foreign service, or other authorized absence.",
+  "definition_hindi": "किसी स्थायी या नियमित रूप से नियुक्त कर्मचारी (जो परिवीक्षा पर न हो) का किसी नियमित पद को तुरंत अथवा प्रतिनियुक्ति, विदेशी सेवा या अन्य प्राधिकृत अनुपस्थिति के पश्चात् धारण करने या उस पर वापस लौटने का सारभूत अधिकार अथवा हक।",
+  "preferred_hindi_equivalent": "धारणाधिकार",
+  "alternative_hindi_equivalents": [
+    "ग्रहणाधिकार",
+    "पुनर्ग्रहणाधिकार",
+    "लियन"
+  ],
+  "english_lexical_cluster": [
+    "lien on a post",
+    "lien holder",
+    "lien vacancy",
+    "suspended lien",
+    "deputation",
+    "substantive post"
+  ],
+  "hindi_lexical_cluster": [
+    "ग्रहणाधिकार",
+    "पुनर्ग्रहणाधिकार",
+    "लियन",
+    "निलंबित धारणाधिकार",
+    "लियन धारक",
+    "प्रतिनियुक्ति"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "धारणाधिकार",
+      "transliteration": "dhāraṇādhikār",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (encodes ongoing holding/retention of a substantive post; matches DoPT bilingual PDFs, Chhattisgarh HC Judicial Service Pay Rules 2023, ICAR/DoPT OM, and spst.hqup.in judicial order)",
+      "usage_status": "Attested across DoPT bilingual orders, High Court of Chhattisgarh rules, spst.hqup.in, ICAR endorsement, Shabdkosh reverse FR 9(13) quote, and Vidhi Shabdavali mirrors ('निलंबित धारणाधिकार')"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "ग्रहणाधिकार",
+      "transliteration": "grahaṇādhikār",
+      "relationship": "Alternative (institutional MHA/CHTI/Gazette/university variant)",
+      "semantic_accuracy": "High (functionally synonymous in Indian service rules, though root 'grahaṇ' foregrounds taking/receiving rather than retention)",
+      "usage_status": "Attested in CHTI (2016, 2025, 2026 deputation notices), 2026 Gazette of India PDF (278552.pdf), and IGNOU eGyanKosh (Unit-5.pdf)"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "पुनर्ग्रहणाधिकार",
+      "transliteration": "punargrahaṇādhikār",
+      "relationship": "Alternative (administrative-glossary resumption nuance)",
+      "semantic_accuracy": "High for post-absence return ('punargrahan' = resuming a post/charge after leaving it, verified on Hindwi), narrower than active holding of an occupied post",
+      "usage_status": "Attested in secondary Prashasnik Shabdavali mirrors on Hindi Wiktionary (note typo 'पुनार्ग्रहणधिकार') and Shabdkosh 'letter of lien' ('पुनर्ग्रहणाधिकार पत्र')"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "लियन",
+      "transliteration": "liyan",
+      "relationship": "Alternative (operational HR loanword)",
+      "semantic_accuracy": "Moderate (widely understood in establishment practice but lacks native transparency and is prone to homophone/MT/OCR confusion)",
+      "usage_status": "Attested in AIIMS notice ('लियन प्रदान करने'), NCERT vacancy ('लियन रिक्तियों', 'लियन धारक'), pbtpj.in circular, and HR/railway exam lectures ('लियन यूनिट', 'लियन निलम्बित')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "ग्रहणाधिकार",
+      "difference": "Functionally synonymous in Indian service law, split along institutional lines: DoPT, ICAR, High Court of Chhattisgarh, and spst.hqup.in consistently use 'धारणाधिकार', whereas CHTI (Dept. of Official Language, MHA), the 2026 Gazette PDF (278552.pdf), and IGNOU eGyanKosh use 'ग्रहणाधिकार'; keep one term consistent within a single document."
+    },
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "पुनर्ग्रहणाधिकार",
+      "difference": "'धारणाधिकार' emphasizes ongoing right to hold a substantive post (including immediately while occupying it), whereas 'पुनर्ग्रहणाधिकार' (from Hindwi-verified 'पुनर्ग्रहण', resuming a post or charge after leaving it) highlights returning to a post after deputation, foreign service, or authorized absence, making it specific to S3."
+    },
+    {
+      "term_a": "धारणाधिकार / ग्रहणाधिकार",
+      "term_b": "लियन",
+      "difference": "'धारणाधिकार' and 'ग्रहणाधिकार' belong to formal statutory, judicial, and gazette Hindi; phonetic loanword 'लियन' serves semi-formal operational HR, railway, vacancy, and exam-prep usage ('लियन रिक्ति', 'लियन धारक', 'लियन यूनिट')."
+    },
+    {
+      "term_a": "lien (S3)",
+      "term_b": "lien (S1/S2)",
+      "difference": "S3 is an Indian/Commonwealth civil-service employee's right or title to hold or return to a substantive regular post (absent from opened Western general dictionaries), whereas S1 is a possessory commercial right to retain goods for unpaid charges and S2 is a non-possessory security encumbrance on property, vessels, or taxed assets."
+    },
+    {
+      "term_a": "धारणाधिकार (lien on post)",
+      "term_b": "कार्यवाहक प्रभार (officiating charge)",
+      "difference": "A service-law lien grants a confirmed employee a continuing substantive title/right to hold or return to a regular post, whereas an officiating charge is a temporary arrangement that ends when the regular incumbent resumes duty or the arrangement is terminated."
+    },
+    {
+      "term_a": "धारणाधिकार (S3 service lien)",
+      "term_b": "लाइन / ऋणभार / तिल्ली",
+      "difference": "'लाइन' is an erroneous MT homophone for English 'line' (documented on appendix3exam.com); 'ऋणभार' belongs to S2 financial debt encumbrance; and 'तिल्ली' belongs to unrelated anatomical S4 ('spleen')."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Legal 'lien' (1530s via Anglo-French 'lien, loyen' < Old/Middle French 'lien' 'band, tie' < Latin 'ligamen' < 'ligare' + '-men', tentatively PIE '*leig-') evolved in Indian and Commonwealth public-service establishment rules into the substantive right or title to hold or return to a regular post (absent from the opened Western general dictionaries). Official Indian English rules alternate slightly between 'title' (IAS Pay Rules: 'the title of a member of the Service to hold on regular basis...') and 'right' (IPS Pay Rules: 'the right of a member of the Service...'). Unrelated to anatomical S4 ('spleen') and archaic verb S5 ('lain').",
+    "hindi": "'धारणाधिकार' (धारण + अधिकार), 'ग्रहणाधिकार' (ग्रहण + अधिकार), and 'पुनर्ग्रहणाधिकार' (पुनर्ग्रहण + अधिकार) are Sanskrit tatsama a-ending masculine compounds built on head noun 'अधिकार' (verified Sanskrit masc. on Hindwi). Hindwi lists two entries for 'पुनर्ग्रहण': 'repetition/repeated taking' and 'resuming a work, post, or charge after leaving it'—the second specifically motivates S3 'पुनर्ग्रहणाधिकार'. Loanword 'लियन' takes masculine agreement in attested establishment prose ('उसका लियन निलम्बित नहीं किया जा सकता') and shifts plural inflection to the head noun in compounds ('लियन रिक्तियों'). Corpus-hygiene hazards include 'किम लियन' (Vietnamese birthplace on Hindwi), 'एन थांग लियन सांग' (personal name on chti.rajbhasha.gov.in), OCR truncation 'लियनों की तैन ती' (from 'बटालियनों की तैनाती' in MHA DDG 2016-17), and appendix3exam.com MT error 'लाइन'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from prior PDF and Deep Research follow-up audit (Hindwi, Shabdkosh, DoPT, CHTI, CG HC, AIIMS, NCERT, IGNOU)",
+    "english": {
+      "lemma": "lien",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "liens"
+      ],
+      "typical_prepositions": [
+        "lien on (a post)",
+        "lien in (a cadre/department)",
+        "against (a lien vacancy)"
+      ],
+      "common_collocations": [
+        "hold a lien",
+        "retain a lien",
+        "grant of lien",
+        "suspended lien",
+        "termination of lien",
+        "lien on a substantive post",
+        "lien vacancy",
+        "lien holder"
+      ],
+      "register": "Formal Indian/Commonwealth public administration, establishment, and civil-service law English"
+    },
+    "hindi": {
+      "lemma": "धारणाधिकार",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "lexical_stratum": "तत्सम (tatsama)",
+      "gender": "masculine (पुल्लिंग)",
+      "stem_class": "akārānta pulliṅga (अकारान्त पुल्लिंग)",
+      "inflectional_paradigm": {
+        "direct_singular": "धारणाधिकार",
+        "direct_plural": "धारणाधिकार",
+        "oblique_singular": "धारणाधिकार",
+        "oblique_plural": "धारणाधिकारों"
+      },
+      "postpositions": [
+        "पर",
+        "में",
+        "से",
+        "के विरुद्ध",
+        "का",
+        "के",
+        "की"
+      ],
+      "typical_light_verbs": [
+        "रखना",
+        "बनाए रखना",
+        "सुरक्षित रखना",
+        "प्रदान करना",
+        "निलंबित करना",
+        "समाप्त हो जाना"
+      ],
+      "orthography_note": "Use Devanagari 'धारणाधिकार' (no nukta) and consistent anusvara 'निलंबित'; reject Hindi Wiktionary typo 'पुनार्ग्रहणधिकार' and normalize operational loanword to 'लियन' (not 'लिएन' or 'लीन')."
+    }
+  },
+  "conceptual_analysis": "HAT-035-S3 captures a distinctively Indian and Commonwealth service-law institution codified across Fundamental Rules (FR 9(13), FR 13, FR 14), All India Services Pay Rules (IAS/IPS), and state judicial-service rules. Unlike commercial possessory liens (S1) or property encumbrances (S2), an employee's lien attaches to a regular substantive post—not an asset—protecting permanent (non-probation) staff during deputation ('प्रतिनियुक्ति'), foreign service, or authorized absence until permanent absorption ('आमेलन'), resignation, or termination. Translators must route carefully between DoPT/judiciary 'धारणाधिकार', CHTI/Gazette/IGNOU 'ग्रहणाधिकार', resumption-focused 'पुनर्ग्रहणाधिकार', and operational HR 'लियन', while never substituting S2 'ऋणभार' or raw MT 'लाइन'.",
+  "existing_usage": [
+    {
+      "term": "धारणाधिकार",
+      "publication": "DoPT Bilingual Orders & Notices (3 PDFs)",
+      "author": "Department of Personnel and Training (DoPT), Government of India",
+      "discipline": "Public Administration / Service Law",
+      "context": "Attests 'के अधीन किसी पद पर धारणाधिकार न हो' (↔ 'lien on any post under the Central Government or any State Government'), 'सरकार के अधीन किसी पद पर धारणाधिकार रखता है', and 'जिसका वैयक्तिक सहायक के लिए धारणाधिकार नहीं है'.",
+      "url": "https://dopt.gov.in/static/uploads/2025/10/372410a149f99ad9a9161719bb315d21.pdf",
+      "usage_type": "Official central government bilingual directive"
+    },
+    {
+      "term": "धारणाधिकार",
+      "publication": "Chhattisgarh Judicial Service Pay Rules, 2023",
+      "author": "High Court of Chhattisgarh",
+      "discipline": "Judicial Service Law",
+      "context": "Renders 'a lien if had not been suspended' as 'धारणाधिकार रखेगा, यदि उसे निलंबित नहीं कर'.",
+      "url": "https://highcourt.cg.gov.in/information/rule/2024/judicial_service_pay_rules2023_15032024.pdf",
+      "usage_type": "Official judicial service rules"
+    },
+    {
+      "term": "धारणाधिकार (lien)",
+      "publication": "निर्देश याचिका संख्या - 1030 / 2024 (CP10302024-07052025.pdf)",
+      "author": "Judicial order (spst.hqup.in)",
+      "discipline": "Service Law / Judiciary",
+      "context": "Uses 'धारणाधिकार (lien)' for post-retention right in service-matter adjudication.",
+      "url": "https://spst.hqup.in/Upload_File/Judgment/CP10302024-07052025.pdf",
+      "usage_type": "Judicial order (Hindi)"
+    },
+    {
+      "term": "धारणाधिकार",
+      "publication": "ICAR Endorsement of DoPT OM 28020/1/2010-स्था. (सी)",
+      "author": "Indian Council of Agricultural Research (ICAR)",
+      "discipline": "Public Administration / Personnel Rules",
+      "context": "Uses 'धारणाधिकार' in endorsement concerning service lien (date year truncated in retrieved excerpt).",
+      "url": "https://icar.org.in/sites/default/files/inline-files/MX-M282N_20170112_195801.pdf",
+      "usage_type": "Autonomous government endorsement PDF"
+    },
+    {
+      "term": "ग्रहणाधिकार",
+      "publication": "CHTI Deputation Circulars & Advertisements (2016, 2025, 2026)",
+      "author": "Central Hindi Training Institute (CHTI), Dept. of Official Language, MHA",
+      "discipline": "Public Administration / Deputation",
+      "context": "Consistently prints 'ग्रहणाधिकार पर है' / 'संगठन में अभी भी ग्रहणाधिकार पर है' across deputation application proformas.",
+      "url": "https://chti.rajbhasha.gov.in/pdf/Admn-depu-Vacancy2026.pdf",
+      "usage_type": "Official Rajbhasha government notice"
+    },
+    {
+      "term": "ग्रहणाधिकार",
+      "publication": "Gazette of India Notification (8 Dec 2026, 278552.pdf)",
+      "author": "Government of India (eGazette)",
+      "discipline": "Service Regulation",
+      "context": "Defines 'ग्रहणाधिकार' for S3 post-retention lien (note legacy-font/OCR artifacts such as 'अथषहै', 'कमषचारी').",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278552.pdf",
+      "usage_type": "Official Gazette notification"
+    },
+    {
+      "term": "ग्रहणाधिकार नहीं होगा (Lien)",
+      "publication": "IGNOU Courseware (Unit-5.pdf)",
+      "author": "Indira Gandhi National Open University (eGyanKosh)",
+      "discipline": "Public Administration",
+      "context": "Uses 'ग्रहणाधिकार नहीं होगा (Lien)' in S3 administrative-service context.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/39637/3/Unit-5.pdf",
+      "usage_type": "University courseware"
+    },
+    {
+      "term": "लियन प्रदान करने",
+      "publication": "Guidelines on counting of past service, grant of lien, technical resignation",
+      "author": "All India Institute of Medical Sciences (AIIMS)",
+      "discipline": "Establishment / HR Rules",
+      "context": "Uses operational loanword 'लियन प्रदान करने' for 'grant of lien'.",
+      "url": "https://www.aiims.edu/index.php/en/mainevents/2014-12-16-07-07-04/conference-workshops-archive/236-notices/miscellaneous/10169-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5-%E0%A4%B8%E0%A5%87%E0%A4%AC%E0%A4%BE-%E0%A4%95%E0%A5%80-%E0%A4%97%E0%A4%A3%E0%A4%A8%E0%A4%BE-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87,%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A4%BE%E0%A4%A8-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87,-%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A5%80-%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%86%E0%A4%A6%E0%A4%BF-%E0%A4%95%E0%A5%8B-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%A6%E0%A4%BF%E0%A4%B6%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6-guidelines-on-counting-of-past-service-grant-of-lien,-acceptance-of-resignation,-technical-resignation-etc-regarding",
+      "usage_type": "Autonomous institution circular"
+    },
+    {
+      "term": "लियन रिक्तियों / लियन धारक",
+      "publication": "UDC (LDE) Vacancy Announcement (5489-5501)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Establishment / Recruitment",
+      "context": "Uses 'लियन रिक्तियों' (lien vacancies) and 'लियन धारक' (lien holder) in recruitment notice.",
+      "url": "https://ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/UDC(LDE)-5489-5501_14_01.pdf",
+      "usage_type": "Autonomous government institution vacancy PDF"
+    },
+    {
+      "term": "पुनर्ग्रहणाधिकार",
+      "publication": "विक्षनरी: J–L से आरम्भ प्रशासनिक शब्द & प्रशासनिक शब्दावली (लघु)",
+      "author": "Hindi Wiktionary (secondary mirror of Prashasnik Shabdavali)",
+      "discipline": "Administrative Lexicography",
+      "context": "Secondary mirror listing 'पुनर्ग्रहणाधिकार' (with typo 'पुनार्ग्रहणधिकार'), 'पद पर हक', and 'पुनर्ग्रहण अधिकार' for administrative 'lien'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:J%E2%80%93L_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "usage_type": "Secondary glossary mirror"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Department of Personnel and Training (DoPT), Government of India",
+      "title": "Bilingual DoPT Service/Vacancy PDFs (372410a..., 503113c..., 74448bd...)",
+      "url": "https://dopt.gov.in/static/uploads/2025/10/372410a149f99ad9a9161719bb315d21.pdf",
+      "source_type": "Official central government directive",
+      "claim_supported": "Attests 'धारणाधिकार' for 'lien on any post under the Central Government or any State Government'",
+      "verification_status": "Verified (prior Deep Research audit)"
+    },
+    {
+      "author_or_institution": "Department of Personnel and Training (DoPT), Government of India",
+      "title": "IAS Pay Rules & IPS Pay Rules (incl. 2007 PDF)",
+      "url": "https://dopt.gov.in/static/uploads/2025/08/6af8e3a2b2e3bcc9baf5b0d11d9b41b7.pdf",
+      "source_type": "Official service rules (English)",
+      "claim_supported": "Defines service 'lien' as 'title' (IAS) vs. 'right' (IPS) to hold a regular post (not on probation), including suspended lien",
+      "verification_status": "Verified (prior Deep Research audit)"
+    },
+    {
+      "author_or_institution": "High Court of Chhattisgarh",
+      "title": "Judicial Service Pay Rules, 2023 (15 March 2024 PDF)",
+      "url": "https://highcourt.cg.gov.in/information/rule/2024/judicial_service_pay_rules2023_15032024.pdf",
+      "source_type": "Official judicial service rules",
+      "claim_supported": "Attests 'धारणाधिकार रखेगा, यदि उसे निलंबित नहीं कर' ↔ 'a lien if had not been suspended'",
+      "verification_status": "Verified (prior Deep Research audit)"
+    },
+    {
+      "author_or_institution": "Central Hindi Training Institute (CHTI), Dept. of Official Language, MHA",
+      "title": "Deputation Circular & Vacancy Notices (2016, 2025, 2026)",
+      "url": "https://chti.rajbhasha.gov.in/pdf/Admn-depu-Vacancy2026.pdf",
+      "source_type": "Official Rajbhasha government notice",
+      "claim_supported": "Attests 'ग्रहणाधिकार पर है' across deputation proformas (contrasts with DoPT 'धारणाधिकार')",
+      "verification_status": "Verified (prior Deep Research audit)"
+    },
+    {
+      "author_or_institution": "Central Hindi Training Institute (CHTI), MHA",
+      "title": "nc2may14.pdf (false-positive hygiene check)",
+      "url": "https://chti.rajbhasha.gov.in/pdf/nc2may14.pdf",
+      "source_type": "Official PDF (false-positive audit)",
+      "claim_supported": "Flags personal name 'एन थांग लियन सांग' (Mizo/Kuki 'Lian') to exclude from legal-lien corpus counts",
+      "verification_status": "Verified (prior Deep Research audit)"
+    },
+    {
+      "author_or_institution": "Government of India (eGazette)",
+      "title": "Notification 278552.pdf (8 Dec 2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278552.pdf",
+      "source_type": "Official Gazette notification",
+      "claim_supported": "Defines 'ग्रहणाधिकार' for S3 (notes legacy-font/OCR artifacts)",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Judicial Order Host (spst.hqup.in)",
+      "title": "CP10302024-07052025.pdf",
+      "url": "https://spst.hqup.in/Upload_File/Judgment/CP10302024-07052025.pdf",
+      "source_type": "Judicial order (Hindi)",
+      "claim_supported": "Attests 'धारणाधिकार (lien)' on post in S3 litigation",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Indian Council of Agricultural Research (ICAR)",
+      "title": "Endorsement of DoPT OM 28020/1/2010-स्था. (सी)",
+      "url": "https://icar.org.in/sites/default/files/inline-files/MX-M282N_20170112_195801.pdf",
+      "source_type": "Autonomous government endorsement PDF",
+      "claim_supported": "Attests 'धारणाधिकार' for S3 service-law lien",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "Unit-5.pdf (123456789/39637/3)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/39637/3/Unit-5.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'ग्रहणाधिकार नहीं होगा (Lien)' in S3 administrative context",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "All India Institute of Medical Sciences (AIIMS)",
+      "title": "Guidelines on counting of past service, grant of lien, technical resignation",
+      "url": "https://www.aiims.edu/index.php/en/mainevents/2014-12-16-07-07-04/conference-workshops-archive/236-notices/miscellaneous/10169-%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5-%E0%A4%B8%E0%A5%87%E0%A4%AC%E0%A4%BE-%E0%A4%95%E0%A5%80-%E0%A4%97%E0%A4%A3%E0%A4%A8%E0%A4%BE-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87,%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%A8-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A4%BE%E0%A4%A8-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87,-%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%A4%E0%A4%95%E0%A4%A8%E0%A5%80%E0%A4%95%E0%A5%80-%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%97%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0-%E0%A4%86%E0%A4%A6%E0%A4%BF-%E0%A4%95%E0%A5%8B-%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%80%E0%A4%95%E0%A4%BE%E0%A4%B0-%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87%E0%A4%82-%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80-%E0%A4%A6%E0%A4%BF%E0%A4%B6%E0%A4%BE-%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6-guidelines-on-counting-of-past-service-grant-of-lien,-acceptance-of-resignation,-technical-resignation-etc-regarding",
+      "source_type": "Autonomous institution circular",
+      "claim_supported": "Attests 'लियन प्रदान करने' for 'grant of lien'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "UDC(LDE)-5489-5501_14_01.pdf",
+      "url": "https://ncert.nic.in/pdf/announcement/vacancies/nonacademicvacancy/UDC(LDE)-5489-5501_14_01.pdf",
+      "source_type": "Autonomous government institution vacancy PDF",
+      "claim_supported": "Attests 'लियन रिक्तियों' and 'लियन धारक'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (Prashasnik Shabdavali mirror)",
+      "title": "विक्षनरी: J–L से आरम्भ प्रशासनिक शब्द & प्रशासनिक शब्दावली (लघु)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%B2%E0%A4%98%E0%A5%81)",
+      "source_type": "Secondary glossary mirror",
+      "claim_supported": "Attests 'पुनर्ग्रहणाधिकार' (and flags typo 'पुनार्ग्रहणधिकार'), 'पद पर हक', and 'पुनर्ग्रहण अधिकार'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "पुनर्ग्रहण (meaning-of-punargrahna & meaning-of-punargrhan) and अधिकार",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-punargrahna",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies 'पुनर्ग्रहण' as resuming a post or charge after leaving it (paired with 'meaning-of-adhikaar' confirming masc. gender and 'ho-chi-minh' confirming 'लियन' hits only 'किम लियन')",
+      "verification_status": "Verified (prior report / Deep Research audit)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "Reverse धारणाधिकार entry & letter of lien",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0/%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%A3%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B0-meaning-in-english",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Quotes FR 9(13) for 'धारणाधिकार' (paired with 'letter of lien' attesting 'पुनर्ग्रहणाधिकार पत्र', 'धारणाधिकार पत्र', and 'लियन पत्र')",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English-Kannada PDF)",
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "source_type": "Official CSTT glossary (non-Hindi target)",
+      "claim_supported": "Lists bare English headword 'lien'; no Hindi equivalent retrieved",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "East Coast Railway (Indian Railways)",
+      "title": "English-Hindi Administrative Glossary PDF",
+      "url": "https://eastcoastrail.indianrailways.gov.in/ecor-view/HQ/Head%20Quarter/1488275511226-English-Hindi%20Administrative%20Glossary.pdf",
+      "source_type": "Official railway mirror PDF",
+      "claim_supported": "Checked directly; no retrievable 'lien' entry in text layer",
+      "verification_status": "Checked (no retrievable entry)"
+    },
+    {
+      "author_or_institution": "Appendix 3 Exam / Establishment Guides & YouTube",
+      "title": "Lien - Establishment Rules - Bilingual & HRMS Lien Unit video",
+      "url": "https://www.appendix3exam.com/2026/08/lien-establishment-rules-bilingual.html?m=0",
+      "source_type": "Secondary exam-prep page (error audit)",
+      "claim_supported": "Documents raw MT corruption ('यह लाइन कब तक बंद रहेगी?' confusing 'lien' with 'line', and 'ए ग्रहणाधिकार')",
+      "verification_status": "Verified (error audit)"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "lien — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/lien",
+      "source_type": "Etymological dictionary",
+      "claim_supported": "1530s legal origin (Anglo-French 'lien' < Latin 'ligamen' < PIE '*leig-')",
+      "verification_status": "Verified (prior report audit)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: access shabd.education.gov.in and visually inspect an English-Hindi edition of CSTT's Administrative Glossary (eastcoastrail mirror returned no retrievable 'lien' entry).",
+    "Official Fundamental Rules check: inspect authoritative Gazette/DoPT Hindi PDFs for FR 9(13), FR 13, and FR 14 to adjudicate DoPT 'धारणाधिकार' vs. CHTI/Gazette 'ग्रहणाधिकार' vs. Prashasnik Shabdavali 'पुनर्ग्रहणाधिकार'.",
+    "Hindi Shabdsagar check: inspect alphabetical volumes ('ध', 'ग', 'प') for 'धारणाधिकार', 'ग्रहणाधिकार', and 'पुनर्ग्रहणाधिकार' (Archive.org hits covered only prefaces and Vol. 9).",
+    "Academic corpus frequency: quantify 'धारणाधिकार' vs. 'ग्रहणाधिकार' vs. 'पुनर्ग्रहणाधिकार' vs. 'लियन' across CAT/High Court Hindi service judgments and central/state establishment circulars, plus expert review."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-25",
+  "verification_status": "Draft"
+}
