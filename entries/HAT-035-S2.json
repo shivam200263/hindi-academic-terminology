@@ -1,0 +1,514 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-035",
+  "sense_id": "HAT-035-S2",
+  "english_term": "lien",
+  "discipline": [
+    "Law",
+    "Finance"
+  ],
+  "subdiscipline": [
+    "Property Law",
+    "Tax Law",
+    "Maritime and Admiralty Law",
+    "Civil Litigation"
+  ],
+  "definition_english": "A legal claim, charge, or encumbrance attaching to a debtor's real or personal property, vessel or cargo, judgment recovery, or taxed assets to secure an unpaid debt or obligation, enforceable without necessarily holding physical possession.",
+  "definition_hindi": "किसी ऋणी की अचल या चल संपत्ति, जलयान या नौभार, निर्णय-वसूली अथवा कराधीन परिसंपत्तियों पर असंदत्त ऋण या दायित्व की प्रतिभूति के रूप में लगा वह विधिक दावा, प्रभार या भार, जो आवश्यक रूप से भौतिक कब्ज़ा रखे बिना भी प्रवर्तनीय होता है।",
+  "preferred_hindi_equivalent": "धारणाधिकार",
+  "alternative_hindi_equivalents": [
+    "ग्रहणाधिकार",
+    "भार",
+    "ऋणभार",
+    "लियन"
+  ],
+  "english_lexical_cluster": [
+    "maritime lien",
+    "tax lien",
+    "judgment lien",
+    "mechanic's lien",
+    "encumbrance",
+    "charge"
+  ],
+  "hindi_lexical_cluster": [
+    "ग्रहणाधिकार",
+    "समुद्री धारणाधिकार",
+    "समुद्री ग्रहणाधिकार",
+    "कर ग्रहणाधिकार",
+    "भार",
+    "प्रभार"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "धारणाधिकार",
+      "transliteration": "dhāraṇādhikār",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (aligns with PRSIndia Merchant Shipping Bill 'समुद्री धारणाधिकार' and Indian statutory 'धारणाधिकार' family; oblique plural 'धारणाधिकारों' attested)",
+      "usage_status": "Attested in PRSIndia Merchant Shipping Bill (2015), RBI notifications/Citizen's Charter (mixed), and Testbook bilingual items"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "ग्रहणाधिकार",
+      "transliteration": "grahaṇādhikār",
+      "relationship": "Alternative (institutional, regulatory, and academic variant)",
+      "semantic_accuracy": "High (widely used for non-possessory maritime, tax, property, and RBI-marked liens; oblique plural 'ग्रहणाधिकारों' attested in UP-RERA and Cholamandalam)",
+      "usage_status": "Attested in IGNOU PGDIBO, Bombay HC LiveLaw, Drishti Judiciary Admiralty, UP-RERA, Cholamandalam LAP agreement, RBI Id=6413/7429/8468/8469, and secondary tax/mechanic's lien sources"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "भार",
+      "transliteration": "bhār",
+      "relationship": "Alternative (contextual encumbrance overlap)",
+      "semantic_accuracy": "Moderate (captures non-possessory charge/encumbrance in Indian property law, but is broader than security-specific 'lien')",
+      "usage_status": "Attested alongside 'ऋणभार' in ProZ Finance glossary; distinct statutory concept in Indian drafting"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "ऋणभार",
+      "transliteration": "ṛṇbhār",
+      "relationship": "Alternative (contextual property-finance encumbrance)",
+      "semantic_accuracy": "Moderate (emphasizes debt burden encumbering real property; appears alongside 'ग्रहणाधिकारों' in loan agreements rather than always substituting for it)",
+      "usage_status": "Attested in ProZ Finance glossary and Cholamandalam LAP Hindi loan agreement"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "लियन",
+      "transliteration": "liyan",
+      "relationship": "Alternative (English loanword)",
+      "semantic_accuracy": "Moderate (common in retail tax-lien finance and construction compliance pages, but lacks native semantic transparency; RBI also prints 'लिएन' and 'लीन')",
+      "usage_status": "Attested in 'टैक्स लियन सर्टिफिकेट', 'टैक्स लियन इन्वेस्टमेंट', and 'लियन वेवर ट्रैकिंग'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "धारणाधिकार",
+      "term_b": "ग्रहणाधिकार",
+      "difference": "Functionally synonymous across S2, split by source ecosystem: PRSIndia's Merchant Shipping Bill uses 'समुद्री धारणाधिकार', whereas IGNOU PGDIBO, Bombay HC LiveLaw, Drishti Judiciary Admiralty, UP-RERA, Cholamandalam, and most RBI notifications use 'ग्रहणाधिकार' / 'समुद्री ग्रहणाधिकार'; maintain one choice consistently per document."
+    },
+    {
+      "term_a": "lien (S2)",
+      "term_b": "lien (S1/S3)",
+      "difference": "S2 attaches as a non-possessory claim, charge, or encumbrance (e.g., maritime, tax, judgment, or mechanic's lien) enforceable without keeping physical custody, whereas S1 is a possessory right to retain goods already held (ICA ss. 170-171; SOGA ss. 47-49) and S3 is an Indian civil-service employee's right to hold or return to a substantive post."
+    },
+    {
+      "term_a": "धारणाधिकार (lien)",
+      "term_b": "बंधक (mortgage)",
+      "difference": "Broad US legal definitions treat mortgages as liens, whereas Indian statutory Hindi keeps 'बंधक' (mortgage, TPA s. 67) separate from 'धारणाधिकार' / 'ग्रहणाधिकार'."
+    },
+    {
+      "term_a": "धारणाधिकार (lien)",
+      "term_b": "भार / ऋणभार / प्रभार",
+      "difference": "'भार', 'ऋणभार', and 'प्रभार' denote broader charges or encumbrances on property; UP-RERA and Cholamandalam enumerate 'ग्रहणाधिकारों' alongside 'प्रभारों' and 'ऋणभारों' in cumulative encumbrance-free covenants rather than treating them as identical."
+    },
+    {
+      "term_a": "धारणाधिकार (lien)",
+      "term_b": "कुर्की / पुरोबंध / समपहरण",
+      "difference": "'कुर्की' (attachment, CPC O.38 / BNSS s. 107) provisionally restrains alienation pending proceedings; 'पुरोबंध' (foreclosure, TPA s. 67) judicially bars a mortgagor's equity of redemption; 'समपहरण' (forfeiture, HAT-023) permanently extinguishes title to the State. None is interchangeable with S2 'lien'."
+    },
+    {
+      "term_a": "lienor",
+      "term_b": "lienee",
+      "difference": "English legal literature reverses these terms across jurisdictions: modern US sources (Black's Law Dictionary 10th ed. 2014, NY Lien Law § 39, Wikipedia, Shabdkosh) define 'lienor' as the lien-holding creditor and 'lienee' as the burdened owner, whereas South Australia's Stock Mortgages and Wool Liens Act 1924 (and Black's 8th ed. def. 2 citing Salmond 1947) reverse them. Verify the governing instrument before translating."
+    },
+    {
+      "term_a": "धारणाधिकार (S2 security lien)",
+      "term_b": "खिदमती धारणाधिकार (burgage)",
+      "difference": "Reverse-polysemy hazard: Hindwi Beta translates feudal land-tenure term 'burgage' as 'खिदमती धारणाधिकार', showing that 'धारणाधिकार' can denote tenure outside security-interest law."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Legal 'lien' (1530s, Anglo-French 'lien, loyen' < Old/Middle French 'lien' < Latin 'ligamen' < 'ligare' + '-men', tentatively PIE '*leig-') expanded beyond possessory retention (S1) to non-possessory security encumbrances (S2), generating numerous doctrinal compounds (maritime, tax, judgment, judicial, attachment, assessment, mechanic's, materialman's, landlord's, equitable, charging, floating, choate, inchoate, and involuntary lien). Note that 'lienor' and 'lienee' invert across US vs. Commonwealth wool-lien statutes, whereas 'lienholder' is unambiguous. Unrelated to anatomical S4 ('spleen') and archaic verb S5 ('lain').",
+    "hindi": "'धारणाधिकार' (धारण + अधिकार) and 'ग्रहणाधिकार' (ग्रहण + अधिकार) are Sanskrit tatsama a-ending masculine compounds whose head noun 'अधिकार' is verified masculine on Hindwi. Crucially, oblique plural forms are now attested across formal texts: 'ग्रहणाधिकारों' (UP-RERA, Cholamandalam LAP agreement, Hawley Troxell) and 'धारणाधिकारों' (Testbook). 'भार' and 'ऋणभार' are complementary masc. encumbrance terms, while unassimilated loanword 'लियन' triggers phonetic drift (RBI 'लिएन'/'लीन') and MT/OCR hazards ('ग्रह' planets, 'एलियंस' aliens, 'लाइन्स' lines, Glosbe 'प्रतिभूति ब्याज' for security interest, MHA DDG 2016-17 truncation 'लियनों की तैन ती' for battalions, HinKhoj 'लियनी'/'लीनधारी', Vocab24 'बंधक अधिकार'/'पूर्वाधिकार', and YouTube 'वसीयत' for lienee)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from prior report audit (Hindwi, UP-RERA, Cholamandalam, Testbook, PRSIndia, IGNOU, Merriam-Webster, Etymonline)",
+    "english": {
+      "lemma": "lien",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "liens"
+      ],
+      "related_forms": [
+        "lienable",
+        "lienal",
+        "lienholder",
+        "lienor",
+        "lienee"
+      ],
+      "typical_prepositions": [
+        "lien on",
+        "lien against",
+        "lien over",
+        "lien upon",
+        "free from/of all liens",
+        "subject to a lien"
+      ],
+      "common_collocations": [
+        "place/file/record a lien",
+        "maritime lien",
+        "tax lien",
+        "judgment lien",
+        "mechanic's lien",
+        "enforce/release/mark a lien",
+        "attach to property"
+      ],
+      "register": "Formal specialized property, taxation, maritime/admiralty, construction, and civil-litigation law"
+    },
+    "hindi": {
+      "lemma": "धारणाधिकार",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक/जातिवाचक संज्ञा",
+      "lexical_stratum": "तत्सम (tatsama)",
+      "gender": "masculine (पुल्लिंग)",
+      "stem_class": "akārānta pulliṅga (अकारान्त पुल्लिंग)",
+      "inflectional_paradigm": {
+        "direct_singular": "धारणाधिकार",
+        "direct_plural": "धारणाधिकार",
+        "oblique_singular": "धारणाधिकार",
+        "oblique_plural": "धारणाधिकारों"
+      },
+      "postpositions": [
+        "पर",
+        "के विरुद्ध",
+        "से",
+        "से मुक्त",
+        "से रहित",
+        "के पक्ष में",
+        "का",
+        "के",
+        "की"
+      ],
+      "typical_light_verbs": [
+        "लगाना",
+        "लगना",
+        "चिह्नित करना",
+        "अंकित करना",
+        "सृजित करना",
+        "प्रवर्तित करना",
+        "प्रवृत्त कराना",
+        "मुक्त करना"
+      ],
+      "orthography_note": "Standardize Devanagari 'धारणाधिकार' (no nukta) and precomposed nukta in borrowed words ('कब्ज़ा', 'कब्ज़े', 'ज़ब्त'); reject RBI typo 'ग्रहणाधिकर' (Id=6902) and Hindi Wikipedia plural 'लिएंस'."
+    }
+  },
+  "conceptual_analysis": "HAT-035-S2 isolates non-possessory security claims and encumbrances that bind a debtor's real or personal property, vessel/cargo, judgment recovery, or taxed assets even while physical possession stays with the owner or passes to a buyer. In Indian contexts, maritime liens ('समुद्री धारणाधिकार' / 'समुद्री ग्रहणाधिकार') travel with vessels in admiralty claims, real-estate and loan-agreement clauses warrant freedom from 'ग्रहणाधिकारों, दावों, प्रभारों' and 'ऋणभारों', and RBI notifications mark liens electronically (e.g., e-Kuber portal / fixed deposits). For comparative US/Commonwealth texts where no clean Indian statutory term exists, optional unattested modifiers such as 'अकब्ज़ाजन्य धारणाधिकार' (non-possessory lien), 'कर-धारणाधिकार' (tax lien), and 'धारणाधिकार-बद्ध स्वामी' (burdened owner / US 'lienee') can clarify meaning—though they are recorded as research proposals, not existing standards.",
+  "existing_usage": [
+    {
+      "term": "समुद्री धारणाधिकार",
+      "publication": "Merchant Shipping Bill, 2015 (Hindi Bill text)",
+      "author": "Parliament of India / PRSIndia",
+      "discipline": "Maritime and Admiralty Law",
+      "context": "Statutory bill wording: 'अन्य संपत्ति के स्वामी के विरुद्ध उसके समुद्री धारणाधिकार तब प्रवृत्त कराने का'.",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2015/Hindi-%20Merchant%20shipping.pdf",
+      "usage_type": "Parliamentary bill Hindi text"
+    },
+    {
+      "term": "समुद्री ग्रहणाधिकार / जहाज मालिकों का ग्रहणाधिकार",
+      "publication": "PGDIBO Assignment Booklet (2023-24, Hindi)",
+      "author": "Indira Gandhi National Open University (IGNOU)",
+      "discipline": "Maritime Trade / International Business",
+      "context": "Pairs shipowner's lien ('जहाज मालिकों का ग्रहणाधिकार') with maritime lien ('समुद्री ग्रहणाधिकार') (also attested in 2022-23 PGDIBO Hindi booklet).",
+      "url": "https://webservices.ignou.ac.in/assignments/PG-Diploma/PGDIBO/2023-24/PGDIBO%20Hindi.pdf",
+      "usage_type": "University courseware"
+    },
+    {
+      "term": "समुद्री ग्रहणाधिकार का दर्जा",
+      "publication": "Bombay High Court Admiralty Reporting (Hindi)",
+      "author": "LiveLaw Hindi",
+      "discipline": "Maritime and Admiralty Law",
+      "context": "Reports statutory port dues and secured creditor priority using 'समुद्री ग्रहणाधिकार का दर्जा'.",
+      "url": "https://hindi.livelaw.in/bombay-high-court/statutory-ports-dues-claims-secured-creditors-bombay-high-court-293168",
+      "usage_type": "Legal news reporting"
+    },
+    {
+      "term": "समुद्री ग्रहणाधिकार",
+      "publication": "समुद्री विवादों में एडमिरल्टी वाद (Editorial)",
+      "author": "Drishti Judiciary",
+      "discipline": "Admiralty Law",
+      "context": "Uses 'समुद्री ग्रहणाधिकार' in analysis of admiralty suits and vessel claims.",
+      "url": "https://www.drishtijudiciary.com/hin/editorial/admiralty-suits-in-maritime-disputes",
+      "usage_type": "Secondary legal-education Hindi"
+    },
+    {
+      "term": "ग्रहणाधिकारों",
+      "publication": "UP-RERA Official Document (20359274794.pdf)",
+      "author": "Uttar Pradesh Real Estate Regulatory Authority (UP-RERA)",
+      "discipline": "Real Estate Regulation",
+      "context": "Attests oblique plural alongside claims and charges: 'ग्रहणाधिकारों, दावों, प्रभारों या किसी भी प्रकार की बाधाओं आदि से मुक्त'.",
+      "url": "https://up-rera.in/ViewDocument?Param=20359274794.pdf",
+      "usage_type": "Official regulatory document"
+    },
+    {
+      "term": "ग्रहणाधिकारों / ऋणभारों",
+      "publication": "LAP Loan Agreement (Hindi)",
+      "author": "Cholamandalam Investment and Finance Company",
+      "discipline": "Property Finance",
+      "context": "Encumbrance-free title covenant: 'समस्त ऋणभारों, ग्रहणाधिकारों और स्वामित्व (हकदारी) के दोषों से रहित'.",
+      "url": "https://files.cholamandalam.com/LAP_Loan_Agreement_Hindi_ad9626fc23.pdf",
+      "usage_type": "Commercial banking/NBFC legal contract"
+    },
+    {
+      "term": "चिह्नित ग्रहणाधिकार / ग्रहणाधिकार अंकन",
+      "publication": "RBI Hindi Notifications Id=7429 & Id=6413",
+      "author": "Reserve Bank of India (RBI)",
+      "discipline": "Banking Regulation",
+      "context": "Id=7429 attests 'आरई के पक्ष में चिह्नित ग्रहणाधिकार के साथ ... सावधि जमा'; Id=6413 attests 'ग्रहणाधिकार अंकन, ई-कुबेर पोर्टल पर' (electronic lien marking without physical custody).",
+      "url": "https://rbi.org.in/hindi/scripts/FS_Notification.aspx?Id=7429&fn=2749&Mode=",
+      "usage_type": "Official regulatory Hindi"
+    },
+    {
+      "term": "कर ग्रहणाधिकार",
+      "publication": "Delinquent Tax Lien Advertisement (Hindi Government Page)",
+      "author": "Union County, North Carolina (US Local Govt. Hindi)",
+      "discipline": "Property Tax Law",
+      "context": "Uses 'बकाया कर ग्रहणाधिकार विज्ञापन' (corroborated by Advocatepedia and HinKhoj 'कर ग्रहणाधिकार').",
+      "url": "https://hi.unioncountync.gov/government/departments-r-z/taxes-property/collection-payment/delinquent-tax-lien-advertisement",
+      "usage_type": "Localized government web page (non-Indian)"
+    },
+    {
+      "term": "धारणाधिकारों",
+      "publication": "Hindi Bilingual Practice Question",
+      "author": "Testbook",
+      "discipline": "Commerce / Law Exam Prep",
+      "context": "Attests oblique plural 'धारणाधिकारों के बीच अंतर'.",
+      "url": "https://testbook.com/question-answer/hn/given-below-are-two-statements-one-is-labelled-as--69ef6607ded9194938c6e038",
+      "usage_type": "Secondary exam-prep platform"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Parliament of India / PRSIndia",
+      "title": "Merchant Shipping Bill, 2015 (Hindi Bill Text)",
+      "url": "https://hi.prsindia.org/files/bills_acts/bills_parliament/2015/Hindi-%20Merchant%20shipping.pdf",
+      "source_type": "Parliamentary bill text",
+      "claim_supported": "Attests 'समुद्री धारणाधिकार' for maritime lien",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU)",
+      "title": "PGDIBO Assignment Booklet 2023-24 (Hindi)",
+      "url": "https://webservices.ignou.ac.in/assignments/PG-Diploma/PGDIBO/2023-24/PGDIBO%20Hindi.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests 'समुद्री ग्रहणाधिकार' and 'जहाज मालिकों का ग्रहणाधिकार'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Uttar Pradesh Real Estate Regulatory Authority (UP-RERA)",
+      "title": "Official Document 20359274794.pdf",
+      "url": "https://up-rera.in/ViewDocument?Param=20359274794.pdf",
+      "source_type": "Official regulatory PDF",
+      "claim_supported": "Attests oblique plural 'ग्रहणाधिकारों' alongside 'दावों' and 'प्रभारों'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Cholamandalam Investment and Finance Company",
+      "title": "LAP Loan Agreement (Hindi)",
+      "url": "https://files.cholamandalam.com/LAP_Loan_Agreement_Hindi_ad9626fc23.pdf",
+      "source_type": "Commercial legal instrument",
+      "claim_supported": "Attests 'समस्त ऋणभारों, ग्रहणाधिकारों और स्वामित्व (हकदारी) के दोषों से रहित'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "Hindi Notification Id=7429 (FD lien marking) & Id=6413 (e-Kuber lien marking)",
+      "url": "https://rbi.org.in/hindi/scripts/FS_Notification.aspx?Id=7429&fn=2749&Mode=",
+      "source_type": "Official regulatory notification",
+      "claim_supported": "Attests non-possessory electronic/FD lien marking as 'चिह्नित ग्रहणाधिकार'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "Hindi Notification Id=6413 (e-Kuber Portal)",
+      "url": "https://m.rbi.org.in/Hindi/scripts/FS_Notification.aspx?Id=6413&fn=2750&Mode=",
+      "source_type": "Official regulatory notification",
+      "claim_supported": "Attests 'ग्रहणाधिकार अंकन, ई-कुबेर पोर्टल पर'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "LiveLaw Hindi",
+      "title": "Bombay High Court — Statutory Port Dues & Maritime Lien Reporting",
+      "url": "https://hindi.livelaw.in/bombay-high-court/statutory-ports-dues-claims-secured-creditors-bombay-high-court-293168",
+      "source_type": "Legal reporting",
+      "claim_supported": "Attests 'समुद्री ग्रहणाधिकार का दर्जा' in admiralty litigation",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "LiveLaw Hindi",
+      "title": "Transfer of Property Act, 1882 — Section 55 (Hindi)",
+      "url": "https://hindi.livelaw.in/know-the-law/transfer-of-property-act-1882-part-25-rights-and-liabilities-of-buyer-and-seller-before-and-after-sale-section-55-179630",
+      "source_type": "Legal education/reporting",
+      "claim_supported": "Covers statutory buyer/seller property charge/lien context under TPA s. 55",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Drishti Judiciary",
+      "title": "समुद्री विवादों में एडमिरल्टी वाद",
+      "url": "https://www.drishtijudiciary.com/hin/editorial/admiralty-suits-in-maritime-disputes",
+      "source_type": "Legal exam-prep editorial",
+      "claim_supported": "Attests 'समुद्री ग्रहणाधिकार'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Union County, North Carolina",
+      "title": "Delinquent Tax Lien Advertisement (Hindi)",
+      "url": "https://hi.unioncountync.gov/government/departments-r-z/taxes-property/collection-payment/delinquent-tax-lien-advertisement",
+      "source_type": "Non-Indian local government Hindi page",
+      "claim_supported": "Attests 'बकाया कर ग्रहणाधिकार विज्ञापन'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Advocatepedia",
+      "title": "mechanic's lien & tax lien (Hindi)",
+      "url": "https://advocatepedia.com/article.php?slug=mechanics-lien",
+      "source_type": "Secondary legal site",
+      "claim_supported": "Attests secondary 'श्रमिक ग्रहणाधिकार' (and paired slug=tax-lien 'कर ग्रहणाधिकार')",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Testbook",
+      "title": "Hindi Bilingual Practice Question (69ef6607ded9194938c6e038)",
+      "url": "https://testbook.com/question-answer/hn/given-below-are-two-statements-one-is-labelled-as--69ef6607ded9194938c6e038",
+      "source_type": "Secondary exam-prep site",
+      "claim_supported": "Attests oblique plural 'धारणाधिकारों'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "ProZ.com",
+      "title": "GBK Finance Glossary — ऋणभार, भार",
+      "url": "https://www.proz.com/?sp=kog_glossary&sp_mode=viewTerm&term_id[]=22174&term_id[]=22621",
+      "source_type": "Crowdsourced translator glossary",
+      "claim_supported": "Documents contextual encumbrance overlap 'ऋणभार' / 'भार'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "New York Law School Law Review (citing Black's Law Dictionary 10th ed. 2014 & NY Lien Law § 39)",
+      "title": "NYLS Law Review Article 1233",
+      "url": "https://digitalcommons.nyls.edu/cgi/viewcontent.cgi?article=1233&context=nyls_law_review",
+      "source_type": "Law review PDF",
+      "claim_supported": "Establishes US usage: 'lienor' = holder/creditor, 'lienee' = burdened property owner",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Government of South Australia",
+      "title": "Stock Mortgages and Wool Liens Act 1924",
+      "url": "https://www.legislation.sa.gov.au/_legislation-documents/lz/c/a/stock-mortgages-and-wool-liens-act-1924/2011.06.15/1924.1649.auth.pdf",
+      "source_type": "Official foreign statute",
+      "claim_supported": "Establishes reversed Commonwealth wool-lien usage: 'lienor' = debtor/owner, 'lienee' = creditor/holder",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Dr. B. R. Ambedkar Writings and Speeches (BAWS)",
+      "title": "Hindi Vol. 24 (PDF segment 119)",
+      "url": "https://baws.in/books/baws/HI/Volume_24/pdf/119",
+      "source_type": "Authoritative legal Hindi",
+      "claim_supported": "Attests 'धारणाधिकारी' for lien-holder (contrasted with 'बंधकी' and 'गिरवीदार')",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Commerce Glossary (PDF)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Lists 'first lien' and 'general lien' English headwords; legacy Hindi glyphs remain unreadable in text extraction",
+      "verification_status": "Verified (font unreadable)"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice",
+      "title": "Legal Glossary / विधि शब्दावली (2026 PDF)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official legal glossary",
+      "claim_supported": "Checked directly; no retrievable 'lien' entry in text layer",
+      "verification_status": "Checked (no retrievable entry)"
+    },
+    {
+      "author_or_institution": "Hindwi / Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "अधिकार (Hindwi) & burgage (Hindwi Beta)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-adhikaar",
+      "source_type": "Monolingual/bilingual dictionary",
+      "claim_supported": "Confirms Sanskrit origin and masculine gender of head noun 'अधिकार' (paired with Hindwi Beta 'burgage -> खिदमती धारणाधिकार' reverse-polysemy warning)",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Ministry of Home Affairs (MHA)",
+      "title": "DDG 2016-17 Final Report (OCR audit)",
+      "url": "https://www.mha.gov.in/files/documents/DDG2016_17FINAL_1.pdf",
+      "source_type": "Official report PDF (false-positive audit)",
+      "claim_supported": "Flags OCR truncation false positive 'लियनों की तैन ती' (from 'बटालियनों की तैनाती')",
+      "verification_status": "Verified (false positive flagged)"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "lien — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/lien",
+      "source_type": "Etymological dictionary",
+      "claim_supported": "1530s legal borrowing from Anglo-French 'lien' < Latin 'ligamen' < PIE '*leig-'",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "lien — Definition & Subtypes",
+      "url": "https://www.merriam-webster.com/dictionary/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "Attests S2 subtypes (equitable, judgment, maritime, tax, mechanic's, charging, floating lien)",
+      "verification_status": "Verified (prior report audit)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "lien meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lien/lien-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Audits severe MT errors ('ग्रह', 'एलियंस', 'लाइन्स') and S1-S4 mixing",
+      "verification_status": "Verified (prior report audit)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Official Gazette Hindi text of the Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017 and Transfer of Property Act, 1882 s. 55 (secondary portals give inconsistent Hindi titles for the Admiralty Act).",
+    "Visual PDF inspection of CSTT commerce-glossary.pdf ('first lien', 'general lien') and Legislative Department 2026 Legal Glossary PDF (no retrievable 'lien' text layer).",
+    "Unattested official Indian statutory Hindi equivalents for equitable lien, charging lien, judgment lien, mechanic's/materialman's lien, floating lien, and debtor-side 'lienee' (burdened owner); proposed terms ('अकब्ज़ाजन्य धारणाधिकार', 'कर-धारणाधिकार', 'धारणाधिकार-बद्ध स्वामी') require expert lexicographic review.",
+    "Hindi Shabdsagar headword scans in the appropriate alphabetical volumes ('ध', 'ग') remain unretrieved; Archive.org hits covered only prefaces and Vol. 9 ('व'-'ष्ठ्यूति').",
+    "Corpus frequency of 'धारणाधिकार' vs. 'ग्रहणाधिकार' in Indian property, tax, and admiralty judgments."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-25",
+  "verification_status": "Draft"
+}
