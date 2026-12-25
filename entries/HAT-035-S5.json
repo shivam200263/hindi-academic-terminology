@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-035",
+  "sense_id": "HAT-035-S5",
+  "english_term": "lien",
+  "discipline": [
+    "Historical Linguistics",
+    "Literature"
+  ],
+  "subdiscipline": [
+    "Archaic English",
+    "Biblical Studies",
+    "Historical Lexicography"
+  ],
+  "definition_english": "An obsolete or biblical past-participle variant of 'lain' (from 'lie', meaning to recline, rest, remain in place, or stay with someone), attested in archaic expressions such as 'If no man have lien with thee.'",
+  "definition_hindi": "'lain' ('lie' क्रिया का भूतकालिक कृदंत, जिसका अर्थ लेटना, विश्राम करना, किसी स्थान पर पड़ा रहना या किसी के साथ रहना है) का एक अप्रचलित या बाइबिल-प्रयुक्त रूप, जो 'If no man have lien with thee' जैसे प्राचीन प्रयोगों में मिलता है।",
+  "preferred_hindi_equivalent": null,
+  "alternative_hindi_equivalents": [],
+  "english_lexical_cluster": [
+    "lain",
+    "lie",
+    "recline",
+    "remain",
+    "rest"
+  ],
+  "hindi_lexical_cluster": [
+    "लेटना",
+    "पड़ना",
+    "रहना",
+    "ठहरना",
+    "सोना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "लेटा",
+      "transliteration": "leṭā",
+      "relationship": "Contextual periphrasis (no lexicalized single-word equivalent)",
+      "semantic_accuracy": "High for physical reclining/resting (inflects for gender/number: लेटा / लेटी / लेटे; combines with था/रहा/होता)",
+      "usage_status": "Translational equivalent for the underlying verb 'lie/lain' (not an attested dictionary headword mapping for archaic 'lien')"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "पड़ा",
+      "transliteration": "paṛā",
+      "relationship": "Contextual periphrasis (no lexicalized single-word equivalent)",
+      "semantic_accuracy": "High for inanimate objects lying untouched or persons remaining prostrate (inflects: पड़ा / पड़ी / पड़े)",
+      "usage_status": "Translational equivalent for the underlying verb 'lie/lain'"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "रहा",
+      "transliteration": "rahā",
+      "relationship": "Contextual periphrasis (no lexicalized single-word equivalent)",
+      "semantic_accuracy": "Moderate to high for remaining or staying beside someone (inflects: रहा / रही / रहे)",
+      "usage_status": "Translational equivalent for the underlying verb 'stay with' nuance"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "सोया",
+      "transliteration": "soyā",
+      "relationship": "Contextual periphrasis (no lexicalized single-word equivalent)",
+      "semantic_accuracy": "High in biblical euphemistic 'lie with' contexts ('If no man have lien with thee')",
+      "usage_status": "Translational equivalent for archaic biblical 'lie with' idiom"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "lien (S5, archaic verb participle)",
+      "term_b": "lien (S1-S3, legal & service noun)",
+      "difference": "Unrelated etymological homographs and distinct parts of speech: S5 is an invariant past participle variant of 'lain' (from Old English 'liċġan', 'to lie'), whereas S1-S3 are countable nouns (from Anglo-French 'lien, loyen' < Latin 'ligāmen', 'bond, tie') denoting possessory rights, non-possessory charges, or civil-service post retention."
+    },
+    {
+      "term_a": "lien (S5, archaic verb participle)",
+      "term_b": "lien (S4, anatomical spleen)",
+      "difference": "S5 is an archaic English verb participle ('lain'), whereas S4 is a rare countable anatomical noun borrowed from Latin 'liēn' ('spleen', Hindi 'तिल्ली')."
+    },
+    {
+      "term_a": "lien (S5, = lain)",
+      "term_b": "laid (transitive 'lay')",
+      "difference": "S5 'lien' (= 'lain') is the intransitive past participle of 'lie' (to recline or stay in place without a direct object), whereas 'laid' is the past participle of transitive 'lay' (to put or place something down)."
+    },
+    {
+      "term_a": "lien (S5, = lain)",
+      "term_b": "lied (speak falsely)",
+      "difference": "Homonymic root trap: 'lien' derives from intransitive 'lie' ('to recline/rest'), not from 'lie' ('to tell a falsehood', past participle 'lied' / Hindi 'झूठ बोलना')."
+    },
+    {
+      "term_a": "लेटा / पड़ा",
+      "term_b": "सोया / रहा",
+      "difference": "Contextual Hindi routing for S5: 'लेटा' renders reclining/resting posture, 'पड़ा' renders inanimate objects lying untouched or incapacitated posture, 'रहा' captures staying/remaining beside someone, and 'सोया' renders biblical euphemistic 'lie with' usage."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Invariant archaic or biblical verb past participle, variant spelling/form of 'lain' (past participle of intransitive 'lie', to recline, rest, remain, or stay with someone), traced via Middle English 'leien' to Old English 'liċġan' ('to lie'). Wholly unrelated etymologically to legal/administrative 'lien' (S1-S3, Anglo-French < Latin 'ligāmen') and anatomical 'lien' (S4, Latin 'liēn'). It does not inflect for tense, person, or number independently, appearing typically after auxiliary 'have/had' (e.g., 'If no man have lien with thee').",
+    "hindi": "Hindi has no single lexicalized equivalent specifically for the archaic spelling 'lien' (= 'lain'); translation requires contextual periphrasis using agreeing perfective participles of common verbs ('लेटना' -> 'लेटा/लेटी/लेटे', 'पड़ना' -> 'पड़ा/पड़ी/पड़े', 'रहना' -> 'रहा/रही/रहे', 'सोना' -> 'सोया/सोई/सोए') combined with auxiliary verbs ('था/थी', 'रहा होता', 'हो'). Hindi dictionary hygiene hazard: Shabdkosh's 'lain' page suffers cross-headword contamination by duplicating legal/anatomical 'lien' glosses onto 'lain', and MT/crowdsourced platforms corrupt 'lien' into 'ग्रह', 'एलियंस', 'लाइन्स', 'गहन', or 'लाइअन'."
+  },
+  "grammatical_metadata": {
+    "status": "English S5 POS, invariance, and etymology verified from prior PDF report (Etymonline, English Wiktionary, Dictionary.com); Hindi periphrastic verb forms reflect standard Hindi grammar",
+    "english": {
+      "lemma": "lie",
+      "surface_form": "lien",
+      "part_of_speech": [
+        "verb (past participle)"
+      ],
+      "transitivity": "intransitive",
+      "standard_modern_equivalent": "lain",
+      "inflection_note": "Invariant archaic/biblical past participle form (does not take plural -s)",
+      "typical_syntax": [
+        "have lien with + NP",
+        "had lien upon/beneath/beside/in + NP"
+      ],
+      "register": "Archaic, obsolete, and biblical English"
+    },
+    "hindi": {
+      "lemma": null,
+      "translation_strategy": "Contextual periphrasis (no lexicalized single-word equivalent)",
+      "contextual_verb_lemmas": [
+        "लेटना",
+        "पड़ना",
+        "रहना",
+        "सोना"
+      ],
+      "part_of_speech": [
+        "क्रिया (भूतकालिक कृदंत द्वारा संदर्भाधारित अनुवाद)"
+      ],
+      "agreement": "Contextual perfective participles ('लेटा', 'पड़ा', 'रहा', 'सोया') inflect for gender and number with the subject (e.g., 'लेटा था' masc. sg. vs. 'पड़ी थी' fem. sg.)",
+      "postpositions": [
+        "पर",
+        "में",
+        "के नीचे",
+        "के पास",
+        "के साथ"
+      ],
+      "orthography_note": "Use precomposed nukta consistently in context words where applicable (e.g., 'तहख़ाने', 'फ़र्श', 'बुख़ार', 'बुज़ुर्गों', 'दरवाज़े')."
+    }
+  },
+  "conceptual_analysis": "HAT-035-S5 isolates the obsolete/biblical verb past participle 'lien' (= 'lain'), representing the third unrelated etymological stream merged under the spelling 'lien' (alongside legal Latin 'ligāmen' in S1-S3 and anatomical Latin 'liēn' in S4). Although rare in modern drafting, documenting S5 separately is essential for word-sense disambiguation and bilingual-dictionary auditing: automated scrapers and bilingual web dictionaries (notably Shabdkosh's 'lain' page) contaminate 'lain' with legal/anatomical 'lien' equivalents, while translators parsing archaic English face homonym traps with 'lied' (speaking falsely) and 'laid' (transitive 'lay'). Because Hindi has no dedicated archaic counterpart for the English spelling variant, translators render S5 transparently through contextual perfective verb participles.",
+  "existing_usage": [
+    {
+      "term": "lien (past participle variant of 'lain')",
+      "publication": "Online Etymology Dictionary & English Wiktionary ('lien')",
+      "author": "Etymonline / English Wiktionary",
+      "discipline": "Historical Linguistics / Etymology",
+      "context": "Identifies archaic/biblical past participle 'lien' (= 'lain'), from Middle English 'leien' and Old English 'liċġan' ('to lie'), separately from legal and anatomical homographs.",
+      "url": "https://www.etymonline.com/word/lien",
+      "usage_type": "Etymological reference"
+    },
+    {
+      "term": "If no man have lien with thee.",
+      "publication": "Archaic / Biblical quotation cited in terminology research audit",
+      "author": "Not attributed to a specific edition/chapter in retrieved PDF report",
+      "discipline": "Biblical / Archaic English",
+      "context": "Illustrative archaic construction showing auxiliary 'have' + invariant past participle 'lien' meaning 'lain/stayed with'.",
+      "url": "https://en.wiktionary.org/wiki/lien",
+      "usage_type": "Reference-dictionary attestation (exact biblical citation pending direct verification)"
+    },
+    {
+      "term": "Cross-headword contamination (lien glosses duplicated onto 'lain')",
+      "publication": "Shabdkosh English-Hindi Dictionary ('lain')",
+      "author": "Shabdkosh",
+      "discipline": "Dictionary Hygiene / Error Audit",
+      "context": "Erroneously attaches legal/anatomical 'lien' Hindi glosses onto the English past participle headword 'lain'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lain/lain-meaning-in-hindi",
+      "usage_type": "Negative error-audit documentation"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "lien — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/lien",
+      "source_type": "Etymological dictionary",
+      "claim_supported": "Separates archaic verb 'lien' (= 'lain', from OE 'liċġan' / ME 'leien') from legal S1-S3 and anatomical S4",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "lien",
+      "url": "https://en.wiktionary.org/wiki/lien",
+      "source_type": "Open collaborative dictionary",
+      "claim_supported": "Documents archaic/biblical past participle variant of 'lain' alongside separate legal and anatomical entries",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Dictionary.com",
+      "title": "LIEN Definition & Meaning",
+      "url": "https://www.dictionary.com/browse/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "English dictionary reference checked for homograph separation of 'lien'",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "lien — Definition & Pronunciation",
+      "url": "https://www.merriam-webster.com/dictionary/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "English reference distinguishing modern noun 'lien' from unrelated verb forms",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "lain meaning in Hindi | lain translation in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lain/lain-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary (error audit)",
+      "claim_supported": "Documents cross-headword contamination duplicating legal/anatomical 'lien' glosses onto 'lain'",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "lien meaning in Hindi | lien translation in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lien/lien-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary (error audit)",
+      "claim_supported": "Source of conflated S1-S4 glosses and MT errors ('ग्रह', 'एलियंस', 'लाइन्स') bleeding onto 'lain'",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Commerce Glossary (PDF) & Fundamental Administrative Terminology (English-Kannada PDF)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Checked; covers commercial/administrative nouns only, with no archaic verb S5 entry (paired with FAT English-Kannada PDF)",
+      "verification_status": "Checked in prior report audit (no S5 entry)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Primary biblical/literary edition check: confirm exact source, translation edition, and verse citation for 'If no man have lien with thee' (quoted without reference in the retrieved PDF report) and inspect Oxford English Dictionary historical quotations for archaic 'lien'.",
+    "Hindi monolingual dictionary verification: open Hindwi and Hindi Shabdsagar entries for contextual verb lemmas ('लेटना', 'पड़ना', 'रहना', 'सोना') if formal dictionary citations are desired for the periphrastic equivalents.",
+    "Corpus frequency and NLP WSD check: verify occurrence rate of archaic/biblical verb 'lien' in historical English corpora and check whether major English-Hindi MT systems misrender it as 'धारणाधिकार' or 'ग्रह'.",
+    "Expert review by a historical-English and English-Hindi lexicographer."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-25",
+  "verification_status": "Draft"
+}
