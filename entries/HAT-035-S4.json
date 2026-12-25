@@ -1,0 +1,359 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-035",
+  "sense_id": "HAT-035-S4",
+  "english_term": "lien",
+  "discipline": [
+    "Medicine",
+    "Biology"
+  ],
+  "subdiscipline": [
+    "Anatomy",
+    "Lymphatic System",
+    "Medical Terminology"
+  ],
+  "definition_english": "A dark-red vascular lymphatic organ located in the left upper abdomen between the stomach and the diaphragm, synonymous with the spleen, appearing rarely as a technical Latinate term in contemporary English.",
+  "definition_hindi": "उदर के बाएँ ऊपरी भाग में आमाशय और मध्यपट (डायाफ्राम) के बीच स्थित गहरे लाल रंग का एक संवहनी लसीका अंग, जो 'स्प्लीन' (spleen) का पर्याय है और समकालीन अंग्रेज़ी में एक दुर्लभ एवं तकनीकी लातिनी शब्द के रूप में प्रयुक्त होता है।",
+  "preferred_hindi_equivalent": "तिल्ली",
+  "alternative_hindi_equivalents": [
+    "प्लीहा",
+    "तिली",
+    "बरवट"
+  ],
+  "english_lexical_cluster": [
+    "spleen",
+    "lienal",
+    "splenic",
+    "lymphatic organ",
+    "abdominal organ"
+  ],
+  "hindi_lexical_cluster": [
+    "प्लीहा",
+    "तिली",
+    "बरवट",
+    "तापतिल्ली",
+    "लसीका अंग",
+    "उदर अंग"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "तिल्ली",
+      "transliteration": "tillī",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (exact anatomical referent for spleen; feminine gender verified on Hindwi; general-to-clinical register)",
+      "usage_status": "Attested on Shabdkosh under English 'lien' (and under Hindwi 'tillii-1'/'tillii-2' as 'प्लीहा'); direct CSTT and medical-textbook mapping from English 'lien' remains unverified"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "प्लीहा",
+      "transliteration": "plīhā",
+      "relationship": "Alternative (formal Sanskritic medical term)",
+      "semantic_accuracy": "High (standard formal anatomical synonym cross-referenced from 'तिल्ली' on Hindwi)",
+      "usage_status": "Attested on Hindwi ('meaning-of-pliiha'); gender tag not explicitly verified in retrieved excerpts and not linked directly on Shabdkosh's 'lien' page"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "तिली",
+      "transliteration": "tilī",
+      "relationship": "Alternative (orthographic variant)",
+      "semantic_accuracy": "High (non-geminate spelling variant of 'तिल्ली')",
+      "usage_status": "Attested as feminine noun on Hindwi ('meaning-of-tilii')"
+    },
+    {
+      "english_term": "lien",
+      "hindi_equivalent": "बरवट",
+      "transliteration": "barvaṭ",
+      "relationship": "Alternative (regional/dictionary synonym)",
+      "semantic_accuracy": "Moderate (less frequent in modern clinical prose than 'तिल्ली' or 'प्लीहा')",
+      "usage_status": "Cross-referenced on Hindwi ('meaning-of-pliiha'); gender tag and modern medical usage unverified in retrieved excerpts"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "तिल्ली",
+      "term_b": "प्लीहा",
+      "difference": "Both denote the same anatomical organ (spleen / Latin 'lien'). 'तिल्ली' (verified feminine on Hindwi) is the widely understood general and clinical Hindi term attested directly on Shabdkosh's 'lien' entry, whereas 'प्लीहा' is the higher-register Sanskritic medical term cross-referenced from Hindwi 'tillii-2' (whose dictionary gender tag requires separate primary confirmation)."
+    },
+    {
+      "term_a": "तिल्ली (anatomical organ)",
+      "term_b": "तिल्ली (sesame / Bagheli homonym)",
+      "difference": "Intra-Hindi homonymy hazard: Hindwi ('tillii-1') also records feminine 'तिल्ली' for sesame seed/oilseed, and Hindi Wiktionary's Bagheli glossary records feminine 'तिल्ली' meaning 'challenge/oath'. Anatomical framing disambiguates S4."
+    },
+    {
+      "term_a": "तिल्ली (spleen)",
+      "term_b": "क्लोम",
+      "difference": "Hindi Wiktionary's older Hindi-Hindi entry under 'ति' lists 'क्लोम' alongside 'तिल्ली जो पेट के भीतर होती है', but 'क्लोम' carries divergent traditional medical referents and is not treated here as a verified modern clinical synonym for spleen."
+    },
+    {
+      "term_a": "lien (S4, anatomy)",
+      "term_b": "lien (S1-S3, law & service)",
+      "difference": "Unrelated etymological homographs: S4 is a learned borrowing (1645-1655) from Latin 'liēn' ('spleen'), whereas S1-S3 (1525-1535) derive from Anglo-French 'lien, loyen' < Latin 'ligāmen' ('bond, tie') and denote possessory rights, non-possessory charges, or civil-service post retention."
+    },
+    {
+      "term_a": "lien (S4, anatomy)",
+      "term_b": "lien (S5, archaic verb)",
+      "difference": "S4 is a countable anatomical noun ('spleen'), whereas S5 is an obsolete/biblical past participle variant of 'lain' (from Old English 'liċġan', 'to lie')."
+    },
+    {
+      "term_a": "तिल्ली",
+      "term_b": "यकृत",
+      "difference": "Both are major upper abdominal organs, but 'तिल्ली' (lien/spleen) is a lymphatic organ on the left side between the stomach and diaphragm, whereas 'यकृत' (liver) lies primarily in the right upper abdomen."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Countable learned anatomical noun attested from 1645-1655 as a direct borrowing from Latin 'liēn' ('spleen'), wholly unrelated etymologically to legal/administrative 'lien' (S1-S3, Anglo-French < Latin 'ligāmen') and archaic verb participle 'lien' (S5, variant of 'lain' < Old English 'liċġan'). Related anatomical adjective 'lienal' is attested in Dictionary.com and Merriam-Webster WordFinder (distinct from legal 'lienable'). In contemporary medical and general English, 'spleen' is standard and 'lien' is rare and technical (though the prior PDF loosely calls it a doublet of 'spleen', the two reflect distinct classical stems).",
+    "hindi": "'तिल्ली' (tillī) is a feminine noun ('संज्ञा, स्त्रीलिंग', explicitly confirmed on Hindwi 'meaning-of-tillii-1' and 'meaning-of-tillii-2', resolving the earlier report's unverified gender gap), with orthographic variant 'तिली' (feminine, Hindwi 'meaning-of-tilii') and compound 'तापतिल्ली' (feminine, Hindwi 'meaning-of-taaptillii'). No Hindwi etymology page was opened for 'तिल्ली', so its historical derivation remains unverified in retrieved sources. Formal synonym 'प्लीहा' (plīhā) and 'बरवट' (barvaṭ) are cross-referenced on Hindwi ('meaning-of-pliiha'), without explicit gender tags in retrieved excerpts. Key corpus hazards include internal homonymy with 'तिल्ली' (sesame seed/oilseed on Hindwi; 'challenge/oath' in Bagheli Wiktionary), older Hindi-Hindi gloss 'क्लोम', and Shabdkosh's placement of S4 'तिल्ली' alongside S1-S3 legal glosses and MT corruptions ('ग्रह' planets, 'एलियंस' aliens, 'लाइन्स' lines)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for 'तिल्ली' and 'तिली' via Hindwi and Shabdkosh ('प्लीहा'/'बरवट' gender unverified in retrieved excerpts)",
+    "english": {
+      "lemma": "lien",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "number": [
+        "singular",
+        "plural"
+      ],
+      "inflections": [
+        "liens"
+      ],
+      "related_forms": [
+        "lienal"
+      ],
+      "ipa_uk": "/ˈliː.ən/",
+      "ipa_us": "/ˈliː.ən/",
+      "typical_prepositions": [
+        "enlargement of the lien",
+        "rupture of the lien",
+        "lien beneath the ribs"
+      ],
+      "register": "Rare, learned Latinate anatomical and medical terminology"
+    },
+    "hindi": {
+      "lemma": "तिल्ली",
+      "orthographic_variants": [
+        "तिल्ली",
+        "तिली"
+      ],
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "lexical_stratum": "Unverified in opened Hindwi excerpts (no etymology page retrieved)",
+      "gender": "feminine (स्त्रीलिंग — verified on Hindwi for 'तिल्ली', 'तिली', and 'तापतिल्ली')",
+      "stem_class": "īkārānta strīliṅga (ईकारान्त स्त्रीलिंग)",
+      "inflectional_paradigm": {
+        "direct_singular": "तिल्ली",
+        "oblique_singular": "तिल्ली",
+        "direct_plural": "तिल्लियाँ",
+        "oblique_plural": "तिल्लियों"
+      },
+      "postpositions": [
+        "का",
+        "की",
+        "के",
+        "में",
+        "से",
+        "को",
+        "के नीचे",
+        "के पास"
+      ],
+      "typical_verbs": [
+        "स्थित होना",
+        "फट जाना",
+        "सूज जाना",
+        "विच्छेदन करना",
+        "परीक्षण करना"
+      ],
+      "orthography_note": "Prefer geminate 'तिल्ली' over single-l 'तिली' in standardized text. Avoid placing 'तिल' in substring-checked forbidden_hi arrays because 'तिल' is a literal prefix substring of 'तिल्ली'."
+    }
+  },
+  "conceptual_analysis": "HAT-035-S4 isolates the rare anatomical Latinate homograph 'lien' denoting the spleen—a dark-red vascular lymphatic organ located in the left upper abdomen between the stomach and diaphragm. It shares zero semantic or etymological connection with legal/administrative senses S1-S3 (from Latin 'ligāmen') or archaic verb S5 (variant of 'lain'), making it a classic cross-domain word-sense disambiguation trap whenever bilingual dictionaries (such as Shabdkosh) display 'तिल्ली' in the same headword list as 'धारणाधिकार' and 'ग्रहणाधिकार'. Within Hindi, 'तिल्ली' provides clear general and clinical recognition (with Hindwi-confirmed feminine gender), while 'प्लीहा' offers the formal Sanskritic medical alternative once its dictionary gender is verified before imposing adjective/verb agreement.",
+  "existing_usage": [
+    {
+      "term": "तिल्ली",
+      "publication": "Shabdkosh English-Hindi Dictionary ('lien')",
+      "author": "Shabdkosh",
+      "discipline": "Bilingual Lexicography / Anatomy",
+      "context": "Lists 'तिल्ली' (tillī) as the Hindi gloss for anatomical spleen under English headword 'lien' alongside legal S1-S3 glosses and MT errors.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lien/lien-meaning-in-hindi",
+      "usage_type": "Online bilingual dictionary"
+    },
+    {
+      "term": "तिल्ली (संज्ञा, स्त्रीलिंग) / प्लीहा",
+      "publication": "Hindwi Hindi Dictionary ('तिल्ली' — meaning-of-tillii-2 & meaning-of-tillii-1)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Hindi Lexicography / Anatomy",
+      "context": "Explicitly tags 'तिल्ली' as feminine noun ('संज्ञा, स्त्रीलिंग') and defines it as 'शरीर का एक आंतरिक अवयव; प्लीहा' ('tillii-1' also notes sesame seed/oilseed homonym).",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-tillii-2",
+      "usage_type": "Monolingual Hindi dictionary"
+    },
+    {
+      "term": "प्लीहा / बरवट",
+      "publication": "Hindwi Hindi Dictionary ('प्लीहा' — meaning-of-pliiha)",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Hindi Lexicography / Anatomy",
+      "context": "Cross-references 'प्लीहा' and synonym 'बरवट' for the spleen organ (no explicit gender tag extracted).",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pliiha",
+      "usage_type": "Monolingual Hindi dictionary"
+    },
+    {
+      "term": "तिली / तापतिल्ली (स्त्रीलिंग)",
+      "publication": "Hindwi Hindi Dictionary ('तिली' & 'तापतिल्ली')",
+      "author": "Rekhta Foundation / Hindwi",
+      "discipline": "Hindi Lexicography / Anatomy",
+      "context": "Attests orthographic variant 'तिली' and compound 'तापतिल्ली' as feminine nouns.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-tilii",
+      "usage_type": "Monolingual Hindi dictionary"
+    },
+    {
+      "term": "तिल्ली जो पेट के भीतर होती है । क्लोम ।",
+      "publication": "विक्षनरी: हिन्दी-हिन्दी/ति (with Bagheli & Bundeli glossaries)",
+      "author": "Hindi Wiktionary",
+      "discipline": "Hindi & Dialect Lexicography",
+      "context": "Records older Hindi-Hindi gloss pairing 'तिल्ली' with 'क्लोम' (Bundeli confirms organ sense; Bagheli tags 'तिल्ली' fem. as 'challenge/oath').",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80/%E0%A4%A4%E0%A4%BF",
+      "usage_type": "Secondary/crowdsourced dictionary mirror"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "lien meaning in Hindi | lien translation in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/lien/lien-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Maps anatomical English 'lien' (spleen) to 'तिल्ली'; documents mixing with legal S1-S3 and MT corruptions ('ग्रह', 'एलियंस', 'लाइन्स')",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "तिल्ली के हिंदी अर्थ (meaning-of-tillii-2)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-tillii-2",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies 'तिल्ली' as feminine noun ('संज्ञा, स्त्रीलिंग') meaning 'शरीर का एक आंतरिक अवयव; प्लीहा'",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "तिल्ली के हिंदी अर्थ (meaning-of-tillii-1)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-tillii-1",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Documents internal Hindi homonymy of feminine 'तिल्ली' (also sesame seed/oilseed)",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "तिली (meaning-of-tilii) & तापतिल्ली (meaning-of-taaptillii)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-tilii",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Confirms feminine orthographic variant 'तिली' (and compound 'तापतिल्ली' at meaning-of-taaptillii)",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "प्लीहा के हिंदी अर्थ (meaning-of-pliiha)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-pliiha",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Attests formal synonym 'प्लीहा' and synonym 'बरवट'",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary",
+      "title": "विक्षनरी: हिन्दी-हिन्दी/ति",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80/%E0%A4%A4%E0%A4%BF",
+      "source_type": "Secondary/crowdsourced dictionary mirror",
+      "claim_supported": "Documents older gloss pairing 'तिल्ली' with 'क्लोम' (caution flagged)",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary",
+      "title": "विक्षनरी: बघेली–हिंदी शब्दकोश & बुन्देली कोश",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AC%E0%A4%98%E0%A5%87%E0%A4%B2%E0%A5%80%E2%80%93%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6",
+      "source_type": "Regional dialect glossary mirror",
+      "claim_supported": "Flags Bagheli feminine homonym 'तिल्ली' ('challenge/oath'); paired Bundeli page confirms organ sense",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "lien — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/lien",
+      "source_type": "Etymological dictionary",
+      "claim_supported": "Distinguishes anatomical 'lien' (1645-1655, Latin 'liēn') from legal 'lien' (S1-S3) and archaic verb 'lien' (S5)",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Dictionary.com",
+      "title": "LIEN Definition & Meaning",
+      "url": "https://www.dictionary.com/browse/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "Attests S4 anatomical definition (1645-1655, Latin 'liēn') and related form 'lienal'",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "lien — Dictionary & WordFinder",
+      "url": "https://www.merriam-webster.com/wordfinder/classic/begins/all/6/lien/1",
+      "source_type": "English dictionary / word list",
+      "claim_supported": "Attests related adjective 'lienal' alongside 'lien', 'lienee', 'lienor', and 'lienholder'",
+      "verification_status": "Verified in prior Deep Research audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "Cambridge Dictionary",
+      "title": "LIEN — Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/lien",
+      "source_type": "English dictionary",
+      "claim_supported": "Corroborates IPA pronunciation /ˈliː.ən/ for homograph 'lien'",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "lien",
+      "url": "https://en.wiktionary.org/wiki/lien",
+      "source_type": "Open collaborative dictionary",
+      "claim_supported": "Corroborates separate Latin 'liēn' anatomical noun entry",
+      "verification_status": "Verified in prior report audit (no fresh web query this turn)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: check shabd.education.gov.in and CSTT's Medical/Anatomy glossaries (Unicode-clean editions) for 'lien' (anatomy), 'spleen', 'तिल्ली', and 'प्लीहा'.",
+    "Hindi Shabdsagar check: inspect the 'त', 'प', and 'ब' alphabetical volumes directly for headwords 'तिल्ली', 'प्लीहा', and 'बरवट', including etymology and authoritative gender tags (especially 'प्लीहा' and 'बरवट').",
+    "Medical corpus attestation: verify whether Indian MBBS/NCERT/AIIMS Hindi textbooks directly map English anatomical 'lien' (vs. 'spleen') to 'तिल्ली' or 'प्लीहा' and clarify whether 'क्लोम' is strictly excluded from modern spleen glosses.",
+    "Expert review by a medical-terminology lexicographer."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-25",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-25",
+  "verification_status": "Draft"
+}
