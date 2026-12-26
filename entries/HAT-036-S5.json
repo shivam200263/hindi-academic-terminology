@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S5",
+  "english_term": "accord",
+  "discipline": [
+    "Public Administration",
+    "Law",
+    "Diplomacy",
+    "Institutional Governance"
+  ],
+  "subdiscipline": [
+    "Administrative Noting and Sanctions",
+    "Constitutional Rights and Recognition",
+    "Regulatory Approval",
+    "Diplomatic and Ceremonial Protocol"
+  ],
+  "definition_english": "To formally confer, grant, extend, or render an official approval, sanction, right, priority, status, welcome, or respect regarded as appropriate, earned, or due to a recipient or matter.",
+  "definition_hindi": "किसी व्यक्ति, संस्था या प्रकरण को उसकी पात्रता, पद, अधिकार या महत्त्व के अनुरूप औपचारिक रूप से अनुमोदन, मंजूरी, अधिकार, प्राथमिकता, दर्जा, स्वागत अथवा सम्मान प्रदान करना या देना।",
+  "preferred_hindi_equivalent": "प्रदान करना",
+  "alternative_hindi_equivalents": [
+    "देना",
+    "अर्पित करना",
+    "मंजूरी देना",
+    "प्राथमिकता देना"
+  ],
+  "english_lexical_cluster": [
+    "grant",
+    "confer",
+    "bestow",
+    "extend",
+    "award",
+    "render"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रदान करना",
+    "देना",
+    "अर्पित करना",
+    "अनुमोदन प्रदान करना",
+    "मंजूरी देना",
+    "प्राथमिकता देना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "प्रदान करना",
+      "transliteration": "pradān karnā",
+      "relationship": "Preferred (formal official, regulatory, constitutional, and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in CSTT Bhandaran Shabdawali (CWC mirror), Rajbhasha Sansadiya Karya Shabdavali, CWC Saral Prashasanik Shabdavali, PIB, RBI, NCERT, IGNOU eGyanKosh, and notebook administrative glossary (S. No. 214)"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "देना",
+      "transliteration": "denā",
+      "relationship": "Primary co-equivalent (neutral administrative and fixed-collocation verb)",
+      "semantic_accuracy": "High (preferred in concise imperatives and priority collocations: प्राथमिकता देना, परम अग्रता देना, मंजूरी देना)",
+      "usage_status": "Verified live in CSTT Bhandaran Shabdawali (CWC mirror), CWC Saral Prashasanik Shabdavali, Legislative Department Vidhi Shabdavali (2026), CHTI Pragya Kit 8, and NCERT"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "अर्पित करना",
+      "transliteration": "arpit karnā",
+      "relationship": "Ceremonial / deferential alternative",
+      "semantic_accuracy": "Moderate-to-High (best restricted to respectful tributes, honors, or ceremonial offerings rather than routine financial sanctions)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('अर्पित', 'श्रद्धांजलि अर्पित करना')"
+    },
+    {
+      "english_term": "accord sanction",
+      "hindi_equivalent": "मंजूरी देना",
+      "transliteration": "mañjūrī denā",
+      "relationship": "Official statutory/administrative collocation (alongside 'मंजूरी प्रदान करना' and 'मंजूर करना')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Legislative Department Legal Glossary / Vidhi Shabdavali (8th ed., 2026: 'कृपया ... को मंजूर करें/मंजूरी दें'), CWC Rajbhasha Sahayika, and Hindwi"
+    },
+    {
+      "english_term": "accord priority",
+      "hindi_equivalent": "प्राथमिकता देना",
+      "transliteration": "prāthamikatā denā",
+      "relationship": "Official administrative collocation (alongside CHTI 'परम अग्रता देना' for 'accord top priority')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in CSTT Bhandaran Shabdawali (CWC mirror), CHTI Pragya Kit 8, and Shabdkosh (noting Shabdkosh's 'noun' POS mistag)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "प्रदान करना",
+      "term_b": "देना",
+      "difference": "'प्रदान करना' matches the elevated formal register of English 'accord' in constitutional, regulatory, cabinet, and academic prose ('समान नागरिकता प्रदान करना', 'अनुमोदन प्रदान किया', 'मंजूरी प्रदान की'), whereas neutral 'देना' is standard in concise office imperatives ('मंजूरी दें', 'परम अग्रता दें') and fixed collocations like 'प्राथमिकता देना'."
+    },
+    {
+      "term_a": "प्रदान करना",
+      "term_b": "अर्पित करना",
+      "difference": "'प्रदान करना' is an authority-to-recipient institutional bestowal of rights, approval, status, or sanction, whereas Sanskritic 'अर्पित करना' carries a deferential or reverential nuance ('श्रद्धांजलि अर्पित करना') suited to honors or tributes and inappropriate for routine administrative or financial sanctions."
+    },
+    {
+      "term_a": "accord (S5) vs. grant / concede / vouchsafe / award",
+      "term_b": "प्रदान करना vs. स्वीकार करना / पुरस्कार देना",
+      "difference": "Merriam-Webster notes that 'accord' implies giving what is due or proper, contrasting with 'grant' (giving what could be withheld), 'concede' (reluctant yielding -> 'स्वीकार करना / मान लेना'), 'vouchsafe' (gracious condescension), and 'award' (merit adjudication -> 'पुरस्कार/ठेका देना')."
+    },
+    {
+      "term_a": "प्रदान करना (HAT-036-S5: Transitive Verb)",
+      "term_b": "अनुरूप होना / मेल खाना (HAT-036-S6: Intransitive Verb)",
+      "difference": "S5 'प्रदान करना' is a transitive/ditransitive action verb conferring a benefit, right, or approval onto a recipient ('को'), whereas S6 'अनुरूप होना / मेल खाना' is an intransitive stative/relational verb asserting consistency with another statement, fact, or norm ('के अनुरूप होना / से मेल खाना')."
+    },
+    {
+      "term_a": "प्रदान करना (HAT-036-S5: Verb)",
+      "term_b": "समझौता (HAT-036-S1: Noun)",
+      "difference": "S5 'प्रदान करना' functions strictly as a predicate verb assigning approval, rights, or status, whereas S1 'समझौता' is a countable pact noun; substituting 'समझौता' into a verbal slot creates a gross part-of-speech mismatch."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Middle English verb 'accorden / acorden' entered English in the early 12th century (earlier than the noun) from Old French and Anglo-French 'acorder' ('to agree, reconcile, be in harmony'), from Vulgar Latin '*accordāre' ('to bring heart to heart', Latin 'ad-' + 'cor, cordis', PIE '*kerd-'). From the medieval sense of reconciling or consenting, transitive 'accord' developed the formal granting sense ('to bestow as due or appropriate'; Collins tags it '[formal]', Cambridge 'fml'). It inflects regularly ('accords, accorded, according') and supports ditransitive ('accord NP NP'), prepositional-dative ('accord NP to NP'), and passive ('be accorded NP') frames.",
+    "hindi": "'प्रदान करना' (pradān karnā) is a transitive/ditransitive conjunct verb (सकर्मक/द्विकर्मक संयुक्त क्रिया) combining Sanskrit Tatsama masculine noun 'प्रदान' (prefix 'प्र-' + 'दान' < √दा + ल्युट्, verified 'संज्ञा, पुल्लिंग' on Hindwi) with Tadbhava light verb 'करना'. Crucially, in ergative perfective clauses ('ने'), verb agreement does NOT lock onto masculine 'प्रदान' when an explicit direct object noun phrase is granted—instead, 'करना' agrees in gender and number with the granted abstract noun: masculine 'अनुमोदन प्रदान किया' (RBI/PIB) and 'दर्जा प्रदान किया' vs. feminine 'मंजूरी प्रदान की' (PIB), 'स्वीकृति प्रदान की गई' (notebook administrative glossary), and 'मान्यता प्रदान की'. Simple verb 'देना' follows the same ergative object-agreement rule ('प्राथमिकता दी', 'मंजूरी दी'). Note that Hindwi Beta's standalone entry for 'प्रदान करना' skews its lead gloss toward monetary payment, so lexicographers must anchor institutional usage in CSTT/CWC/PIB/RBI attestations."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via CSTT Bhandaran Shabdawali (CWC mirror), CWC Saral Prashasanik Shabdavali, Vidhi Shabdavali (2026), PIB, RBI, NCERT, IGNOU, Hindwi, Merriam-Webster, Cambridge, and Collins for S5",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive / ditransitive",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [
+        "accords (3rd sg. present)",
+        "accorded (past / past participle)",
+        "according (present participle)"
+      ],
+      "syntactic_patterns": [
+        "accord NP to NP (accord approval/sanction/rights/priority to NP)",
+        "accord NP NP (accord him the rank / a hero's welcome)",
+        "be accorded NP (be accorded equal respect / full recognition)"
+      ],
+      "register": "Formal official, administrative, legal, academic, and ceremonial prose"
+    },
+    "hindi": {
+      "lemma": "प्रदान करना",
+      "part_of_speech": [
+        "संयुक्त क्रिया"
+      ],
+      "transitivity": "सकर्मक / द्विकर्मक",
+      "lexical_stratum": "Hybrid conjunct verb: Sanskrit Tatsama 'प्रदान' (प्र- + दान) + Tadbhava light verb 'करना' (co-equivalent 'देना' is Tadbhava)",
+      "agreement_rule": "Agrees with subject in imperfective/future ('मंत्रालय मंजूरी प्रदान करता है') and with the granted object's gender/number in ergative perfective ('ने') and passive clauses (masc. 'अनुमोदन प्रदान किया', fem. 'मंजूरी प्रदान की', 'स्वीकृति प्रदान की गई')",
+      "verb_forms": [
+        "प्रदान करता है",
+        "प्रदान करती है",
+        "प्रदान किया",
+        "प्रदान की",
+        "प्रदान किए",
+        "प्रदान करें",
+        "प्रदान किया जाएगा",
+        "प्रदान की जाएगी"
+      ],
+      "postpositions": [
+        "ने (ergative agent in perfective)",
+        "को (recipient / beneficiary)",
+        "के लिए (purpose)"
+      ],
+      "typical_collocations": [
+        "अनुमोदन प्रदान करना (accord approval)",
+        "मंजूरी प्रदान करना / देना (accord sanction)",
+        "स्वीकृति प्रदान करना (accord sanction/approval)",
+        "प्राथमिकता देना / परम अग्रता देना (accord priority / top priority)",
+        "समान अधिकार / नागरिकता प्रदान करना (accord equal rights / citizenship)",
+        "मान्यता प्रदान करना (accord recognition)"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S5 captures formal institutional or ceremonial conferral—granting rights, recognition, administrative approval, financial sanction, priority, or honors considered due or fitting to a recipient or case. In English–Hindi WSD and translation QA, S5 demands two layers of discipline: (1) strict verbal disambiguation separating transitive S5 ('प्रदान करना / देना') from intransitive S6 ('अनुरूप होना / मेल खाना') and all noun senses S1–S4 ('समझौता', 'सहमति', 'स्वेच्छा'); and (2) accurate Hindi collocational routing and ergative gender concord—pairing 'प्रदान करना' with formal nouns ('अनुमोदन प्रदान किया' [m.], 'मंजूरी प्रदान की' [f.], 'समान अधिकार प्रदान करना'), switching to 'देना' in fixed administrative phrases ('प्राथमिकता देना', 'मंजूरी दें', 'परम अग्रता दें'), and filtering out Shabdkosh's mistagged or truncated phrase rows ('accord permission' -> bare noun 'अनुमति' / missing definition).",
+  "existing_usage": [
+    {
+      "term": "प्रदान करना, देना ; प्राथमिकता देना",
+      "publication": "भंडारण शब्दावली (CSTT Warehousing Glossary, CWC mirror) & सरल प्रशासनिक शब्दावली",
+      "author": "Commission for Scientific and Technical Terminology (CSTT) / Central Warehousing Corporation (CWC)",
+      "discipline": "Public Administration",
+      "context": "Lists 'accord (v) - 2. प्रदान करना, देना' alongside 'accord priority' in official administrative terminology",
+      "usage_type": "Official administrative glossary",
+      "url": "https://cewacor.nic.in/storage/common/files/digital-library/i9It60i6XSuihninYzbSQMOS23hup1IVsauD6mqc.pdf"
+    },
+    {
+      "term": "कृपया ... को अनुमोदित करें ; कृपया ... को मंजूर करें/मंजूरी दें",
+      "publication": "विधि शब्दावली (Legal Glossary, 8th ed., 2026)",
+      "author": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Law / Public Administration",
+      "context": "Standardizes official noting formulas 'accord approval to ...' and 'accord sanction to ...'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "term": "पिम [परम] अग्रता दें",
+      "publication": "प्राज्ञ पाठ्यक्रम (Pragya Course Kit 8, Lesson 19)",
+      "author": "Central Hindi Training Institute (CHTI), Department of Official Language",
+      "discipline": "Public Administration / Official Noting",
+      "context": "Maps 'Please accord top priority to this case.' to 'कृपया इस मामले को पिम [परम] अग्रता दें ।' (print typo 'पिम' for 'परम')",
+      "usage_type": "Official government training manual",
+      "url": "https://chti.rajbhasha.gov.in/pdf/Pragya-Kit-8.pdf"
+    },
+    {
+      "term": "मंजूरी प्रदान की गई है / अनुमोदन प्रदान किया जाएगा",
+      "publication": "Press Information Bureau (PIB) Releases (PRID 1661891 & PRID 1641715)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Governance / Policy",
+      "context": "Attests contrasting feminine and masculine perfective/future concord within the same releases: 'मंजूरी प्रदान की गई है' / 'मंजूरी प्रदान की जाएगी' vs. 'अनुमोदन प्रदान किया जाएगा'",
+      "usage_type": "Official government press prose",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1661891"
+    },
+    {
+      "term": "सैद्धांतिक अनुमोदन प्रदान किया / अंतिम अनुमोदन प्रदान किया जाएगा / अनुमति प्रदान करना",
+      "publication": "Reserve Bank of India Press Release (Id=27353) & Regulatory Timelines",
+      "author": "Reserve Bank of India (RBI)",
+      "discipline": "Banking and Financial Regulation",
+      "context": "Attests regulatory approval usage 'तीन आवेदकों को सैद्धांतिक अनुमोदन प्रदान किया' and 'अंतिम अनुमोदन प्रदान किया जाएगा'",
+      "usage_type": "Official central-bank regulatory prose",
+      "url": "https://m.rbi.org.in/hindi/Scripts/Timlines.aspx"
+    },
+    {
+      "term": "समान नागरिकता प्रदान करना / समान अधिकार देने वाले",
+      "publication": "राजनीतिक सिद्धांत — अध्याय 3: समानता (Class 11 Political Science, khps103.pdf) & IGNOU Unit-4",
+      "author": "NCERT / Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Political Science / Constitutional Studies",
+      "context": "Attests academic prose 'लोकतांत्रिक समाजों में आमतौर पर सभी सदस्यों को समान नागरिकता प्रदान करना' (NCERT) and 'समान नागरिकता प्रदान करना और वे अधिकार प्रदान करना' (IGNOU)",
+      "usage_type": "Academic textbook & university courseware",
+      "url": "https://ncert.nic.in/textbook/pdf/khps103.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT) / Central Warehousing Corporation",
+      "title": "भंडारण शब्दावली (Bhandaran Shabdawali) & सरल प्रशासनिक शब्दावली",
+      "url": "https://cewacor.nic.in/Docs/Bhandaran_Shabdawali_08_06_23.pdf",
+      "source_type": "Official CSTT/administrative glossary (mirror)",
+      "claim_supported": "Verifies official verbal equivalents '2 प्रदान करना, देना' and 'accord priority' while confirming zero indexed hits on shabd.education.gov.in",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "title": "विधि शब्दावली (Legal Glossary, 8th ed., 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Verifies official noting equivalents 'accord approval to ...' -> 'कृपया ... को अनुमोदित करें' and 'accord sanction to ...' -> 'कृपया ... को मंजूर करें/मंजूरी दें'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Hindi Training Institute (CHTI), Department of Official Language",
+      "title": "प्राज्ञ पाठ्यक्रम (Pragya Course Kit 8)",
+      "url": "https://chti.rajbhasha.gov.in/pdf/Pragya-Kit-8.pdf",
+      "source_type": "Official government training manual",
+      "claim_supported": "Verifies 'Please accord top priority to this case.' -> 'कृपया इस मामले को पिम [परम] अग्रता दें ।' (documenting print typo 'पिम')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "PIB Press Releases PRID=1661891 & PRID=1641715",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1661891",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies live official usage and gender concord of 'मंजूरी प्रदान की गई है / जाएगी' vs. 'अनुमोदन प्रदान किया जाएगा'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Reserve Bank of India (RBI)",
+      "title": "विनियामक अनुमोदनों के लिए समय-सीमा (Timlines.aspx) & Press Release Id=27353",
+      "url": "https://m.rbi.org.in/hindi/Scripts/Timlines.aspx",
+      "source_type": "Official central-bank publication",
+      "claim_supported": "Verifies regulatory usage 'अनुमोदन प्रदान किया / जाएगा' and 'अनुमति प्रदान करना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT) & IGNOU eGyanKosh",
+      "title": "समानता की अवधारणा (Class 11 Political Science, khps103.pdf) & IGNOU Unit-4 (8785/Unit-4.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/khps103.pdf",
+      "source_type": "Academic textbook & university courseware",
+      "claim_supported": "Verifies academic Hindi usage of 'प्रदान करना' and 'देना' for conferring citizenship, rights, and guarantees",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "प्रदान, प्रदान करना, अनुमोदन, मंजूरी, और अर्पित के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/meaning-of-pradaan",
+      "source_type": "Monolingual/bilingual Hindi dictionary (Beta)",
+      "claim_supported": "Verifies Sanskrit masculine noun 'प्रदान' ('bestowing, granting'), masculine 'अनुमोदन', feminine 'मंजूरी', reverential 'अर्पित', and documents narrow monetary-payment lead gloss under 'प्रदान करना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "accord priority & accord permission meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord%20priority/accord%20priority-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies 'accord priority' -> 'प्राथमिकता देना' while documenting editorial defects on 'accord permission' and POS tagging",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "ACCORD Definition & Synonym Chooser (updated Dec 23, 2026)",
+      "url": "https://www.merriam-webster.com/dictionary/accord",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies transitive S5 definition ('to grant or give especially as appropriate, due, or earned') and pragmatic contrast with 'grant', 'concede', 'vouchsafe', and 'award'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press & HarperCollins",
+      "title": "ACCORD verb — Cambridge Dictionary & Collins English Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/accord",
+      "source_type": "Academic & Learner's English dictionaries",
+      "claim_supported": "Verifies '[formal]' register, ditransitive ('accord NP NP'), prepositional dative ('accord NP to NP'), and passive ('be accorded NP') syntactic frames",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Accord - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/accord",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies early 12th-century verb-first borrowing from Old French 'acorder' < Vulgar Latin '*accordāre'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect the English–Hindi print edition of CSTT's Glossary of Administrative Terms to confirm exact CSTT verb numbering and noting phrases for 'accord'",
+    "Academic corpus frequency: measure Hindi parallel-corpus preference between 'प्रदान करना' and 'देना' across diplomatic, constitutional, and administrative S5 collocations",
+    "Expert review by a Hindi administrative-terminology specialist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
