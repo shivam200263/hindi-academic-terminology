@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S7",
+  "english_term": "accord",
+  "discipline": [
+    "Law",
+    "Legal Research and Writing"
+  ],
+  "subdiscipline": [
+    "Appellate Legal Citation",
+    "Comparative Jurisprudence",
+    "Judicial Drafting"
+  ],
+  "definition_english": "An italicized supporting introductory signal ('Accord') in Anglo-American legal citation indicating that an additional cited authority—frequently from another jurisdiction—directly states or supports the same legal proposition alongside a primary authority already quoted or cited in the text.",
+  "definition_hindi": "आंग्ल-अमेरिकी विधिक उद्धरण प्रणाली (विशेषतः ब्लूबुक) में प्रयुक्त एक तिरछा सहायक उद्धरण-संकेत ('Accord'), जो दर्शाता है कि उद्धृत अतिरिक्त प्राधिकार—प्रायः किसी अन्य अधिकारिता का निर्णय—पाठ में पहले उद्धृत प्राथमिक प्राधिकार के समान ही विधिक प्रस्थापना का प्रत्यक्ष समर्थन करता है।",
+  "preferred_hindi_equivalent": "तदनुरूप",
+  "alternative_hindi_equivalents": [
+    "इसी के अनुरूप",
+    "समान मत में",
+    "अकॉर्ड"
+  ],
+  "english_lexical_cluster": [
+    "See",
+    "See also",
+    "Cf.",
+    "Compare ... with ...",
+    "Contra",
+    "But see"
+  ],
+  "hindi_lexical_cluster": [
+    "तदनुरूप",
+    "इसी के अनुरूप",
+    "समान मत में",
+    "तदनुसार",
+    "यह भी देखें",
+    "तुलना करें"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "Accord (citation signal)",
+      "hindi_equivalent": "तदनुरूप",
+      "transliteration": "tadanurūp",
+      "relationship": "Proposed (provisional functional rendering; no official or academic Hindi equivalent is established)",
+      "semantic_accuracy": "Moderate-to-High (captures 'corresponding to / in line with that' cleanly in formal legal Hindi, though attested in Indian courts as an adverbial connective rather than a codified Bluebook signal)",
+      "usage_status": "Word verified live in Hindwi, Hindi Shabdsagar, CSTT prose, IGNOU eGyanKosh, and Indian High Court Hindi orders; citation-signal specialization is provisional"
+    },
+    {
+      "english_term": "Accord (citation signal)",
+      "hindi_equivalent": "इसी के अनुरूप",
+      "transliteration": "isī ke anurūp",
+      "relationship": "Proposed explanatory phrase",
+      "semantic_accuracy": "High (transparently signals alignment with the immediately preceding cited authority, though longer than a compact one-word signal)",
+      "usage_status": "Provisional functional phrase; not codified in CSTT or Vidhi Shabdavali"
+    },
+    {
+      "english_term": "Accord (citation signal)",
+      "hindi_equivalent": "समान मत में",
+      "transliteration": "samān mat meṃ",
+      "relationship": "Proposed doctrinal gloss",
+      "semantic_accuracy": "Moderate-to-High (explicitly communicates concurring judicial view across benches or jurisdictions)",
+      "usage_status": "Provisional functional phrase; not codified in CSTT or Vidhi Shabdavali"
+    },
+    {
+      "english_term": "Accord (citation signal)",
+      "hindi_equivalent": "अकॉर्ड",
+      "transliteration": "akŏrḍ",
+      "relationship": "Transliterated / loan-retention fallback (comparative footnotes often retain italicized English 'Accord')",
+      "semantic_accuracy": "Moderate (preserves Bluebook signal identity for comparative-law readers but opaque to monolingual Hindi readers without a gloss)",
+      "usage_status": "Provisional fallback; no official Hindi legal-citation standard attested"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "Accord (tadanurūp)",
+      "term_b": "See / See also (देखें / यह भी देखें)",
+      "difference": "In Bluebook Rule 1.2(a), 'Accord' signals direct support by an additional authority when the text quotes or refers to another primary source (often across jurisdictions), whereas 'See' indicates clear indirect/inferential support and 'See also' introduces supplementary supporting material after direct authority."
+    },
+    {
+      "term_a": "Accord (tadanurūp)",
+      "term_b": "Contra (विपरीत)",
+      "difference": "'Accord' is a supporting introductory signal introducing a concurring authority, whereas 'Contra' is the direct-contradiction signal ('anti-[no signal]') introducing an authority that directly opposes the stated proposition."
+    },
+    {
+      "term_a": "तदनुरूप (provisional S7)",
+      "term_b": "तदनुसार (accordingly)",
+      "difference": "Both are Sanskrit Tatsama compounds on 'तद्-', but in Vidhi Shabdavali and Indian statutory Hindi 'तदनुसार' is established for 'accordingly' (consequential action following a rule), whereas 'तदनुरूप' ('corresponding to / in exact conformity with that') better conveys parallel doctrinal alignment across judgments."
+    },
+    {
+      "term_a": "तदनुरूप (HAT-036-S7: Citation Signal)",
+      "term_b": "समझौता (HAT-036-S1/S4: Noun)",
+      "difference": "S7 'Accord' is a metalinguistic citation signal preceding a legal authority in a footnote or citation sentence, whereas S1/S4 'समझौता' is a substantive pact or settlement noun; rendering 'Accord State v. Rao' as 'समझौता स्टेट बनाम राव' is a severe machine-translation cross-sense error."
+    },
+    {
+      "term_a": "तदनुरूप (HAT-036-S7: Citation Signal)",
+      "term_b": "प्रदान करना / प्रदान करें (HAT-036-S5: Verb)",
+      "difference": "S7 'Accord' is an invariant citation introducer derived historically from intransitive S6 ('to be in harmony with'), never an imperative S5 verb ('to grant'); translating 'Accord' as 'प्रदान करें' causes a gross part-of-speech and sense failure."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Merriam-Webster's Legal Definition derives the citation signal directly from intransitive verb S6 ('to be consistent or in harmony', tracing back via Middle English 'acorden' and Old French 'acorder' to Vulgar Latin '*accordāre', 'to bring heart to heart', PIE '*kerd-'). Functionally, however, S7 behaves as an invariant grammaticalized metalinguistic discourse marker / introductory citation signal—italicized ('Accord' at sentence start or 'accord' after a semicolon) and stripped of verbal inflection, except when explicitly converted back into a regular non-italicized clause verb in footnote prose (Georgetown Law Bluebook guide).",
+    "hindi": "No official or academic Hindi equivalent exists for the Bluebook signal 'Accord'. The provisionally proposed functional rendering 'तदनुरूप' (tadanurūp) is an invariant Sanskrit Tatsama compound formed via consonant voicing (जश्त्व संधि) from demonstrative 'तत्' ('that') + 'अनुरूप' ('conforming/corresponding to', अनु- + रूप), verified as a Sanskrit adjective ('विशेषण: उसी के जैसा, उसी के रूप का, उसी के समान') in Hindwi and attested in Hindi Shabdsagar (Vol. 1 p. 29, Vol. 4 p. 357), CSTT publications, IGNOU eGyanKosh, and Indian High Court Hindi orders as an adverbial/connective marker ('correspondingly / in conformity therewith'). Note: live verification found zero Hindwi or Shabdkosh entries for the Deep Research report's alternative candidate 'सममत', so 'सममत निर्णय' was excluded in favor of transparent Hindi functional alternatives ('इसी के अनुरूप', 'समान मत में')."
+  },
+  "grammatical_metadata": {
+    "status": "English signal syntax verified via Georgetown Law, Cornell LII, and Merriam-Webster; Hindi provisional equivalent morphology verified via Hindwi and Hindi Shabdsagar",
+    "english": {
+      "lemma": "Accord",
+      "part_of_speech": [
+        "citation signal (metalinguistic introductory marker derived from intransitive verb)"
+      ],
+      "orthography_and_typography": "Italicized as an introductory citation signal ('Accord' sentence-initially; 'accord' after a semicolon); not italicized if used as an ordinary finite verb inside a footnote sentence",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [],
+      "syntactic_patterns": [
+        "[Proposition + primary authority]. Accord [supporting case/statute citation].",
+        "[Proposition + primary authority]; accord [supporting citation] (explanatory parenthetical).",
+        "accord, [case citation] (comma optional in California/some state styles, omitted in strict Bluebook)"
+      ],
+      "register": "Highly specialized Anglo-American appellate, judicial, and law-review citation register"
+    },
+    "hindi": {
+      "lemma": "तदनुरूप (provisional; no established Hindi equivalent)",
+      "part_of_speech": [
+        "विशेषण",
+        "क्रिया-विशेषण (connective citation marker in provisional S7 usage)"
+      ],
+      "lexical_stratum": "Sanskrit Tatsama (तत् + अनुरूप -> तदनुरूप)",
+      "gender": "अविकारी (invariant)",
+      "inflectional_paradigm": {
+        "direct_singular": "तदनुरूप",
+        "oblique_singular": "तदनुरूप",
+        "direct_plural": "तदनुरूप",
+        "oblique_plural": "तदनुरूप"
+      },
+      "postpositions": [
+        "None required in bare signal position ('तदनुरूप [वाद उद्धरण]'); 'के अंतर्गत' when discussed metalinguistically"
+      ],
+      "typical_collocations": [
+        "तदनुरूप [पक्षकार बनाम पक्षकार (वर्ष)] (provisional citation sentence)",
+        "इसी के अनुरूप [वाद उद्धरण] (provisional explanatory frame)",
+        "उद्धरण-संकेत 'तदनुरूप' (metalinguistic reference)"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S7 represents a zero-equivalence cross-system legal gap: Anglo-American appellate briefs and law reviews rely on a tightly ordered family of italicized introductory citation signals ('[no signal]', 'E.g.,', 'Accord', 'See', 'See also', 'Cf.', 'Compare ... with ...', 'Contra', 'But see'), whereas Indian judicial drafting in Hindi does not codify Bluebook signals in CSTT glossaries or Vidhi Shabdavali. In WSD and MT evaluation, S7 is a high-value diagnostic sense because general-purpose translators routinely mistranslate sentence-initial 'Accord' as S1 pact noun 'समझौता' or S5 imperative verb 'प्रदान करें'; marking S7 with provisional functional rendering 'तदनुरूप' (while transparently flagging the lexical gap and allowing retention of italicized 'Accord' in comparative footnotes) prevents catastrophic citation corruption.",
+  "existing_usage": [
+    {
+      "term": "Accord (Bluebook supporting citation signal)",
+      "publication": "BLUEBOOK SIGNALS EXPLAINED",
+      "author": "Georgetown University Law Center (Writing Center)",
+      "discipline": "Legal Research and Writing",
+      "context": "Defines 'Accord' as a supporting introductory signal showing that two or more sources state or support a proposition (often across jurisdictions) when the text quotes or refers to only one, and documents signal ordering and footnote verb rules",
+      "usage_type": "Academic law-school citation guide (English)",
+      "url": "https://www.law.georgetown.edu/wp-content/uploads/2019/08/BLUEBOOK-SIGNALS-EXPLAINED.pdf"
+    },
+    {
+      "term": "accord (Bluebook citation signal)",
+      "publication": "Wex Legal Encyclopedia & Introduction to Basic Legal Citation",
+      "author": "Legal Information Institute (Cornell Law School)",
+      "discipline": "Legal Citation / US Law",
+      "context": "Defines 'Accord' as indicating that a cited source agrees with a source already identified or that one jurisdiction's law aligns with another's, and attests live citation usage '; accord, In re D.P. (2023) 14 Cal.5th 266, 276'",
+      "usage_type": "Academic legal encyclopedia & citation manual (English)",
+      "url": "https://www.law.cornell.edu/wex/accord"
+    },
+    {
+      "term": "Accord (legal citation note)",
+      "publication": "Merriam-Webster Legal Dictionary — accord (updated Dec 23, 2026)",
+      "author": "Merriam-Webster",
+      "discipline": "Law / Lexicography",
+      "context": "Notes under legal intransitive verb 'accord': 'Accord in this sense is often used to introduce a case or an authority that accords with the case or authority just cited, as ... Accord Smith v. Jones, 1 F. 2d 2 (1900).'",
+      "usage_type": "Legal dictionary (English)",
+      "url": "https://www.merriam-webster.com/dictionary/accord"
+    },
+    {
+      "term": "तदनुरूप (general legal/academic connective; NOT codified as Bluebook signal)",
+      "publication": "Hindwi Dictionary Beta, Hindi Shabdsagar (Vol. 1 p. 29), CSTT prose & Indian High Court Hindi orders",
+      "author": "Rekhta Foundation (Hindwi) / Nagari Pracharini Sabha / High Courts of India",
+      "discipline": "Lexicography / Indian Judicial Prose",
+      "context": "Verifies Sanskrit adjective/connective 'तदनुरूप' ('corresponding to, according to (that)') in dictionaries and Hindi judicial prose ('तदनुरूप विद्वान अधीनस्थ न्यायालय के ... निर्णय में'), confirming its linguistic validity as a provisional functional candidate while confirming zero official Hindi Bluebook signal codification",
+      "usage_type": "Dictionary & Indian judicial prose (general connective attestation)",
+      "url": "https://www.hindwidictionary.com/meaning-of-tadnuruup"
+    }
+  ],
+  "proposed_terminology": {
+    "term": "तदनुरूप",
+    "proposal_status": "Provisional functional equivalent proposed (no established official or academic Hindi equivalent exists; comparative legal footnotes may alternatively retain italicized 'Accord' with a Hindi gloss)"
+  },
+  "terminology_status": "PROPOSED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Georgetown University Law Center",
+      "title": "BLUEBOOK SIGNALS EXPLAINED",
+      "url": "https://www.law.georgetown.edu/wp-content/uploads/2019/08/BLUEBOOK-SIGNALS-EXPLAINED.pdf",
+      "source_type": "Academic legal-writing guide",
+      "claim_supported": "Verifies exact Bluebook definition, cross-jurisdictional scope, signal ordering ('See', 'Accord', 'See also', 'Cf.', 'Contra'), and italicization rules for 'Accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legal Information Institute (Cornell Law School)",
+      "title": "accord (Wex) & Introduction to Basic Legal Citation (basic-legal-citation.pdf)",
+      "url": "https://www.law.cornell.edu/wex/accord",
+      "source_type": "Academic legal encyclopedia & citation manual",
+      "claim_supported": "Verifies Bluebook citation signal definition and real 2023 appellate citation syntax ('; accord, In re D.P.')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "ACCORD — Legal Definition (updated Dec 23, 2026)",
+      "url": "https://www.merriam-webster.com/dictionary/accord",
+      "source_type": "Authoritative English & legal dictionary",
+      "claim_supported": "Verifies derivation of citation signal 'Accord' from legal intransitive verb 'accord' and classic case-citation example",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "title": "विधि शब्दावली (Legal Glossary, 8th ed., 2026)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Negative check confirming absence of Bluebook citation signal 'Accord' (and showing 'contra' only as accounting 'प्रतिपक्षी अतिशेष')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "भारतीय विदेश नीति विशेषांक (ggs-68.pdf) & आधुनिक बिहार का भूगोल (ped-960.pdf)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/ggs-68.pdf",
+      "source_type": "Official CSTT Hindi publications",
+      "claim_supported": "Confirms standard CSTT Hindi prose usage of 'तदनुरूप' while confirming zero CSTT/shabd.education.gov.in glossary entry for legal citation signal 'Accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi & Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "तदनुरूप (tadnuruup) & तदनुसार (tadnusaar) के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/meaning-of-tadnuruup",
+      "source_type": "Monolingual/bilingual Hindi dictionary (Beta)",
+      "claim_supported": "Verifies Sanskrit origin, adjectival POS, and 'corresponding to, according to (that)' gloss of 'तदनुरूप' vs. 'तदनुसार', and confirms zero Hindwi entry for 'सममत'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Wikisource)",
+      "title": "हिन्दी शब्दसागर, भाग 1, पृष्ठ 29 & भाग 4, पृष्ठ 357 (तदनुरूप)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_(%E0%A4%AD%E0%A4%BE%E0%A4%97_1).pdf/%E0%A5%A8%E0%A5%AF",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies historical Hindi attestation of 'तदनुरूप'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indian Kanoon (High Courts of Rajasthan & Allahabad)",
+      "title": "Hindi High Court Orders (Dec 2026 & Apr 2024)",
+      "url": "https://indiankanoon.org/doc/144530889/",
+      "source_type": "Indian judicial orders (Hindi)",
+      "claim_supported": "Verifies natural connective usage of 'तदनुरूप' in contemporary Indian Hindi judicial writing while confirming it is not yet standardized as a Bluebook citation signal",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Editorial policy & expert review by Indian legal-writing scholars (Vidhi Sahitya Prakashan / NLU Hindi law journals) on whether comparative legal Hindi should adopt provisional 'तदनुरूप' / 'इसी के अनुरूप' or retain italicized English 'Accord' in footnotes",
+    "CSTT & Legislative Department verification: confirm whether any future edition of Vidhi Shabdavali or CSTT legal glossaries plans to standardize introductory legal citation signals ('Accord', 'Cf.', 'Contra', 'See also')",
+    "Corpus audit of translated Supreme Court of India e-SCR Hindi judgments to observe how translators currently render English 'Accord' citations when quoting US or Commonwealth precedents"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
