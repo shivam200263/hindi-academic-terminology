@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S2",
+  "english_term": "accord",
+  "discipline": [
+    "General Discourse",
+    "Social Sciences",
+    "Philosophy",
+    "Aesthetics"
+  ],
+  "subdiscipline": [
+    "Epistemic Consensus",
+    "Social Harmony",
+    "Normative Conformity",
+    "Aesthetic Balance"
+  ],
+  "definition_english": "An uncountable state of intellectual concurrence, unanimous sentiment, normative conformity, or pleasing harmony among opinions, actions, policies, sounds, or colors, frequently occurring in 'in accord (with)' and 'with one accord'.",
+  "definition_hindi": "विचारों, निर्णयों, कार्यों, नीतियों अथवा ध्वनियों और रंगों के बीच वैचारिक सहमति, एकमतता, नियमगत अनुरूपता या मधुर सामंजस्य की अगणनीय अवस्था, जो प्रायः 'in accord (with)' तथा 'with one accord' जैसे पदबंधों में प्रयुक्त होती है।",
+  "preferred_hindi_equivalent": "सहमति",
+  "alternative_hindi_equivalents": [
+    "सामंजस्य",
+    "मेल",
+    "अनुरूपता",
+    "मतैक्य"
+  ],
+  "english_lexical_cluster": [
+    "agreement",
+    "harmony",
+    "concurrence",
+    "conformity",
+    "unanimity",
+    "consonance"
+  ],
+  "hindi_lexical_cluster": [
+    "सहमति",
+    "सामंजस्य",
+    "मेल",
+    "अनुरूपता",
+    "मतैक्य",
+    "संगति"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "सहमति",
+      "transliteration": "sahamati",
+      "relationship": "Preferred (epistemic and deliberative concurrence)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in PIB press releases, IGNOU eGyanKosh (peacebuilding and governance modules), Hindwi, Hindi Shabdsagar prose ('पूर्ण सहमति'), and CSTT Administrative Glossary p. 72 (under 'consent')"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "सामंजस्य",
+      "transliteration": "sāmañjasya",
+      "relationship": "Primary co-equivalent (systemic, social, and aesthetic harmony)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Hindwi (masculine noun), IGNOU eGyanKosh (Unit 14 peacebuilding and Centre-State relations), and PIB (PRID 2255795); note Shabdkosh misspells it as 'सांजस्य'"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "मेल",
+      "transliteration": "mel",
+      "relationship": "General-register alternative (amity and compatibility)",
+      "semantic_accuracy": "Moderate-to-High",
+      "usage_status": "Verified live in Hindwi (masculine noun) and Shabdkosh"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "अनुरूपता",
+      "transliteration": "anurūpatā",
+      "relationship": "Normative-conformity alternative (and 'के अनुरूप' for 'in accord with')",
+      "semantic_accuracy": "High (for conformity to rules, principles, or policies)",
+      "usage_status": "Verified live in Hindwi, Hindi Shabdsagar (Vol. 1, p. 279), CSTT Administrative Glossary p. 72 (under 'conformity'), and PIB/IGNOU ('के अनुरूप')"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "मतैक्य",
+      "transliteration": "mataikya",
+      "relationship": "Unanimity alternative (especially in 'with one accord' -> 'सहज मतैक्य से / पूर्ण मतैक्य से / सर्वसम्मति से')",
+      "semantic_accuracy": "High (for unanimous collective opinion)",
+      "usage_status": "Verified live in Hindwi (masculine noun; 'with one accord' glossed 'सहज मतैक्य से; सर्वसम्मति से') and CSTT Administrative Glossary p. 72 (under 'consensus')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सहमति",
+      "term_b": "सामंजस्य",
+      "difference": "'सहमति' (feminine) denotes conscious intellectual assent or concurrence of opinion among human agents ('पूर्ण सहमति व्यक्त की'), whereas 'सामंजस्य' (masculine) denotes structural, social, institutional, or aesthetic harmony among policies, groups, sounds, or colors ('रंगों में सामंजस्य', 'राज्यों के आपसी सामंजस्य')."
+    },
+    {
+      "term_a": "सहमति",
+      "term_b": "मतैक्य",
+      "difference": "'सहमति' covers general agreement or assent between two or more parties, whereas 'मतैक्य' (CSTT Administrative Glossary p. 72: 'consensus') specifically highlights total unanimity of opinion across a group, making it ideal for the formal idiom 'with one accord' alongside 'सर्वसम्मति से'."
+    },
+    {
+      "term_a": "अनुरूपता",
+      "term_b": "मेल",
+      "difference": "'अनुरूपता' (feminine Tatsama; CSTT p. 72: 'conformity') and postpositional 'के अनुरूप' denote formal alignment with laws, standards, or policies ('in accord with policy'), whereas 'मेल' (masculine) is broader and more general, covering personal amity and everyday visual or factual compatibility."
+    },
+    {
+      "term_a": "सहमति / सामंजस्य (HAT-036-S2)",
+      "term_b": "समझौता (HAT-036-S1)",
+      "difference": "Uncountable S2 'सहमति' and 'सामंजस्य' denote abstract states of concurrence or harmony, whereas countable S1 'समझौता' designates a discrete written diplomatic or political pact that can be signed, ratified, or breached."
+    },
+    {
+      "term_a": "सहमति (HAT-036-S2)",
+      "term_b": "स्वेच्छा (HAT-036-S3)",
+      "difference": "S2 'सहमति' expresses shared agreement or alignment between parties or elements, whereas S3 'स्वेच्छा' ('of one's own accord' -> 'स्वेच्छा से') expresses unilateral personal volition initiated without external prompting."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Borrowed into late 13th-century Middle English ('accourd, acord') from Old French 'acorde, acort' ('agreement, alliance'), a back-formation from Old French verb 'acorder' (Vulgar Latin '*accordāre', 'to bring heart to heart', from Latin 'ad-' + 'cor, cordis' [heart], PIE '*kerd-'). In S2, 'accord' is strictly uncountable (resisting pluralization '*accords'), appearing either in bare abstract noun phrases ('complete accord', 'murmur of accord') or in two high-frequency fixed prepositional frames: 'in accord (with)' (conformity/agreement) and formal 'with one accord' (complete unanimity).",
+    "hindi": "'सहमति' (sahamati) is a Sanskrit Tatsama feminine abstract noun (भाववाचक स्त्रीलिंग संज्ञा, ikārānta), compounded from prefix 'सह-' ('together, with') + 'मति' ('mind, judgment, opinion', from √मन् + क्तिन्). Although Hindwi omits its gender and origin tags and its Beta synonym page introduces unrelated noise ('संक्रमण', 'मंडन'), standard Hindi grammar and cognate compounds ('सम्मति', 'सर्वसम्मति' — verified feminine Sanskrit on Hindwi) confirm its feminine singular paradigm. Competing Tatsama equivalents split across grammatical genders: 'सामंजस्य' (समञ्जस + ष्यञ्), 'मेल', and 'मतैक्य' (मत + ऐक्य) are masculine (अकारान्त पुल्लिंग), whereas 'अनुरूपता' (अनुरूप + ता) and 'संगति' are feminine (स्त्रीलिंग)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindwi, Hindi Shabdsagar, CSTT Administrative Glossary (pp. 72–73), IGNOU, PIB, Merriam-Webster, and Cambridge Dictionary for S2",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [],
+      "syntactic_patterns": [
+        "in (complete/full/close) accord (with NP)",
+        "with one accord (formal adverbial phrase)",
+        "reach / express / show (complete/general) accord",
+        "accord between X and Y / accord on NP"
+      ],
+      "register": "Formal to standard academic, administrative, and literary prose"
+    },
+    "hindi": {
+      "lemma": "सहमति",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "lexical_stratum": "Sanskrit Tatsama (सह- + मति)",
+      "gender": "स्त्रीलिंग (note: alternatives 'सामंजस्य', 'मेल', and 'मतैक्य' are पुल्लिंग; 'अनुरूपता' and 'संगति' are स्त्रीलिंग)",
+      "stem_class": "इकारान्त स्त्रीलिंग",
+      "inflectional_paradigm": {
+        "direct_singular": "सहमति",
+        "oblique_singular": "सहमति",
+        "direct_plural": "सहमतियाँ (rare in abstract S2)",
+        "oblique_plural": "सहमतियों (rare in abstract S2)"
+      },
+      "postpositions": [
+        "पर",
+        "में",
+        "से",
+        "के प्रति",
+        "के बीच",
+        "के साथ",
+        "का",
+        "के",
+        "की"
+      ],
+      "typical_collocations": [
+        "पूर्ण सहमति व्यक्त करना / बनना",
+        "व्यापक सहमति",
+        "आपसी सामंजस्य",
+        "के अनुरूप होना (for 'in accord with')",
+        "पूर्ण मतैक्य से / सर्वसम्मति से (for 'with one accord')"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S2 captures the non-countable relational state of alignment—spanning epistemic agreement among thinkers ('सहमति'), unanimous group action ('मतैक्य / सर्वसम्मति'), normative conformity to principles or laws ('अनुरूपता / के अनुरूप'), and systemic or aesthetic balance among social groups, colors, or musical sounds ('सामंजस्य / मेल'). Because Hindi lacks a single uncountable noun covering all four sub-facets simultaneously, accurate WSD and translation require routing agentive intellectual concurrence to feminine 'सहमति', structural or aesthetic harmony to masculine 'सामंजस्य', rule-conformity ('in accord with') to 'के अनुरूप / अनुरूपता', and unanimity ('with one accord') to 'मतैक्य से / सर्वसम्मति से', while strictly blocking S1 countable 'समझौता' and S3 volitional 'स्वेच्छा'.",
+  "existing_usage": [
+    {
+      "term": "सहमति / सामंजस्य / के अनुरूप",
+      "publication": "Press Information Bureau (PIB) Releases (PRID 2255795, PRID 2348129, PRID 2340589)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Administration / Diplomacy",
+      "context": "Attests 'सहमति बनाने के ... के अनुरूप एक व्यापक डेटा सामंजस्य रोडमैप' (Apr 2026) and 'दोनों नेताओं ने सहमति व्यक्त की ... के अनुरूप' (Nov–Dec 2026)",
+      "usage_type": "Official government press prose",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255795"
+    },
+    {
+      "term": "सहमति / सामंजस्य",
+      "publication": "इकाई 14: शांति निर्माण का दृष्टिकोण (Unit-14) & केन्द्र-राज्य प्रशासनिक संबंध (Unit-14)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Political Science / Peace Studies",
+      "context": "Attests 'युद्ध विराम की सहमति', 'संबंधित विद्वानों के बीच में यह व्यापक सहमति बनने के पीछे', 'क्षमता निर्माण, सामंजस्य, और सामाजिक परिवर्तन', 'कानून के अनुरूप', and 'राज्यों के आपसी सामंजस्य'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/77660/1/Unit-14.pdf"
+    },
+    {
+      "term": "सहमति / अनुरूपता / मतैक्य / संगति",
+      "publication": "Glossary of Administrative Terms (pp. 72–73, scanned reference in project notebook)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Public Administration",
+      "context": "Standardizes the four English S2 cluster neighbors as 'consent -> सहमति', 'conformity -> अनुरूपता', 'consensus -> मतैक्य', and 'consistency -> संगति, संगतता'",
+      "usage_type": "Official CSTT terminology (neighbor cluster)",
+      "url": "https://cstt.education.gov.in/en/terms-conditions"
+    },
+    {
+      "term": "सहमति / सामंजस्य / मेल / मतैक्य / अनुरूपता",
+      "publication": "हिन्दवी शब्दकोश (Hindwi & Hindwi Dictionary Beta)",
+      "author": "Rekhta Foundation (Hindwi)",
+      "discipline": "Lexicography",
+      "context": "Defines 'सहमति' ('सहमत होने की क्रिया, अवस्था या भाव; ऐकमत्य'), 'सामंजस्य' (पुल्लिंग: 'तालमेल; अनुकूलता'), 'मेल' (पुल्लिंग), 'मतैक्य' (पुल्लिंग), 'अनुरूपता' (स्त्रीलिंग), and 'with one accord' ('सहज मतैक्य से; सर्वसम्मति से')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sahamti"
+    },
+    {
+      "term": "अनुरूपता / पूर्ण सहमति",
+      "publication": "हिन्दी शब्दसागर (Vol. 1, p. 279 & Vol. 10, p. 144 via Wikisource)",
+      "author": "Nagari Pracharini Sabha",
+      "discipline": "Lexicography",
+      "context": "Attests feminine abstract noun 'अनुरूपता' under 'अनुरूप' (Vol. 1, p. 279) and 'पूर्ण सहमति' in definition prose (Vol. 10, p. 144)",
+      "usage_type": "Historical dictionary terminology",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_(%E0%A4%AD%E0%A4%BE%E0%A4%97_1).pdf/%E0%A5%A8%E0%A5%AD%E0%A5%AF"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Bangla) & Glossary of Administrative Terms (pp. 72–73)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Confirms 'accord' and 'accordance' as CSTT headwords (no indexed standalone Hindi S2 entry on shabd.education.gov.in), while pp. 72–73 of CSTT's Administrative Glossary standardize cluster neighbors 'consent -> सहमति', 'conformity -> अनुरूपता', 'consensus -> मतैक्य', and 'consistency -> संगति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय विज्ञप्ति (PRID=2255795) & भारत-चेक गणराज्य संयुक्त वक्तव्य (PRID=2348129)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255795",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies active official Hindi usage of 'सहमति', 'सामंजस्य', and 'के अनुरूप' in policy and diplomatic prose",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 14: शांति निर्माण का दृष्टिकोण (77660/Unit-14.pdf) & केन्द्र-राज्य प्रशासनिक संबंध (71168/Unit-14.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/77660/1/Unit-14.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies academic Hindi usage and postpositional frames of 'सहमति', 'सामंजस्य', and 'के अनुरूप'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "सहमति, सामंजस्य, मेल, मतैक्य, अनुरूपता, संगति, और सर्वसम्मति के हिंदी अर्थ",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-saamanjasy-1",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies masculine gender of 'सामंजस्य', 'मेल', and 'मतैक्य', feminine gender of 'अनुरूपता' and 'सर्वसम्मति', and flags omitted gender and Beta synonym noise on 'सहमति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "with one accord meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-with-one-accord",
+      "source_type": "Bilingual Hindi dictionary (Beta)",
+      "claim_supported": "Verifies Hindi idiomatic rendering of 'with one accord' ('सहज मतैक्य से; सर्वसम्मति से')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "accord meaning in Hindi & with one accord meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord/accord-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies S2 English definitions ('concurrence of opinion', 'harmony', 'sympathetic compatibility') and 'with one accord' ('सर्वसम्मति से'), while documenting duplicate-synonym and spelling noise ('सांजस्य')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Wikisource)",
+      "title": "हिन्दी शब्दसागर, भाग 1, पृष्ठ 279 (अनुरूप / अनुरूपता) & भाग 10, पृष्ठ 144",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_(%E0%A4%AD%E0%A4%BE%E0%A4%97_1).pdf/%E0%A5%A8%E0%A5%AD%E0%A5%AF",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies historical attestation of feminine 'अनुरूपता' and 'पूर्ण सहमति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "ACCORD Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/accord",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies S2 definitions (noun 1a: 'agreement, conformity'; noun 3: 'balanced interrelationship: harmony') and 'in accord with' collocation",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "ACCORD & WITH ONE ACCORD — Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/accord",
+      "source_type": "Learner's & Academic English dictionary",
+      "claim_supported": "Verifies uncountable [U] grammar, UK/US IPA, 'in accord with', and formal phrase 'with one accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Accord - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/accord",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies late 13th-century emergence of noun 'accord' ('agreement, harmony of opinions') from Old French 'acorde, acort'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive lookup on shabd.education.gov.in to confirm whether CSTT lists an explicit S2 harmony/agreement Hindi gloss under standalone 'accord' beyond derivative 'accordance'",
+    "Retrieve full Hindi Shabdsagar headword scans for 'सहमति' and 'सामंजस्य'",
+    "Academic corpus frequency: measure parallel-corpus distribution between 'सहमति', 'सामंजस्य', 'अनुरूपता', and 'मतैक्य' across epistemic, aesthetic, and normative S2 frames",
+    "Expert review by a Hindi linguist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
