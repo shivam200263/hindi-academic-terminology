@@ -1,0 +1,365 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S1",
+  "english_term": "accord",
+  "discipline": [
+    "Political Science",
+    "International Relations",
+    "Public Governance"
+  ],
+  "subdiscipline": [
+    "Diplomacy",
+    "Peace and Conflict Studies",
+    "Public Policy"
+  ],
+  "definition_english": "A formal written settlement concluded through negotiation between states, governments, political movements, or regional stakeholders to resolve a dispute, share resources, or establish joint policy commitments.",
+  "definition_hindi": "दो या अधिक राज्यों, सरकारों, राजनीतिक आंदोलनों या क्षेत्रीय हितधारकों के बीच किसी विवाद को सुलझाने, साझा संसाधनों का बँटवारा करने अथवा संयुक्त नीतिगत प्रतिबद्धताएँ तय करने के लिए वार्ता द्वारा किया गया औपचारिक लिखित क़रार।",
+  "preferred_hindi_equivalent": "समझौता",
+  "alternative_hindi_equivalents": [
+    "संधि",
+    "क़रार",
+    "अनुबंध"
+  ],
+  "english_lexical_cluster": [
+    "treaty",
+    "pact",
+    "compact",
+    "settlement",
+    "agreement",
+    "covenant"
+  ],
+  "hindi_lexical_cluster": [
+    "समझौता",
+    "संधि",
+    "क़रार",
+    "अनुबंध",
+    "सुलह",
+    "राज़ीनामा"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "समझौता",
+      "transliteration": "samjhautā",
+      "relationship": "Preferred (official and academic standard)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in CSTT Bhandaran Shabdawali (CWC mirror), Rajbhasha Sansadiya Karya Shabdavali, CWC Saral Prashasanik Shabdavali, PIB, NCERT, IGNOU eGyanKosh, Hindwi, and Hindi Shabdsagar"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "संधि",
+      "transliteration": "sandhi",
+      "relationship": "Near equivalent (formal sovereign treaty)",
+      "semantic_accuracy": "Moderate-to-High (best for formal ratified international treaties; unsuitable for domestic political or autonomy accords)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('a treaty') and NCERT Class 12 Political Science (मैत्री संधि, फरक्का संधि, मुक्त व्यापार संधि)"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "क़रार",
+      "transliteration": "qarār",
+      "relationship": "Contextual alternative (formal or legal-diplomatic pact)",
+      "semantic_accuracy": "Moderate-to-High (captures written agreement or mutual covenant; requires nukta to avoid homograph collision with 'करार' = riverbank)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('an agreement, settlement, a written promise')"
+    },
+    {
+      "english_term": "accord",
+      "hindi_equivalent": "अनुबंध",
+      "transliteration": "anubandh",
+      "relationship": "Narrower / contractual alternative",
+      "semantic_accuracy": "Moderate (foregrounds legally enforceable contract or written stipulation rather than political settlement)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta and Shabdkosh (where Shabdkosh over-narrowly maps diplomatic accord primarily to 'अनुबंध')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समझौता",
+      "term_b": "संधि",
+      "difference": "'समझौता' is the standard Hindi equivalent for both domestic political accords (असम समझौता, बोडो समझौता, शिलांग समझौता) and bilateral or multilateral diplomatic accords (शिमला समझौता, पेरिस समझौता), whereas 'संधि' (feminine tatsama) denotes a formal ratified treaty between sovereign states (मैत्री संधि, फरक्का संधि, मुक्त व्यापार संधि) and misfires on domestic regional settlements."
+    },
+    {
+      "term_a": "समझौता",
+      "term_b": "अनुबंध",
+      "difference": "'समझौता' denotes a negotiated political, diplomatic, or resource-sharing settlement, whereas 'अनुबंध' foregrounds legally binding contractual stipulations or a formal contract document and should not replace 'समझौता' in political-science or peace-accord prose."
+    },
+    {
+      "term_a": "समझौता",
+      "term_b": "क़रार",
+      "difference": "'समझौता' is the unmarked standard across Indian administrative, journalistic, and university Hindi, whereas Arabic-origin 'क़रार' leans toward formal contractual or traditional legal register and collides with the Sanskrit/regional homograph 'करार' ('riverbank, precipice') whenever the nukta is omitted."
+    },
+    {
+      "term_a": "समझौता (HAT-036-S1)",
+      "term_b": "सहमति / सामंजस्य (HAT-036-S2)",
+      "difference": "Countable S1 'समझौता' designates a discrete written pact or settlement between parties, whereas uncountable S2 'सहमति' (concurrence of opinion) and 'सामंजस्य' (harmony) denote abstract states of alignment and cannot take signature or ratification predicates ('हस्ताक्षर किए')."
+    },
+    {
+      "term_a": "समझौता (HAT-036-S1)",
+      "term_b": "समझौता और तुष्टि (HAT-036-S4)",
+      "difference": "S1 'समझौता' operates in diplomacy, politics, and public governance, whereas S4 'समझौता और तुष्टि' (Vidhi Shabdavali) is a technical contract-law doctrine ('accord and satisfaction') discharging a prior debt via substituted performance."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Borrowed into late 13th-century Middle English ('accourd, acord'; earliest OED attestation c. 1275) from Anglo-Norman and Old French 'acord, acorde' ('formal treaty affirmed by an oath, agreement, alliance'), a back-formation from the verb 'acorder' (entered English early 12th century from Vulgar Latin '*accordāre', literally 'to bring heart to heart', from Latin 'ad-' + 'cor, cordis' [heart], PIE '*kerd-'). In S1, 'accord' functions as a regular countable noun ('accord / accords'), frequently modified by domain nouns ('peace accord', 'climate accord', 'river-water accord').",
+    "hindi": "'समझौता' (samjhautā) is a native Hindi (tadbhava/derived) masculine noun rather than a Sanskrit tatsama: Nagari Pracharini Sabha's Hindi Shabdsagar (Vol. 10, p. 142) tags it 'संज्ञा पुं॰ [हिं॰ समझाना]', deriving it from the Hindi causative verb 'समझाना' ('to make understand / bring to terms'), and Hindwi likewise tags its origin as 'हिंदी'. As an ākārānta masculine noun, it inflects regularly to oblique singular and direct plural 'समझौते' and oblique plural 'समझौतों', contrasting morphologically with Sanskrit tatsama alternatives 'संधि' (feminine, ikārānta) and 'अनुबंध' (masculine, akārānta), and Perso-Arabic 'क़रार' (masculine, akārānta)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindi Shabdsagar, Hindwi, NCERT, IGNOU, PIB, and English dictionaries for S1",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [
+        "accord (singular)",
+        "accords (plural)"
+      ],
+      "syntactic_patterns": [
+        "sign / reach / negotiate / ratify / implement an accord",
+        "peace / climate / trade / river-water / tripartite accord",
+        "accord between X and Y",
+        "under / pursuant to the accord"
+      ],
+      "register": "Formal to standard journalistic, diplomatic, and academic prose"
+    },
+    "hindi": {
+      "lemma": "समझौता",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "जातिवाचक संज्ञा",
+      "lexical_stratum": "Native Hindi / Tadbhava (derived from Hindi verb 'समझाना' per Hindi Shabdsagar)",
+      "gender": "पुल्लिंग",
+      "stem_class": "आकारान्त पुल्लिंग",
+      "inflectional_paradigm": {
+        "direct_singular": "समझौता",
+        "oblique_singular": "समझौते",
+        "direct_plural": "समझौते",
+        "oblique_plural": "समझौतों"
+      },
+      "postpositions": [
+        "पर",
+        "के तहत",
+        "के बीच",
+        "के बाद",
+        "का",
+        "के",
+        "की",
+        "से",
+        "में"
+      ],
+      "typical_collocations": [
+        "समझौते पर हस्ताक्षर करना",
+        "समझौता करना / होना",
+        "समझौते के तहत",
+        "समझौते के प्रावधानों के अनुसार",
+        "शांति समझौता",
+        "त्रिपक्षीय समझौता"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S1 captures the discrete, countable institutional artifact produced by political or diplomatic negotiation—an 'accord' signed, ratified, implemented, or breached by governments, states, or political movements. In bilingual terminology and WSD, S1 sits at a three-way boundary: (1) externally, it must be separated from sovereign ratified treaties ('संधि') and commercial contracts ('अनुबंध'); (2) internally, it must be separated from uncountable harmony/concurrence (S2 'सहमति / सामंजस्य'), volition (S3 'स्वेच्छा से'), contract-law discharge (S4 'समझौता और तुष्टि'), and transitive/intransitive verbs (S5 'प्रदान करना', S6 'अनुरूप होना / मेल खाना'); and (3) morphosyntactically, Hindi requires oblique 'समझौते' before governing postpositions ('समझौते पर हस्ताक्षर किए', 'समझौते के तहत').",
+  "existing_usage": [
+    {
+      "term": "समझौता",
+      "publication": "संसदीय कार्य शब्दावली",
+      "author": "राजभाषा विभाग (Department of Official Language, Government of India)",
+      "discipline": "Public Administration / Parliamentary Affairs",
+      "context": "Lists 'accord' as '1. समझौता 2. प्रदान करना 3. अनुरूप होना'",
+      "usage_type": "Official government glossary",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory"
+    },
+    {
+      "term": "समझौता",
+      "publication": "सरल प्रशासनिक शब्दावली",
+      "author": "Central Warehousing Corporation (CWC)",
+      "discipline": "Public Administration",
+      "context": "Maps 'accord (n) - 1. समझौता' alongside the bilingual administrative example 'Both the States signed a River Water Accord last July.'",
+      "usage_type": "Official administrative glossary",
+      "url": "https://cewacor.nic.in/storage/common/files/digital-library/i9It60i6XSuihninYzbSQMOS23hup1IVsauD6mqc.pdf"
+    },
+    {
+      "term": "समझौता",
+      "publication": "भंडारण शब्दावली (CSTT Warehousing Glossary, CWC host)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Public Administration / Warehousing",
+      "context": "Lists '1. समझौता, 2 प्रदान करना, देना' for 'accord' in the CSTT glossary hosted on CWC",
+      "usage_type": "Official terminology (CSTT mirror)",
+      "url": "https://cewacor.nic.in/Docs/Bhandaran_Shabdawali_08_06_23.pdf"
+    },
+    {
+      "term": "समझौता / समझौते",
+      "publication": "समकालीन विश्व राजनीति (Class 12 Political Science, Chapter 3)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Political Science / International Relations",
+      "context": "Uses 'सिंधु नदी जल समझौते पर हस्ताक्षर किए', 'ताशकंद समझौता', 'शिमला समझौता', and 'भारत-श्रीलंका समझौता' in explicit contrast with 'मैत्री संधि', 'फरक्का संधि', and 'मुक्त व्यापार संधि'",
+      "usage_type": "Academic textbook prose",
+      "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf"
+    },
+    {
+      "term": "समझौता / समझौते / समझौतों",
+      "publication": "स्वायत्तता आंदोलन (Unit 8) & क्षेत्रीय स्वायत्तता (Block 3)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Political Science",
+      "context": "Attests 'नौ सूत्री समझौते', 'शिलांग समझौते', 'तीन समझौतों पर हस्ताक्षर किए गए', 'बोडो समझौते', 'असम समझौते', and 'एक त्रिपक्षीय समझौता था'",
+      "usage_type": "University courseware",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/79750/1/Unit-8.pdf"
+    },
+    {
+      "term": "समझौते",
+      "publication": "Press Information Bureau (PIB) Releases (PRID 1558278 & PRID 2245317)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Governance / Diplomacy",
+      "context": "Attests '15 अगस्त 1985 को असम समझौते पर हस्ताक्षर हुए' (2019) and 'पेरिस समझौते के उद्देश्य और दीर्घकालिक लक्ष्यों के अनुरूप' (Dec 2026)",
+      "usage_type": "Official government press prose",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1558278"
+    },
+    {
+      "term": "समझौता",
+      "publication": "हिन्दी शब्दसागर (Vol. 10, p. 142) & हिन्दवी शब्दकोश",
+      "author": "Nagari Pracharini Sabha / Rekhta Foundation (Hindwi)",
+      "discipline": "Lexicography",
+      "context": "Defines masculine Hindi-origin noun 'समझौता' ('संज्ञा पुं॰ [हिं॰ समझाना]') and political settlement sense ('राज्यों, दलों, आदि में होने वाला यह निश्चय...')",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-samjhauta"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "राजनीति विज्ञान शब्द-संग्रह (Glossary of Political Science: English–Bodo) & Fundamental Administrative Terminology (English–Kannada / English–Bangla)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/glossary-political-science-eng-bodo.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Confirms 'accord' is an official CSTT English headword in Political Science and Administration (regional-language equivalents only; no standalone Hindi entry indexed on shabd.education.gov.in)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT) / Central Warehousing Corporation",
+      "title": "भंडारण शब्दावली (Bhandaran Shabdawali)",
+      "url": "https://cewacor.nic.in/Docs/Bhandaran_Shabdawali_08_06_23.pdf",
+      "source_type": "Official CSTT glossary (mirror)",
+      "claim_supported": "Attests CSTT English–Hindi equivalent 'समझौता' (sense 1) alongside verbal senses 'प्रदान करना, देना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Department of Official Language (राजभाषा विभाग), Government of India",
+      "title": "संसदीय कार्य शब्दावली (Parliamentary Affairs Glossary)",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "source_type": "Official government glossary",
+      "claim_supported": "Verifies official Hindi triad for 'accord': '1. समझौता 2. प्रदान करना 3. अनुरूप होना'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Warehousing Corporation (CWC)",
+      "title": "सरल प्रशासनिक शब्दावली (Saral Prashasanik Shabdavali)",
+      "url": "https://cewacor.nic.in/storage/common/files/digital-library/i9It60i6XSuihninYzbSQMOS23hup1IVsauD6mqc.pdf",
+      "source_type": "Official administrative glossary",
+      "claim_supported": "Verifies 'accord (n) - 1. समझौता' with official S1 sentence 'Both the States signed a River Water Accord last July.'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "समकालीन विश्व राजनीति — अध्याय 3 (Class 12 Political Science)",
+      "url": "https://ncert.nic.in/textbook/pdf/lhps103.pdf",
+      "source_type": "Academic textbook",
+      "claim_supported": "Verifies systematic textbook distinction between 'समझौता' (accords: शिमला, ताशकंद, सिंधु नदी जल, भारत-श्रीलंका) and 'संधि' (treaties: मैत्री, फरक्का, मुक्त व्यापार)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "स्वायत्तता आंदोलन (Unit-8)",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/79750/1/Unit-8.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies all inflectional forms ('समझौता', 'समझौते', 'समझौतों') and postpositions ('पर हस्ताक्षर', 'के तहत') for domestic political accords",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "मंत्रिमंडल ने असम समझौते की धारा 6 को उच्च स्तरीय समिति द्वारा लागू करने को मंजूरी दी (PRID=1558278) & पेरिस समझौते संबंधी विज्ञप्ति (PRID=2245317)",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1558278",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies active Government of India usage of 'समझौते' for domestic ('असम समझौते') and international climate ('पेरिस समझौते') accords",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi (Rekhta Foundation)",
+      "title": "समझौता के हिंदी अर्थ (samjhauta meaning in Hindi)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-samjhauta",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies Hindi origin ('स्रोत : हिंदी'), masculine gender ('संज्ञा, पुल्लिंग'), and diplomatic-settlement definition",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Wikisource & Hindi Wiktionary)",
+      "title": "हिन्दी शब्दसागर, भाग 10, पृष्ठ 142 (समझौता)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_10.djvu/%E0%A5%A7%E0%A5%AA%E0%A5%A8",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies historical derivation from Hindi 'समझाना', masculine gender ('संज्ञा पुं॰'), and light-verb collocations ('करना, कराना, होना')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "संधि, अनुबंध, क़रार, और करार के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/meaning-of-sandhi",
+      "source_type": "Monolingual/bilingual Hindi dictionary (Beta)",
+      "claim_supported": "Verifies gender, origin, and semantic boundaries of competing alternatives 'संधि' (f.), 'अनुबंध' (m.), and 'क़रार' (m.) vs. riverbank homograph 'करार'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "accord meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord/accord-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies IPA ('əkɔrd'), inflections, and documents editorial noise (duplicate 'pact, pact' and over-narrow S1 mapping to 'अनुबंध')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford English Dictionary, Merriam-Webster, Collins English Dictionary & Etymonline",
+      "title": "accord (noun): definitions, syntax, IPA, and etymology",
+      "url": "https://www.oed.com/dictionary/accord_n",
+      "source_type": "Authoritative English reference dictionaries",
+      "claim_supported": "Verifies countable S1 pact definition, earliest noun dating (c. 1275), Old French/Vulgar Latin etymology, and UK/US pronunciations",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect the English–Hindi print editions of CSTT's Glossary of Political Science and Glossary of Administrative Terms (notebook scans cover only pp. 2–3 up to 'accident insurance')",
+    "Academic corpus frequency: measure Hindi parallel-corpus preference between 'समझौता' and 'संधि' for international climate and transboundary water accords",
+    "Expert review by a Hindi political-science linguist and diplomatic translator"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
