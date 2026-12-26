@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S4",
+  "english_term": "accord",
+  "discipline": [
+    "Law",
+    "Commercial Law"
+  ],
+  "subdiscipline": [
+    "Contract Law",
+    "Debt Discharge and Settlement",
+    "Commercial Arbitration",
+    "Insurance Claims Law"
+  ],
+  "definition_english": "A bilateral legal agreement whereby a creditor or promisee consents to accept a substituted—typically lesser or altered—performance whose execution fully discharges an existing contractual debt or disputed claim, commonly paired in the doctrine of 'accord and satisfaction' (embodied in Section 63 of the Indian Contract Act, 1872).",
+  "definition_hindi": "संविदा एवं वाणिज्य विधि के अंतर्गत ऐसा द्विपक्षीय विधिक क़रार, जिसमें लेनदार या वचनग्रहीता किसी विद्यमान संविदात्मक ऋण या विवादित दावे के पूर्ण उन्मोचन के लिए उसके स्थान पर कोई परिवर्तित अथवा न्यून प्रतिस्थापित पालन स्वीकार करने पर सहमत होता है, जो सामान्यतः 'समझौता और तुष्टि' (भारतीय संविदा अधिनियम, 1872 की धारा 63 से संबद्ध) सिद्धांत के रूप में प्रयुक्त होता है।",
+  "preferred_hindi_equivalent": "समझौता",
+  "alternative_hindi_equivalents": [
+    "समझौता और तुष्टि",
+    "समझौता और संतुष्टि",
+    "एवज़ी राज़ीनामा"
+  ],
+  "english_lexical_cluster": [
+    "accord and satisfaction",
+    "executory accord",
+    "substituted contract",
+    "composition",
+    "novation",
+    "compromise"
+  ],
+  "hindi_lexical_cluster": [
+    "समझौता",
+    "समझौता और तुष्टि",
+    "समझौता और संतुष्टि",
+    "एवज़ी राज़ीनामा",
+    "परितोषण",
+    "नवीयन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord (executory accord)",
+      "hindi_equivalent": "समझौता",
+      "transliteration": "samjhautā",
+      "relationship": "Preferred (statutory and doctrinal core equivalent for the agreement component)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Legislative Department Legal Glossary / Vidhi Shabdavali (8th ed., 2026, within 'समझौता और तुष्टि'), Income Tax India Hindi Section 63 ICA (Illustration ड़), and Hindwi/Hindi Shabdsagar"
+    },
+    {
+      "english_term": "accord and satisfaction",
+      "hindi_equivalent": "समझौता और तुष्टि",
+      "transliteration": "samjhautā aur tuṣṭi",
+      "relationship": "Primary codified statutory compound (Vidhi Shabdavali first choice)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Legislative Department Legal Glossary / Vidhi Shabdavali (8th ed., 2026, p. 8), Hindi Wiktionary Vidhik Shabdavali, Shabdkosh, and Section 63 ICA Illustration (ख) ('ऋण की तुष्टि')"
+    },
+    {
+      "english_term": "accord and satisfaction",
+      "hindi_equivalent": "समझौता और संतुष्टि",
+      "transliteration": "samjhautā aur santuṣṭi",
+      "relationship": "Official statutory co-variant (Vidhi Shabdavali second choice)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Legislative Department Legal Glossary / Vidhi Shabdavali (8th ed., 2026, p. 8) and Section 63 ICA Illustrations (ग) and (घ) ('दावे की संतुष्टि')"
+    },
+    {
+      "english_term": "accord and satisfaction",
+      "hindi_equivalent": "एवज़ी राज़ीनामा",
+      "transliteration": "evazī rāzīnāmā",
+      "relationship": "Dictionary / traditional Perso-Arabic court-register alternative",
+      "semantic_accuracy": "Moderate-to-High (highlights substituted consideration 'evazī' plus settlement deed 'rāzīnāmā'; lower fit in modern Sanskritized statutory drafting)",
+      "usage_status": "Verified live in Shabdkosh (under 'accord and satisfaction' and 'एवज़ी') and Hindwi Dictionary Beta (masculine Perso-Arabic 'राज़ीनामा')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समझौता और तुष्टि",
+      "term_b": "समझौता और संतुष्टि",
+      "difference": "Both are officially codified in the Legislative Department's Legal Glossary (8th ed., 2026, p. 8), which lists 'समझौता और तुष्टि' first; in the Hindi text of Section 63 of the Indian Contract Act, 'तुष्टि' appears in Illustration (ख) and 'संतुष्टि' in Illustrations (ग) and (घ), while the operative clause uses masculine 'परितोषण' for 'satisfaction'."
+    },
+    {
+      "term_a": "समझौता और तुष्टि",
+      "term_b": "एवज़ी राज़ीनामा",
+      "difference": "'समझौता और तुष्टि' is the standard statutory and judicial drafting term prescribed by Vidhi Shabdavali, whereas 'एवज़ी राज़ीनामा' (attested in Shabdkosh) belongs to traditional Perso-Arabic civil-court parlance emphasizing substituted consideration ('एवज़ी') and a compromise deed ('राज़ीनामा')."
+    },
+    {
+      "term_a": "समझौता और तुष्टि",
+      "term_b": "सहमति और संतुष्टि (non-standard blog gloss)",
+      "difference": "Informal Hindi legal blogs (such as Hindi iPleaders) occasionally substitute 'सहमति और संतुष्टि' (alongside promisor/promisee role inversions), which weakens the binding contractual-settlement force of statutory 'समझौता और तुष्टि' and should be avoided in formal legal translation."
+    },
+    {
+      "term_a": "निष्पाद्य समझौता (executory accord, s. 63)",
+      "term_b": "नवीयन (novation, s. 62)",
+      "difference": "An executory accord ('निष्पाद्य समझौता') merely suspends the prior contractual obligation and discharges it only upon execution of the substituted performance ('तुष्टि / satisfaction'), whereas novation ('नवीयन', Section 62 ICA) immediately extinguishes the original contract upon formation of the new contract."
+    },
+    {
+      "term_a": "समझौता (HAT-036-S4: Contract Law)",
+      "term_b": "समझौता / संधि (HAT-036-S1: Diplomacy & Politics)",
+      "difference": "S4 'accord' is a private-law debt-discharge instrument operating between debtor and creditor/promisee (often paired with 'तुष्टि' as an affirmative defense in litigation or arbitration), whereas S1 denotes a public political or diplomatic settlement between states or political movements (where 'संधि' is a sovereign-treaty neighbor completely inapplicable to S4)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Develops from the general late 13th-century Middle English noun 'accord' (< Old French 'acorde, acort', back-formed from 'acorder' < Vulgar Latin '*accordāre', 'to bring heart to heart', from Latin 'ad-' + 'cor, cordis', PIE '*kerd-'). In common-law pleading and modern contract law, S4 specializes as a countable technical noun—often termed an 'executory accord'—naming the first step of the two-stage doctrine 'accord and satisfaction' (the agreement on substituted performance, followed by 'satisfaction', its execution). Merriam-Webster and Cornell LII Wex contrast it sharply with 'novation' and 'substituted contract'.",
+    "hindi": "The statutory compound 'समझौता और तुष्टि' pairs native Hindi masculine noun 'समझौता' (samjhautā, derived from 'समझाना' per Hindi Shabdsagar Vol. 10, p. 142; ākārānta पुल्लिंग) with Sanskrit Tatsama feminine noun 'तुष्टि' (tuṣṭi, √तुष् + क्तिन्, ikārānta स्त्रीलिंग, verified on Hindwi) or its prefixed synonym 'संतुष्टि' (सन्- + तुष्टि, स्त्रीलिंग). Because the final coordinated head 'तुष्टि / संतुष्टि' is feminine, Shabdkosh tags the compound feminine ('स्त्री∘'), though in postpositional oblique frames it behaves as an invariant doctrinal unit ('समझौता और तुष्टि के अंतर्गत / द्वारा', or inflected 'समझौते और तुष्टि' in informal commentary). The operative clause of Section 63 ICA additionally employs Sanskrit Tatsama masculine noun 'परितोषण' (परि- + √तुष् + ल्युट्, पुल्लिंग per Hindwi), while traditional court usage employs Perso-Arabic masculine compound 'एवज़ी राज़ीनामा' (Arabic 'एवज़' + '-ई' + Arabic/Persian 'राज़ीनामा', पुल्लिंग per Hindwi, using precomposed NFC 'ज़')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Legislative Department Legal Glossary (2026), Income Tax India Hindi ICA s. 63, Supreme Court of India (2024 INSC 532), Shabdkosh, Hindwi, Cornell LII Wex, and Merriam-Webster for S4",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable (standalone 'an accord / executory accord'); uncountable/technical in bare doctrinal phrase 'accord and satisfaction'",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [
+        "accord (singular)",
+        "accords (plural)"
+      ],
+      "syntactic_patterns": [
+        "accord and satisfaction (bare doctrinal NP or 'an accord and satisfaction')",
+        "an executory accord",
+        "plead / establish / discharge by accord and satisfaction",
+        "breach / perform / honor the accord"
+      ],
+      "register": "Technical legal, statutory, judicial, and commercial-arbitration register"
+    },
+    "hindi": {
+      "lemma": "समझौता (compound: समझौता और तुष्टि)",
+      "part_of_speech": [
+        "संज्ञा",
+        "संज्ञा पदबंध"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (समझौता); तकनीकी विधिक संज्ञा पदबंध (समझौता और तुष्टि)",
+      "lexical_stratum": "Hybrid: native Hindi 'समझौता' + Sanskrit Tatsama 'तुष्टि / संतुष्टि' (alternative 'एवज़ी राज़ीनामा' is Perso-Arabic)",
+      "gender": "पुल्लिंग ('समझौता'); coordinated compound 'समझौता और तुष्टि' tagged स्त्रीलिंग in Shabdkosh via final feminine noun 'तुष्टि'",
+      "stem_class": "आकारान्त पुल्लिंग ('समझौता'); इकारान्त स्त्रीलिंग ('तुष्टि / संतुष्टि')",
+      "inflectional_paradigm": {
+        "direct_singular": "समझौता (compound: समझौता और तुष्टि)",
+        "oblique_singular": "समझौते (compound typically invariant: समझौता और तुष्टि + postposition)",
+        "direct_plural": "समझौते",
+        "oblique_plural": "समझौतों"
+      },
+      "postpositions": [
+        "के अंतर्गत",
+        "द्वारा",
+        "के माध्यम से",
+        "का",
+        "के",
+        "की",
+        "पर",
+        "के रूप में"
+      ],
+      "typical_collocations": [
+        "समझौता और तुष्टि का सिद्धांत / बचाव",
+        "समझौता और तुष्टि द्वारा संविदा का उन्मोचन",
+        "निष्पाद्य समझौता (executory accord)",
+        "ऋण की तुष्टि / दावे की संतुष्टि के रूप में",
+        "प्रतिस्थापित दायित्व का पालन"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S4 isolates the specialized contract-law doctrine wherein a creditor or promisee agrees to accept substituted performance ('accord' / 'समझौता') whose completion ('satisfaction' / 'तुष्टि') extinguishes a pre-existing debt or disputed claim, linked by the Supreme Court of India (2024 INSC 532, 2025 INSC 630) to Section 63 of the Indian Contract Act, 1872. In bilingual legal WSD, translators must maintain three critical boundaries: (1) distinguish S4 private debt discharge ('समझौता' / 'समझौता और तुष्टि') from S1 diplomatic pacts/treaties ('संधि') and S2 abstract harmony ('सामंजस्य'); (2) distinguish an executory accord ('निष्पाद्य समझौता', s. 63) from immediate novation ('नवीयन', s. 62); and (3) avoid promisor/promisee role inversions found in corrupted online Hindi legal texts (such as Income Tax India's heading rendering 'Promisee' as 'वादा करने वाला व्यक्ति' and informal blog posts rendering 'accord and satisfaction' as 'सहमति और संतुष्टि').",
+  "existing_usage": [
+    {
+      "term": "समझौता और तुष्टि ; समझौता और संतुष्टि",
+      "publication": "विधि शब्दावली (Legal Glossary, 8th ed., 2026, p. 8)",
+      "author": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Law / Contract Law",
+      "context": "Codifies 'accord and satisfaction : mutual agreement and fulfilment of obligation' as 'समझौता और तुष्टि ; समझौता और संतुष्टि'",
+      "usage_type": "Official statutory glossary",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "term": "accord and satisfaction (doctrinal link to Section 63 ICA)",
+      "publication": "Supreme Court of India Judgments — 2024 INSC 532 (18 Jul 2024, para 42) & 2025 INSC 630 (6 May 2025)",
+      "author": "Supreme Court of India",
+      "discipline": "Contract Law / Commercial Arbitration",
+      "context": "Holds that 'The concept of discharge of a contract by \"accord and satisfaction\" is embodied in Section 63 of the Indian Contract Act, 1872' and analyzes whether arbitration clauses survive discharge",
+      "usage_type": "Supreme Court judicial precedent (English)",
+      "url": "https://api.sci.gov.in/supremecourt/2024/6361/6361_2024_1_1501_53650_Judgement_18-Jul-2024.pdf"
+    },
+    {
+      "term": "परितोषण / तुष्टि / संतुष्टि / समझौता",
+      "publication": "भारतीय संविदा अधिनियम, 1872 — धारा 63 (Hindi Statutory Text)",
+      "author": "Income Tax Department, Government of India",
+      "discipline": "Contract Law",
+      "context": "Attests 'परितोषण' in operative s. 63, 'सम्पूर्ण ऋण की तुष्टि के रूप में' (Ill. ख), 'दावे की संतुष्टि के लिए' (Ill. ग, घ), and 'समझौता करता है' (Ill. ड़); notes editorial heading error ('वादा करने वाला व्यक्ति' for Promisee) and '[संविधान]' for composition",
+      "usage_type": "Government-hosted statutory Hindi text (with editorial flaws noted)",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-63-108"
+    },
+    {
+      "term": "समझौता और तुष्टि ; एवज़ी राज़ीनामा",
+      "publication": "Shabdkosh — accord and satisfaction",
+      "author": "Shabdkosh",
+      "discipline": "Lexicography / Legal Terminology",
+      "context": "Lists 'समझौता और तुष्टि (fem)' and 'एवज़ी राज़ीनामा' with a standalone contract-law example ('If the creditor breaches the accord...')",
+      "usage_type": "Bilingual online dictionary",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord%20and%20satisfaction/accord%20and%20satisfaction-meaning-in-hindi"
+    },
+    {
+      "term": "समझौते और संतुष्टि (informal secondary legal blog)",
+      "publication": "संविदा और समझौते का सिद्धांत & संविदा का परिहार करना",
+      "author": "Hindi iPleaders",
+      "discipline": "Legal Education (Informal Web Blog)",
+      "context": "Discusses the contract-law doctrine informally as 'समझौते और संतुष्टि' (and elsewhere 'सहमति और संतुष्टि'), illustrating non-standardized web prose and promisor/promisee terminology slippage",
+      "usage_type": "Secondary informal legal commentary (flagged for editorial caution)",
+      "url": "https://hindi.ipleaders.in/2024/02/15/theory-of-contracts-and-agreements/"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "title": "विधि शब्दावली (Legal Glossary, 8th ed., 2026, p. 8)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Authoritatively verifies 'accord and satisfaction' -> 'समझौता और तुष्टि ; समझौता और संतुष्टि'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Commerce Glossary (commerce-glossary.pdf)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Confirms 'accord and satisfaction' is an official CSTT Commerce Glossary headword while documenting illegible/garbled Hindi font encoding in the online PDF and absence of indexed hits on shabd.education.gov.in",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "Judgment 2024 INSC 532 (18 July 2024, para 42) & 2025 INSC 630 (6 May 2025)",
+      "url": "https://api.sci.gov.in/supremecourt/2024/6361/6361_2024_1_1501_53650_Judgement_18-Jul-2024.pdf",
+      "source_type": "Supreme Court judicial precedent",
+      "claim_supported": "Directly links common-law 'accord and satisfaction' to Section 63 of the Indian Contract Act, 1872 and documents its commercial-arbitration and discharge-voucher contexts",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Income Tax Department, Government of India",
+      "title": "भारतीय संविदा अधिनियम, 1872 — धारा 63",
+      "url": "https://www.incometaxindia.gov.in/hi/w/section-63-108",
+      "source_type": "Government-hosted statutory Hindi text",
+      "claim_supported": "Verifies statutory Hindi 'परितोषण', 'तुष्टि', 'संतुष्टि', and 'समझौता' under Section 63 while documenting editorial corruption in the heading and Illustration (ड़)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "accord and satisfaction meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord%20and%20satisfaction/accord%20and%20satisfaction-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies 'समझौता और तुष्टि (fem)', 'एवज़ी राज़ीनामा', and standalone contract-law usage of 'accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "तुष्टि, संतुष्टि, परितोषण, और राज़ीनामा के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/meaning-of-tushti",
+      "source_type": "Monolingual/bilingual Hindi dictionary (Beta)",
+      "claim_supported": "Verifies grammatical gender, origin, and legal semantics of 'तुष्टि' (f.), 'संतुष्टि' (f.), 'परितोषण' (m.), and Perso-Arabic 'राज़ीनामा' (m.)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legal Information Institute (Cornell Law School — Wex)",
+      "title": "accord & accord and satisfaction (Legal Encyclopedia)",
+      "url": "https://www.law.cornell.edu/wex/accord",
+      "source_type": "Academic legal reference",
+      "claim_supported": "Verifies two-stage doctrinal separation between 'accord' (agreement on substituted obligation) and 'satisfaction' (performance) and affirmative-defense status",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "ACCORD — Legal Definition (updated Dec 23, 2026)",
+      "url": "https://www.merriam-webster.com/dictionary/accord",
+      "source_type": "Authoritative English & legal dictionary",
+      "claim_supported": "Verifies 'executory accord', 'accord and satisfaction', and doctrinal comparisons with 'composition', 'compromise', 'novation', and 'substituted contract'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi iPleaders",
+      "title": "संविदा और समझौते का सिद्धांत (2024) & संविदा का परिहार करना (2022)",
+      "url": "https://hindi.ipleaders.in/2024/02/15/theory-of-contracts-and-agreements/",
+      "source_type": "Secondary legal blog",
+      "claim_supported": "Documents informal non-standard web translations ('समझौते और संतुष्टि' / 'सहमति और संतुष्टि') and terminology slippage contrasted against statutory Vidhi Shabdavali usage",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: physically inspect CSTT's print Commerce Glossary (p. 18) and run an interactive query on shabd.education.gov.in to recover the illegible Hindi equivalent for 'accord and satisfaction'",
+    "Judicial Hindi corpus frequency: inspect official Hindi translations of Supreme Court and High Court contract-arbitration judgments (e-SCR Hindi) to measure whether courts prefer 'समझौता और तुष्टि', 'समझौता और संतुष्टि', or Section 63's 'परितोषण'",
+    "University Hindi law textbook verification (no indexed IGNOU eGyanKosh Hindi unit covering Section 63 ICA / 'accord and satisfaction' was found online)",
+    "Expert review by an Indian contract-law translator and Hindi legal lexicographer"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
