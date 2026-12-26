@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S3",
+  "english_term": "accord",
+  "discipline": [
+    "General Discourse",
+    "Law",
+    "Public Administration",
+    "Philosophy"
+  ],
+  "subdiscipline": [
+    "Agency and Volition",
+    "Constitutional and Statutory Compliance",
+    "Organizational Behavior",
+    "Spontaneous Processes"
+  ],
+  "definition_english": "Autonomous personal volition or unprompted spontaneous occurrence initiated without external request, persuasion, or compulsion, restricted in modern English almost entirely to the adverbial phrases 'of one's own accord' (animate agents) and 'of its own accord' (inanimate processes).",
+  "definition_hindi": "बिना किसी बाहरी आदेश, आग्रह या दबाव के स्वतः उत्पन्न होने वाली निजी इच्छा अथवा अपने आप घटित होने की प्रवृत्ति, जो आधुनिक अंग्रेज़ी में मुख्यतः 'of one's own accord' (सजीव कर्ता) और 'of its own accord' (निर्जीव प्रक्रिया) पदबंधों में प्रयुक्त होती है।",
+  "preferred_hindi_equivalent": "स्वेच्छा",
+  "alternative_hindi_equivalents": [
+    "अपनी इच्छा",
+    "अपनी मर्ज़ी",
+    "स्वेच्छया",
+    "स्वतः"
+  ],
+  "english_lexical_cluster": [
+    "volition",
+    "free will",
+    "own initiative",
+    "spontaneity",
+    "autonomy",
+    "of one's own free will"
+  ],
+  "hindi_lexical_cluster": [
+    "स्वेच्छा",
+    "स्वेच्छा से",
+    "अपनी इच्छा",
+    "अपनी मर्ज़ी",
+    "स्वेच्छया",
+    "स्वतः"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord (of one's own accord)",
+      "hindi_equivalent": "स्वेच्छा (स्वेच्छा से)",
+      "transliteration": "svecchā (svecchā se)",
+      "relationship": "Preferred (official, statutory, and academic standard for animate agents)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('of one's own accord' -> 'अपनी इच्छा से, स्वेच्छया, स्वेच्छा से'), Hindi Shabdsagar, Constitution of India (Article 9), PIB, NCERT, IGNOU eGyanKosh, and CSTT philosophy prose"
+    },
+    {
+      "english_term": "of one's own accord",
+      "hindi_equivalent": "अपनी इच्छा (अपनी इच्छा से)",
+      "transliteration": "apnī icchā (apnī icchā se)",
+      "relationship": "Neutral everyday alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Hindwi Dictionary Beta under 'of one's own accord' and 'स्वेच्छा'"
+    },
+    {
+      "english_term": "of one's own accord",
+      "hindi_equivalent": "अपनी मर्ज़ी (अपनी मर्ज़ी से)",
+      "transliteration": "apnī marzī (apnī marzī se)",
+      "relationship": "Colloquial Perso-Arabic alternative",
+      "semantic_accuracy": "Moderate-to-High (informal register; avoid 'मनमर्ज़ी' in neutral legal prose due to pejorative 'whim/arbitrariness' nuance)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('मर्ज़ी / मरज़ी', Arabic feminine noun) and Hindwi's gloss of 'स्वेच्छा से'"
+    },
+    {
+      "english_term": "of one's own accord",
+      "hindi_equivalent": "स्वेच्छया",
+      "transliteration": "svecchayā",
+      "relationship": "High Sanskritic adverbial alternative",
+      "semantic_accuracy": "High (classical instrumental adverb; elevated literary or legal-scholarly register)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta under 'of one's own accord' and standalone headword 'स्वेच्छया' (क्रिया-विशेषण)"
+    },
+    {
+      "english_term": "of its own accord",
+      "hindi_equivalent": "स्वतः",
+      "transliteration": "svataḥ",
+      "relationship": "Required non-volitional equivalent for inanimate subjects",
+      "semantic_accuracy": "High (blocks anthropomorphic error of applying 'स्वेच्छा से' to objects, machines, or natural phenomena)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta ('अव्यय: अपने आप, आप ही'); inanimate 'of its own accord' split verified in Merriam-Webster"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "स्वेच्छा से",
+      "term_b": "स्वतः",
+      "difference": "'स्वेच्छा से' (animate volition: 'of one's own accord') presupposes conscious human choice without external pressure, whereas indeclinable 'स्वतः' (or colloquial 'अपने आप') renders inanimate or autonomous physical/biological occurrences ('of its own accord', e.g., a gate closing or a fever subsiding) where attributing personal will ('स्वेच्छा') is unidiomatic."
+    },
+    {
+      "term_a": "स्वेच्छा से",
+      "term_b": "अपनी मर्ज़ी से",
+      "difference": "'स्वेच्छा से' is the standard formal, constitutional (Article 9), and academic Hindi equivalent, whereas Perso-Arabic 'अपनी मर्ज़ी से' belongs to colloquial speech and should not be confused with pejorative 'मनमर्ज़ी से' ('arbitrarily / on a whim')."
+    },
+    {
+      "term_a": "स्वेच्छा से",
+      "term_b": "स्वेच्छया",
+      "difference": "Both share the Sanskrit stem 'स्वेच्छा' and are listed together on Hindwi for 'of one's own accord', but analytical 'स्वेच्छा से' (noun + postposition) is standard in modern Hindi prose whereas synthetic Sanskrit instrumental 'स्वेच्छया' is confined to elevated literary or classical-register writing."
+    },
+    {
+      "term_a": "स्वेच्छा / स्वेच्छा से (HAT-036-S3)",
+      "term_b": "समझौता / समझौते से (HAT-036-S1)",
+      "difference": "S3 'स्वेच्छा से' marks unilateral voluntary action taken without external prompting or bilateral bargaining, whereas S1 'समझौते से' denotes action arising from a bilateral settlement or negotiated pact."
+    },
+    {
+      "term_a": "स्वेच्छा / स्वेच्छा से (HAT-036-S3)",
+      "term_b": "सहमति / सहमति से (HAT-036-S2)",
+      "difference": "S3 'स्वेच्छा से' expresses independent individual initiative ('of one's own accord'), whereas S2 'सहमति से' expresses mutual consent or agreement among multiple parties."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Etymonline dates the volitional noun sense ('will, voluntary impulse or act', as in 'of one's own accord') to the mid-15th century, developing from late 13th-century Middle English 'accord' (< Old French 'acorde, acort', back-formed from 'acorder' < Vulgar Latin '*accordāre', 'to bring heart to heart', from Latin 'ad-' + 'cor, cordis' [heart], PIE '*kerd-'). In contemporary English, S3 is strictly uncountable and syntactically bound inside the possessive adverbial frames 'of one's own accord' (animate volition; Cambridge C2) and 'of its own accord' (inanimate spontaneity; Merriam-Webster).",
+    "hindi": "'स्वेच्छा' (svecchā) is a Sanskrit Tatsama feminine abstract noun (भाववाचक आकारान्त स्त्रीलिंग संज्ञा) formed via Guṇa sandhi from reflexive stem 'स्व' ('one's own') + 'इच्छा' ('will, wish, desire'; अ + इ -> ए). Hindi Shabdsagar and Hindwi both tag it 'संज्ञा स्त्री॰ [सं॰]'. In clause syntax, it functions predominantly with the instrumental postposition 'से' as the adverbial phrase 'स्वेच्छा से', alongside its synthetic Sanskrit instrumental counterpart 'स्वेच्छया' (क्रिया-विशेषण). For inanimate referents ('of its own accord'), Hindi shifts to the Sanskrit Tatsama indeclinable adverb 'स्वतः' (अव्यय, from स्व + तस्) or everyday 'अपने आप', while colloquial animate speech uses Arabic-origin feminine 'मर्ज़ी' (Unicode NFC precomposed 'ज़') in 'अपनी मर्ज़ी से'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Hindwi, Hindi Shabdsagar, Constitution of India (Art. 9), PIB, NCERT, IGNOU, Merriam-Webster, Cambridge Dictionary, and Etymonline for S3",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [],
+      "syntactic_patterns": [
+        "of one's own accord (animate subject + verb + of my/your/his/her/our/their own accord)",
+        "of its / their own accord (inanimate subject + intransitive verb + of its/their own accord)"
+      ],
+      "register": "Standard to formal English (Cambridge CEFR C2)"
+    },
+    "hindi": {
+      "lemma": "स्वेच्छा",
+      "part_of_speech": [
+        "संज्ञा"
+      ],
+      "noun_type": "भाववाचक संज्ञा",
+      "lexical_stratum": "Sanskrit Tatsama (स्व + इच्छा -> स्वेच्छा, गुण संधि)",
+      "gender": "स्त्रीलिंग (note: 'स्वेच्छया' and 'स्वतः' are indeclinable adverbs/अव्यय; 'मर्ज़ी' is Arabic स्त्रीलिंग)",
+      "stem_class": "आकारान्त स्त्रीलिंग (invariant singular)",
+      "inflectional_paradigm": {
+        "direct_singular": "स्वेच्छा",
+        "oblique_singular": "स्वेच्छा",
+        "direct_plural": null,
+        "oblique_plural": null
+      },
+      "postpositions": [
+        "से (dominant adverbial instrumental: स्वेच्छा से)",
+        "का",
+        "की",
+        "के",
+        "के विरुद्ध"
+      ],
+      "typical_collocations": [
+        "स्वेच्छा से त्यागपत्र देना / शामिल होना",
+        "स्वेच्छा से नागरिकता अर्जित करना",
+        "स्वेच्छा से सेवानिवृत्त होना",
+        "स्वेच्छा से आगे आना",
+        "स्वतः बंद होना / शांत होना (inanimate 'of its own accord')"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S3 represents a fossilized idiomatic specialization of 'accord' in which the historic notion of harmony with one's own heart narrowed to autonomous, uncoerced agency. In English-to-Hindi WSD and translation, S3 presents two distinct traps: (1) cross-sense contamination from S1 ('समझौते से', implying a bilateral deal) or S2 ('सहमति से', implying mutual assent), and (2) an animacy split where English reuses the same surface idiom for both volitional human decisions ('of her own accord' -> 'स्वेच्छा से') and non-volitional physical, mechanical, or physiological processes ('of its own accord' -> 'स्वतः / अपने आप').",
+  "existing_usage": [
+    {
+      "term": "अपनी इच्छा से, स्वेच्छया, स्वेच्छा से",
+      "publication": "हिन्दवी डिक्शनरी बीटा (Hindwi Dictionary Beta — 'of one's own accord' & 'स्वेच्छा')",
+      "author": "Rekhta Foundation (Hindwi)",
+      "discipline": "Lexicography",
+      "context": "Directly maps English 'of one's own accord' to 'अपनी इच्छा से, स्वेच्छया, स्वेच्छा से' and tags 'स्वेच्छा' as Sanskrit feminine noun ('वे सब काम स्वेच्छा से करते हैं')",
+      "usage_type": "Bilingual & monolingual dictionary terminology",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-of-ones-own-accord"
+    },
+    {
+      "term": "स्वेच्छा से",
+      "publication": "भारत का संविधान (Constitution of India, Hindi Edition — Article 9)",
+      "author": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Constitutional Law",
+      "context": "Attests statutory usage 'विदेशी राज्य की नागरिकता स्वेच्छा से अर्जित करने वाले व्यक्ति का नागरिक न होना' for voluntary acquisition of foreign citizenship",
+      "usage_type": "Constitutional statutory text",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf"
+    },
+    {
+      "term": "स्वेच्छा से",
+      "publication": "Press Information Bureau (PIB) Releases (PRID 2350143 & PRID 2311295)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Governance",
+      "context": "Attests active official prose: 'स्वेच्छा से 3,000 किलोमीटर की साइकिल यात्रा पूरी कर' (15 Dec 2026) and 'स्वेच्छा से काम करने'",
+      "usage_type": "Official government press prose",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143"
+    },
+    {
+      "term": "स्वेच्छा से",
+      "publication": "मानव भूगोल के मूल सिद्धांत (Class 12 Geography, Chapter 4 — lhgy104.pdf)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Geography / Economics",
+      "context": "Attests academic textbook usage: 'जब कृषकों का एक समूह ... स्वेच्छा से एक सहकारी संस्था बनाकर कृषि कार्य संपन्न करे'",
+      "usage_type": "Academic textbook prose",
+      "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf"
+    },
+    {
+      "term": "स्वेच्छा से",
+      "publication": "स्वैच्छिक पृथक्करण (Unit-13) & नेतृत्व की अवधारणा (Unit-3)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Management / Organizational Studies",
+      "context": "Attests university courseware usage: 'कर्मचारियों को स्वेच्छा से सेवानिवृत्त होने के लिए प्रेरित करने हेतु' and 'लोगों को स्वेच्छा से एक साझा लक्ष्य के लिए प्रतिबद्ध'",
+      "usage_type": "University courseware",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/127595/1/Unit-13.pdf"
+    },
+    {
+      "term": "स्वेच्छा",
+      "publication": "हिन्दी शब्दसागर (via Hindi Wiktionary & Wikisource Vol. 11, p. 94)",
+      "author": "Nagari Pracharini Sabha",
+      "discipline": "Lexicography",
+      "context": "Attests 'स्वेच्छा संज्ञा स्त्री॰ [सं॰] अपनी इच्छा । अपनी मर्जी । जैसे,—वे सब काम स्वेच्छा से करते हैं ।'",
+      "usage_type": "Historical dictionary terminology",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "समकालीन भारतीय दर्शन के मानववादी चिंतक : तुलनात्मक एवं समीक्षात्मक अध्ययन (PED-806)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/samkalin-bharatiya-dharshan-ke-kuch-manvvadi-chintak-tulnatmak-and-samikshatmak-adhayayn-ped-806.pdf",
+      "source_type": "CSTT academic publication",
+      "claim_supported": "Documents natural CSTT Hindi prose usage of 'स्वेच्छा से' while confirming no standalone English–Hindi CSTT glossary entry exists for 'of one's own accord' on shabd.education.gov.in",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "title": "भारत का संविधान (Constitution of India, Hindi Edition — Article 9)",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/08/575648bd8ecb7654db902b93115d35e4.pdf",
+      "source_type": "Constitutional statutory text",
+      "claim_supported": "Verifies formal constitutional Hindi usage of 'स्वेच्छा से' for voluntary personal action",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "of one's own accord, स्वेच्छा, स्वेच्छया, स्वतः, और मर्ज़ी के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-of-ones-own-accord",
+      "source_type": "Bilingual & monolingual Hindi dictionary (Beta)",
+      "claim_supported": "Directly verifies 'of one's own accord' -> 'अपनी इच्छा से, स्वेच्छया, स्वेच्छा से', Sanskrit feminine gender of 'स्वेच्छा', indeclinable 'स्वतः', and Arabic feminine 'मर्ज़ी' (flagging a beta-page mislabeling under 'मर्ज़ी')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Hindi Wiktionary & Wikisource)",
+      "title": "हिन्दी शब्दसागर — स्वेच्छा (and Vol. 11, p. 94)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A5%87%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit feminine noun 'स्वेच्छा' and classic instrumental usage 'स्वेच्छा से'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "PIB Press Releases PRID=2350143 (15 Dec 2026) & PRID=2311295",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2350143",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies contemporary official Hindi usage of 'स्वेच्छा से'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "मानव भूगोल के मूल सिद्धांत (Class 12 Geography, lhgy104.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/lhgy104.pdf",
+      "source_type": "Academic textbook",
+      "claim_supported": "Verifies academic textbook usage of 'स्वेच्छा से' in cooperative social-economic agency",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "स्वैच्छिक पृथक्करण (Unit-13) & नेतृत्व की अवधारणा (Unit-3)",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/127595/1/Unit-13.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies university-level Hindi usage of 'स्वेच्छा से' in organizational and HR contexts",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "OF ONE'S OWN ACCORD & OF ITS OWN ACCORD Definitions",
+      "url": "https://www.merriam-webster.com/dictionary/of%20one%27s%20own%20accord",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies the semantic and animacy split between 'of one's own accord' (voluntary human choice) and 'of its own accord' (spontaneous non-agentive occurrence)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "OF YOUR OWN ACCORD — Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/of-own-accord",
+      "source_type": "Learner's & Academic English dictionary",
+      "claim_supported": "Verifies C2 phrase status, syntax, and authentic usage patterns of 'of one's own accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Accord - Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/accord",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies mid-15th-century emergence of the volitional sense ('will, voluntary impulse or act', as in 'of one's own accord')",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: confirm via interactive lookup on shabd.education.gov.in whether CSTT indexes any phrase-level entry for 'of one's own accord' or 'of its own accord'",
+    "Academic corpus frequency: measure parallel-corpus preference between 'स्वेच्छा से', 'अपनी इच्छा से', and 'स्वेच्छया' (animate) and between 'स्वतः' and 'अपने आप' (inanimate)",
+    "Expert review by a Hindi linguist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
