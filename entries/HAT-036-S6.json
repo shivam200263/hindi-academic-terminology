@@ -1,0 +1,347 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-036",
+  "sense_id": "HAT-036-S6",
+  "english_term": "accord",
+  "discipline": [
+    "Law",
+    "Logic and Epistemology",
+    "Natural and Social Sciences",
+    "Public Policy"
+  ],
+  "subdiscipline": [
+    "Evidentiary Analysis",
+    "Statutory Compliance",
+    "Scientific Modeling",
+    "Policy Alignment"
+  ],
+  "definition_english": "To agree, tally, or stand in logical, factual, or legal consistency with another statement, principle, dataset, or rule (normally intransitive with 'with'; in rarer or archaic transitive usage, to bring differing elements into harmony or reconcile disputants).",
+  "definition_hindi": "किसी अन्य कथन, तथ्य, सिद्धांत, आँकड़े या विधिक नियम के साथ तार्किक, तथ्यात्मक अथवा विधिक संगति या एकरूपता रखना (सामान्यतः 'with' के साथ अकर्मक; विरल या प्राचीन सकर्मक प्रयोग में भिन्न तत्वों में सामंजस्य बैठाना या सुलह कराना)।",
+  "preferred_hindi_equivalent": "अनुरूप होना",
+  "alternative_hindi_equivalents": [
+    "मेल खाना",
+    "संगति बैठना",
+    "सहमत होना",
+    "सामंजस्य बनाना"
+  ],
+  "english_lexical_cluster": [
+    "agree with",
+    "correspond with",
+    "conform to",
+    "tally with",
+    "harmonize with",
+    "reconcile"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुरूप होना",
+    "मेल खाना",
+    "संगति बैठना",
+    "सहमत होना",
+    "सामंजस्य बनाना",
+    "मिलान करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "accord (with)",
+      "hindi_equivalent": "अनुरूप होना",
+      "transliteration": "anurūp honā",
+      "relationship": "Preferred (official administrative, statutory, and academic standard for normative and analytical correspondence)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Rajbhasha Sansadiya Karya Shabdavali, CWC Saral Prashasanik Shabdavali, PIB press releases, NCERT Chemistry, IGNOU eGyanKosh, Hindwi, and Hindi Shabdsagar (Vol. 1, p. 279)"
+    },
+    {
+      "english_term": "accord (with)",
+      "hindi_equivalent": "मेल खाना",
+      "transliteration": "mel khānā",
+      "relationship": "Primary co-equivalent (empirical tallying, evidentiary match, and data correspondence)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Rajbhasha Sansadiya Karya Shabdavali, Hindwi, NCERT Chemistry, and IGNOU eGyanKosh (Economics, Ethics, and Sociology units)"
+    },
+    {
+      "english_term": "accord (with)",
+      "hindi_equivalent": "संगति बैठना",
+      "transliteration": "saṅgati baiṭhnā",
+      "relationship": "Textual/logical coherence alternative (alongside 'संगति मिलना / रखना')",
+      "semantic_accuracy": "High (specialized for consistency between prior and subsequent statements or clauses)",
+      "usage_status": "Verified live in Hindwi Dictionary Beta under 'संगति' ('पहले लिखी या कही हुई बात के साथ बाद में लिखी या कही हुई बात का मेल, क्रि॰ प्र॰ —बैठना, —मिलना')"
+    },
+    {
+      "english_term": "accord (with)",
+      "hindi_equivalent": "सहमत होना",
+      "transliteration": "sahamat honā",
+      "relationship": "Agentive/opinion agreement alternative",
+      "semantic_accuracy": "Moderate (best restricted to human speakers or views agreeing; unidiomatic for inanimate measurements or statutory rules)",
+      "usage_status": "Verified live in Shabdkosh ('accord' verb glosses) and standard Hindi discourse"
+    },
+    {
+      "english_term": "accord (transitive / archaic)",
+      "hindi_equivalent": "सामंजस्य बनाना",
+      "transliteration": "sāmañjasya banānā",
+      "relationship": "Transitive reconciliation equivalent (alongside 'मेल बैठाना / मेल करना')",
+      "semantic_accuracy": "High (covers formal/archaic transitive 'accord' = 'to bring into harmony or reconcile')",
+      "usage_status": "Verified live in Hindwi ('कामों, बातों आदि में उपयुक्त और ठीक संयोग या मेल करना') matching Collins American/archaic transitive definitions"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अनुरूप होना",
+      "term_b": "मेल खाना",
+      "difference": "'अनुरूप होना' (governing genitive oblique 'के') is formal, normative, and structural—ideal for laws, policies, frameworks, and theoretical expectations ('नीति के अनुरूप है', 'प्रावधानों के अनुरूप है')—whereas 'मेल खाना' (governing ablative 'से') is idiomatic and empirical, ideal for testimony, audit figures, measurements, and datasets tallying with records ('अभिलेखों से मेल खाती है', 'आँकड़ों से मेल खाता है')."
+    },
+    {
+      "term_a": "अनुरूप होना",
+      "term_b": "संगति बैठना",
+      "difference": "'अनुरूप होना' expresses directional conformity of one item to a governing standard or model, whereas 'संगति बैठना' (Hindwi: textual consistency between earlier and later statements) emphasizes internal logical coherence across statements or narrative accounts."
+    },
+    {
+      "term_a": "अनुरूप होना / मेल खाना (intransitive S6)",
+      "term_b": "सामंजस्य बनाना (transitive S6)",
+      "difference": "Modern English S6 is overwhelmingly intransitive ('X accords with Y' -> 'X, Y के अनुरूप है / से मेल खाता है'), whereas rarer or archaic transitive S6 ('to accord differing claims') requires a causative/transitive Hindi verb such as 'सामंजस्य बनाना' or 'मेल बैठाना'."
+    },
+    {
+      "term_a": "अनुरूप होना / मेल खाना (HAT-036-S6: Intransitive Verb)",
+      "term_b": "प्रदान करना / देना (HAT-036-S5: Transitive Verb)",
+      "difference": "S6 is a stative/relational intransitive predicate asserting consistency between two propositions, norms, or datasets, whereas S5 is an action transitive/ditransitive verb conferring approval, rights, sanction, or status onto a recipient ('को')."
+    },
+    {
+      "term_a": "अनुरूप होना (HAT-036-S6: Verb)",
+      "term_b": "समझौता (HAT-036-S1: Noun)",
+      "difference": "S6 functions strictly as a verbal predicate ('के अनुरूप होना'), whereas S1 'समझौता' is a countable diplomatic/political pact noun; substituting 'समझौता' into a finite S6 verb slot produces a part-of-speech mismatch."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Directly inherits the earliest Middle English verbal layer (1100–50, 'ac(c)orden', late Old English 'acordan' < Old French 'acorder' < Vulgar Latin '*accordāre', 'to bring heart to heart', from Latin 'ad-' + 'cor, cordis' [heart], PIE '*kerd-'). Collins tags modern intransitive 'accord with' as '[formal]' ('VERB + with'), while preserving the older transitive reconciliation sense ('to make agree or harmonize; reconcile', marked archaic in several sub-senses). Inflects regularly ('accords, accorded, according').",
+    "hindi": "'अनुरूप होना' (anurūp honā) is an intransitive adjectival-copular predicate combining the invariant (अविकारी) Sanskrit Tatsama adjective 'अनुरूप' (prefix 'अनु-' ['following, according to'] + 'रूप' ['form, shape'], verified 'विशेषण [सं०]' in Hindi Shabdsagar Vol. 1, p. 279 and Hindwi) with copula 'होना'. Crucially, 'अनुरूप' never inflects for gender or number, and its complement obligatorily takes oblique masculine genitive 'के' regardless of the subject's gender or number ('प्रतिबद्धताएँ इसी ढाँचे के अनुरूप हैं', 'रिपोर्ट दिशानिर्देशों के अनुरूप है'); only 'होना' agrees with the subject. Co-equivalent 'मेल खाना' combines Sanskrit Tatsama masculine noun 'मेल' (verified 'संज्ञा, पुल्लिंग' on Hindwi) with verb 'खाना', governing ablative 'से' and agreeing in gender/number with the subject in imperfective/future tenses ('गवाही अभिलेखों से मेल खाती है', 'आँकड़े विवरणों से मेल खाते हैं'; never ergative 'ने' in this idiomatic intransitive frame)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via Rajbhasha, CWC, PIB, NCERT, IGNOU, Hindwi, Hindi Shabdsagar, Collins, Merriam-Webster, and Cambridge Dictionary for S6",
+    "english": {
+      "lemma": "accord",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "intransitive (chiefly with 'with'); rare/archaic transitive ('to reconcile/harmonize')",
+      "ipa_uk": "/əˈkɔːd/",
+      "ipa_us": "/əˈkɔrd/",
+      "inflections": [
+        "accords (3rd sg. present)",
+        "accorded (past / past participle)",
+        "according (present participle)"
+      ],
+      "syntactic_patterns": [
+        "NP + accord(s) with + NP (dominant modern frame)",
+        "NP + do(es)/did not accord with + NP",
+        "NP + accord(s) + NP (rare/archaic transitive reconciliation)"
+      ],
+      "register": "Formal analytical, legal, evidentiary, scientific, and policy prose (Collins: '[formal]')"
+    },
+    "hindi": {
+      "lemma": "अनुरूप होना",
+      "part_of_speech": [
+        "संयुक्त क्रिया"
+      ],
+      "transitivity": "अकर्मक (copular predicate; alternative 'मेल खाना' is also intransitive in this idiom; 'सामंजस्य बनाना' is transitive)",
+      "lexical_stratum": "Sanskrit Tatsama invariant adjective 'अनुरूप' (अनु- + रूप) + Tadbhava copula 'होना' (alternative 'मेल खाना': Tatsama 'मेल' + Tadbhava 'खाना')",
+      "agreement_rule": "'अनुरूप' is invariant (अविकारी) and requires oblique masculine 'के' on its complement; copula 'होना' agrees with the grammatical subject in gender and number. In 'मेल खाना', the complement takes 'से' and 'खाना' agrees with the subject ('मेल खाती है', 'मेल खाता है', 'मेल खाते हैं').",
+      "verb_forms": [
+        "के अनुरूप है",
+        "के अनुरूप हैं",
+        "के अनुरूप था",
+        "के अनुरूप थी",
+        "के अनुरूप होता है",
+        "के अनुरूप होते हैं",
+        "से मेल खाता है",
+        "से मेल खाती है",
+        "से मेल खाते हैं"
+      ],
+      "postpositions": [
+        "के (obligatory with 'अनुरूप होना')",
+        "से (obligatory with 'मेल खाना' and 'संगति रखना')"
+      ],
+      "typical_collocations": [
+        "प्रावधानों / नीति / ढाँचे के अनुरूप होना",
+        "लक्ष्यों / दिशानिर्देशों के अनुरूप होना",
+        "पूर्वानुमान / प्रतिरूप के अनुरूप होना",
+        "अभिलेखों / आँकड़ों से मेल खाना",
+        "कथनों में संगति बैठना"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-036-S6 isolates the formal relational verb 'accord (with)' expressing factual, logical, scientific, or legal consistency between two entities—a testimony and written records, a regulation and a statute, an energy roadmap and a climate framework, or measured data and a theoretical model. In English–Hindi WSD and translation QA, S6 requires two non-negotiable distinctions: (1) splitting intransitive S6 ('अनुरूप होना / मेल खाना') cleanly from transitive conferring S5 ('प्रदान करना / देना') and nominal S1–S4; and (2) enforcing postpositional government and domain register inside Hindi, pairing oblique genitive 'के' with formal normative 'अनुरूप होना' versus ablative 'से' with empirical tallying 'मेल खाना', while reserving transitive 'सामंजस्य बनाना' strictly for rare/archaic transitive reconciliation.",
+  "existing_usage": [
+    {
+      "term": "अनुरूप होना, मेल खाना",
+      "publication": "संसदीय कार्य शब्दावली (Parliamentary Affairs Glossary)",
+      "author": "राजभाषा विभाग (Department of Official Language, Government of India)",
+      "discipline": "Public Administration / Parliamentary Affairs",
+      "context": "Explicitly lists both primary S6 verbal equivalents 'अनुरूप होना, मेल खाना' under 'accord'",
+      "usage_type": "Official government glossary",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory"
+    },
+    {
+      "term": "अनुरूप होना",
+      "publication": "सरल प्रशासनिक शब्दावली",
+      "author": "Central Warehousing Corporation (CWC)",
+      "discipline": "Public Administration",
+      "context": "Lists 'accord (v) - 2. प्रदान करना, देना 3. अनुरूप होना' separating S5 and S6 explicitly",
+      "usage_type": "Official administrative glossary",
+      "url": "https://cewacor.nic.in/storage/common/files/digital-library/i9It60i6XSuihninYzbSQMOS23hup1IVsauD6mqc.pdf"
+    },
+    {
+      "term": "के अनुरूप है / के अनुरूप हैं",
+      "publication": "Press Information Bureau (PIB) Releases (PRID 2290177, PRID 2347806 & FAQ NoteId 161117)",
+      "author": "Press Information Bureau, Government of India",
+      "discipline": "Public Policy / International Trade",
+      "context": "Attests 'समझौते के प्रावधानों के अनुरूप है' (Jul 2026), 'भारत सरकार की एक्ट ईस्ट नीति के अनुरूप है' (Dec 2026), and 'व्यापार संबंधी प्रतिबद्धताएं इसी ढांचे के अनुरूप हैं' (Dec 2026)",
+      "usage_type": "Official government press prose",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290177"
+    },
+    {
+      "term": "के अनुरूप है / से मेल खाते हैं",
+      "publication": "उपसहसंयोजन यौगिक — Class 12 Chemistry Textbook (lhch105.pdf) & Exemplar (lhep409.pdf)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Chemistry / Natural Sciences",
+      "context": "Attests both S6 equivalents in scientific prose: 'इसके विलयन की मोलर चालकता दो आयनों के अनुरूप है।' and 'मान उच्चतम प्रचक्रण युग्मन से मेल खाते हैं।'",
+      "usage_type": "Academic textbook prose",
+      "url": "https://ncert.nic.in/textbook/pdf/lhch105.pdf"
+    },
+    {
+      "term": "के अनुरूप होते हैं / से मेल खाता है / से मेल खाते हैं",
+      "publication": "IGNOU eGyanKosh — Philosophy Unit-13 (126825), Economics Unit-3 (115333), Ethics Unit-10 (110642)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Philosophy / Economics / Ethics",
+      "context": "Attests 'के अनुरूप होते हैं तो वह नैतिक सत्य होते हैं', 'से मेल खाता है' (macroeconomic LM equilibrium), and 'दायित्व से मेल खाते हैं'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/115333/1/Unit-3.pdf"
+    },
+    {
+      "term": "अनुरूप / मेल खाना / संगति बैठना / सामंजस्य बनाना",
+      "publication": "हिन्दवी शब्दकोश & हिन्दी शब्दसागर (Vol. 1, p. 279)",
+      "author": "Rekhta Foundation (Hindwi) / Nagari Pracharini Sabha",
+      "discipline": "Lexicography",
+      "context": "Verifies 'अनुरूप' (विशेषण [सं०]: 'ये दोनों खिलौने एक दूसरे के अनुरूप हैं'), verb 'मेल खाना', textual-coherence 'संगति' ('बैठना/मिलना'), and transitive 'सामंजस्य बनाना'",
+      "usage_type": "Dictionary terminology",
+      "url": "https://www.hindwidictionary.com/meaning-of-anuruup"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Department of Official Language (राजभाषा विभाग), Government of India",
+      "title": "संसदीय कार्य शब्दावली (Parliamentary Affairs Glossary)",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "source_type": "Official government glossary",
+      "claim_supported": "Verifies official S6 equivalents 'अनुरूप होना, मेल खाना' under headword 'accord'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Warehousing Corporation (CWC) & CSTT",
+      "title": "सरल प्रशासनिक शब्दावली & CSTT भंडारण शब्दावली (CWC host)",
+      "url": "https://cewacor.nic.in/storage/common/files/digital-library/i9It60i6XSuihninYzbSQMOS23hup1IVsauD6mqc.pdf",
+      "source_type": "Official administrative glossary",
+      "claim_supported": "Verifies 'accord (v) - 3. अनुरूप होना' alongside CSTT guidelines prose 'के अधिकाधिक अनुरूप होना' (while confirming zero indexed hits on shabd.education.gov.in)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "भारत के एनडीसी लक्ष्य (PRID=2290177), एक्ट ईस्ट नीति विज्ञप्ति (PRID=2347806) & व्यापार समझौता FAQ (NoteId=161117)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2290177",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies invariant oblique 'के' government of 'अनुरूप होना' across singular and plural subjects in 2026 official Hindi prose",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "उपसहसंयोजन यौगिक — Class 12 Chemistry (lhch105.pdf) & Exemplar Problems (lhep409.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/lhch105.pdf",
+      "source_type": "Academic textbook",
+      "claim_supported": "Verifies scientific textbook usage of both 'से मेल खाते हैं' and 'के अनुरूप है'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "संतुलन उत्पादन और कीमतें (115333/Unit-3.pdf), सत्य रूप सत् (126825/Unit-13.pdf) & कर्तव्यपरक नीतिशास्त्र (110642/Unit-10.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/115333/1/Unit-3.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies university-level usage of 'से मेल खाता है / खाते हैं' and 'के अनुरूप होते हैं' across economics, philosophy, and ethics",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindwi & Hindwi Dictionary Beta (Rekhta Foundation)",
+      "title": "अनुरूप, मेल, मेल खाना, संगति, और सामंजस्य बनाना के हिंदी अर्थ",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-mel-khaanaa",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies POS, gender, idioms ('मेल खाना', 'संगति बैठना/मिलना'), and transitive reconciliation gloss ('सामंजस्य बनाना')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Wikisource)",
+      "title": "हिन्दी शब्दसागर, भाग 1, पृष्ठ 279 (अनुरूप)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_(%E0%A4%AD%E0%A4%BE%E0%A4%97_1).pdf/%E0%A5%A8%E0%A5%AD%E0%A5%AF",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit adjectival origin ('अनुरूप-वि० [सं०]') and abstract derivative 'अनुरूपता'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "accord meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/accord/accord-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies English S6 verb sense ('go together: agree, concord, fit in, harmonize') while documenting duplicate synonym noise ('concord, concord')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "ACCORD definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/accord",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies '[formal]' register, intransitive 'VERB + with' pattern, American/archaic transitive 'reconcile/harmonize' sense, and early 12th-century (1100–50) etymology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster & Cambridge University Press",
+      "title": "ACCORD WITH — Merriam-Webster (Oct/Dec 2026) & Cambridge Dictionary (Nov 2026)",
+      "url": "https://dictionary.cambridge.org/dictionary/english/accord-with",
+      "source_type": "Authoritative & Learner's English dictionaries",
+      "claim_supported": "Verifies modern intransitive 'accord with' definition and evidentiary/statutory usage patterns",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect CSTT's English–Hindi Glossary of Administrative Terms to verify whether CSTT lists both 'अनुरूप होना' and 'मेल खाना' under S6",
+    "Academic corpus frequency: measure parallel-corpus preference between 'के अनुरूप होना' and 'से मेल खाना' across legal, scientific, and evidentiary Hindi translations",
+    "Expert review by a Hindi linguist and legal translator"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-26",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-26",
+  "verification_status": "Draft"
+}
