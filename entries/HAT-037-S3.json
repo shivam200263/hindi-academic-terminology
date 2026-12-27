@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-037",
+  "sense_id": "HAT-037-S3",
+  "english_term": "annexure",
+  "discipline": [
+    "History",
+    "Political Science",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Territorial Diplomacy",
+    "Historical Legal and Administrative Prose",
+    "International Law"
+  ],
+  "definition_english": "The formal act or process of adjoining, attaching, or incorporating a subordinate element, administrative unit, or territory into a larger entity, equivalent to annexation in late-eighteenth-century and dated British prose.",
+  "definition_hindi": "किसी अधीनस्थ तत्व, प्रशासनिक इकाई या भूभाग को किसी बड़े निकाय या राज्य में औपचारिक रूप से जोड़ने, संलग्न करने या सम्मिलित करने की क्रिया अथवा प्रक्रिया, जो अठारहवीं सदी के उत्तरार्ध तथा प्राचीन ब्रिटिश गद्य में 'अधिमेलन' या 'समामेलन' (annexation) के समतुल्य प्रयुक्त होती है।",
+  "preferred_hindi_equivalent": "समामेलन",
+  "alternative_hindi_equivalents": [
+    "अधिमेलन",
+    "संयोजन",
+    "राज्य-हरण"
+  ],
+  "english_lexical_cluster": [
+    "annexation",
+    "annexion",
+    "incorporation",
+    "amalgamation",
+    "merger",
+    "accession"
+  ],
+  "hindi_lexical_cluster": [
+    "समामेलन",
+    "अधिमेलन",
+    "संयोजन",
+    "राज्य-हरण",
+    "विलय",
+    "संविलयन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "समामेलन",
+      "transliteration": "samāmelana",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate-High (captures formal incorporation or union; note overlap with corporate 'amalgamation' in commerce texts)",
+      "usage_status": "Transferred via 'annexation' from Dept. of Official Language Parliamentary Glossary (p. 7), Hindwi Dictionary Beta, Shabdkosh, and Hindi Wiktionary Paribhashik Shabdavali; no direct S3 Hindi entry under 'annexure'"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "अधिमेलन",
+      "transliteration": "adhimelana",
+      "relationship": "Official administrative alternative (via annexation)",
+      "semantic_accuracy": "High (unambiguously specialized for annexation without corporate-amalgamation overlap, though less common in general historical prose)",
+      "usage_status": "Attested for 'annexation' in CSTT Glossary of Administrative Terms (p. 19 scanned print copy), Shabdkosh, and Hindi Wiktionary Paribhashik Shabdavali"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "संयोजन",
+      "transliteration": "saṃyojana",
+      "relationship": "Alternative (general joining/adjoining nuance)",
+      "semantic_accuracy": "Moderate (fits non-territorial adjoining or administrative union; broader modern sense covers coordination or arrangement)",
+      "usage_status": "Attested in Hindi Shabdsagar (via Hindi Wiktionary), Hindwi Dictionary Beta ('annexation'), and Shabdkosh"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "राज्य-हरण",
+      "transliteration": "rājya-haraṇa",
+      "relationship": "Domain-restricted alternative (territorial/sovereign annexation)",
+      "semantic_accuracy": "High for forcible or colonial territorial annexation; inapplicable to non-sovereign or estate attachments",
+      "usage_status": "Attested for territorial 'annexation' in Shabdkosh and IGNOU eGyanKosh (Block-1.pdf; Unit-11.pdf)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "annexure (S3)",
+      "term_b": "annexation",
+      "difference": "S3 'annexure' is a dated, chiefly British synonym of 'annexation' (first attested in 1798); modern English almost universally uses 'annexation' for the act of annexing territory and reserves 'annexure' for appended documents (S1/S2)."
+    },
+    {
+      "term_a": "annexure (S3)",
+      "term_b": "annexure (S1/S2)",
+      "difference": "S3 denotes the action or process of incorporating a territory or unit ('समामेलन' / 'अधिमेलन' / 'राज्य-हरण'), whereas S1 and S2 denote a concrete subordinate document attached to a legal filing, notification, circular, or handbook ('उपाबंध' / 'अनुलग्नक' / 'संलग्नक')."
+    },
+    {
+      "term_a": "समामेलन",
+      "term_b": "अधिमेलन",
+      "difference": "Both map to 'annexation' in Indian government glossaries—'समामेलन' in Dept. of Official Language's Parliamentary Glossary (p. 7) and Hindwi Beta, 'अधिमेलन' in CSTT's Glossary of Administrative Terms (p. 19)—but 'समामेलन' also renders corporate 'amalgamation' in IGNOU commerce texts, whereas 'अधिमेलन' is more specific to territorial/administrative annexation."
+    },
+    {
+      "term_a": "समामेलन",
+      "term_b": "राज्य-हरण",
+      "difference": "'समामेलन' is neutral and covers both territorial incorporation and administrative union, whereas 'राज्य-हरण' specifically denotes forcible, colonial, or sovereign seizure of a state or territory (attested in IGNOU historical prose)."
+    },
+    {
+      "term_a": "समामेलन",
+      "term_b": "परिशिष्ट / अनुलग्नक",
+      "difference": "Although Shabdkosh erroneously lists 'परिशिष्ट' (+1) under 'annexation' and contaminates phrases as 'annexation proceedings -> अनुलग्नक कार्यवाही', both 'परिशिष्ट' and 'अनुलग्नक' denote appended documents and must never be used for S3."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Earliest recorded sense of 'annexure', combining the stem 'annex-' (via Old French 'annexer' < Medieval Latin 'annexare' < Classical Latin 'annectere', from 'ad-' + 'nectere', PIE '*ned-', cognate with Sanskrit 'nahyati') with the French/Latinate abstract action-noun suffix '-ure' (Old French '-ure' < Latin '-ura'). Merriam-Webster dates the first known use to 1798 in this action sense ('chiefly British : annexation'), corroborated by the OED factsheet snippet attributing the 1798 citation to Samuel Wilcocke's dictionary. Parallel historical action nouns include obsolete 'annexion' (1459, OED) and 'annexation' (1455, OED), which displaced S3 'annexure' in modern prose.",
+    "hindi": "Because no Hindi dictionary or CSTT glossary records S3 directly under 'annexure', Hindi equivalents transfer from 'annexation': 'समामेलन' ('सम्-' + 'आ-' + 'मेलन', √मिल् 'to join'), 'अधिमेलन' ('अधि-' + 'मेलन'), 'संयोजन' ('सम्-' + 'योजन', √युज् 'to unite'), and 'राज्य-हरण' ('राज्य' + 'हरण', √हृ 'to seize/take'). All four are masculine akārānta tatsama action nouns (भाववाचक/क्रियावाचक संज्ञा). Translators must filter out Shabdkosh's documented POS and cross-sense noise under 'annexation' (top gloss 'परिशिष्ट +1', verbal gloss 'कब्जे में करना' under noun, and contaminated phrase 'annexation proceedings -> अनुलग्नक कार्यवाही')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S3 (via English dictionaries and Hindi 'annexation' equivalents)",
+    "english": {
+      "lemma": "annexure",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "uncountable (action/process) and occasionally countable (an instance of annexing)",
+      "ipa_uk": "/ˈæn.ek.ʃə/",
+      "ipa_us": "/ˈæn.ek.ʃɚ/",
+      "ipa_mw": "/əˈnekshə(r)/, /(ˈ)a¦n-/",
+      "ipa_oed_uk": "/əˈnɛkʃə/, /aˈnɛkʃə/",
+      "plural_forms": [
+        "annexures"
+      ],
+      "typical_prepositions": [
+        "annexure of (a province/estate/territory)",
+        "annexure to (the crown/state/city)"
+      ],
+      "register": "Dated, chiefly British formal, historical, diplomatic, and parliamentary prose"
+    },
+    "hindi": {
+      "lemma": "समामेलन",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "भाववाचक संज्ञा (action noun)",
+      "lexical_stratum": "Tatsama (Sanskritic compound)",
+      "gender": "masculine",
+      "stem_class": "akārānta pulliṅga (inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "समामेलन",
+        "direct_plural": "समामेलन",
+        "oblique_singular": "समामेलन",
+        "oblique_plural": "समामेलनों"
+      },
+      "number_marking": "Ordinarily singular as an abstract action noun ('सीमांत प्रांत का समामेलन'); oblique plural '-ओं' occurs only when counting distinct instances.",
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "को",
+        "में",
+        "के विरुद्ध",
+        "के बारे में"
+      ],
+      "typical_light_verbs": [
+        "करना",
+        "होना",
+        "का विरोध करना",
+        "का अनुसमर्थन करना",
+        "को औपचारिक रूप देना"
+      ],
+      "orthography_note": "Use standard Devanagari 'समामेलन', 'अधिमेलन', 'संयोजन', and hyphenated 'राज्य-हरण' (Unicode NFC); note that 'अधिमेलन' is an official administrative coinage absent from Hindwi and Hindi Shabdsagar."
+    }
+  },
+  "conceptual_analysis": "HAT-037-S3 preserves the original late-eighteenth-century English action sense of 'annexure' (= 'annexation'), keeping it distinct from active Indian legal/administrative documentary senses (S1/S2) and Indian English architectural conflation with 'annexe' (S4). In Hindi translation and WSD, S3 must never be mapped to documentary 'उपाबंध', 'अनुलग्नक', 'संलग्नक', or 'परिशिष्ट'; instead, translators select neutral 'समामेलन' (or CSTT's 'अधिमेलन') for formal incorporation, 'राज्य-हरण' for forcible/colonial territorial seizure, and 'संयोजन' for general adjoining.",
+  "existing_usage": [
+    {
+      "source": "CSTT Glossary of Administrative Terms (Prashasnik Shabdavali, p. 19 scanned print copy)",
+      "observation": "Maps 'annexation' to 'अधिमेलन' (and verb 'annex' sense 2 to 'अधिमेलित करना, राज्य में मिला लेना'), while mapping 'annexure' solely to S2 'संलग्नक' (no direct S3 entry under 'annexure').",
+      "url": null,
+      "source_tier": "Official (CSTT — print scan p. 19; indirect via 'annexation')"
+    },
+    {
+      "source": "Department of Official Language — संसदीय कार्य शब्दावली (p. 7)",
+      "observation": "Maps 'annexation' directly to 'समामेलन, राज्य में मिला लेना' while mapping 'annexure' to 'संलग्नक'.",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "source_tier": "Official (Dept. of Official Language — indirect via 'annexation')"
+    },
+    {
+      "source": "Merriam-Webster Dictionary — annexure",
+      "observation": "Defines Sense 1 as 'chiefly British : annexation' with first known use in 1798.",
+      "url": "https://www.merriam-webster.com/dictionary/annexure",
+      "source_tier": "Dictionary (English)"
+    },
+    {
+      "source": "Hindwi Dictionary Beta — समामेलन & annexation",
+      "observation": "Defines 'समामेलन' as 'दो या दो से अधिक वस्तुओं को मिलाकर एक करने की क्रिया' with English glosses 'annexation, amalgamation', and maps 'annexation' to 'समामेलन, संयोजन; अधिनहन, मिला लेना'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-samaamelan",
+      "source_tier": "Dictionary (indirect via 'annexation')"
+    },
+    {
+      "source": "Hindi Shabdsagar (via Hindi Wiktionary) — संयोजन",
+      "observation": "Records 'संयोजन संज्ञा पुं॰ [सं॰]' with primary sense 'जोड़ने या मिलाने की क्रिया'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8",
+      "source_tier": "Dictionary (secondary Wiktionary mirror)"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — annexation",
+      "observation": "Lists 'समामेलन(masc)', 'संयोजन(masc)', 'राज्य-हरण +1', and 'अधिमेलन' under 'annexation', alongside erroneous documentary overlap 'परिशिष्ट +1' and contaminated phrase 'annexation proceedings -> अनुलग्नक कार्यवाही'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/annexation/annexation-meaning-in-hindi",
+      "source_tier": "Dictionary (bilingual aggregator — indirect via 'annexation')"
+    },
+    {
+      "source": "IGNOU eGyanKosh — राज्य एवं जिला स्तरों पर प्रशासनिक प्रणाली (Block-1.pdf) & Unit-11.pdf",
+      "observation": "Attests 'राज्य-हरण' in historical territorial-annexation prose ('अंग्रेज़ों ने विजय और राज्य-हरण की प्रक्रिया को जारी रखा'; 'राज्य-हरण के कारण इसे बंद होना पड़ा'), while Unit-13.pdf uses 'समामेलन' for corporate amalgamation.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/71136/1/Block-1.pdf",
+      "source_tier": "Academic (IGNOU — indirect via territorial/corporate concepts)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "ANNEXURE — Merriam-Webster Dictionary",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/annexure",
+      "note": "Verified live: Sense 1 'chiefly British : annexation', plural '-s', first known use 1798."
+    },
+    {
+      "title": "annexure, n. & annexion, n. (OED Factsheets)",
+      "publisher": "Oxford University Press (Oxford English Dictionary)",
+      "url": "https://www.oed.com/dictionary/annexure_n",
+      "note": "Verified via live OED factsheet snippets (full entry paywalled): 1798 Samuel Wilcocke citation, etymology Latin 'annex-, annectere' + '-ure'; cognate 'annexion' (1459) at https://www.oed.com/dictionary/annexion_n."
+    },
+    {
+      "title": "ANNEXURE & ANNEXION — Collins English Dictionary",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/annexure",
+      "note": "Verified live alongside https://www.collinsdictionary.com/dictionary/english/annexion: cross-references 'annexment' and defines 'annexation'."
+    },
+    {
+      "title": "Annex & Enclosure — Online Etymology Dictionary",
+      "publisher": "Etymonline",
+      "url": "https://www.etymonline.com/word/annex",
+      "note": "Verified in Deep Research report: territorial sense of 'annex' c. 1400; suffix '-ure' (< OF '-ure' < Lat. '-ura') at https://www.etymonline.com/word/enclosure."
+    },
+    {
+      "title": "संसदीय कार्य शब्दावली (Parliamentary Glossary, p. 7)",
+      "publisher": "Department of Official Language, Ministry of Home Affairs",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "note": "Verified live: maps 'annexation' -> 'समामेलन, राज्य में मिला लेना'."
+    },
+    {
+      "title": "समामेलन & annexation — Hindwi Dictionary Beta",
+      "publisher": "Rekhta Foundation / Hindwi",
+      "url": "https://www.hindwidictionary.com/meaning-of-samaamelan",
+      "note": "Verified live alongside https://www.hindwidictionary.com/hindi-meaning-of-annexation: glosses 'समामेलन' as 'annexation, amalgamation' and maps 'annexation' to 'समामेलन, संयोजन; अधिनहन, मिला लेना'."
+    },
+    {
+      "title": "संयोजन (Hindi Shabdsagar excerpt) & पारिभाषिक शब्दावली A",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8",
+      "note": "Verified live alongside https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_A: attests masc. 'संयोजन' and 'annexation — राज्य में मिला लेना, समामेलन, अधिमेलन'."
+    },
+    {
+      "title": "annexation meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/annexation/annexation-meaning-in-hindi",
+      "note": "Verified live: lists 'समामेलन(masc)', 'संयोजन(masc)', 'राज्य-हरण', 'अधिमेलन', plus noisy 'परिशिष्ट +1' and 'अनुलग्नक' contamination."
+    },
+    {
+      "title": "राज्य एवं जिला स्तरों पर प्रशासनिक प्रणाली (Block-1.pdf) & Unit-11.pdf",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/71136/1/Block-1.pdf",
+      "note": "Verified live alongside https://www.egyankosh.ac.in/bitstream/123456789/77751/1/Unit-11.pdf: attests 'राज्य-हरण' for colonial/territorial annexation."
+    },
+    {
+      "title": "कंपनियों का एकीकरण (Unit-13.pdf)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/84617/1/Unit-13.pdf",
+      "note": "Verified live: documents corporate-accounting use of 'समामेलन' for 'amalgamation' (distinguished from S3 territorial/administrative annexation)."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: verify on shabd.education.gov.in whether CSTT retains 'अधिमेलन' (from scanned p. 19 of Glossary of Administrative Terms) across History and Political Science glossaries for 'annexation' and confirm absence of S3 under 'annexure'.",
+    "Direct Hindi Shabdsagar check via DSAL or Nagari Pracharini Sabha print volumes for whether 'समामेलन' or 'अधिमेलन' hold standalone headword entries.",
+    "Historical parallel-corpus frequency comparing 'समामेलन', 'अधिमेलन', 'राज्य-हरण', and 'विलय' in Hindi translations of 18th–19th-century British parliamentary and colonial records.",
+    "Expert review by a historian of modern India and an international-law terminologist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-27",
+  "verification_status": "Draft"
+}
