@@ -1,0 +1,342 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-037",
+  "sense_id": "HAT-037-S2",
+  "english_term": "annexure",
+  "discipline": [
+    "Public Administration",
+    "Official Correspondence",
+    "Public Procurement",
+    "Higher Education Administration"
+  ],
+  "subdiscipline": [
+    "Government Circulars and Press Releases",
+    "Tender Documentation",
+    "University Handbooks and Forms"
+  ],
+  "definition_english": "A labeled supplementary sheet, proforma, checklist, statistical table, or enclosed supporting document attached to an office circular, parliamentary reply, press release, tender notice, or university handbook.",
+  "definition_hindi": "किसी कार्यालयी परिपत्र, संसदीय उत्तर, प्रेस विज्ञप्ति, निविदा सूचना या विश्वविद्यालय मार्गदर्शिका के साथ संलग्न एक चिह्नित पूरक पत्रक, प्रपत्र, जाँच-सूची, सांख्यिकीय तालिका या समर्थक दस्तावेज़।",
+  "preferred_hindi_equivalent": "अनुलग्नक",
+  "alternative_hindi_equivalents": [
+    "संलग्नक",
+    "उपाबंध"
+  ],
+  "english_lexical_cluster": [
+    "enclosure",
+    "attachment",
+    "proforma",
+    "appendix",
+    "supplement",
+    "checklist"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुलग्नक",
+    "संलग्नक",
+    "संलग्न पत्र",
+    "परिशिष्ट",
+    "उपाबंध",
+    "सहपत्र"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "अनुलग्नक",
+      "transliteration": "anulagnaka",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (primary operational term for numbered/lettered annexures in circulars, press releases, tenders, and university templates)",
+      "usage_status": "Attested in Parliamentary Official Language Committee questionnaire (pcolinspquest-unicode_100424.doc; CPOL.pdf), PIB Delhi (2025–2026), RBI e-tenders (2023–2026), ILDR, IGNOU MTTP-006/Unit-6/Unit-4, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "संलग्नक",
+      "transliteration": "saṃlagnaka",
+      "relationship": "Official glossary / correspondence alternative",
+      "semantic_accuracy": "High (standardized in administrative glossaries; also serves as primary equivalent for letter enclosure and email attachment)",
+      "usage_status": "Attested in CSTT Glossary of Administrative Terms (p. 19 scanned print copy), CTB Saral Prashasnik Shabdavali (BHU mirror), NCERT Naveen Shabdawali & CIET form, Dept. of Official Language Parliamentary Glossary (p. 7), NARAKAS circulars, IGNOU Unit-7 & MGSP-002, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "उपाबंध",
+      "transliteration": "upābandha",
+      "relationship": "Secondary formal / statutory-register alternative",
+      "semantic_accuracy": "Moderate-High (more typical of Gazette statutory rules S1 than routine office circulars or academic handbooks)",
+      "usage_status": "Attested in Gazette of India statutory rules and parliamentary glossary mirrors"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "परिशिष्ट",
+      "transliteration": "pariśiṣṭa",
+      "relationship": "Near-synonym / overlap (appendix)",
+      "semantic_accuracy": "Moderate (standardly renders 'appendix' or collective appended back-matter rather than individually labeled administrative proformas)",
+      "usage_status": "Attested collectively for appended form sections in IGNOU MTTP-006 and business-letter attachments in IGNOU Unit-6"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अनुलग्नक",
+      "term_b": "संलग्नक",
+      "difference": "Hindwi defines both identically, and official glossaries (CSTT p. 19, CTB, NCERT, Dept. of Official Language) list 'संलग्नक' for 'annexure', yet live executive, PIB, RBI tender, and IGNOU template usage strongly favors 'अनुलग्नक' for sequentially labeled annexures ('अनुलग्नक-I', 'अनुलग्नक क') while using 'संलग्नक' chiefly for letter enclosures and email attachments."
+    },
+    {
+      "term_a": "annexure",
+      "term_b": "enclosure",
+      "difference": "An enclosure ('संलग्नक' / 'संलग्न पत्र') is a document placed inside a covering letter or packet, whereas an S2 annexure ('अनुलग्नक') is formally labeled (A, I, क) and referenced inside the main circular, report, tender, or handbook."
+    },
+    {
+      "term_a": "annexure",
+      "term_b": "appendix",
+      "difference": "An appendix ('परिशिष्ट') provides explanatory or reference back-matter at the end of a book or manual, whereas an S2 annexure ('अनुलग्नक') is a labeled proforma, checklist, or statistical table attached to an administrative notice, reply, or project guide."
+    },
+    {
+      "term_a": "अनुलग्नक",
+      "term_b": "उपाबंध",
+      "difference": "Both accurately translate 'annexure', but 'अनुलग्नक' is transparent and dominant in administrative circulars, tenders, PIB releases, and IGNOU handbooks (S2), whereas 'उपाबंध' is specialized for statutory Gazette notifications and legal drafting (S1)."
+    },
+    {
+      "term_a": "अनुलग्नक",
+      "term_b": "अनुबंध",
+      "difference": "'अनुबंध' standardly denotes a 'contract' or 'agreement'; although an RBI Jammu tender drifts into 'अनुबंध-XII/XIII' inside an 'अनुलग्नकों की सूची' and CPOL.pdf drifts on 'Enclosure', substituting 'अनुबंध' for S2 annexure introduces serious legal and procurement ambiguity."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived from 'annex-' + Latinate abstract noun suffix '-ure' (Old French '-ure' < Latin '-ura'), first attested in 1798 in the action sense (Merriam-Webster) and extended in Commonwealth administrative English (especially India, South Africa, and Australia) to denote a countable, labeled supplementary sheet or attachment ('Annexure-I', 'Annexure A'). In Indian administrative and academic English, S2 is productive across circulars, PIB tables, e-tenders, and university project handbooks.",
+    "hindi": "Both 'अनुलग्नक' ('अनु-' 'following' + 'लग्न' past participle of √लग् 'attached' + nominalizer '-क') and 'संलग्नक' ('सम्-' 'together with' + 'लग्न' + '-क') are modern Sanskritic tatsama administrative coinages not attested as standalone headwords in the Hindi Wiktionary excerpts of Hindi Shabdsagar (which lists classical adjective 'संलग्न'). Two corpus-quality pitfalls affect S2: (1) gender-concord drift in real-world administrative Hindi—e.g., IGNOU MGSP-002 prints feminine verb agreement 'संलग्नक 1 आपको इकाइयों की सूची उपलब्ध कराती है' instead of standard masculine 'उपलब्ध कराता है'; and (2) pivot-translation noise on Shabdkosh's Hindi-English pages, which list physical-enclosure synonyms ('अहाता, घेरा, दीवार, पगार') under both 'अनुलग्नक' and 'संलग्नक'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S2",
+    "english": {
+      "lemma": "annexure",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_uk": "/ˈæn.ek.ʃə/",
+      "ipa_us": "/ˈæn.ek.ʃɚ/",
+      "plural_forms": [
+        "annexures"
+      ],
+      "typical_prepositions": [
+        "in Annexure-I",
+        "as Annexure-2",
+        "annexure to (a circular/tender/handbook)",
+        "list of annexures"
+      ],
+      "register": "Formal Indian and Commonwealth administrative, procurement, press, and academic-documentation prose"
+    },
+    "hindi": {
+      "lemma": "अनुलग्नक",
+      "part_of_speech": [
+        "noun"
+      ],
+      "lexical_stratum": "Tatsama (modern Sanskritic administrative coinage)",
+      "gender": "masculine",
+      "stem_class": "akārānta pulliṅga (inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "अनुलग्नक",
+        "direct_plural": "अनुलग्नक",
+        "oblique_singular": "अनुलग्नक",
+        "oblique_plural": "अनुलग्नकों"
+      },
+      "number_marking": "Direct singular and direct plural coincide; oblique plural '-ओं' surfaces before postpositions (verified live in 'अनुलग्नकों का विवरण' and 'अनुलग्नकों की सूची').",
+      "typical_postpositions": [
+        "में",
+        "पर",
+        "से",
+        "के अनुसार",
+        "की सूची",
+        "का विवरण",
+        "को"
+      ],
+      "typical_light_verbs": [
+        "संलग्न करना",
+        "भरना",
+        "परिचालित करना",
+        "प्रस्तुत करना",
+        "मेल करना"
+      ],
+      "orthography_note": "Maintain masculine verb and genitive concord for both 'अनुलग्नक' and 'संलग्नक' (avoiding erroneous feminine agreement such as IGNOU MGSP-002's 'संलग्नक 1 ... उपलब्ध कराती है'); clean legacy Kruti Dev / OCR artifacts ('अिलुग्िि', 'layXud') in PDF corpora."
+    }
+  },
+  "conceptual_analysis": "HAT-037-S2 captures routine executive, correspondence, public-procurement, and university-handbook annexures, distinguishing them from legally operative statutory/court filings (S1), dated 'annexation' (S3), and Indian English architectural 'annexe' (S4). A notable split exists between print official glossaries (CSTT p. 19, CTB, NCERT, Dept. of Official Language), which codify 'संलग्नक', and live institutional documentation (Parliamentary Official Language Committee, PIB, RBI tenders, IGNOU MTTP-006), which strongly prefers 'अनुलग्नक' for labeled annexures and reserves 'संलग्नक' for letter enclosures and email attachments.",
+  "existing_usage": [
+    {
+      "source": "CSTT Glossary of Administrative Terms (Prashasnik Shabdavali, p. 19 scanned print copy)",
+      "observation": "Maps 'annexure' directly to 'संलग्नक' (alongside 'annexe -> उपभवन' and 'annexation -> अधिमेलन'); live shabd.education.gov.in lookup remains unverified.",
+      "url": null,
+      "source_tier": "Official (CSTT — print scan p. 19; live portal unverified)"
+    },
+    {
+      "source": "Central Translation Bureau — Saral Prashasnik Shabdavali (BHU mirror)",
+      "observation": "Maps 'annexure (n) - संलग्नक'.",
+      "url": "https://www.bhu.ac.in/Images/files/Saral%20Prashasnik%20Shabdavali.pdf",
+      "source_tier": "Official (CTB / university mirror)"
+    },
+    {
+      "source": "NCERT Hindi Cell — Naveen Shabdawali",
+      "observation": "Aligns 'Annexure' with 'संलग्नक'.",
+      "url": "https://ncert.nic.in/cells/hc/pdf/naveen%20shabdawali.pdf",
+      "source_tier": "Official (NCERT)"
+    },
+    {
+      "source": "Department of Official Language — संसदीय कार्य शब्दावली (p. 7) & NARAKAS Circular",
+      "observation": "Maps 'annexure -> संलग्नक' on p. 7; NARAKAS Mysore meeting notice uses 'संलग्नक/ Annexure : कार्यसूची'.",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "source_tier": "Official (Dept. of Official Language)"
+    },
+    {
+      "source": "Parliamentary Official Language Committee — Inspection Questionnaire (Unicode DOC & CPOL.pdf)",
+      "observation": "Systematically aligns 'अनुलग्नक / Annexure – 1' through '15', 'अनुलग्नक-2 पर संलग्न करें' ('attach ... as Annexure-2'), and 'अनुलग्नकों का विवरण / Details of Annexures'.",
+      "url": "https://samiti.rajbhasha.gov.in/pdf/pcolinspquest-unicode_100424.doc",
+      "source_tier": "Official (Parliamentary Committee)"
+    },
+    {
+      "source": "Press Information Bureau (PIB Delhi) — PRID=2239880 (Mar. 13, 2026) & PRID=2155902 (Aug. 12, 2025)",
+      "observation": "Prints verbatim 'विस्तृत सूची अनुलग्नक (Annexure) में दी गई है।' and 'अनुलग्नक I में है / ANNEXURE-I'.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239880",
+      "source_tier": "Official (PIB)"
+    },
+    {
+      "source": "Reserve Bank of India (RBI) Hindi E-Tenders (Oct. & Nov. 2026)",
+      "observation": "Pairs 'अनुलग्नक-VI: ... दस्तावेजों की चेकलिस्ट' with 'ANNEXURE-VI: CHECK LIST OF DOCUMENTS' and 'Annexure VIII/ अनुलग्नक VIII' while separating 'अनुबंध करार' for contract.",
+      "url": "https://www.rbi.org.in/hindi1/Upload/Tenders/PDFs/RESIDENTIALD17102026_H3229BDE5AB424E70BEC11D1F6A52E8AA.PDF",
+      "source_tier": "Official (RBI)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — MTTP-006 PGDT Translation Project Guide & MGSP-002 Handbook",
+      "observation": "MTTP-006 labels templates 'अनुलग्नक क', 'ख', 'ग' ('इसके लिए अनुलग्नक क को भरें'); Unit-6 discusses business-letter 'परिशिष्टों' and 'अनुलग्नक'; MGSP-002 uses 'संलग्नक 1' (with anomalous feminine verb concord).",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91904/1/MTT-006%28Hindi%29.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "NCERT NIE/CIET — Social Media Request Form (Hindi)",
+      "observation": "Uses 'संलग्नक' specifically for digital email attachments: 'कृपया संलग्नक(attachments) मेल करें'.",
+      "url": "https://ncert.nic.in/pdf/announcement/notices/informationtechnology/Social-Media-Request-Formhindi.pdf",
+      "source_tier": "Academic / Official (NCERT)"
+    },
+    {
+      "source": "Hindwi & Shabdkosh Dictionaries",
+      "observation": "Hindwi gives identical definitions for 'अनुलग्नक' and 'संलग्नक' without gender tags; Shabdkosh's Hindi-English pages erroneously list physical-fence synonyms ('अहाता, घेरा, दीवार, पगार') under both terms due to English 'enclosure' conflation.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sanlagnak",
+      "source_tier": "Dictionary"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Saral Prashasnik Shabdavali (BHU mirror of CTB)",
+      "publisher": "Banaras Hindu University / Central Translation Bureau",
+      "url": "https://www.bhu.ac.in/Images/files/Saral%20Prashasnik%20Shabdavali.pdf",
+      "note": "Verified live: lists 'annexure (n) - संलग्नक'."
+    },
+    {
+      "title": "परिशिष्ट के रूप में सामान्य शब्दावली (Naveen Shabdawali)",
+      "publisher": "NCERT Hindi Cell",
+      "url": "https://ncert.nic.in/cells/hc/pdf/naveen%20shabdawali.pdf",
+      "note": "Verified live: aligns 'Annexure' with 'संलग्नक'."
+    },
+    {
+      "title": "संसदीय कार्य शब्दावली (Parliamentary Glossary)",
+      "publisher": "Department of Official Language, Ministry of Home Affairs",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "note": "Verified in Deep Research report & notebook Kruti Dev excerpt (p. 7): 'annexure -> संलग्नक'."
+    },
+    {
+      "title": "NARAKAS Mysore Meeting Notice",
+      "publisher": "Department of Official Language (NARAKAS)",
+      "url": "https://narakas.rajbhasha.gov.in/pdf/342/3420010.pdf",
+      "note": "Verified live: prints 'संलग्नक/ Annexure : कार्यसूची'."
+    },
+    {
+      "title": "Inspection Questionnaire (Unicode DOC & CPOL.pdf)",
+      "publisher": "Committee of Parliament on Official Language",
+      "url": "https://samiti.rajbhasha.gov.in/pdf/pcolinspquest-unicode_100424.doc",
+      "note": "Verified live alongside https://samiti.rajbhasha.gov.in/pdf/CPOL.pdf: bilingual 'अनुलग्नक / Annexure – 1–15' and 'अनुलग्नकों का विवरण / Details of Annexures'."
+    },
+    {
+      "title": "PIB Delhi Press Releases PRID=2239880 (13 Mar. 2026) & PRID=2155902 (12 Aug. 2025)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239880",
+      "note": "Verified live alongside https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155902: attests 'अनुलग्नक (Annexure) में दी गई है।' and 'अनुलग्नक I'."
+    },
+    {
+      "title": "RBI Hindi E-Tender & EOI Notices (Oct. & Nov. 2026)",
+      "publisher": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in/hindi1/Upload/Tenders/PDFs/RESIDENTIALD17102026_H3229BDE5AB424E70BEC11D1F6A52E8AA.PDF",
+      "note": "Verified live alongside https://www.rbi.org.in/hindi1/Upload/Tenders/PDFs/FIRED18112026_HBDC9EB1D1DCD405E992675F7FFA384FC.PDF: attests 'अनुलग्नक-VI' (checklist) and 'Annexure VIII/ अनुलग्नक VIII'."
+    },
+    {
+      "title": "MTTP-006 अनुवाद परियोजना मार्गदर्शिका (PGDT Translation Project Guide)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/91904/1/MTT-006%28Hindi%29.pdf",
+      "note": "Verified live: instructs students to fill 'अनुलग्नक क' and attach 'अनुलग्नक ख और ग'."
+    },
+    {
+      "title": "इकाई 6 पत्र-लेखन के सिद्धान्त & इकाई 4 जन संचार अनुसंधान",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/76067/1/Unit-6.pdf",
+      "note": "Verified live alongside https://egyankosh.ac.in/bitstream/123456789/102802/1/Unit-4.pdf: attests 'परिशिष्टों', 'अनुलग्नक', and section '4.16.6 अनुलग्नक और परिशिष्ट'."
+    },
+    {
+      "title": "MGSP-002 Handbook (Gender and Development Studies)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/52438/1/MGSP-002.pdf",
+      "note": "Verified live: attests 'संलग्नक 1' (noting anomalous feminine concord reported in Deep Research audit)."
+    },
+    {
+      "title": "Social Media Request Form (Hindi)",
+      "publisher": "NCERT NIE / CIET",
+      "url": "https://ncert.nic.in/pdf/announcement/notices/informationtechnology/Social-Media-Request-Formhindi.pdf",
+      "note": "Verified live: attests 'कृपया संलग्नक(attachments) मेल करें'."
+    },
+    {
+      "title": "अनुलग्नक & संलग्नक — Hindwi / Hindwi Dictionary Beta",
+      "publisher": "Rekhta Foundation / Hindwi",
+      "url": "https://www.hindwidictionary.com/meaning-of-anulagnak",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-sanlagnak: identical noun definitions without gender labels."
+    },
+    {
+      "title": "अनुलग्नक & संलग्नक — Shabdkosh Hindi-English Dictionary",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B2%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%95/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B2%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%95-meaning-in-english",
+      "note": "Verified live alongside https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%B8%E0%A4%82%E0%A4%B2%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%95/%E0%A4%B8%E0%A4%82%E0%A4%B2%E0%A4%97%E0%A5%8D%E0%A4%A8%E0%A4%95-meaning-in-english: documents physical-enclosure synonym noise ('अहाता, घेरा, दीवार, पगार')."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Live CSTT portal verification: query shabd.education.gov.in directly to verify whether CSTT's digital database retains print p. 19's 'संलग्नक' or also lists 'अनुलग्नक' for 'annexure'.",
+    "Full-text retrieval of IGNOU Unit-4 (section 4.16.6 'अनुलग्नक और परिशिष्ट') and Unit-6 (section 6.4) to document how Hindi-medium curricula formally define the boundary among 'अनुलग्नक', 'संलग्नक', and 'परिशिष्ट'.",
+    "Quantitative corpus frequency audit comparing 'अनुलग्नक' versus 'संलग्नक' across central ministries, PIB releases, and university administrative notices.",
+    "Expert review by a Rajbhasha Officer and an administrative-translation specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-27",
+  "verification_status": "Draft"
+}
