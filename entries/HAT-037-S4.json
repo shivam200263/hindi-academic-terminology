@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-037",
+  "sense_id": "HAT-037-S4",
+  "english_term": "annexure",
+  "discipline": [
+    "Architecture",
+    "Facility Management",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Institutional Buildings",
+    "Campus and Hospital Infrastructure",
+    "Indian English Usage"
+  ],
+  "definition_english": "A subsidiary building, wing, or structural extension associated with a main institutional edifice—such as a hospital, university department, secretariat, or office block—used in Indian and South Asian English through morphological conflation with annexe.",
+  "definition_hindi": "किसी मुख्य संस्थागत भवन—जैसे अस्पताल, विश्वविद्यालय विभाग, सचिवालय या कार्यालय परिसर—से संबद्ध एक सहायक भवन, पार्श्व खंड या संरचनात्मक विस्तार, जिसे भारतीय तथा दक्षिण एशियाई अंग्रेज़ी में 'annexe' के साथ रूपगत भ्रम के परिणामस्वरूप 'annexure' कहा जाता है।",
+  "preferred_hindi_equivalent": "उपभवन",
+  "alternative_hindi_equivalents": [
+    "एनेक्सी",
+    "सौध",
+    "उपगृह"
+  ],
+  "english_lexical_cluster": [
+    "annexe",
+    "annex",
+    "wing",
+    "extension",
+    "outbuilding",
+    "block"
+  ],
+  "hindi_lexical_cluster": [
+    "उपभवन",
+    "एनेक्सी",
+    "सौध",
+    "उपगृह",
+    "विस्तार भवन",
+    "पार्श्व खंड"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "उपभवन",
+      "transliteration": "upabhavana",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (exact architectural equivalent for a subsidiary institutional building, bridged from official 'annexe' entries)",
+      "usage_status": "Attested for 'annexe'/'annex' in CSTT Glossary of Administrative Terms (p. 19 scanned print copy), Dept. of Official Language Parliamentary Glossary (p. 7), PMIndia, PIB Delhi, Union Bank/AgriInfra, Hindwi Beta, and Shabdkosh; no direct Hindi glossary lists 'उपभवन' under 'annexure'"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "एनेक्सी",
+      "transliteration": "eneksī",
+      "relationship": "Official loanword alternative (via annexe)",
+      "semantic_accuracy": "High (widely used in central and state administrative Hindi for secretariat and parliamentary annexes)",
+      "usage_status": "Attested for 'annexe' in Dept. of Official Language Parliamentary Glossary (p. 7), PIB Delhi (Dec. 2026: 'संसद भवन एनेक्सी में'), PMIndia ('वेस्टर्न कोर्ट एनेक्सी'), CAG circulars, and UP CMO ('एनेक्सी भवन')"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "सौध",
+      "transliteration": "saudha",
+      "relationship": "High-formal parliamentary alternative (via annexe)",
+      "semantic_accuracy": "Moderate-High (classical Sanskrit 'mansion/edifice', specialized in Indian Parliament Hindi as 'संसद सौध' for Parliament House Annexe; elevated for routine college/hospital annexes)",
+      "usage_status": "Attested for 'annexe' in Dept. of Official Language Parliamentary Glossary (p. 7) and Rajya Sabha committee notices (2026: 'संसद सौध विस्तार भवन'); classical senses in Hindwi Beta and Hindi Shabdsagar"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "उपगृह",
+      "transliteration": "upagṛha",
+      "relationship": "Dictionary alternative (via annexe)",
+      "semantic_accuracy": "Moderate (transparent Sanskritic compound, but less attested in official institutional Hindi than 'उपभवन')",
+      "usage_status": "Attested for 'annexe' in Shabdkosh (-1 vote)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "annexure (S4)",
+      "term_b": "annexe / annex",
+      "difference": "In standard British and Indian official English, 'annexe' (US 'annex') denotes a subsidiary building or wing ('उपभवन' / 'एनेक्सी' / 'सौध'), whereas 'annexure' denotes an appended document (S1/S2); S4 reflects regional Indian/South Asian English conflation (e.g., 'hospital's annexure building', 'Physics department Annexure building') that translators must still disambiguate to 'उपभवन'."
+    },
+    {
+      "term_a": "annexure (S4)",
+      "term_b": "annexure (S1/S2)",
+      "difference": "S4 refers to a concrete architectural building or wing ('उपभवन' / 'एनेक्सी'), whereas S1 and S2 refer to attached statutory, legal, or administrative documents ('उपाबंध' / 'अनुलग्नक' / 'संलग्नक'); real Indian procurement notices (such as IIT Guwahati's BOQ) occasionally combine both senses in one headline ('ANNEXURE-I ... in Annexure building')."
+    },
+    {
+      "term_a": "उपभवन",
+      "term_b": "बहिर्भवन",
+      "difference": "'उपभवन' denotes a subsidiary institutional building or wing linked to a main edifice (hospital, college, office block), whereas 'बहिर्भवन' denotes a detached outbuilding standing separately for utility or storage purposes."
+    },
+    {
+      "term_a": "उपभवन",
+      "term_b": "सौध",
+      "difference": "'उपभवन' is the neutral, transparent administrative and architectural standard for any subsidiary building, whereas 'सौध' is a high-literary classical noun ('palace/mansion') repurposed specifically in parliamentary Hindi ('संसद सौध' = Parliament House Annexe)."
+    },
+    {
+      "term_a": "सौध",
+      "term_b": "सौंध",
+      "difference": "Orthographic minimal pair differing by a single anusvara: 'सौध' (saudha, masc.) means 'edifice/mansion/annexe', whereas 'सौंध' (saundha) means 'fragrance' or 'earthy scent'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Morphological conflation in Indian and South Asian English of architectural 'annexe' (US 'annex', borrowed in the 1540s from French 'annexe' 'that which is joined' and attested in the 'supplementary building' sense since 1861 per Etymonline) with the Commonwealth administrative noun 'annexure' ('annex-' + '-ure', first recorded in 1798). Merriam-Webster explicitly records Sense 2 of 'annexure' as 'chiefly British : annex', while Cambridge Dictionary cites a real-world corpus example ('the hospital's annexure building'); Indian university and public-works tenders frequently exhibit attributive 'Annexure building' alongside S2 documentary 'ANNEXURE-I'.",
+    "hindi": "All Hindi equivalents transfer from official and dictionary entries for 'annexe'/'annex': 'उपभवन' (upabhavana) is a transparent masculine akārānta tatsama compound ('उप-' 'subsidiary, adjacent' + 'भवन' 'building', √भू 'to be'); 'एनेक्सी' (eneksī) is an established Devanagari loanword reflecting Indian English pronunciation of 'annexe' (used bare as 'संसद भवन एनेक्सी में' and in compounds such as 'एनेक्सी भवन'); 'सौध' (saudha) is a masculine Sanskrit tatsama noun (vṛddhi derivative of 'सुधा' 'plaster/whitewash', classically 'whitewashed mansion/palace', repurposed in parliamentary Hindi as 'संसद सौध'); and 'उपगृह' ('उप-' + 'गृह') is a dictionary variant on Shabdkosh. Shabdkosh's 'annex' page contains a POS-contamination error listing verb 'हड़प लेना (+3)' under noun alongside 'उपभवन (masc)'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S4 (via English dictionaries, Indian tenders, and official Hindi 'annexe' equivalents)",
+    "english": {
+      "lemma": "annexure",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_uk": "/ˈæn.ek.ʃə/",
+      "ipa_us": "/ˈæn.ek.ʃɚ/",
+      "plural_forms": [
+        "annexures"
+      ],
+      "typical_collocations": [
+        "annexure building",
+        "hospital's annexure building",
+        "college annexure",
+        "office annexure",
+        "Main & Annexure Building"
+      ],
+      "register": "Regional Indian / South Asian institutional, campus, hospital, and public-works English (non-standard relative to canonical 'annexe')"
+    },
+    "hindi": {
+      "lemma": "उपभवन",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (concrete architectural noun)",
+      "lexical_stratum": "Tatsama (Sanskritic compound)",
+      "gender": "masculine",
+      "gender_note": "'उपभवन', 'सौध', and 'उपगृह' are masculine (verified in Hindwi Beta and Shabdkosh); loanword 'एनेक्सी' patterns as feminine in Hindi usage (e.g., 'नई एनेक्सी').",
+      "stem_class": "akārānta pulliṅga (inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "उपभवन",
+        "direct_plural": "उपभवन",
+        "oblique_singular": "उपभवन",
+        "oblique_plural": "उपभवनों"
+      },
+      "number_marking": "Direct singular and direct plural coincide; standard oblique plural is 'उपभवनों' before postpositions (direct singular/oblique singular 'उपभवन' predominates in live government prose).",
+      "typical_postpositions": [
+        "में",
+        "का",
+        "के",
+        "की",
+        "को",
+        "से",
+        "के बाहर"
+      ],
+      "typical_light_verbs": [
+        "बनाना",
+        "खुलना",
+        "स्थापित करना",
+        "उद्घाटन करना",
+        "स्थानांतरित करना"
+      ],
+      "orthography_note": "Use standard Devanagari 'उपभवन', 'एनेक्सी', and 'सौध' (do not confuse 'सौध' with 'सौंध', meaning fragrance)."
+    }
+  },
+  "conceptual_analysis": "HAT-037-S4 captures a productive real-world Indian and South Asian English architectural usage—extending 'annexure' to subsidiary campus, hospital, and secretariat buildings through conflation with 'annexe'—that routinely causes severe cross-sense machine-translation errors when systems blindly output documentary 'अनुलग्नक' or 'संलग्नक' (especially in mixed headlines like IIT Guwahati's 'ANNEXURE-I ... in Annexure building'). Although prescriptive English editing prefers 'annexe', bilingual WSD systems and human translators encountering S4 in Indian institutional texts must route it accurately to 'उपभवन' (neutral standard), 'एनेक्सी' (administrative loanword), or 'सौध' (high-formal parliamentary register).",
+  "existing_usage": [
+    {
+      "source": "Cambridge Dictionary — annexure (Wikipedia corpus example)",
+      "observation": "Attests S4 architectural usage directly under 'annexure': 'The cancer treatment centre at the hospital's annexure building was constructed for 170 million.'",
+      "url": "https://dictionary.cambridge.org/dictionary/english/annexure",
+      "source_tier": "Dictionary (English corpus example)"
+    },
+    {
+      "source": "IIT Guwahati — Physics Department BOQ PDF",
+      "observation": "Combines S2 and S4 in one official Indian institutional title: 'ANNEXURE-I BOQ for Renovation of Table wiring in the Elecronics lab in Annexure building of Physics department.'",
+      "url": "https://www.iitg.ac.in/pdf/0988abb753f3498dd1337697c37f9761.pdf",
+      "source_tier": "Academic / Public Procurement (English S4 attestation)"
+    },
+    {
+      "source": "JNTUA College of Engineering, Ananthapuramu — Chemical Engineering Infrastructure PDF",
+      "observation": "Attests Indian university English S4 architectural usage: 'Main & Annexure Building'.",
+      "url": "https://files.jntuacea.ac.in/departments/chemical/Infrastucture/infra.pdf",
+      "source_tier": "Academic / University Infrastructure (English S4 attestation)"
+    },
+    {
+      "source": "CSTT Glossary of Administrative Terms (Prashasnik Shabdavali, p. 19 scanned print copy)",
+      "observation": "Maps 'annexe' to 'उपभवन' while separating 'annexure' -> 'संलग्नक' (indirect Hindi provenance via 'annexe').",
+      "url": null,
+      "source_tier": "Official (CSTT — print scan p. 19; indirect via 'annexe')"
+    },
+    {
+      "source": "Hindi Wiktionary — A से आरम्भ प्रशासनिक शब्द",
+      "observation": "Administrative glossary mirror recording 'annexe — उपभवन'.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:A_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "source_tier": "Official mirror (Wiktionary — via 'annexe')"
+    },
+    {
+      "source": "Department of Official Language — संसदीय कार्य शब्दावली (p. 7)",
+      "observation": "Maps 'annexe' to 'उपभवन, एनेक्सी, सौध' while separating 'annexure' -> 'संलग्नक'.",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "source_tier": "Official (Dept. of Official Language — via 'annexe')"
+    },
+    {
+      "source": "Prime Minister's Office (PMIndia, Mar. 3, 2019) & Union Bank / AgriInfra MoU (Jun. 1, 2020)",
+      "observation": "Bilingual government alignments map 'Annexe of the Guru Gobind Singh Hospital' to 'गुरु गोबिंद सिंह अस्पताल के उपभवन' and 'Central Office (Annex)' to 'केंद्रीय कार्यालय (उपभवन)'.",
+      "url": "https://www.pmindia.gov.in/hi/news_updates/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-4-%E0%A4%94%E0%A4%B0-5-%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9A-2019-%E0%A4%95/?comment=disable",
+      "source_tier": "Official (PMIndia — via 'annexe')"
+    },
+    {
+      "source": "Press Information Bureau (PIB Delhi, PRID=2352108, Dec. 20, 2026) & UP CMO",
+      "observation": "Attests 'संसद भवन एनेक्सी में' (PIB) and 'एनेक्सी भवन' (Uttar Pradesh Chief Minister Office contact directory).",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
+      "source_tier": "Official (PIB — via 'annexe')"
+    },
+    {
+      "source": "Rajya Sabha Secretariat — Standing Committee Meeting Notices (Apr. & Jul. 2026)",
+      "observation": "Bilingual parliamentary notices align 'Parliament House Annexe Extension Building' with 'संसद सौध विस्तार भवन'.",
+      "url": "https://sansad.in/getFile/rsnew/Committee_site/Committee_File/Meeting_notice_english_file/18/216/16656_2026_4_16.pdf?source=rajyasabha",
+      "source_tier": "Official (Parliament of India — via 'annexe')"
+    },
+    {
+      "source": "Hindwi Dictionary Beta & Shabdkosh",
+      "observation": "Hindwi Beta defines 'उपभवन' as 'Noun, Masculine — an annexe, a supplementary building'; Shabdkosh maps 'annexe' to 'उपभवन (पु∘)', 'पूरक अंश', and 'उपगृह'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-upabhvan",
+      "source_tier": "Dictionary (via 'annexe')"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "ANNEXURE — Cambridge Dictionary",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/annexure",
+      "note": "Verified live: Wikipedia corpus example attests 'the hospital's annexure building'."
+    },
+    {
+      "title": "ANNEXURE — Merriam-Webster Dictionary",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/annexure",
+      "note": "Verified live: Sense 2 'chiefly British : annex'."
+    },
+    {
+      "title": "Annex — Online Etymology Dictionary",
+      "publisher": "Etymonline",
+      "url": "https://www.etymonline.com/word/annex",
+      "note": "Verified live: noun 'annex' (1540s < French 'annexe') acquired 'supplementary building' meaning in 1861."
+    },
+    {
+      "title": "ANNEXURE-I BOQ for Renovation of Table wiring in Annexure building of Physics department",
+      "publisher": "Indian Institute of Technology Guwahati",
+      "url": "https://www.iitg.ac.in/pdf/0988abb753f3498dd1337697c37f9761.pdf",
+      "note": "Verified live: real-world Indian institutional document juxtaposing S2 ('ANNEXURE-I') and S4 ('Annexure building')."
+    },
+    {
+      "title": "Department of Chemical Engineering — Main & Annexure Building",
+      "publisher": "JNTUA College of Engineering, Ananthapuramu",
+      "url": "https://files.jntuacea.ac.in/departments/chemical/Infrastucture/infra.pdf",
+      "note": "Verified live: attests 'Main & Annexure Building' in Indian university infrastructure documentation."
+    },
+    {
+      "title": "संसदीय कार्य शब्दावली (Parliamentary Glossary, p. 7)",
+      "publisher": "Department of Official Language, Ministry of Home Affairs",
+      "url": "https://rajbhasha.gov.in/documents/d/rajbhasha/glossory",
+      "note": "Verified live: maps 'annexe' -> 'उपभवन, एनेक्सी, सौध' separately from 'annexure' -> 'संलग्नक'."
+    },
+    {
+      "title": "प्रधानमंत्री 4 और 5 मार्च, 2019 को गुजरात का दौरा करेंगे",
+      "publisher": "Prime Minister's Office (PMIndia)",
+      "url": "https://www.pmindia.gov.in/hi/news_updates/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A4%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-4-%E0%A4%94%E0%A4%B0-5-%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9A-2019-%E0%A4%95/?comment=disable",
+      "note": "Verified live: parallel alignment 'गुरु गोबिंद सिंह अस्पताल के उपभवन' <-> 'Annexe of the Guru Gobind Singh Hospital'."
+    },
+    {
+      "title": "Union Bank of India MoU — Agriculture Infrastructure Fund",
+      "publisher": "Department of Agriculture & Farmers Welfare, Government of India",
+      "url": "https://agriinfra.dac.gov.in/Documents/MoU/06E94D2F38A4419C9EB820C7B173190C.pdf",
+      "note": "Verified live: parallel alignment 'केंद्रीय कार्यालय (उपभवन)' <-> 'Central Office (Annex)'."
+    },
+    {
+      "title": "PIB Delhi Press Releases PRID=2352108 (20 Dec. 2026) & PRID=1889567 (8 Jan. 2023)",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2352108",
+      "note": "Verified live alongside https://www.pib.gov.in/PressReleasePage.aspx?PRID=1889567: attests 'संसद भवन एनेक्सी में' and 'आईसीएमआर-आरएमआरसी के उपभवन का उद्घाटन'."
+    },
+    {
+      "title": "Department-related Parliamentary Standing Committee Meeting Notice (Apr. 2026)",
+      "publisher": "Rajya Sabha Secretariat, Parliament of India",
+      "url": "https://sansad.in/getFile/rsnew/Committee_site/Committee_File/Meeting_notice_english_file/18/216/16656_2026_4_16.pdf?source=rajyasabha",
+      "note": "Verified live: bilingual alignment 'Parliament House Annexe Extension Building' <-> 'संसद सौध विस्तार भवन'."
+    },
+    {
+      "title": "कार्यालय संपर्क विवरण (Office Contact Directory)",
+      "publisher": "Uttar Pradesh Chief Minister Office (UPCMO)",
+      "url": "https://upcmo.up.nic.in/key_contacts_hin.htm",
+      "note": "Verified live: attests 'एनेक्सी भवन' in state secretariat administration."
+    },
+    {
+      "title": "उपभवन & सौध — Hindwi Dictionary Beta",
+      "publisher": "Rekhta Foundation / Hindwi",
+      "url": "https://www.hindwidictionary.com/meaning-of-upabhvan",
+      "note": "Verified live alongside https://www.hindwidictionary.com/meaning-of-saudh: confirms masculine 'उपभवन' ('an annexe, a supplementary building') and masculine 'सौध' ('edifice/mansion')."
+    },
+    {
+      "title": "annexe & annex — Shabdkosh English-Hindi Dictionary",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/annexe/annexe-meaning-in-hindi",
+      "note": "Verified live alongside https://www.shabdkosh.com/dictionary/english-hindi/annex/annex-meaning-in-hindi: maps 'annexe' to 'उपभवन(पु∘)', 'पूरक अंश', 'उपगृह'; flags verb POS noise under 'annex'."
+    },
+    {
+      "title": "सौध (Shabdsagar excerpt), A से आरम्भ प्रशासनिक शब्द & विधि शब्दावली",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8C%E0%A4%A7",
+      "note": "Verified live alongside https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:A_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6: attests classical 'सौध', administrative mirror 'annexe — उपभवन', and 'Outbuilding — बहिर्भवन; उपभवन' in Vidhi Shabdavali."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: query shabd.education.gov.in and CSTT Architecture / Civil Engineering glossaries to verify whether 'उपभवन' is the sole CSTT equivalent for 'annexe' and confirm whether CSTT ever records S4 under 'annexure'.",
+    "Direct Hindi Shabdsagar check via DSAL or Nagari Pracharini Sabha print volumes to verify whether 'उपभवन' holds a standalone headword entry.",
+    "Academic corpus frequency in Hindi-medium architecture and civil-engineering textbooks (IGNOU/NCERT/AICTE) comparing 'उपभवन', 'एनेक्सी', and 'विस्तार भवन'.",
+    "Editorial and NLP policy review: confirm whether dataset evaluators should tag S4 'annexure' explicitly as non-standard Indian English usage (conflated with 'annexe') while retaining it for realistic Indian English–Hindi WSD coverage."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-27",
+  "verification_status": "Draft"
+}
