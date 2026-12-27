@@ -1,0 +1,386 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-037",
+  "sense_id": "HAT-037-S1",
+  "english_term": "annexure",
+  "discipline": [
+    "Law",
+    "Statutory Drafting",
+    "Legal Procedure"
+  ],
+  "subdiscipline": [
+    "Subordinate Legislation",
+    "Contract Drafting",
+    "Civil Litigation"
+  ],
+  "definition_english": "A separately numbered or lettered subordinate document—such as a statutory form, technical specification, boundary schedule, contractual schedule, or supporting copy—formally appended to a statute, notification, contract, affidavit, or court pleading to supply operative particulars or documentary material without overburdening the principal text.",
+  "definition_hindi": "किसी अधिनियम, अधिसूचना, संविदा, शपथपत्र या न्यायालयीन अभिवचन के साथ औपचारिक रूप से जोड़ा गया एक पृथक क्रमांकित या अक्षरांकित अधीनस्थ दस्तावेज़—जैसे सांविधिक प्ररूप, तकनीकी विनिर्देश, सीमा-विवरण, संविदात्मक अनुसूची या समर्थक प्रति—जो मूल पाठ पर अतिरिक्त भार डाले बिना प्रवर्तनीय विवरण या दस्तावेज़ी सामग्री प्रदान करता है।",
+  "preferred_hindi_equivalent": "उपाबंध",
+  "alternative_hindi_equivalents": [
+    "अनुलग्नक",
+    "संलग्नक"
+  ],
+  "english_lexical_cluster": [
+    "annex",
+    "exhibit",
+    "schedule",
+    "appendix",
+    "addendum",
+    "rider"
+  ],
+  "hindi_lexical_cluster": [
+    "उपाबंध",
+    "अनुलग्नक",
+    "संलग्नक",
+    "परिशिष्ट",
+    "अनुसूची",
+    "प्रदर्श"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "उपाबंध",
+      "transliteration": "upābandha",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (specialized statutory and legal equivalent without collision with general letter enclosures)",
+      "usage_status": "Attested in Legislative Department Legal Glossary snippets (Vidhi Shabdavali; Tri-Lingual Legal Glossary) and bilingual Gazette of India statutory notifications (2017–2026)"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "अनुलग्नक",
+      "transliteration": "anulagnaka",
+      "relationship": "Alternative",
+      "semantic_accuracy": "High (widely used in court pleadings, writ petitions, regulatory orders, and procurement contracts)",
+      "usage_status": "Attested in Indian High Court Hindi pleadings on Indian Kanoon, RBI tender documents, and Hindwi/Shabdkosh"
+    },
+    {
+      "english_term": "annexure",
+      "hindi_equivalent": "संलग्नक",
+      "transliteration": "saṃlagnaka",
+      "relationship": "Alternative",
+      "semantic_accuracy": "Moderate (overlaps heavily with general letter enclosure and digital attachment)",
+      "usage_status": "Attested in CSTT Glossary of Administrative Terms (p. 19 scanned print copy), Department of Official Language parliamentary glossary (p. 7), Shabdkosh, Hindwi, and eGazette corporate rules ('संलग्नक सहित')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "annexure",
+      "term_b": "exhibit",
+      "difference": "In Indian court procedure, a supporting document filed with a petition or interlocutory application is an annexure ('उपाबंध' / 'अनुलग्नक'); it becomes an exhibit ('प्रदर्श') only once formally admitted and marked in evidence by the court."
+    },
+    {
+      "term_a": "annexure",
+      "term_b": "schedule",
+      "difference": "A schedule ('अनुसूची', feminine) is a structured statutory list or table enacted as an integral part of a statute, whereas an annexure ('उपाबंध', masculine) may be a standalone form, map, or subordinate paper appended to a notification, schedule, contract, or pleading."
+    },
+    {
+      "term_a": "annexure",
+      "term_b": "appendix",
+      "difference": "An appendix ('परिशिष्ट') provides explanatory or reference back-matter at the end of a book or report, whereas an S1 annexure ('उपाबंध') supplies operative statutory particulars, forms, or supporting legal documents attached to an instrument or filing."
+    },
+    {
+      "term_a": "annexure",
+      "term_b": "addendum",
+      "difference": "An addendum ('परिशिष्ट' / statutory 'युक्तिका') is ordinarily issued after completion or execution to append omitted or newly introduced clauses, whereas an annexure ('उपाबंध') is attached contemporaneously with the principal legal instrument."
+    },
+    {
+      "term_a": "उपाबंध",
+      "term_b": "उपबंध",
+      "difference": "A critical single-vowel orthographic minimal pair: 'उपाबंध' (upābandha) means 'annexure', whereas 'उपबंध' (upabandha) means statutory 'provision' (e.g., 'अधिनियम के उपबंध')."
+    },
+    {
+      "term_a": "उपाबंध",
+      "term_b": "अनुलग्नक",
+      "difference": "Both accurately render S1 annexure, but 'उपाबंध' predominates in central Gazette notifications and statutory drafting, whereas 'अनुलग्नक' predominates in High Court Hindi writ petitions, regulatory applications, and procurement documents."
+    },
+    {
+      "term_a": "उपाबंध",
+      "term_b": "अनुबंध",
+      "difference": "'अनुबंध' standardly denotes a legal 'contract' or 'agreement' in Indian law and procurement; although Shabdkosh lists it under 'annexure' and an RBI Jammu tender drifts into 'अनुबंध-XII/XIII', using 'अनुबंध' for annexure creates severe legal ambiguity."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Derived from the English stem 'annex-' plus the French/Latinate abstract noun suffix '-ure' (Old French '-ure', Latin '-ura'). The base verb 'annex' entered English in the late 14th century via Old French 'annexer' from Medieval Latin 'annexare', frequentative of Classical Latin 'annectere' ('to bind to': 'ad-' + 'nectere', from PIE '*ned-' 'to bind, tie', cognate with Sanskrit 'nahyati'). Merriam-Webster records the first known use of 'annexure' in 1798 (originally in the action sense 'annexation'); in modern Commonwealth legal English (India, Australia, South Africa), the countable documentary sense S1 predominates.",
+    "hindi": "'उपाबंध' (upābandha) is a Sanskritic tatsama compound formed by savarṇa-dīrgha sandhi from 'उप-' ('subordinate, adjacent') + 'आबंध' ('आ-' + 'बन्ध', √बन्ध् 'to bind'), distinguished by a single long vowel from classical 'उपबंध' (upabandha, 'statutory provision'). 'अनुलग्नक' ('अनु-' + 'लग्न' + '-क') and 'संलग्नक' ('सम्-' + 'लग्न' + '-क') are parallel modern Sanskritic tatsama nominalizations built on the past participle 'लग्न' (√लग्, 'attached'); neither Hindwi nor the Hindi Wiktionary excerpts of Hindi Shabdsagar carry a standalone Hindi headword for 'उपाबंध'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S1",
+    "english": {
+      "lemma": "annexure",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa_uk": "/ˈæn.ek.ʃə/",
+      "ipa_us": "/ˈæn.ek.ʃɚ/",
+      "ipa_collins": "/ˈænɛksjʊə/",
+      "plural_forms": [
+        "annexures"
+      ],
+      "typical_prepositions": [
+        "annexure to",
+        "in Annexure-II",
+        "under Annexure-II",
+        "as Annexure A-1"
+      ],
+      "register": "Formal Commonwealth legal, statutory, contractual, and judicial prose (India, Australia, South Africa)"
+    },
+    "hindi": {
+      "lemma": "उपाबंध",
+      "part_of_speech": [
+        "noun"
+      ],
+      "lexical_stratum": "Tatsama (Sanskritic compound)",
+      "gender": "masculine",
+      "stem_class": "akārānta pulliṅga (inherent-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "उपाबंध",
+        "direct_plural": "उपाबंध",
+        "oblique_singular": "उपाबंध",
+        "oblique_plural": "उपाबंधों"
+      },
+      "number_marking": "Direct singular and direct plural are identical; oblique plural takes '-ओं' before postpositions (attested as 'उपाबंधों के रूप में' in Gazette of India G.S.R. 1032(E), Dec. 2026).",
+      "typical_postpositions": [
+        "के रूप में",
+        "में",
+        "के अधीन",
+        "के",
+        "का",
+        "की"
+      ],
+      "typical_light_verbs": [
+        "संलग्न करना",
+        "प्रस्तुत करना",
+        "अधिसूचित करना",
+        "दाख़िल करना",
+        "जोड़ना"
+      ],
+      "orthography_note": "Strictly preserve the long vowel 'आ' in 'उपाबंध' (annexure) to prevent OCR or proofreading collapse into 'उपबंध' (statutory provision); avoid feminine concord drift (occasionally observed in real-world pleadings such as 'याचिका की अनुलग्नक-3 है')."
+    }
+  },
+  "conceptual_analysis": "HAT-037-S1 isolates the legally operative and evidentiary documentary annexure from S2 (routine administrative/academic annexures and correspondence enclosures), S3 (dated British 'annexation'), and S4 (Indian English architectural conflation with 'annexe'). Within Indian legal Hindi, usage bifurcates by institutional channel: central Gazette notifications and statutory glossaries standardize on 'उपाबंध', whereas High Court Hindi pleadings and tender documents widely favor 'अनुलग्नक'. Translators and WSD systems must strictly separate S1 from three confusable legal concepts—court 'exhibit' ('प्रदर्श'), statutory 'provision' ('उपबंध'), and 'contract' ('अनुबंध').",
+  "existing_usage": [
+    {
+      "source": "CSTT Glossary of Administrative Terms (Prashasnik Shabdavali, p. 19 scanned print copy)",
+      "observation": "Maps 'annexure' to 'संलग्नक' (without listing statutory 'उपाबंध'); live shabd.education.gov.in returns no indexed entry.",
+      "url": null,
+      "source_tier": "Official (CSTT — print scan p. 19; live portal unverified)"
+    },
+    {
+      "source": "CSTT Regional Administrative Glossaries & Agriculture Glossary Vol. XVII",
+      "observation": "CSTT Fundamental Administrative Terminology (English-Bangla and English-Kannada PDFs) verifies 'annexure' as an English headword without a readable Hindi column; CSTT Agriculture Glossary Vol. XVII search snippet indexes 'annexure. अनुसूची' without full-page verification.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf",
+      "source_tier": "Official (CSTT — headword/snippet check)"
+    },
+    {
+      "source": "Legislative Department — Vidhi Shabdavali (Legal Glossary PDF snippet)",
+      "observation": "Search snippet attests 'annexure : उपाबंध' and 'annexure papers : उपाबंध के कागज'.",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_tier": "Official (Legislative Department — snippet verified)"
+    },
+    {
+      "source": "Legislative Department — Tri-Lingual Legal Glossary PDF snippet",
+      "observation": "Search snippet attests 'Annexure — S.7(c) the Disputed Elections (Prime Minister and Speaker) Act, 1972 — उपाबंध'.",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/06/fe9fbab04f30640ba7ad085a99bd4eae.pdf",
+      "source_tier": "Official (Legislative Department — snippet verified)"
+    },
+    {
+      "source": "The Gazette of India — MoEFCC Notification (G.S.R. 832(E), Sep. 24, 2026)",
+      "observation": "Bilingual statutory alignment maps 'in the Annexure-II' to 'उपाबंध-II में'.",
+      "url": "https://egazette.gov.in/WriteReadData/2026/276460.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "The Gazette of India — CBDT Income-tax Amendment Rules (Dec. 4, 2026)",
+      "observation": "Attests oblique plural 'उपाबंधों के रूप में' and parallel 'Annexure A-1' / 'उपाबंध' in statutory forms.",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278426.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "The Gazette of India — Statutory Notification (Jan. 31, 2017)",
+      "observation": "Demonstrates simultaneous statutory contrast between Schedule and Annexure: 'इस अनुसूची के उपाबंध-क के' aligned with 'Annexure-A of this Schedule'.",
+      "url": "https://egazette.gov.in/WriteReadData/2017/173925.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "Kerala High Court — Vijayakumaran Nair v. Wilson (Sep. 22, 2025, Indian Kanoon)",
+      "observation": "Illustrates procedural distinction between annexure and exhibit: 'Therefore, Annexure A1, produced along with IA No.1 of 2023, is accepted and marked as Exhibit B2.'",
+      "url": "https://indiankanoon.org/doc/172669802/",
+      "source_tier": "Judicial"
+    },
+    {
+      "source": "Allahabad High Court — Wasiuddin v. State of U.P. (May 15, 2024, Indian Kanoon)",
+      "observation": "Attests judicial Hindi writ-petition usage of alternative 'अनुलग्नक': '(छायाप्रति अनुलग्नकों सहित संलग्न)'.",
+      "url": "https://indiankanoon.org/doc/119915125/",
+      "source_tier": "Judicial"
+    },
+    {
+      "source": "Reserve Bank of India (Jammu) Tender Document (RBI/Jammu/DIT/21/22-23/ET/717)",
+      "observation": "Uses 'अनुलग्नकों की सूची' ('अनुलग्नक-ए' through 'XI') before drifting erroneously to 'अनुबंध-XII' and 'अनुबंध-XIII' while using 'अनुबंध' for 'contract' ('अनुबंध की अवधि').",
+      "url": "https://rbi.org.in/hindi1/Upload/content/PDFs/AMCFMSJ21022023H_AH.pdf",
+      "source_tier": "Official (RBI — illustrates terminology drift)"
+    },
+    {
+      "source": "Hindwi Dictionary",
+      "observation": "Assigns identical definitions to 'अनुलग्नक' and 'संलग्नक' ('वह पत्र या कागज जो किसी अन्य पत्र के साथ लगा या जुड़ा हुआ है') without gender or English glosses; lacks a standalone Hindi headword for 'उपाबंध'.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anulagnak",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary",
+      "observation": "Lists 'संलग्नक(पु∘)', 'अनुबंध', and 'अनुलग्नक' under 'annexure', with corrupted prefix/suffix strings and pleonastic phrase 'annexure attached -> संलग्नक संलग्न'.",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/annexure/annexure-meaning-in-hindi",
+      "source_tier": "Dictionary (bilingual aggregator)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Fundamental Administrative Terminology (English-Bangla)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf",
+      "note": "Verified live: lists 'annexure' headword without readable Hindi equivalent."
+    },
+    {
+      "title": "Comprehensive Glossary of Agriculture Science, Vol. XVII",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "note": "Verified via search snippet only: shows 'annexure. अनुसूची' (unverified in full PDF page)."
+    },
+    {
+      "title": "Vidhi Shabdavali (Legal Glossary, English-Hindi PDF)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "note": "Verified via live search snippet: 'annexure : उपाबंध', 'annexure papers : उपाबंध के कागज'."
+    },
+    {
+      "title": "Tri-Lingual Legal Glossary (English-Tamil-Hindi PDF)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/06/fe9fbab04f30640ba7ad085a99bd4eae.pdf",
+      "note": "Verified via live search snippet: cites S.7(c), Disputed Elections (Prime Minister and Speaker) Act, 1972 with Hindi 'उपाबंध'."
+    },
+    {
+      "title": "The Gazette of India — MoEFCC Notification (G.S.R. 832(E), Sep. 24, 2026)",
+      "publisher": "Department of Publication, Government of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/276460.pdf",
+      "note": "Verified live: parallel alignment 'उपाबंध-II में' <-> 'in the Annexure-II'."
+    },
+    {
+      "title": "The Gazette of India — CBDT Income-tax Amendment Rules (Dec. 4, 2026)",
+      "publisher": "Department of Publication, Government of India",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278426.pdf",
+      "note": "Verified live: attests oblique plural 'उपाबंधों के रूप में' in statutory notification."
+    },
+    {
+      "title": "The Gazette of India — Statutory Notification (Jan. 31, 2017)",
+      "publisher": "Department of Publication, Government of India",
+      "url": "https://egazette.gov.in/WriteReadData/2017/173925.pdf",
+      "note": "Verified live: contrasts 'अनुसूची' (Schedule) and 'उपाबंध' (Annexure) within one clause."
+    },
+    {
+      "title": "Vijayakumaran Nair v. Wilson (22 September 2025)",
+      "publisher": "High Court of Kerala (via Indian Kanoon)",
+      "url": "https://indiankanoon.org/doc/172669802/",
+      "note": "Verified live: demonstrates procedural distinction between Annexure A1 and Exhibit B2."
+    },
+    {
+      "title": "Wasiuddin v. State of U.P. and 4 Others (15 May 2024)",
+      "publisher": "High Court of Judicature at Allahabad (via Indian Kanoon)",
+      "url": "https://indiankanoon.org/doc/119915125/",
+      "note": "Verified live: attests judicial Hindi 'अनुलग्नकों सहित संलग्न' in writ proceedings."
+    },
+    {
+      "title": "RBI Jammu E-Tender Notice (RBI/Jammu/DIT/21/22-23/ET/717)",
+      "publisher": "Reserve Bank of India",
+      "url": "https://rbi.org.in/hindi1/Upload/content/PDFs/AMCFMSJ21022023H_AH.pdf",
+      "note": "Verified live: documents 'अनुलग्नकों की सूची' and false-friend drift into 'अनुबंध-XII/XIII'."
+    },
+    {
+      "title": "Annexure — Australian Law Dictionary (3rd ed., Trischa Mann)",
+      "publisher": "Oxford University Press / Oxford Reference",
+      "url": "https://www.oxfordreference.com/abstract/10.1093/acref/9780190304737.001.0001/acref-9780190304737-e-224",
+      "note": "Verified live: legal headword cross-referenced to appendix, attachment, exhibit, schedule."
+    },
+    {
+      "title": "ANNEXURE — Cambridge Dictionary",
+      "publisher": "Cambridge University Press",
+      "url": "https://dictionary.cambridge.org/dictionary/english/annexure",
+      "note": "Verified live: formal countable noun, UK/US IPA, legal agreement/report definition."
+    },
+    {
+      "title": "ANNEXURE — Collins English Dictionary",
+      "publisher": "HarperCollins",
+      "url": "https://www.collinsdictionary.com/dictionary/english/annexure",
+      "note": "Verified live: British IPA and legal petition usage example."
+    },
+    {
+      "title": "ANNEXURE — Merriam-Webster Dictionary",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/annexure",
+      "note": "Verified live: plural '-s', pronunciation, and 1798 first known use."
+    },
+    {
+      "title": "Annex & Enclosure — Online Etymology Dictionary",
+      "publisher": "Etymonline",
+      "url": "https://www.etymonline.com/word/annex",
+      "note": "Verified live: Latin 'annectere' < PIE '*ned-' (cognate Sanskrit 'nahyati'); suffix '-ure' verified on https://www.etymonline.com/word/enclosure."
+    },
+    {
+      "title": "अनुलग्नक के हिंदी अर्थ — Hindwi",
+      "publisher": "Rekhta Foundation / Hindwi",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-anulagnak",
+      "note": "Verified live: noun definition identical to 'संलग्नक'; no standalone 'उपाबंध' headword."
+    },
+    {
+      "title": "annexure — Shabdkosh English-Hindi Dictionary",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/hi/dictionary/english-hindi/annexure/annexure-meaning-in-hindi",
+      "note": "Verified live: lists 'संलग्नक(पु∘)', 'अनुबंध', 'अनुलग्नक' alongside data-quality noise."
+    },
+    {
+      "title": "उपबंध (Hindi Shabdsagar excerpt) & विधिक शब्दावली (A-B)",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%89%E0%A4%AA%E0%A4%AC%E0%A4%82%E0%A4%A7",
+      "note": "Verified live: confirms masculine Sanskrit 'उपबंध' with no mention of 'उपाबंध'; secondary legal glossary mirror at https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80)/A-B records 'annexure : उपाबंध'."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT live portal verification: interactively query shabd.education.gov.in to confirm whether CSTT's digital database retains print p. 19's 'संलग्नक', adds statutory 'उपाबंध', or maps 'annexure' to 'अनुसूची' in Comprehensive Glossary of Agriculture Science Vol. XVII.",
+    "Full-PDF inspection of Legislative Department's Vidhi Shabdavali (English-Hindi and Tri-Lingual editions) to verify exact page numbers, statutory citations, and whether 'अनुलग्नक' or 'संलग्नक' appear alongside 'उपाबंध'.",
+    "Direct Hindi Shabdsagar check via DSAL or Nagari Pracharini Sabha print volumes to confirm whether 'उपाबंध' has any standalone headword.",
+    "Academic corpus frequency across Hindi-medium LL.B. textbooks and Indian law journals to assess academic acceptance of 'उपाबंध' versus 'अनुलग्नक'.",
+    "Expert review by a legislative draftsman (Official Languages Wing) and a High Court Hindi translator."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-27",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2026-12-27",
+  "verification_status": "Draft"
+}
