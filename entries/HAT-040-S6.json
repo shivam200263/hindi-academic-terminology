@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-040",
+  "sense_id": "HAT-040-S6",
+  "english_term": "ancillary",
+  "discipline": [
+    "General English",
+    "Education",
+    "Healthcare",
+    "Engineering"
+  ],
+  "subdiscipline": [
+    "Course Supplements and Publishing",
+    "Diagnostic and Support Services",
+    "Spare Components and Hardware",
+    "Support Staffing (Chiefly British/Archaic)"
+  ],
+  "definition_english": "A secondary object, course supplement, diagnostic service, spare component, or (chiefly British or archaic) subordinate assistant or affiliate functioning in a supporting role.",
+  "definition_hindi": "किसी मुख्य वस्तु, पाठ्यक्रम, सेवा या कर्मी-तंत्र को सहारा देने वाली द्वितीयक वस्तु, पाठ्यक्रम-पूरक सामग्री, निदानात्मक सेवा, अतिरिक्त घटक या (मुख्यतः ब्रिटिश अथवा प्राचीन प्रयोग में) अधीनस्थ सहायक व्यक्ति अथवा संबद्ध इकाई।",
+  "preferred_hindi_equivalent": "सहायक सामग्री",
+  "alternative_hindi_equivalents": [
+    "सहायक उपकरण",
+    "सहायक सेवा",
+    "सहायक घटक",
+    "सहायक कर्मचारी"
+  ],
+  "english_lexical_cluster": [
+    "accessory",
+    "adjunct",
+    "supplement",
+    "auxiliary",
+    "component",
+    "subordinate"
+  ],
+  "hindi_lexical_cluster": [
+    "सहायक उपकरण",
+    "सहायक सेवा",
+    "सहायक घटक",
+    "सहायक कर्मचारी",
+    "उपसाधन",
+    "पूरक सामग्री"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक सामग्री",
+      "transliteration": "sahāyaka sāmagrī",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate-to-high for secondary objects and course supplements; provisional contextual noun phrase because no standalone official Hindi noun is attested",
+      "usage_status": "Not attested as a standalone CSTT noun entry; derived contextually from official adjectival सहायक + explicit Hindi head noun"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक उपकरण",
+      "transliteration": "sahāyaka upakaraṇa",
+      "relationship": "Alternative (contextual — hardware/spares)",
+      "semantic_accuracy": "High for mechanical, aviation, and laboratory hardware ancillaries",
+      "usage_status": "Attested for adjectival 'ancillary equipment' in 2025–2026 Central Gazette notifications (DGMS, Dept. of Revenue); inferred for bare plural noun ancillaries"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक सेवा",
+      "transliteration": "sahāyaka sevā",
+      "relationship": "Alternative (contextual — diagnostic/support services)",
+      "semantic_accuracy": "High for hospital diagnostic and outpatient service ancillaries",
+      "usage_status": "Attested for adjectival 'ancillary services' in Shabdkosh compounds (cf. CSTT Gyan Garima Sindhu Vol. 57 अनुषंगी सेवा); inferred for bare noun ancillaries"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक घटक",
+      "transliteration": "sahāyaka ghaṭaka",
+      "relationship": "Alternative (contextual — spare components)",
+      "semantic_accuracy": "High for modular spare parts and sub-assemblies functioning alongside a core machine",
+      "usage_status": "Contextual noun phrase; not separately attested in CSTT or Gazette excerpts"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक कर्मचारी",
+      "transliteration": "sahāyaka karmacārī",
+      "relationship": "Alternative (contextual — chiefly British/archaic human assistant)",
+      "semantic_accuracy": "High for subordinate human support workers (bare masc. noun सहायक also fits human referents only)",
+      "usage_status": "Attested in Shabdkosh compounds for 'ancillary staff'; rejects archaic/derogatory servant nouns (दासी, बांदी, लौंड़ी)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ancillary (noun, S6)",
+      "term_b": "ancilla (noun)",
+      "difference": "Ancillary / ancillaries (~2 instances/million words overall per OED, chiefly adjectival) refers to supporting objects, course supplements, diagnostic services, spares, or (chiefly British/archaic) assistants. Ancilla (pl. ancillae/ancillas; ~0.04/million words per OED, dated 1663; figurative aid/accessory dated 1870–75 in Dictionary.com and 1879 in Merriam-Webster) is a distinct rare Latinate noun meaning archaic 'maidservant' or modern quantum-computing 'ancilla qubit/bit'."
+    },
+    {
+      "term_a": "ancillary (noun, S6)",
+      "term_b": "appurtenance",
+      "difference": "Scanned CSTT Glossary of Administrative Terms (p. 23) maps appurtenance to उपाबंध. Appurtenance denotes a legal right, privilege, or fixture permanently attached to real property and passing with title, whereas S6 ancillaries span course supplements, diagnostic services, spare components, and support staff."
+    },
+    {
+      "term_a": "ancillary (noun, S6)",
+      "term_b": "accessory",
+      "difference": "An accessory (उपसाधन) generally refers to an optional, detachable, or decorative add-on for convenience, whereas S6 ancillaries refer to functional secondary items, supplements, diagnostics, or spares supporting a core course, procedure, or machine."
+    },
+    {
+      "term_a": "ancillary (noun, S6)",
+      "term_b": "supplement",
+      "difference": "A supplement (पूरक / परिशिष्ट) is typically a standalone companion addition extending or completing a main work, whereas S6 ancillaries often denote a bundle of subordinate supporting materials, diagnostics, or components."
+    },
+    {
+      "term_a": "सहायक सामग्री / उपकरण / सेवा / घटक",
+      "term_b": "सहायक (bare masculine noun)",
+      "difference": "Bare Hindi सहायक as a noun denotes a human 'assistant' (e.g., सहायक महाप्रबंधक, RBI Tender ID=5482). Using bare सहायकों for inanimate course supplements, diagnostic services, or spare components produces a misleading human-referent error; an explicit inanimate head noun is generally required."
+    },
+    {
+      "term_a": "सहायक कर्मचारी",
+      "term_b": "दासी / बांदी / लौंड़ी",
+      "difference": "Shabdkosh lists archaic/derogatory feminine servant nouns (दासी, बांदी, लौंड़ी, with a -2 score under लौंड़ी), leaking etymological Latin ancilla into modern English ancillary. Neutral सहायक कर्मचारी (or bare masc. noun सहायक for human referents) must replace them even in historical British healthcare contexts."
+    },
+    {
+      "term_a": "ancillary (noun, S6)",
+      "term_b": "ancillary (adjective, S1–S5)",
+      "difference": "Syntactic and distributional split: S1–S5 modify an explicit English head noun (ancillary staff, powers, industry, services, equipment) and map directly onto invariable Hindi adjectives (सहायक, आनुषंगिक, अनुषंगी), whereas S6 stands independently as a countable noun (an ancillary, ancillaries) requiring translators to insert an appropriate Hindi head noun."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "First attested in 1663 (OED: Edward Waterhouse; Merriam-Webster: 1663; Etymonline: 1660s; Dictionary.com: 1660–70), ancillary adapts Latin ancillāris ('relating to a female slave or handmaid') with -ary, derived from ancilla (diminutive of ancula, feminine of anculus, 'servant, one who bustles about') < PIE *ambhi- ('around') + *kwol-o- from *kwel- ('revolve, move round; sojourn'), cognate with Greek amphípolos and Sanskrit cakraṃ (चक्रम्) and carati (चरति). Although predominantly an adjective (~2 instances/million words overall per OED), Dictionary.com, Merriam-Webster, Shabdkosh, and Wiktionary attest its substantive countable-noun use (regular plural: ancillaries) covering secondary objects, course supplements, diagnostic services, spare components, and (chiefly British/archaic) subordinate assistants or affiliates. Geographic stress split: UK/RP and Indian English stress the second syllable (/ænˈsɪləri/), while US English typically stresses the first (/ˈæn.səˌlɛr.i/).",
+    "hindi": "No single standalone official Hindi noun corresponds to English countable ancillary / ancillaries across domains. Translators therefore form noun phrases combining the invariable Sanskritic tatsama adjective सहायक (अविकारी विशेषण) with a context-governed head noun: सहायक सामग्री (fem. sg. collective; course supplements/secondary objects), सहायक उपकरण (masc. sg./pl.; hardware/spares), सहायक सेवा (fem. sg./pl. सेवाएँ; diagnostic/support services), सहायक घटक (masc. sg./pl.; spare components), or सहायक कर्मचारी (masc./neutral human assistant/staff). Bare सहायक functions as a masculine noun exclusively for a human assistant (e.g., सहायक महाप्रबंधक). Hindi Shabdsagar (via Hindi Wiktionary) supplies no Sanskrit root breakdown for सहायक; note that आनुषंगिक (vṛddhi -ika from masculine अनुषंग) and अनुषंगी remain adjectival in S1–S5 and rarely substitute cleanly as standalone Hindi nouns. Register is neutral official/academic across the five contextual noun phrases; Shabdkosh's archaic/derogatory feminine nouns दासी, बांदी, and लौंड़ी are rejected."
+  },
+  "grammatical_metadata": {
+    "status": "English noun morphology verified across Dictionary.com, Merriam-Webster, Shabdkosh, and Wiktionary; Hindi head-noun phrases inferred from attested official adjectival usage",
+    "english": {
+      "part_of_speech": "noun",
+      "countability": "countable",
+      "number": "singular (ancillary) and plural (ancillaries; plural predominates in publishing, diagnostics, and spares)",
+      "inflections": [
+        "ancillary (sg.)",
+        "ancillaries (pl.)"
+      ],
+      "pronunciation_ipa": {
+        "uk_in": "/ænˈsɪləri/",
+        "us": "/ˈæn.səˌlɛr.i/"
+      },
+      "syntactic_patterns": [
+        "plural noun phrase (e.g., digital ancillaries, diagnostic ancillaries, boiler ancillaries)",
+        "singular countable noun phrase with article (chiefly British/archaic human sense: 'an ancillary')"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "noun phrase (adjective सहायक + context-selected head noun)",
+      "standalone_noun_status": "No standalone official Hindi noun attested; bare सहायक (masc. sg.) means human 'assistant' only",
+      "head_noun_gender_and_number": {
+        "सहायक सामग्री": "feminine singular (usually uncountable/collective even when translating plural ancillaries)",
+        "सहायक उपकरण": "masculine singular/unmarked plural; oblique plural सहायक उपकरणों",
+        "सहायक सेवा": "feminine singular; direct plural सहायक सेवाएँ; oblique plural सहायक सेवाओं",
+        "सहायक घटक": "masculine singular/unmarked plural; oblique plural सहायक घटकों",
+        "सहायक कर्मचारी": "masculine (gender-neutral in official staffing); oblique plural सहायक कर्मचारियों"
+      },
+      "adjective_inflection": "सहायक itself remains invariable (अविकारी विशेषण); all gender, number, and case marking rests on the supplied head noun",
+      "common_postpositions": [
+        "की",
+        "का",
+        "के",
+        "को",
+        "में",
+        "से",
+        "के बिना",
+        "के साथ",
+        "के लिए"
+      ]
+    }
+  },
+  "conceptual_analysis": "S6 isolates the substantive conversion of ancillary into a countable noun (sg. ancillary, pl. ancillaries) whose denotation is anchored by domain context—ranging from textbook supplements and hospital diagnostic services to boiler/processor spares and (chiefly British/archaic) subordinate assistants. This sets S6 cleanly apart from adjectival senses S1–S5, where English supplies the head noun explicitly. Because Hindi lacks a single standalone official equivalent covering both inanimate items and human assistants without distorting meaning (bare सहायक as a noun means only a human assistant), dataset records and translators must insert the appropriate Hindi head noun (सहायक सामग्री, उपकरण, सेवा, घटक, or कर्मचारी). Setting terminology_status conservatively to UNDER STANDARDISATION reflects this attested lexicographic gap without coining an artificial single-word neologism.",
+  "existing_usage": [
+    {
+      "source": "Dictionary.com — ancillary",
+      "url": "https://www.dictionary.com/browse/ancillary",
+      "attestation": "Records countable noun plural 'ancillaries' alongside adjectival senses (1660–70 origin)",
+      "note": "Indexed excerpt recorded in Deep Research report; English-only."
+    },
+    {
+      "source": "Merriam-Webster — ancillary",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "attestation": "Records countable noun 'ancillary' (pl. 'ancillaries') alongside adjectival senses (first attested 1663)",
+      "note": "Recorded in Deep Research report and prior S1 live check; English-only."
+    },
+    {
+      "source": "Shabdkosh (English-Hindi) — ancillary",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "attestation": "Lists plural noun 'ancillaries' alongside 8 glosses (सहायक, अधीनस्थ, दासी, गौण, आनुषंगिक, बांदी, अनुषंगी, लौंड़ी -2)",
+      "note": "Opened in Deep Research report; does not disambiguate inanimate ancillaries from human servant/assistant nouns."
+    },
+    {
+      "source": "Reserve Bank of India (RBI) Tender Notice (ID=5482) — Human noun collision reference",
+      "url": "https://www.rbi.org.in/hindi/Scripts/Tenders.aspx?ID=5482",
+      "attestation": "सहायक महाप्रबंधक (illustrates bare masc. noun सहायक denoting human 'assistant')",
+      "note": "Cited in Deep Research report to document why bare सहायक cannot translate inanimate S6 ancillaries."
+    },
+    {
+      "source": "CSTT Glossary of Administrative Terms (scanned notebook pages: pp. 23, 124, 139, 140, 159)",
+      "url": null,
+      "attestation": "No 'ancillary' entry visible (pages jump from p. 18 to p. 23); verifies adjacent nouns appurtenance -> उपाबंध (p. 23), equipment -> उपस्कर (p. 124), fittings -> साज-सज्जा (p. 139), fixtures -> जुड़नार (p. 140), helper -> मददगार (p. 159)",
+      "note": "Directly inspected notebook scans (9—161 / 10—161 / 11—161 M/o HRD/2016)."
+    },
+    {
+      "source": "eGazette of India (2025–2026) — Adjectival head-noun parallel evidence",
+      "url": "https://egazette.gov.in/WriteReadData/2026/274278.pdf",
+      "attestation": "ANCILLARY EQUIPMENT -> सहायक उपकरण (parallel to Dept. of Revenue 2025/267119.pdf सहायक उपकरण, पुर्जे, उपभोग्य वस्तुएं and Civil Aviation 2026/277558.pdf सहायक हिस्से)",
+      "note": "Attests adjectival modifiers rather than standalone English noun 'ancillaries'; used as contextual basis for सहायक उपकरण."
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Dictionary.com",
+      "year": null,
+      "url": "https://www.dictionary.com/browse/ancillary",
+      "note": "Indexed excerpt in Deep Research report (records noun pl. ancillaries; 1660–70)."
+    },
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "note": "Recorded in Deep Research report and prior S1 live check (records noun pl. ancillaries; first known use 1663)."
+    },
+    {
+      "title": "ancillary",
+      "institution": "English Wiktionary",
+      "year": null,
+      "url": "https://en.wiktionary.org/wiki/ancillary",
+      "note": "Indexed excerpt in Deep Research report (noun pl. ancillaries and etymology)."
+    },
+    {
+      "title": "ancillary, adj. & n.",
+      "institution": "Oxford English Dictionary (OED)",
+      "year": null,
+      "url": "https://www.oed.com/dictionary/ancillary_adj",
+      "note": "Metadata only (paywalled); confirms adj. & n. lemma, 1663 Edward Waterhouse, ~2/million words."
+    },
+    {
+      "title": "ancilla, n.",
+      "institution": "Oxford English Dictionary (OED)",
+      "year": null,
+      "url": "https://www.oed.com/dictionary/ancilla_n",
+      "note": "Metadata only (paywalled); ~0.04/million words, dated 1663 (W. Clark)."
+    },
+    {
+      "title": "ANCILLA Definition & Meaning",
+      "institution": "Dictionary.com",
+      "year": null,
+      "url": "https://www.dictionary.com/browse/ancilla",
+      "note": "Indexed excerpt in Deep Research report (figurative aid/accessory 1870–75; quantum computing sense)."
+    },
+    {
+      "title": "ANCILLA Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": null,
+      "url": "https://www.merriam-webster.com/dictionary/ancilla",
+      "note": "Indexed excerpt in Deep Research report (figurative sense 1879; quantum computing sense)."
+    },
+    {
+      "title": "ancilla",
+      "institution": "English Wiktionary",
+      "year": null,
+      "url": "https://en.wiktionary.org/wiki/ancilla",
+      "note": "Indexed excerpt in Deep Research report (ancilla qubit/bit)."
+    },
+    {
+      "title": "Ancillary - Etymology, Origin & Meaning",
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "year": null,
+      "url": "https://www.etymonline.com/word/ancillary",
+      "note": "Latin ancilla < anculus < PIE *ambhi- + *kwel-."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Shabdkosh",
+      "year": null,
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "note": "Opened in Deep Research report; lists ancillaries plus documented servant-noun and synonym defects."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Hindwi Dictionary",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "note": "Opened in Deep Research report; adjective-only entry (beta-disclaimer discrepancy noted vs. earlier S1 check)."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: आनुषंगिक",
+      "institution": "Hindi Wiktionary",
+      "year": "2017",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "note": "Opened in Deep Research report (updated 21 May 2017); confirms adjective status."
+    },
+    {
+      "title": "Comprehensive Glossary: Vol. XVII Agriculture Science A-Z",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": "2018",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "note": "2nd rev. ed. (1st ed. 1978); no standalone noun entry for ancillaries."
+    },
+    {
+      "title": "Gyan Garima Sindhu Vol. 57",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/gyan-garima-sindhu-57.pdf",
+      "note": "Indexed excerpt in Deep Research report (ancillary services -> अनुषंगी सेवा)."
+    },
+    {
+      "title": "निविदा (Tender Notice ID=5482)",
+      "institution": "Reserve Bank of India (RBI)",
+      "year": null,
+      "url": "https://www.rbi.org.in/hindi/Scripts/Tenders.aspx?ID=5482",
+      "note": "Cited in Deep Research report (सहायक महाप्रबंधक — human-assistant masculine noun use of सहायक)."
+    },
+    {
+      "title": "श्रम एवं रोजगार मंत्रालय (खान सुरक्षा महानिदेशालय) अधिसूचना",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/274278.pdf",
+      "note": "Adjectival parallel attestation (ANCILLARY EQUIPMENT -> सहायक उपकरण)."
+    },
+    {
+      "title": "वित्त मंत्रालय (राजस्व विभाग) अधिसूचना (7109 GI/2025)",
+      "institution": "eGazette of India",
+      "year": "2025",
+      "url": "https://egazette.gov.in/WriteReadData/2025/267119.pdf",
+      "note": "Adjectival parallel attestation (ancillary items -> सहायक उपकरण, पुर्जे, उपभोग्य वस्तुएं)."
+    },
+    {
+      "title": "नागर विमानन मंत्रालय अधिसूचना सा.का.नि. 957(अ)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/277558.pdf",
+      "note": "Adjectival parallel attestation (aircraft ancillary parts -> सहायक हिस्से)."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Interactively query CSTT shabd.education.gov.in to confirm whether CSTT lists any standalone Hindi noun equivalent for countable ancillary / ancillaries",
+    "Locate primary Hindi academic, publishing, healthcare-billing, or engineering texts attesting translations of bare countable ancillaries (course supplements, diagnostics, spares) to move academic_acceptance beyond Unverified",
+    "Inspect paywalled OED entries for ancillary (n.) including its 1870s grammar sense and two obsolete senses, and check original Hindi Shabdsagar print/DSAL entry for सहायक",
+    "Manually verify printed pp. 19–22 of CSTT Glossary of Administrative Terms (2016) absent from the visible notebook scans (pp. 18 to 23 gap)",
+    "Expert review by a Hindi linguist, a publishing/medical translator, and a computational linguist on head-noun insertion rules for MT/TM systems translating bare ancillaries"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
