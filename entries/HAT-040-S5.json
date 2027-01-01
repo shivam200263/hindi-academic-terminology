@@ -1,0 +1,334 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-040",
+  "sense_id": "HAT-040-S5",
+  "english_term": "ancillary",
+  "discipline": [
+    "Engineering",
+    "Aviation",
+    "Medicine"
+  ],
+  "subdiscipline": [
+    "Mechanical Equipment and Fittings",
+    "Aircraft Systems and Parts",
+    "Medical Devices and Clinical Care"
+  ],
+  "definition_english": "Characterizing secondary machines, pumps, parts, fittings, or diagnostic and therapeutic aids that operate alongside a primary device, aircraft, system, or clinical treatment.",
+  "definition_hindi": "किसी मुख्य यंत्र, विमान, चिकित्सा उपकरण या उपचार के साथ संलग्न होकर कार्य करने वाले द्वितीयक उपकरणों, पुर्ज़ों, फ़िटिंगों या निदानात्मक तथा चिकित्सीय साधनों का द्योतक।",
+  "preferred_hindi_equivalent": "सहायक",
+  "alternative_hindi_equivalents": [
+    "अनुषंगी",
+    "आनुषंगिक"
+  ],
+  "english_lexical_cluster": [
+    "auxiliary",
+    "accessory",
+    "adjunct",
+    "adjuvant",
+    "secondary",
+    "supplementary"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुषंगी",
+    "आनुषंगिक",
+    "गौण",
+    "संलग्न",
+    "अनुपूरक",
+    "अतिरिक्त"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक",
+      "transliteration": "sahāyaka",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High across technical, aviation, and equipment Gazette rules; disambiguates weakly against assistant (masc. noun), auxiliary, and subsidiary unless paired with an inanimate head noun",
+      "usage_status": "Attested in 2025–2026 Central Gazette notifications (DGMS सहायक उपकरण; Revenue सहायक उपकरण, पुर्जे; Civil Aviation सहायक हिस्से), RBI Patna tender (सहायक उपकरणों की), CSTT Agriculture Vol. XVII, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "अनुषंगी",
+      "transliteration": "anuṣaṅgī",
+      "relationship": "Alternative (lexicographic)",
+      "semantic_accuracy": "Moderate for physical equipment or parts; less idiomatic than सहायक in mechanical and aviation tenders, though avoids homograph collision with assistant (n.)",
+      "usage_status": "Listed generally under ancillary on Hindwi and Shabdkosh; unaligned mention of अनुषंगी संस्थाएं in 2017 Gazette PDF (173925.pdf) is NOT a verified pair with medical-device ancillary"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "आनुषंगिक",
+      "transliteration": "ānuṣaṅgika",
+      "relationship": "Alternative (lexicographic/clinical overlap)",
+      "semantic_accuracy": "Low-to-moderate for physical machinery or aircraft spares; more usable in abstract or predicative clinical-aid descriptions, though Shabdsagar tilts it toward incidental/by-product",
+      "usage_status": "Listed generally under ancillary on Shabdkosh; omitted under ancillary on Hindwi; unattested in inspected 2025–2026 technical equipment Gazettes"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ancillary",
+      "term_b": "auxiliary",
+      "difference": "Close near-synonyms in machinery, engines, and aviation. Auxiliary emphasizes backup, reserve, or supplemental power/aid, whereas ancillary emphasizes secondary devices, pumps, or fittings structurally operating alongside a primary machine, aircraft, or clinical system."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "accessory",
+      "difference": "An accessory (उपसाधन) is typically an optional, detachable add-on enhancing convenience or versatility, whereas ancillary equipment comprises subordinate functional pumps, sensors, parts, or diagnostic aids supporting a core system or treatment."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "adjuvant",
+      "difference": "Shabdkosh erroneously illustrates ancillary using an example sentence containing adjuvant. In medicine, adjuvant denotes a pharmacological or immunological agent added to boost the biological efficacy of a primary drug or vaccine, whereas ancillary denotes supporting diagnostic, monitoring, or therapeutic devices and care."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "subsidiary",
+      "difference": "In corporate and institutional prose, subsidiary marks ownership control (सहायक कंपनी), whereas S5 ancillary marks physical or clinical operational support; Hindi सहायक spans both unless the head noun disambiguates."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "अनुषंगी / आनुषंगिक",
+      "difference": "सहायक overwhelmingly dominates 2025–2026 Central Gazette technical notifications for equipment, items, and aircraft parts, whereas अनुषंगी and आनुषंगिक sound overly formal or legalistic for pumps, spares, and diagnostic hardware."
+    },
+    {
+      "term_a": "सहायक (adjective)",
+      "term_b": "सहायक (masculine noun)",
+      "difference": "Part-of-speech trap in aviation and hospitals: सहायक as an invariable adjective modifies inanimate hardware/aids (सहायक उपकरण), whereas सहायक as a masculine noun denotes a human 'assistant' (e.g., सहायक महाप्रबंधक)."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "आनुवंशिक",
+      "difference": "Acute clinical/medical paronym trap: आनुवंशिक means 'genetic/hereditary' (which appears superficially plausible in medical diagnostic contexts), whereas आनुषंगिक means 'ancillary/concomitant'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "First attested in 1663 (OED: Edward Waterhouse; Merriam-Webster: 1663; Etymonline: 1660s; Dictionary.com: 1660–70), ancillary adapts Latin ancillāris ('relating to a female slave or handmaid') with -ary, derived from ancilla (diminutive of ancula, feminine of anculus, 'servant, one who bustles about') < PIE *ambhi- ('around') + *kwol-o- from *kwel- ('revolve, move round; sojourn'), cognate with Greek amphípolos and Sanskrit cakraṃ (चक्रम्) and carati (चरति). In modern technical English (~2 instances/million words overall per OED), S5 operates as a classifying adjective modifying pumps, equipment, items, aircraft parts, medical devices, and diagnostic/therapeutic aids, or predicatively with 'to' (e.g., ancillary to surgical treatment). UK/RP and Indian English stress the second syllable (/ænˈsɪləri/), whereas US English typically stresses the first (/ˈæn.səˌlɛr.i/).",
+    "hindi": "S5 relies almost exclusively on the invariable Sanskritic tatsama adjective सहायक (अविकारी विशेषण), attested across masculine singular (सहायक पंप, सहायक उपकरण, सहायक सिस्टम), masculine plural/oblique plural (सहायक हिस्से, सहायक उपकरणों की, सहायक पुर्ज़े), and predicative constructions (के लिए सहायक). Hindi Shabdsagar (via Hindi Wiktionary) records आनुषंगिक ('वि॰ [सं॰]', vṛddhi -ika derivative of masculine अनुषंग) with an incidental/by-product slant ('बड़े काम के घलुए में हो जानेवाला') and अनुषंगी ('वि॰ [सं॰ अनुषङ्गिन्]') as 'संबंधी' (cross-referencing apparent typo 'अनुषगिक'); inspected dictionary pages supply no Sanskrit root breakdown for सहायक. Register for सहायक is neutral technical/official, suitable for engineering manuals, aviation rules, and clinical notices. Observed source defects include OCR artifacts in Gazette PDFs (नहस्से for हिस्से; लसस्टम for सिस्टम) and Shabdkosh's archaic/derogatory servant-noun leakage (दासी, बांदी, लौंड़ी with a -2 score) plus two off-target synonym example sentences (adjuvant, auxiliary)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report, 2025–2026 Gazette PDFs, RBI tender, and English/Hindi dictionaries",
+    "english": {
+      "part_of_speech": "adjective",
+      "adjective_type": "classifying (normally non-gradable in technical, aviation, and clinical prose)",
+      "syntactic_positions": [
+        "attributive (e.g., ancillary pump, ancillary equipment, ancillary items, ancillary aircraft parts, ancillary diagnostic device)",
+        "predicative with 'to' (e.g., ancillary to surgical treatment, ancillary to that of the medical device)"
+      ],
+      "pronunciation_ipa": {
+        "uk_in": "/ænˈsɪləri/",
+        "us": "/ˈæn.səˌlɛr.i/"
+      },
+      "common_collocations": [
+        "ancillary equipment",
+        "ancillary parts",
+        "ancillary items",
+        "ancillary pump",
+        "ancillary diagnostic device",
+        "ancillary to surgical treatment"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "adjective (विशेषण — अविकारी)",
+      "gender": "invariable (agreement carried by head noun; attested with masc. sg. उपकरण, masc. pl. हिस्से / पुर्ज़े, masc. obl. pl. उपकरणों, and fem. sg. प्रणाली / सामग्री in adjacent senses)",
+      "number": "invariable (does not inflect for plural)",
+      "case": "invariable (does not inflect for oblique case)",
+      "common_postpositions": [
+        "की",
+        "का",
+        "के",
+        "में",
+        "से",
+        "के साथ",
+        "के लिए"
+      ],
+      "homograph_and_nominal_traps": {
+        "सहायक_noun": "masculine noun meaning 'assistant' (e.g., सहायक महाप्रबंधक)",
+        "अनुषंग": "masculine noun (पुल्लिंग)",
+        "आनुषंगिकता": "feminine noun (स्त्रीलिंग)"
+      }
+    }
+  },
+  "conceptual_analysis": "In engineering, aviation, and medical devices/care (S5), ancillary identifies physical hardware, components, fittings, or diagnostic and therapeutic aids that function alongside a primary machine, aircraft, medical device, or clinical treatment. This separates S5 cleanly from general administrative chores/staff (S1), judicial/statutory powers (S2), feeder manufacturing enterprises or commercial fee streams (S3), regulated network-balancing or tourism services (S4), and bare countable noun ancillaries (S6). Retaining सहायक as the preliminary preferred S5 equivalent aligns directly with aligned 2025–2026 Central Gazette technical notifications (सहायक उपकरण, सहायक हिस्से) while marking its ambiguity with assistant, auxiliary, and corporate subsidiary so annotators rely on inanimate technical head nouns and guard against Shabdkosh's adjuvant/servant-noun noise and the clinical paronym आनुवंशिक ('genetic').",
+  "existing_usage": [
+    {
+      "source": "Ministry of Labour & Employment / DGMS Notification — eGazette of India (2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/274278.pdf",
+      "attestation": "ANCILLARY EQUIPMENT -> सहायक उपकरण",
+      "note": "Indexed excerpt recorded in Deep Research report; full PDF not opened directly."
+    },
+    {
+      "source": "Ministry of Finance (Dept. of Revenue) Notification — eGazette of India (2025)",
+      "url": "https://egazette.gov.in/WriteReadData/2025/267119.pdf",
+      "attestation": "ancillary items -> सहायक उपकरण, पुर्जे, उपभोग्य वस्तुएं",
+      "note": "Indexed excerpt recorded in Deep Research report."
+    },
+    {
+      "source": "Ministry of Civil Aviation Notification G.S.R. 957(E) — eGazette of India (2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/277558.pdf",
+      "attestation": "aircraft ancillary parts -> सहायक हिस्से (OCR: नहस्से)",
+      "note": "Indexed excerpt recorded in Deep Research report; OCR defect noted."
+    },
+    {
+      "source": "eGazette of India (2026/275847.pdf) & RBI Patna Heat-Load Survey Tender (2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/275847.pdf",
+      "attestation": "सहायक सिस्टम (OCR: लसस्टम); RBI Patna tender HLS30092026: सहायक उपकरणों की",
+      "note": "Hindi-only fragments without aligned English parallels in retrieved excerpts."
+    },
+    {
+      "source": "eGazette of India (2017/173925.pdf) — Medical Device Context (Non-Aligned)",
+      "url": "https://egazette.gov.in/WriteReadData/2017/173925.pdf",
+      "attestation": "Contains 'अनुषंगी संस्थाएं' and 'ancillary to that of the medical device' in two separate non-adjacent fragments",
+      "note": "Explicitly NOT a verified aligned bilingual pair; recorded only to document English medical-device syntax."
+    },
+    {
+      "source": "Shabdkosh (English-Hindi)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "attestation": "Example: 'an ancillary pump' (only example using the headword); other two examples erroneously substitute adjuvant and auxiliary",
+      "note": "Opened in Deep Research report; also contains archaic/derogatory servant nouns (दासी, बांदी, लौंड़ी, -2)."
+    },
+    {
+      "source": "Merriam-Webster Dictionary",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "attestation": "Predicative clinical usage: 'ancillary to surgical treatment'",
+      "note": "Recorded in Deep Research report and prior S1 live check."
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "श्रम एवं रोजगार मंत्रालय (खान सुरक्षा महानिदेशालय) अधिसूचना",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/274278.pdf",
+      "note": "Indexed excerpt in Deep Research report (ANCILLARY EQUIPMENT -> सहायक उपकरण)."
+    },
+    {
+      "title": "वित्त मंत्रालय (राजस्व विभाग) अधिसूचना (7109 GI/2025)",
+      "institution": "eGazette of India",
+      "year": "2025",
+      "url": "https://egazette.gov.in/WriteReadData/2025/267119.pdf",
+      "note": "Indexed excerpt in Deep Research report (ancillary items -> सहायक उपकरण, पुर्जे, उपभोग्य वस्तुएं)."
+    },
+    {
+      "title": "नागर विमानन मंत्रालय अधिसूचना सा.का.नि. 957(अ)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/277558.pdf",
+      "note": "Indexed excerpt in Deep Research report (aircraft ancillary parts -> सहायक हिस्से; OCR: नहस्से)."
+    },
+    {
+      "title": "असाधारण प्राधिकार भाग IV राष्ट्रीय (275847.pdf)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/275847.pdf",
+      "note": "Hindi-only fragment in Deep Research report (सहायक सिस्टम; OCR: लसस्टम)."
+    },
+    {
+      "title": "Gazette Notification (2017/173925.pdf)",
+      "institution": "eGazette of India",
+      "year": "2017",
+      "url": "https://egazette.gov.in/WriteReadData/2017/173925.pdf",
+      "note": "Non-adjacent fragments only (अनुषंगी संस्थाएं; 'ancillary to that of the medical device') — not an aligned pair."
+    },
+    {
+      "title": "भारतीय रिज़र्व बैंक, पटना के मुख्य कार्यालय भवन का हीट लोड सर्वेक्षण",
+      "institution": "Reserve Bank of India (RBI)",
+      "year": "2026",
+      "url": "https://www.rbi.org.in/hindi1/Upload/Tenders/PDFs/HLS30092026_HINDI1C38244356724FC5A6913D896DEC306B.PDF",
+      "note": "Hindi-only tender excerpt in Deep Research report (सहायक उपकरणों की)."
+    },
+    {
+      "title": "Vidhi Shabdavali",
+      "institution": "Legislative Department, Ministry of Law and Justice",
+      "year": "2026",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "note": "Indexed excerpt in Deep Research report; truncates ancillary equipment entry."
+    },
+    {
+      "title": "Comprehensive Glossary: Vol. XVII Agriculture Science A-Z",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": "2018",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "note": "2nd rev. ed. (1st ed. 1978); cross-domain CSTT attestation (ancillary -> सहायक; auxiliary capital -> सहायक पूंजी)."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Shabdkosh",
+      "year": null,
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "note": "Opened in Deep Research report; 'an ancillary pump' example plus documented servant-noun and synonym defects."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Hindwi Dictionary",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "note": "Opened in Deep Research report; omits आनुषंगिक (beta-disclaimer discrepancy noted vs. earlier S1 check)."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: आनुषंगिक",
+      "institution": "Hindi Wiktionary",
+      "year": "2017",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "note": "Opened in Deep Research report (updated 21 May 2017)."
+    },
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "note": "First known use 1663; attests 'ancillary to surgical treatment'."
+    },
+    {
+      "title": "Ancillary - Etymology, Origin & Meaning",
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "year": null,
+      "url": "https://www.etymonline.com/word/ancillary",
+      "note": "Latin ancilla < anculus < PIE *ambhi- + *kwel-."
+    },
+    {
+      "title": "ancillary, adj. & n.",
+      "institution": "Oxford English Dictionary (OED)",
+      "year": null,
+      "url": "https://www.oed.com/dictionary/ancillary_adj",
+      "note": "Metadata only (paywalled); notes 1663 Edward Waterhouse and ~2/million words."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Interactively query CSTT shabd.education.gov.in to confirm standardized Hindi equivalents for ancillary equipment, ancillary parts, and ancillary medical devices in engineering/aviation/medical glossaries",
+    "Visually inspect the truncated 'ancillary equipment' entry in Legislative Dept. Vidhi Shabdavali (2026/05/4e2d457...pdf) and full clean scans of eGazette 274278.pdf, 267119.pdf, and 277558.pdf (OCR नहस्से)",
+    "Locate aligned bilingual Indian medical-device or clinical-care rules (e.g., CDSCO Medical Devices Rules Hindi version) confirming whether 'ancillary to that of the medical device' renders as सहायक or अनुषंगी / आनुषंगिक",
+    "Locate Hindi university engineering, aviation, or medical-science textbooks attesting S5 usage to evaluate academic acceptance beyond government Gazette notifications",
+    "Expert review by an engineering/aviation technical translator, a biomedical/clinical translator, and a Hindi linguist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
