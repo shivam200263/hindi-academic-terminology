@@ -1,0 +1,325 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S2",
+  "english_term": "outline",
+  "discipline": [
+    "Fine Arts",
+    "Technical Drawing",
+    "Cartography"
+  ],
+  "subdiscipline": [
+    "Line Drawing",
+    "Base Mapping",
+    "Architectural Sketching",
+    "Scientific Illustration"
+  ],
+  "definition_english": "A graphic drawing or method of depiction restricted to unshaded exterior lines, or attributively a bare-boundary base map or diagram prepared for plotting or annotation.",
+  "definition_hindi": "छायांकन या आंतरिक रंग-भराव के बिना केवल बाह्य रेखाओं द्वारा बनाया गया चित्रांकन, अथवा विशेषण रूप में ऐसा रिक्त सीमा-मानचित्र या आरेख जिस पर भौगोलिक, ऐतिहासिक या तकनीकी विवरण अंकित किए जाते हैं।",
+  "preferred_hindi_equivalent": "रेखाचित्र",
+  "alternative_hindi_equivalents": [
+    "रेखांकन",
+    "ख़ाका",
+    "रूपरेखा मानचित्र",
+    "रेखा मानचित्र"
+  ],
+  "english_lexical_cluster": [
+    "line drawing",
+    "outline map",
+    "sketch",
+    "diagram",
+    "drafting",
+    "base map"
+  ],
+  "hindi_lexical_cluster": [
+    "रेखाचित्र",
+    "रेखांकन",
+    "ख़ाका",
+    "रूपरेखा मानचित्र",
+    "रेखा मानचित्र",
+    "आरेख"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखाचित्र",
+      "transliteration": "rekhācitra",
+      "relationship": "Preferred (standalone unshaded line drawing)",
+      "semantic_accuracy": "High (exact Tatsama match for a drawing composed strictly of lines without shading or color fill; note secondary literary-genre sense 'character sketch')",
+      "usage_status": "Attested in Hindi Shabdsagar (via Hindi Wiktionary), CSTT Vigyan Garima Sindhu No. 81, CSTT Administrative Glossary (under 'drawing'), and Hindwi (under 'outline' and 'ख़ाका')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखांकन",
+      "transliteration": "rekhāṅkana",
+      "relationship": "Alternative (process/method of line depiction)",
+      "semantic_accuracy": "High for the method or act of depicting forms by exterior lines (as in 'drawn in outline')",
+      "usage_status": "Attested in Hindwi ('रेखाओं द्वारा आकृति बनाना') and IGNOU eGyanKosh Cartography Unit 2 ('मानचित्रण रेखांकन')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ख़ाका",
+      "transliteration": "ḵẖākā",
+      "relationship": "Alternative (preliminary uncolored sketch or unscaled sketch map)",
+      "semantic_accuracy": "High for rough, uncolored preliminary art sketches and explicitly unscaled maps; less suitable for formal scaled base maps",
+      "usage_status": "Attested in Hindi Shabdsagar Vol. 3 p. 72 (spelled 'खाका'), Hindwi (Persian masculine noun), and IGNOU eGyanKosh Unit 3 ('मापनी के बिना एक मानचित्र को एक ख़ाका कहा जाता है')"
+    },
+    {
+      "english_term": "outline map",
+      "hindi_equivalent": "रूपरेखा मानचित्र",
+      "transliteration": "rūparekhā mānacitra",
+      "relationship": "Official / Cartographic attributive compound",
+      "semantic_accuracy": "Exact for bare-boundary cartographic base maps prepared for plotting geographic or historical data",
+      "usage_status": "Established in Survey of India ('भारत का रूपरेखा मानचित्र'), NCERT Class 7 Geography Ch. 7 ('भारत के रूपरेखा मानचित्र पर'), and Shabdkosh"
+    },
+    {
+      "english_term": "outline map",
+      "hindi_equivalent": "रेखा मानचित्र",
+      "transliteration": "rekhā mānacitra",
+      "relationship": "Academic / Cartographic attributive compound",
+      "semantic_accuracy": "Exact synonym of 'रूपरेखा मानचित्र' in Indian geography pedagogy",
+      "usage_status": "Attested in NCERT Class 7 Geography Ch. 6 ('भारतीय प्रायद्वीप के रेखा मानचित्र पर')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रेखाचित्र",
+      "term_b": "रेखांकन",
+      "difference": "'रेखाचित्र' ('रेखा + चित्र') denotes the finished graphic artifact composed purely of lines, whereas 'रेखांकन' ('रेखा + अंकन') emphasizes the technique or act of rendering shapes through lines (both share a secondary literary sense of 'word-sketch')."
+    },
+    {
+      "term_a": "रेखाचित्र",
+      "term_b": "ख़ाका",
+      "difference": "'रेखाचित्र' is a formal Sanskritic Tatsama term for a clean line drawing (including publication-ready scientific plates), whereas Persianate 'ख़ाका' denotes a rough preliminary drawing awaiting color fill or—as IGNOU Unit 3 specifies—an unscaled sketch map lacking a formal map scale."
+    },
+    {
+      "term_a": "रूपरेखा मानचित्र",
+      "term_b": "रेखा मानचित्र",
+      "difference": "Both translate cartographic 'outline map' in Indian geography: 'रूपरेखा मानचित्र' is the official Survey of India catalog title and appears in NCERT Class 7 Geography Ch. 7, whereas 'रेखा मानचित्र' appears within the same textbook in Ch. 6."
+    },
+    {
+      "term_a": "रेखाचित्र (HAT-042-S2)",
+      "term_b": "बहिर्रेखा / परिरेखा (HAT-042-S1)",
+      "difference": "'रेखाचित्र' (masculine) names a graphic drawing or drawn representation made of unshaded lines (S2), whereas 'बहिर्रेखा' and 'परिरेखा' (feminine) name the actual outer boundary contour of a physical object or landmass (S1)."
+    },
+    {
+      "term_a": "रेखाचित्र / रूपरेखा मानचित्र (HAT-042-S2)",
+      "term_b": "सारांश / मसौदा (HAT-042-S3/S4)",
+      "difference": "S2 terms denote visual line-based drawings and bare-boundary maps, whereas 'सारांश' (retrospective text summary) and 'मसौदा' (preliminary written draft) belong strictly to verbal discourse and policy administration."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Concrete graphic extension of 'out- + line' (earliest 1660s/1662 stratum alongside S1), functioning both as a countable noun ('an outline', 'draw in outline') and as a productive zero-marked attributive modifier in cartographic and technical compounds ('outline map', 'outline drawing', 'outline sketch'). Collins defines 'outline map' specifically as a map providing only basic boundaries so further details can be plotted.",
+    "hindi": "Unlike S1's feminine spatial compounds ('बहिर्रेखा', 'परिरेखा', 'रूपरेखा'), all five S2 Hindi equivalents are strictly masculine (पुल्लिंग): Tatsama 'रेखाचित्र' ('रेखा' + 'चित्र'), 'रेखांकन' ('रेखा' + 'अंकन'), 'रूपरेखा मानचित्र', and 'रेखा मानचित्र' inherit masculine gender from their final heads ('चित्र', 'अंकन', 'मानचित्र'), while Persian-origin 'ख़ाका' (< Persian 'ḵẖākah', attested as 'खाका' in Hindi Shabdsagar Vol. 3 p. 72 and with precomposed nukta 'ख़ाका' in Hindwi Dictionary and IGNOU Unit 3) is a marked ā-ending masculine noun (obl. sg./dir. pl. 'ख़ाके', obl. pl. 'ख़ाकों')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across Survey of India, NCERT, IGNOU, CSTT journals/glossaries, Hindi Shabdsagar, Hindwi, Shabdkosh, Collins, and Oxford Learner's",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun",
+        "attributive modifier"
+      ],
+      "countability": "countable (uncountable in adverbial 'in outline')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines",
+        "outline maps"
+      ],
+      "syntactic_patterns": [
+        "draw/sketch an outline of NP",
+        "drawn in outline",
+        "blank/base outline map of NP",
+        "outline drawing / outline sketch"
+      ],
+      "register": "Neutral to formal (fine arts, scientific illustration, cartography, school and university geography)"
+    },
+    "hindi": {
+      "lemma": "रेखाचित्र",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (countable graphic artifact; cartographic compounds 'रूपरेखा मानचित्र' / 'रेखा मानचित्र' are masculine noun phrases)",
+      "lexical_stratum": "Tatsama ('रेखाचित्र', 'रेखांकन', 'रूपरेखा मानचित्र', 'रेखा मानचित्र'); Persian Āgat ('ख़ाका')",
+      "gender": "masculine",
+      "gender_note": "All five S2 equivalents are masculine (पुल्लिंग): 'रेखाचित्र', 'रेखांकन', 'रूपरेखा मानचित्र', and 'रेखा मानचित्र' are a-ending masculine nouns; 'ख़ाका' is a marked ā-ending masculine noun ('ख़ाका / ख़ाके / ख़ाकों').",
+      "stem_class": "akārānta pulliṅga (-a ending masculine)",
+      "inflectional_paradigm": {
+        "direct_singular": "रेखाचित्र",
+        "direct_plural": "रेखाचित्र",
+        "oblique_singular": "रेखाचित्र",
+        "oblique_plural": "रेखाचित्रों"
+      },
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "पर",
+        "में",
+        "से",
+        "को"
+      ],
+      "typical_light_verbs": [
+        "बनाना",
+        "खींचना",
+        "तैयार करना",
+        "उतारना",
+        "अंकित करना",
+        "दर्शाना"
+      ],
+      "orthography_note": "Standardize Unicode NFC 'रेखाचित्र' (closed compound, no hyphen) and 'रूपरेखा मानचित्र'; use precomposed nukta in 'ख़ाका' and 'नक़्शा' (reject Shabdkosh's nonstandard 'नक्षा')."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S2 bridges fine-arts line depiction and cartographic base mapping: in both domains, internal shading, color gradients, and crowded detail are deliberately withheld so that exterior boundaries alone either convey form ('रेखाचित्र', 'रेखांकन', 'ख़ाका') or create a clean spatial canvas for plotting rivers, borders, or historical sites ('रूपरेखा मानचित्र', 'रेखा मानचित्र'). Hindi enforces a sharp disciplinary and grammatical boundary here—every S2 equivalent is masculine and visually grounded, separating graphic outlines from S1's feminine physical contours ('बहिर्रेखा', 'परिरेखा') and S3/S4's feminine discourse/policy 'रूपरेखा'.",
+  "existing_usage": [
+    {
+      "source": "Survey of India — राष्ट्रीय मानचित्रण नीति & Administrative Boundary Database (ABDB)",
+      "observation": "Officially catalogs India's outline map under Maps and Data as 'भारत का रूपरेखा मानचित्र'.",
+      "url": "https://surveyofindia.gov.in/hindi/hindipages/raashtreey-maanachitran-neeti",
+      "source_tier": "Official (Survey of India)"
+    },
+    {
+      "source": "NCERT Class 7 Geography (हमारा पर्यावरण), Chapter 7",
+      "observation": "Uses 'रूपरेखा मानचित्र' in map-plotting exercises: 'भारत के रूपरेखा मानचित्र पर काराकोरम श्रेणी, जास्कर श्रेणी, लद्दाख एवं जोज़ीला दर्रा को...'.",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss207.pdf",
+      "source_tier": "Academic (NCERT)"
+    },
+    {
+      "source": "NCERT Class 7 Geography (हमारा पर्यावरण), Chapter 6",
+      "observation": "Uses 'रेखा मानचित्र' within the same textbook series: 'भारतीय प्रायद्वीप के रेखा मानचित्र पर गंगा, ब्रह्मपुत्र नदियों को...'.",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss206.pdf",
+      "source_tier": "Academic (NCERT)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit 3 (मानचित्र मापनी) & Unit 2 (मानचित्र)",
+      "observation": "Unit 3 distinguishes scaled maps from unscaled sketch maps ('मापनी के बिना एक मानचित्र को एक ख़ाका कहा जाता है'); Unit 2 uses 'मानचित्रण रेखांकन' for cartographic line drafting.",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/69249/3/Unit-3.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "CSTT — Vigyan Garima Sindhu, Issue 81",
+      "observation": "Uses 'रेखाचित्र' for publication-ready black-ink line illustrations ('रेखाचित्र सफेद कागज पर काली स्याही से बने होने चाहिए').",
+      "url": "https://cstt.education.gov.in/sites/default/files/vigyan-garima-sindhu-no.81.pdf",
+      "source_tier": "Official (CSTT Journal)"
+    },
+    {
+      "source": "Hindi Shabdsagar, Vol. 3, p. 72 (header 1148) & Hindi Wiktionary (Shabdsagar excerpt for रेखाचित्र)",
+      "observation": "Vol. 3 p. 72 verifies Persian masculine 'खाका' ('चित्र आदि का डौल'); Shabdsagar excerpt under 'रेखाचित्र' verifies Sanskrit masculine 'रेखाचित्र' ('वह चित्र या आकृति जिसमें मात्र रेखाओं का...').",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AD%E0%A5%A8",
+      "source_tier": "Dictionary (Historical)"
+    },
+    {
+      "source": "Hindwi Dictionary — रेखांकन, खाका / ख़ाका & outline (EN-HI Beta)",
+      "observation": "Defines 'रेखांकन' as 'रेखाओं द्वारा आकृति बनाना', 'ख़ाका' (Persian, masc.) as an uncolored initial line drawing/map ('रेखाचित्र', 'sketch, outline, map, layout'), and lists 'खाका, रेखाचित्र' under 'outline'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-khaakaa",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — outline",
+      "observation": "Attests compound 'outline maps -> रूपरेखा मानचित्र' alongside hybrid 'रूपरेखा ड्राइंग' and 'रूपरेखा स्केच'; flags nonstandard 'नक्षा' and unidiomatic 'रूप-रेखा लगाना'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "source_tier": "Dictionary (Aggregator — noise flagged)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "राष्ट्रीय मानचित्रण नीति (National Map Policy — Hindi)",
+      "publisher": "Survey of India",
+      "url": "https://surveyofindia.gov.in/hindi/hindipages/raashtreey-maanachitran-neeti",
+      "note": "Verified live alongside https://surveyofindia.gov.in/hindi/hindipages/administrative-boundary-data-base-abdb-: attests official catalog entry 'भारत का रूपरेखा मानचित्र'."
+    },
+    {
+      "title": "हमारा पर्यावरण (कक्षा 7 भूगोल), अध्याय 7",
+      "publisher": "NCERT",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss207.pdf",
+      "note": "Verified live: attests 'भारत के रूपरेखा मानचित्र पर'."
+    },
+    {
+      "title": "हमारा पर्यावरण (कक्षा 7 भूगोल), अध्याय 6",
+      "publisher": "NCERT",
+      "url": "https://ncert.nic.in/textbook/pdf/ghss206.pdf",
+      "note": "Verified live: attests 'भारतीय प्रायद्वीप के रेखा मानचित्र पर'."
+    },
+    {
+      "title": "इकाई 3: मानचित्र मापनी (Map Scale)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/69249/3/Unit-3.pdf",
+      "note": "Verified live alongside Unit 2 (https://egyankosh.ac.in/bitstream/123456789/93212/1/Unit-2.pdf): defines unscaled map as 'ख़ाका' and attests 'मानचित्रण रेखांकन'."
+    },
+    {
+      "title": "विज्ञान गरिमा सिंधु, अंक 81",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://cstt.education.gov.in/sites/default/files/vigyan-garima-sindhu-no.81.pdf",
+      "note": "Verified live: attests 'रेखाचित्र' for black-ink scientific line drawings on white paper; no standalone CSTT entry for 'outline' or 'outline map' confirmed."
+    },
+    {
+      "title": "हिंदी शब्दसागर, भाग 3, पृष्ठ 72 (खाका)",
+      "publisher": "Nagari Pracharini Sabha (via Hindi Wikisource)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AD%E0%A5%A8",
+      "note": "Verified live: Persian masculine noun 'खाका' ('चित्र आदि का डौल')."
+    },
+    {
+      "title": "रेखाचित्र (Hindi Shabdsagar excerpt)",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+      "note": "Verified live: Sanskrit masculine noun 'रेखाचित्र' ('वह चित्र या आकृति जिसमें मात्र रेखाओं का...')."
+    },
+    {
+      "title": "रेखांकन & ख़ाका के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-rekhaankan",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-khaaka, https://www.hindwidictionary.com/meaning-of-khaakaa, and https://www.hindwidictionary.com/hindi-meaning-of-outline."
+    },
+    {
+      "title": "outline — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "note": "Verified live: attests 'outline maps -> रूपरेखा मानचित्र'; flags editorial noise ('नक्षा', 'रूप-रेखा लगाना')."
+    },
+    {
+      "title": "outline map & outline (noun)",
+      "publisher": "Collins English Dictionary & Oxford Advanced Learner's Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/outline-map",
+      "note": "Verified live alongside https://www.oxfordlearnersdictionaries.com/definition/english/outline_2: confirms cartographic 'outline map' and fine-arts 'in outline' / 'outline sketch' usage."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive query of shabd.education.gov.in and print inspection of CSTT Geography and Fine Arts glossaries to confirm whether CSTT standardizes 'रूपरेखा मानचित्र' over 'रेखा मानचित्र' for 'outline map' and 'रेखाचित्र' vs. 'रेखांकन' for 'outline drawing'.",
+    "Disambiguation of Hindi literary polysemy: 'रेखाचित्र' and 'रेखांकन' also designate the Hindi prose genre of literary character sketches (शब्दचित्र), requiring domain-level WSD boundaries in mixed humanities corpora.",
+    "Academic corpus frequency across NCERT History/Geography textbooks and UPSC/state-board Hindi examination papers comparing 'रूपरेखा मानचित्र' vs. 'रेखा मानचित्र'.",
+    "Expert review by a cartographer and a fine-arts / Hindi terminology specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
