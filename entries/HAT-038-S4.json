@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-038",
+  "sense_id": "HAT-038-S4",
+  "english_term": "adjourn",
+  "discipline": [
+    "General Discourse",
+    "Pragmatics and Social Communication"
+  ],
+  "subdiscipline": [
+    "Phrasal Verbs (adjourn to)",
+    "Social and Ceremonial Relocation",
+    "Formal and Mock-Formal Register"
+  ],
+  "definition_english": "To depart from one room or venue and relocate collectively to another place after concluding a formal meeting, ceremony, or gathering, often with playful mock-formality.",
+  "definition_hindi": "किसी औपचारिक बैठक, समारोह या सभा के समाप्त होने पर प्रतिभागियों द्वारा, प्रायः परिहासपूर्ण कृत्रिम औपचारिकता के साथ, एक कक्ष या स्थान छोड़कर सामूहिक रूप से दूसरे स्थान पर जाना।",
+  "preferred_hindi_equivalent": "दूसरे स्थान पर जाना",
+  "alternative_hindi_equivalents": [
+    "चले जाना",
+    "चला जाना",
+    "प्रस्थान करना"
+  ],
+  "english_lexical_cluster": [
+    "adjourn to",
+    "retire to",
+    "withdraw to",
+    "move to",
+    "relocate to"
+  ],
+  "hindi_lexical_cluster": [
+    "दूसरे स्थान पर जाना",
+    "चले जाना",
+    "चला जाना",
+    "प्रस्थान करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adjourn to",
+      "hindi_equivalent": "दूसरे स्थान पर जाना",
+      "transliteration": "dūsre sthān par jānā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Provisional contextual phrasing (no standardized institutional or CSTT Hindi equivalent attested for S4)"
+    },
+    {
+      "english_term": "adjourn to",
+      "hindi_equivalent": "चले जाना",
+      "transliteration": "cale jānā",
+      "relationship": "Alternative (provisional plural / collective)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Provisional contextual motion phrasing matching collective plural subjects moving to a named destination venue"
+    },
+    {
+      "english_term": "adjourn to",
+      "hindi_equivalent": "चला जाना",
+      "transliteration": "calā jānā",
+      "relationship": "Alternative (dictionary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Listed in Shabdkosh under adjourns / adjourn (note: same dictionary page contains quarantined MT corruptions)"
+    },
+    {
+      "english_term": "adjourn to",
+      "hindi_equivalent": "प्रस्थान करना",
+      "transliteration": "prasthān karnā",
+      "relationship": "Alternative (contextual formal / mock-formal)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Contextual descriptive equivalent capturing formal or playful mock-formal departure; not attested under adjourn in bilingual dictionaries"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "दूसरे स्थान पर जाना / चले जाना (adjourn to, HAT-038-S4)",
+      "term_b": "स्थगित होना (adjourn, HAT-038-S2)",
+      "difference": "S4 takes a human or participant subject plus a destination phrase (to + place) and denotes physical group relocation, whereas S2 takes an institutional subject (House, court, meeting) with no destination venue and denotes pausing or ending a sitting; translating S4 as स्थगित होना produces an ungrammatical cross-sense error."
+    },
+    {
+      "term_a": "adjourn to (HAT-038-S4, intransitive phrasal)",
+      "term_b": "adjourn (HAT-038-S1 / S3, transitive)",
+      "difference": "S4 is an intransitive phrasal verb selecting a locative destination ('adjourn to the garden'), whereas S1 and S3 are transitive verbs taking an event, hearing, sitting, or task as direct object ('adjourn the meeting/festival until Monday')."
+    },
+    {
+      "term_a": "चले जाना (neutral relocation)",
+      "term_b": "प्रस्थान करना (formal / mock-formal departure)",
+      "difference": "चले जाना translates neutral everyday collective relocation to a new room or courtyard, whereas प्रस्थान करना mirrors the elevated or playfully mock-formal register often conveyed by English 'adjourn to' / 'retire to'."
+    },
+    {
+      "term_a": "adjurn",
+      "term_b": "adjourn",
+      "difference": "adjurn is a non-standard phonetic misspelling and Webster 1828 pronunciation respelling (Adjurn') caused by the silent o in /əˈdʒɜːn/, whereas adjourn is the sole canonical modern orthography across all four senses of HAT-038."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Canonical adjourn entered Middle English (ajournen, before 1325 in Statutes of Realm per OED preview; mid-14c. per Etymonline) from Anglo-French and 12th-century Old French ajorner ('to summon to a stated day', from à < Latin ad- 'to' + jorn < Late Latin diurnum 'daily' < Latin dies 'day' < PIE *dyeu-). After widening in the early 15th century to closing a meeting, it acquired the colloquial relocation sense of moving collectively to another venue by the 1640s (Etymonline), evolving into modern formal or playfully mock-formal intransitive phrasal 'adjourn to + place' (e.g., 'adjourn to the library/bar/garden'). English inserted an unetymological -d- in the 16th century, and silent o in ou before r (RP /əˈdʒɜːn/, GA /əˈdʒɝn/) yields the non-standard misspelling adjurn.",
+    "hindi": "Hindi lacks a dedicated lexicalized verb mirroring the institutional-to-social metaphor of English 'adjourn to'. Provisional preferred phrasing दूसरे स्थान पर जाना combines the oblique masculine locative phrase दूसरे स्थान पर ('to another place'; masc. noun स्थान + locative पर) with the basic intransitive motion verb जाना. Contextual alternatives चले जाना / चला जाना pair the conjunctive-style vector participle of चलना ('to move/walk') with जाना, inflecting for participant gender and number (e.g., masc. pl. चले गए for mixed or male groups; fem. pl. चली गईं for all-female groups). Formal/mock-formal प्रस्थान करना pairs the Sanskrit tatsama masculine noun प्रस्थान (प्र- + स्था + -अन, 'setting forth, departure') with light verb करना (governing की ओर / में / तक)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified (English) / Provisional (Hindi descriptive equivalents)",
+    "english": {
+      "part_of_speech": "intransitive phrasal verb (verb + preposition 'to')",
+      "transitivity": "intransitive",
+      "inflection": "regular (adjourn to, adjourns to, adjourned to, adjourning to)",
+      "syntactic_frames": [
+        "Participants (NP) + adjourn to + destination venue (NP)",
+        "Let us / let's + adjourn to + destination venue (+ for + activity/refreshments)"
+      ],
+      "register": "formal, uncommon, or playfully jocular / mock-formal"
+    },
+    "hindi": {
+      "part_of_speech": "intransitive motion verb phrase (अकर्मक गति-वाचक क्रियापद)",
+      "transitivity": "intransitive (अकर्मक)",
+      "gender_and_concord": "जाना and चला जाना agree directly with the moving participants' gender and number without ergative ने (e.g., अतिथि ... चले गए [masc. pl.]; महिला प्रतिनिधि ... चली गईं [fem. pl.]); स्थान in दूसरे स्थान पर is masculine (पुल्लिंग); प्रस्थान करना agrees with subject in imperfective/future and takes neutral masculine singular or non-ergative subject agreement (चूँकि करना here acts inside an intransitive departure conjunct without a direct object: निदेशकों ने ... प्रस्थान करने का प्रस्ताव रखा / प्रतिनिधि प्रस्थान कर गए).",
+      "number_and_inflection": "Inflects regularly across tense, mood, and aspect (जाना, जाने, जाते हैं, जाएंगे, चले गए, प्रस्थान करने, प्रस्थान कर गए)",
+      "postpositions": [
+        "में (enclosed or bounded destination: बगीचे में, स्वागत कक्ष में, प्रांगण में)",
+        "पर (open/generic surface or noun स्थान: दूसरे स्थान पर)",
+        "की ओर (directional movement, esp. with प्रस्थान करना: बरामदे की ओर प्रस्थान करना)",
+        "के लिए (purpose: चाय के लिए, जलपान के लिए, रात्रिभोज के लिए)"
+      ],
+      "register": "neutral descriptive (दूसरे स्थान पर जाना / चले जाना) to elevated or mock-formal (प्रस्थान करना)"
+    }
+  },
+  "conceptual_analysis": "HAT-038-S4 captures a figurative pragmatic shift from institutional meeting closure to collective physical movement: participants who conclude a meeting, dinner, or ceremony move together to a second room or venue, often adopting mock-formal tone ('let us adjourn to the bar/garden'). Because Hindi preserves no parallel metaphor linking स्थगित होना to physical walking or relocation, natural translation relies on motion verbs (चले जाना, दूसरे स्थान पर जाना) or elevated mock-formal departure phrasing (प्रस्थान करना). Crucially, automated systems and learners must block cross-sense transfer of S2 स्थगित होना into venue-destination contexts ('लॉन में स्थगित हो गए') and avoid confusing collective relocation with organizational dissolution ('विघटित हो गए').",
+  "existing_usage": [
+    "Merriam-Webster — adjourn to (Deep Research report): attests 'We adjourned to the library' and humorous/mock-formal 'let's adjourn to the bar'.",
+    "Cambridge Dictionary — adjourn to somewhere (Deep Research report): marks formal register and attests 'they adjourned to the garden'.",
+    "English Wiktionary — adjourn (Deep Research report): classifies the collective relocation sense as 'formal, uncommon'.",
+    "Shabdkosh — adjourns / adjourn (Deep Research report): lists 'चला जाना' among Hindi mappings for adjourn (alongside quarantined MT errors on the same page such as adjourned sine → अनिश्चित and adjourned without → बिना रुके स्थगित).",
+    "No Government of India, CSTT, statutory, parliamentary, or university Hindi text attests a standardized equivalent for HAT-038-S4."
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "Merriam-Webster Dictionary — adjourn to",
+      "url": "https://www.merriam-webster.com/dictionary/adjourn%20to",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); attests 'We adjourned to the library' and humorous 'let's adjourn to the bar'"
+    },
+    {
+      "title": "Cambridge Dictionary — adjourn to somewhere",
+      "url": "https://dictionary.cambridge.org/dictionary/english/adjourn-to-somewhere",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); marks formal register and attests 'they adjourned to the garden'"
+    },
+    {
+      "title": "English Wiktionary — adjourn",
+      "url": "https://en.wiktionary.org/wiki/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); confirms 'formal, uncommon' relocation sense and absence of headword adjurn"
+    },
+    {
+      "title": "Online Etymology Dictionary — adjourn",
+      "url": "https://www.etymonline.com/word/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); dates colloquial collective-relocation sense to the 1640s and confirms Old French ajorner etymology"
+    },
+    {
+      "title": "Shabdkosh — adjourns / adjourn",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/adjourns/adjourns-meaning-in-hindi",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); lists चला जाना under adjourn alongside flagged MT corruptions"
+    },
+    {
+      "title": "Webster's 1828 Dictionary — ADJOURN (respelling Adjurn')",
+      "url": "https://webstersdictionary1828.com/Dictionary/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (no fresh live search run in this turn); documents Adjurn' as historical pronunciation respelling"
+    },
+    {
+      "title": "CSTT Terminology Search Portal",
+      "url": "https://www.cstt.education.gov.in/terminology-search",
+      "verification_note": "Opened in HAT-038 Deep Research report (no fresh live search run in this turn); confirms no English–Hindi entry for adjurn or adjourn"
+    },
+    {
+      "title": "CSTT — Glossary of Political Science (English–Bodo)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/glossary-political-science-eng-bodo.pdf",
+      "verification_note": "Opened in HAT-038 Deep Research report (no fresh live search run in this turn); lists institutional adjourn headwords in English–Bodo only, with no S4 relocation entry"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "No standardized institutional or lexicographical Hindi equivalent exists for S4 'adjourn to'; expert review is required to decide whether to retain provisional 'दूसरे स्थान पर जाना' or adopt 'चले जाना' as primary dataset target",
+    "Interactive CSTT verification on shabd.education.gov.in (unreachable during research) to confirm complete absence of S4 across official glossaries",
+    "Editorial schema sign-off confirming normalization of Entry HAT-038 from queried misspelling adjurn to canonical lemma adjourn",
+    "Full paywalled OED verification of the 1640s emergence and historical senses of 'adjourn to'",
+    "Academic and literary Hindi-English parallel corpus audit quantifying how translators render 'adjourn to + place' in fiction, journalism, and diplomatic accounts",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
