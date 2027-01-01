@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-024",
+  "sense_id": "HAT-024-S3",
+  "english_term": "zonal",
+  "discipline": [
+    "Climatology",
+    "Biogeography",
+    "Pedology",
+    "Ecology"
+  ],
+  "subdiscipline": [
+    "Climate Belt Classification",
+    "Soil Genesis and Classification",
+    "Ecological Zonation",
+    "Mineralogical Banding"
+  ],
+  "definition_english": "Arranged in, characteristic of, or differentiated across concentric, climatic-latitudinal, ecological, pedological, cellular, or mineralogical belts, bands, or strata, in contrast to unbanded (azonal) formations.",
+  "definition_hindi": "संकेंद्री, जलवायविक, पारिस्थितिक, मृदा-संबंधी अथवा कोशिकीय या खनिजीय पट्टियों, कटिबंधों या स्तरों के रूप में विन्यस्त, उनसे अभिलक्षित अथवा उन्हीं के अनुसार विभाजित।",
+  "preferred_hindi_equivalent": "कटिबंधीय",
+  "alternative_hindi_equivalents": [
+    "अनुक्षेत्रीय",
+    "क्षेत्रीय",
+    "आंचलिक"
+  ],
+  "english_lexical_cluster": [
+    "climatic",
+    "tropical",
+    "banded",
+    "stratified",
+    "concentric",
+    "azonal"
+  ],
+  "hindi_lexical_cluster": [
+    "कटिबंधीय",
+    "उष्ण कटिबंधीय",
+    "समशीतोष्ण कटिबंधीय",
+    "अकटिबंधीय",
+    "अनुक्षेत्र",
+    "स्तरण"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "कटिबंधीय",
+      "transliteration": "kaṭibandhīya",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi (कटिबंधीय, समशीतोष्ण कटिबंधीय), CSTT Bihar geography book (उष्ण कटिबंधीय), forestry (Van Sangyan), and CUET environmental science papers"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "अनुक्षेत्रीय",
+      "transliteration": "anukṣetrīya",
+      "relationship": "Morphological ecological counterpart (unattested adjective)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Derived from IGNOU/NTA attested noun अनुक्षेत्र (zonation); adjective itself not directly attested in retrieved documents"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "क्षेत्रीय",
+      "transliteration": "kṣetrīya",
+      "relationship": "Alternative (Shabdkosh gloss; ambiguous in pedology)",
+      "semantic_accuracy": "Low",
+      "usage_status": "Attested in Shabdkosh as क्षेत्रीय मृदा for zonal soils; risks misreading climate-belt soils as merely 'local/regional soils'"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "आंचलिक",
+      "transliteration": "āñcalika",
+      "relationship": "Alternative (Shabdkosh gloss; collides with S1)",
+      "semantic_accuracy": "Low",
+      "usage_status": "Attested in Shabdkosh as आंचलिक संरचना for zonal structure; collides with administrative S1 and literary regionalism"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "कटिबंधीय",
+      "term_b": "क्षेत्रीय",
+      "difference": "कटिबंधीय literally mirrors the Greek/Latin belt metaphor (कटिबंध 'waistband, girdle') and captures climatic, ecological, and pedological belts, whereas Shabdkosh's क्षेत्रीय मृदा for zonal soils risks misreading climate-belt soils as merely 'local/regional soils'."
+    },
+    {
+      "term_a": "कटिबंधीय (S3)",
+      "term_b": "अक्षांशीय (S2)",
+      "difference": "कटिबंधीय in S3 designates belt-like climatic, ecological, or pedological stratification, whereas अक्षांशीय in S2 designates east–west geometric orientation or fluid-dynamical motion along circles of latitude."
+    },
+    {
+      "term_a": "कटिबंधीय (S3)",
+      "term_b": "आंचलिक (S1)",
+      "difference": "कटिबंधीय denotes natural climatic, soil, or mineral bands, whereas आंचलिक denotes authority-demarcated administrative or territorial zones (HAT-024-S1)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Directly preserves the earliest belt/band lineage of 'zonal' (attested 1839, from Late Latin zōnālis, Latin zōna 'belt, geographical zone', Greek zōnē 'belt, girdle'), operating as a non-gradable attributive adjective in climatology, pedology (contrasted with 'azonal'), ecology, and mineralogy.",
+    "hindi": "कटिबंधीय (kaṭibandhīya) is a Sanskrit tatsama adjective formed from the masculine compound noun कटिबंध (kaṭibandha, literally 'waistband, girdle') + adjectival suffix -ईय (-īya), functioning as a direct semantic calque of Greek zōnē / Latin zōna. It is an invariable (avikārī) adjective showing zero inflection for gender, number, or case; inflection and postpositions attach to the head noun (e.g., कटिबंधीय पट्टी f. sg., कटिबंधीय मृदाएँ f. pl.)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report (Hindwi, CSTT geography book, IGNOU, Shabdkosh)",
+    "english": {
+      "lemma": "zonal",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "non-gradable",
+      "syntactic_position": [
+        "attributive prenominal"
+      ],
+      "related_forms": {
+        "antonym": "azonal",
+        "noun": "zonation"
+      },
+      "collocations": [
+        "zonal soils",
+        "zonal structure",
+        "zonal pattern",
+        "zonal belt",
+        "zonal distribution"
+      ]
+    },
+    "hindi": {
+      "lemma": "कटिबंधीय",
+      "transliteration": "kaṭibandhīya",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "inflection_class": "invariable (avikārī) -īya adjective (विशेषण)",
+      "gender": "invariant",
+      "number": "invariant",
+      "case": "invariant",
+      "postpositions": [
+        "में (कटिबंधीय पट्टी में)",
+        "से (कटिबंधीय संरचना से)",
+        "के आधार पर (कटिबंधीय वितरण के आधार पर)"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-024-S3 captures natural, structural, and climatic stratification into concentric or latitudinal belts (contrasted with 'azonal'). कटिबंधीय provides the strongest semantic and morphological alignment via its classical 'girdle/belt' calque, avoiding the administrative ambiguity of आंचलिक (S1) and the geographic vagueness of क्षेत्रीय.",
+  "existing_usage": [
+    {
+      "term": "कटिबंधीय / समशीतोष्ण कटिबंधीय",
+      "publication": "Hindwi Hindi Dictionary (Rekhta Foundation)",
+      "domain": "Climatology / General Lexicography",
+      "context": "Attests कटिबंधीय and समशीतोष्ण कटिबंधीय as adjectival climate-belt terms.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-katibandhiiy"
+    },
+    {
+      "term": "उष्ण कटिबंधीय",
+      "publication": "CSTT — आधुनिक बिहार का भूगोल (ped-960.pdf)",
+      "domain": "Geography",
+      "context": "Verifies उष्ण कटिबंधीय in CSTT geography prose.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/aadhunik-bihar-ka-bhugol-ped-960.pdf"
+    },
+    {
+      "term": "अनुक्षेत्र वर्गीकरण / स्तरण / अक्षांशीय अनुक्षेत्र",
+      "publication": "IGNOU eGyanKosh (Unit 8) & NTA Exam Paper",
+      "domain": "Ecology",
+      "context": "Uses अनुक्षेत्र and स्तरण for the closely linked noun 'zonation'.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17176/1/Unit-8.pdf"
+    },
+    {
+      "term": "आंचलिक संरचना / क्षेत्रीय मृदा",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "domain": "Bilingual Lexicography",
+      "context": "Lists untagged S3 collocations under zonal alongside S1 and S2 glosses.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/zonal/zonal-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "कटिबंधीय (katibandhiiy) & समशीतोष्ण कटिबंधीय",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-katibandhiiy"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "आधुनिक बिहार का भूगोल (ped-960.pdf)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/aadhunik-bihar-ka-bhugol-ped-960.pdf"
+    },
+    {
+      "institution": "Indira Gandhi National Open University (IGNOU) — eGyanKosh",
+      "title": "Unit 8: जलीय पारितंत्र",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17176/1/Unit-8.pdf"
+    },
+    {
+      "institution": "National Testing Agency (NTA)",
+      "title": "Exam Paper attesting अक्षांशीय अनुक्षेत्र",
+      "url": "https://nta.ac.in/Download/ExamPaper/Paper_20260827153726.pdf"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "zonal meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/zonal/zonal-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "zonal (1839)",
+      "url": "https://www.etymonline.com/word/zonal"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Primary ICAR/NCERT pedology verification of कटिबंधीय मृदा vs. Shabdkosh's क्षेत्रीय मृदा for zonal soils",
+    "Whether ecology texts use the derived adjective अनुक्षेत्रीय alongside the attested noun अनुक्षेत्र",
+    "Primary lookup of Hindi Shabdsagar for कटिबंधीय",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
