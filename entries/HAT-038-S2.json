@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-038",
+  "sense_id": "HAT-038-S2",
+  "english_term": "adjourn",
+  "discipline": [
+    "Political Science",
+    "Law",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Parliamentary Procedure",
+    "Judicial Procedure",
+    "Assembly and Committee Procedure"
+  ],
+  "definition_english": "To pause, recess, or conclude a sitting or session—temporarily or indefinitely without fixing a resumption date—said intransitively of a legislature, court, committee, or formal meeting.",
+  "definition_hindi": "किसी विधायिका, न्यायालय, समिति या औपचारिक बैठक के संदर्भ में, अकर्मक रूप से अपनी बैठक या सत्र को अस्थायी तौर पर अथवा बिना अगली तिथि तय किए अनिश्चित काल के लिए विराम देते हुए रुकना, अवकाश लेना या समाप्त होना।",
+  "preferred_hindi_equivalent": "स्थगित होना",
+  "alternative_hindi_equivalents": [
+    "मुल्तवी होना",
+    "अवकाश के लिए स्थगित होना",
+    "अनिश्चित काल के लिए स्थगित होना",
+    "कुछ समय के लिए विसर्जित होना"
+  ],
+  "english_lexical_cluster": [
+    "recess",
+    "break up",
+    "adjourn sine die",
+    "suspend",
+    "postpone",
+    "hold over"
+  ],
+  "hindi_lexical_cluster": [
+    "स्थगित",
+    "स्थगन",
+    "मुल्तवी होना",
+    "अवकाश के लिए स्थगित होना",
+    "अनिश्चित काल के लिए स्थगित होना",
+    "विश्रांतिकाल"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "स्थगित होना",
+      "transliteration": "sthagit honā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested across Rajya Sabha Secretariat publications (Ch. 6, p. 158; 2014 digest, p. vi), PIB parliamentary releases (PRID 2030505, PRID 2119033), and Shabdkosh"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "मुल्तवी होना",
+      "transliteration": "multavī honā",
+      "relationship": "Alternative (judicial / older register)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Attested in Hindi Shabdsagar (Vol. 5, PDF p. 496 under historical headword मुलतवी) and judicial/Urdu-inflected prose"
+    },
+    {
+      "english_term": "adjourn for recess",
+      "hindi_equivalent": "अवकाश के लिए स्थगित होना",
+      "transliteration": "avakāś ke lie sthagit honā",
+      "relationship": "Collocational alternative (mid-session recess)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Rajya Sabha Secretariat Ch. 6 (p. 158) phrasing (अवकाश के लिए स्थगित)"
+    },
+    {
+      "english_term": "adjourn sine die",
+      "hindi_equivalent": "अनिश्चित काल के लिए स्थगित होना",
+      "transliteration": "aniścit kāl ke lie sthagit honā",
+      "relationship": "Collocational equivalent (sine die)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Rajya Sabha 2014 digest (p. vi) and PIB Hindi Release PRID 2119033 (Apr. 2025)"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "कुछ समय के लिए विसर्जित होना",
+      "transliteration": "kuch samay ke lie visarjit honā",
+      "relationship": "Dated / dictionary alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Recorded in Deep Research report as dictionary/dated; generally disfavored in contemporary parliamentary Hindi"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "स्थगित होना (HAT-038-S2, intransitive)",
+      "term_b": "स्थगित करना (HAT-038-S1, transitive)",
+      "difference": "स्थगित होना takes no direct object and predicates directly of the institution or meeting (संसद स्थगित हो गई), whereas स्थगित करना requires an explicit agentive or passive action on a meeting, hearing, or sale (अध्यक्ष ने बैठक स्थगित कर दी)."
+    },
+    {
+      "term_a": "स्थगित होना (adjourn, S2)",
+      "term_b": "सत्रावसान होना (be prorogued)",
+      "difference": "स्थगित होना pauses or concludes a sitting while leaving the legislative session alive (including mid-session breaks termed अवकाश के लिए स्थगित), whereas सत्रावसान marks the formal termination of an entire session by Presidential or Gubernatorial order, followed by a recess (विश्रांतिकाल)."
+    },
+    {
+      "term_a": "स्थगित होना (adjourn, S2)",
+      "term_b": "विघटित होना / भंग होना (be dissolved)",
+      "difference": "स्थगित होना is a temporary pause or end-of-sitting cessation, whereas विघटित होना permanently ends the term of the Lok Sabha or a State Legislative Assembly and does not apply to the continuing Rajya Sabha."
+    },
+    {
+      "term_a": "स्थगित होना (adjourn, S2)",
+      "term_b": "दूसरे स्थान पर जाना (adjourn to, S4)",
+      "difference": "स्थगित होना denotes cessation or recess of an institutional meeting or chamber with no destination venue, whereas S4 adjourn to + place denotes collective physical movement of participants to another location."
+    },
+    {
+      "term_a": "स्थगित होना (adjourn, S2)",
+      "term_b": "मुल्तवी होना / टलना",
+      "difference": "स्थगित होना is the formal tatsama parliamentary and institutional default; मुल्तवी होना (Arabic-origin) appears chiefly in judicial and older Urdu-inflected prose; टलना is a general native Hindi verb (glossed स्थगित हो जाना on Hindwi) covering broader everyday deferral or aversion."
+    },
+    {
+      "term_a": "अनिश्चित काल के लिए स्थगित होना",
+      "term_b": "अनियत तारीख / तिथि के लिए स्थगित",
+      "difference": "Lok Sabha-aligned official glossaries and PIB releases typically use अनिश्चित काल के लिए स्थगित (with occasional solid spacing अनिश्चितकाल), whereas Rajya Sabha Secretariat Chapter 6 also shows अनियत तारीख / अनियत तिथि / अनियत दिन के लिए स्थगित in search extracts."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Canonical adjourn entered Middle English (ajournen, before 1325 in Statutes of Realm per OED preview; mid-14c. per Etymonline) from Anglo-French and 12th-century Old French ajorner ('to summon to a stated day'), formed from à (< Latin ad- 'to') + jorn ('day' < Late Latin diurnum < Latin dies 'day' < PIE *dyeu-). By the early 15th century it widened to closing a meeting with or without fixing a resumption date, yielding intransitive subject-only frames ('Court is adjourned', 'The meeting adjourned for lunch'). English added an unetymological -d- in the 16th century, and silent o in ou before r (/əˈdʒɜːn/ RP, /əˈdʒɝn/ GA) triggers the non-standard misspelling adjurn (also printed as Webster 1828's pronunciation respelling Adjurn'). OED preview estimates indicate written frequency contracted from 8.7 per million words (1750) to roughly 2.0 per million today, still over twice that of nominal adjournment (~0.9 per million).",
+    "hindi": "The standard equivalent स्थगित होना is an intransitive conjunct verb (अकर्मक संयुक्त क्रिया) combining the invariant Sanskrit tatsama past participial adjective स्थगित (root स्थग् 'to cover, check, halt' + -इत) with the inflecting light verb होना. Both Hindi Shabdsagar and Hindwi attest a semantic shift from classical Sanskrit senses of covering, concealing, or shutting (ढाँकना, छिपाना, बंद) to modern procedural halting. Alternative मुल्तवी होना derives from Arabic मुल्तवी (entered under historical headword मुलतवी in Hindi Shabdsagar Vol. 5, PDF p. 496), and Hindwi glosses the native synthetic intransitive verb टलना as स्थगित हो जाना."
+  },
+  "grammatical_metadata": {
+    "status": "Attested",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "intransitive",
+      "inflection": "regular (adjourn, adjourns, adjourned, adjourning)",
+      "syntactic_frames": [
+        "NP (House / court / meeting) + adjourn",
+        "NP + adjourn + for + duration / lunch / recess",
+        "NP + adjourn + until / to + date / time",
+        "NP + adjourn + sine die"
+      ],
+      "register": "formal (parliament, courts, committees, official meetings)"
+    },
+    "hindi": {
+      "part_of_speech": "intransitive conjunct verb (अकर्मक संयुक्त क्रिया: अविकारी विशेषण स्थगित + होना)",
+      "transitivity": "intransitive (अकर्मक)",
+      "gender_and_concord": "स्थगित is invariant across gender and number; finite होना agrees directly with the grammatical subject's gender and number with no ergative ने (e.g., संसद ... स्थगित हो गई थी [fem. sg.]; सत्र ... स्थगित हो गया [masc. sg.]; दोनों सदन ... स्थगित हो गए [masc. pl.]).",
+      "number_and_inflection": "Finite होना inflects regularly for person, number, gender, tense, and mood (होता है, होती है, हुआ, हुई, हुए, हो गया, हो गई, हो गए, होने, हो सकता है)",
+      "postpositions": [
+        "के लिए (duration, recess, or sine die endpoint: अवकाश के लिए, अनिश्चित काल के लिए)",
+        "तक (resumption deadline: सोमवार तक)",
+        "को (date marker: शुक्रवार को)",
+        "पर (event/occasion boundary: सत्र की समाप्ति पर)"
+      ],
+      "register": "formal institutional (parliamentary, judicial, administrative)"
+    }
+  },
+  "conceptual_analysis": "Intransitive adjourn (स्थगित होना) encodes a chamber, court, or meeting pausing or concluding its own sitting without casting an explicit external agent in direct-object position. In Indian parliamentary texts, transitivity symmetry matters for accurate translation: while transitive S1 maps to स्थगित करना, subject-only S2 sentences map cleanly to स्थगित होना with direct subject-verb gender concord (feminine संसद/बैठक/विधानसभा vs. masculine सदन/सत्र/न्यायालय/अधिकरण). Terminology checks should quarantine three documented external-source pitfalls: Hindwi's main सत्रावसान entry loosely defines prorogation as अनिश्चित काल तक स्थगन, IGNOU Unit-14 (p. 311) conflates Presidential prorogation with स्थगित करता है, and Shabdkosh truncates adjourned sine die to adjourned sine → अनिश्चित while mistranslating adjourned without as बिना रुके स्थगित. Note also the minor spacing fluctuation in PIB releases between two-word अनिश्चित काल and solid अनिश्चितकाल.",
+  "existing_usage": [
+    "Rajya Sabha Secretariat, Ch. 6: राज्य सभा के सत्र (p. 158, Deep Research report): 'कोई भी सदन अपनी इच्छानुसार किसी भी तारीख के लिए स्थगित हो सकता है' (also attests mid-session recess phrasing अवकाश के लिए स्थगित).",
+    "Rajya Sabha Secretariat, राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 (2014, p. vi, Deep Research report): '8 मई, 2013 को संसद अनिश्चित काल के लिए स्थगित हो गई थी'.",
+    "Press Information Bureau (PIB) Hindi Release PRID 2119033 (04 Apr 2025, Deep Research report): 'संसद का बजट सत्र, 2025 ... अनिश्चित काल के लिए स्थगित हो गया'.",
+    "Hindwi Dictionary — टलना (meaning-of-talnaa-2, Deep Research report): glosses intransitive टलना directly as 'स्थगित हो जाना'.",
+    "Shabdkosh — adjourns / adjourn (Deep Research report): lists 'स्थगित होना' among valid verbal equivalents (separate from quarantined machine-translation corruptions on the same page)."
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Rajya Sabha Secretariat — Chapter 6: राज्य सभा के सत्र (p. 158)",
+      "url": "https://sansad.in/uploads/ch6_36a136397f.pdf?updated_at=2022-09-21T10:10:55.403Z",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests स्थगित हो सकता है and अवकाश के लिए स्थगित"
+    },
+    {
+      "title": "Rajya Sabha Secretariat — राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 (2014, p. vi)",
+      "url": "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/hNational_Food_security_Act2013.pdf",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests संसद अनिश्चित काल के लिए स्थगित हो गई थी"
+    },
+    {
+      "title": "Press Information Bureau (PIB) Hindi Release — PRID 2119033 (04 Apr 2025)",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2119033",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests अनिश्चित काल के लिए स्थगित हो गया"
+    },
+    {
+      "title": "Press Information Bureau (PIB) Hindi Release — PRID 2030505 (03 Jul 2024)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2030505",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms official sine die phrasing and spacing variation (अनिश्चित काल / अनिश्चितकाल)"
+    },
+    {
+      "title": "Rajya Sabha Secretariat — संसद के बारे में प्रायः पूछे जाने वाले प्रश्न (2016, p. 1)",
+      "url": "https://cms.rajyasabha.nic.in/UploadedFiles/ElectronicPublications/hFAQ.pdf",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); documents constitutional boundary between adjournment, prorogation, and dissolution"
+    },
+    {
+      "title": "Hindwi Dictionary — टलना",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-talnaa-2",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); glosses intransitive टलना as स्थगित हो जाना"
+    },
+    {
+      "title": "Shabdkosh — adjourns / adjourn",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/adjourns/adjourns-meaning-in-hindi",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests स्थगित होना alongside flagged MT noise (adjourned sine → अनिश्चित; adjourned without → बिना रुके स्थगित)"
+    },
+    {
+      "title": "Hindi Shabdsagar Vol. 5, PDF p. 496 (मुलतवी, Wikisource scan)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%AB.pdf/%E0%A5%AA%E0%A5%AF%E0%A5%AC",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms Arabic origin and light verbs including होना"
+    },
+    {
+      "title": "Merriam-Webster Dictionary — adjourn",
+      "url": "https://www.merriam-webster.com/dictionary/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests intransitive parliamentary/court/meeting examples"
+    },
+    {
+      "title": "Cambridge Dictionary — adjourn",
+      "url": "https://dictionary.cambridge.org/dictionary/english/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); marks formal register and intransitive usage"
+    },
+    {
+      "title": "Online Etymology Dictionary — adjourn",
+      "url": "https://www.etymonline.com/word/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms Old French ajorner etymology and 16c. unetymological -d-"
+    },
+    {
+      "title": "CSTT — Glossary of Political Science (English–Bodo)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/glossary-political-science-eng-bodo.pdf",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms CSTT lists adjourn and adjourn sine die headwords in regional glossary (Bodo only, no Hindi column)"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: direct interactive querying of shabd.education.gov.in and visual inspection of clean Hindi print pages of CSTT's Glossary of Administrative Terms (adjacent–adjudge block; p. 9 is absent from the currently visible scan images) are needed to confirm whether CSTT indexes intransitive स्थगित होना",
+    "Editorial schema sign-off confirming normalization of HAT-038 from queried misspelling adjurn to canonical lemma adjourn",
+    "Bicameral corpus quantification comparing Lok Sabha/PIB अनिश्चित काल (and solid spacing अनिश्चितकाल) against Rajya Sabha Chapter 6 variant अनियत तारीख / अनियत तिथि / अनियत दिन के लिए स्थगित",
+    "Paywalled OED verification of historical 16th–17th-century spelling variants for adjurn",
+    "Academic corpus frequency",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
