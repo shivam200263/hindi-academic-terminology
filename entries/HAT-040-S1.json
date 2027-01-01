@@ -1,0 +1,353 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-040",
+  "sense_id": "HAT-040-S1",
+  "english_term": "ancillary",
+  "discipline": [
+    "Public Administration",
+    "General English"
+  ],
+  "subdiscipline": [
+    "Administrative Services",
+    "Facilities Management",
+    "Support Operations"
+  ],
+  "definition_english": "Operating in a subordinate, enabling capacity alongside a principal institution, operation, or task, especially of a supporting service, activity, staff group, or body of work.",
+  "definition_hindi": "किसी मुख्य संस्था, संचालन या कार्य के साथ अधीनस्थ एवं समर्थक भूमिका में कार्य करने वाला, विशेषतः ऐसी सेवा, गतिविधि, कर्मी-वर्ग या कार्य के संदर्भ में।",
+  "preferred_hindi_equivalent": "सहायक",
+  "alternative_hindi_equivalents": [
+    "अनुषंगी",
+    "आनुषंगिक",
+    "गौण"
+  ],
+  "english_lexical_cluster": [
+    "auxiliary",
+    "subordinate",
+    "secondary",
+    "supporting",
+    "accessory",
+    "supplementary"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुषंगी",
+    "आनुषंगिक",
+    "गौण",
+    "अधीनस्थ",
+    "संबद्ध",
+    "सहवर्ती"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक",
+      "transliteration": "sahāyaka",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High for S1 enabling support; disambiguates imperfectly against assistant (n.), auxiliary, and subsidiary",
+      "usage_status": "Attested in CSTT Agriculture Vol. XVII, RBI notifications (2025), Hindwi (beta), and Shabdkosh"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "अनुषंगी",
+      "transliteration": "anuṣaṅgī",
+      "relationship": "Alternative (official/institutional)",
+      "semantic_accuracy": "High for attached institutional services and works; avoids homograph collision with assistant",
+      "usage_status": "Attested in CSTT Gyan Garima Sindhu Vol. 57 (अनुषंगी सेवा), RBI tenders (2016), Hindwi (beta), and Shabdkosh"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "आनुषंगिक",
+      "transliteration": "ānuṣaṅgika",
+      "relationship": "Alternative (formal/regulatory overlap)",
+      "semantic_accuracy": "High in formal statutory/regulatory prose (S2/S4); slightly tilts toward incidental/by-product in Hindi Shabdsagar",
+      "usage_status": "Attested in Shabdkosh and secondary Wiktionary admin/parliamentary mirrors; omitted under ancillary on Hindwi (beta)"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "गौण",
+      "transliteration": "gauṇa",
+      "relationship": "Alternative (secondary-rank nuance)",
+      "semantic_accuracy": "Partial; highlights secondary/minor status rather than active enabling support",
+      "usage_status": "Attested in Hindwi (beta), Shabdkosh, and Hindi Shabdsagar (via Hindi Wiktionary)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ancillary",
+      "term_b": "auxiliary",
+      "difference": "Auxiliary stresses backup, reserve, or added assistance (mapped to सहायक on p. 30 of the scanned CSTT Glossary of Administrative Terms), whereas ancillary stresses structural subordination to a principal institution, service, or operation."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "incidental",
+      "difference": "Incidental (प्रासंगिक, CSTT Admin. Glossary p. 168) describes what occurs casually or unexpectedly along the way, whereas ancillary describes planned or active enabling support serving a primary task."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "subsidiary",
+      "difference": "In institutional and corporate usage, subsidiary signals ownership or hierarchical control (e.g., सहायक कंपनी), whereas ancillary signals functional support; Hindi सहायक conflates both unless context clarifies."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "अनुषंगी",
+      "difference": "सहायक is the clearest neutral official adjective across facilities and everyday prose, but collides with assistant (masc. noun, e.g., सहायक संपादक) and subsidiary; अनुषंगी keeps tighter institutional nomenclature without the noun collision."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "गौण",
+      "difference": "सहायक highlights active enabling support, whereas गौण highlights minor or non-principal rank and may feel dismissive when modifying essential support staff."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "आनुवंशिक",
+      "difference": "Orthographic paronym trap: आनुषंगिक means ancillary/concomitant (from अनुषंग), whereas आनुवंशिक means genetic/hereditary (from अनुवंश)."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "ancilla",
+      "difference": "Ancillary is chiefly an adjective in modern English; ancilla is a rare Latinate noun meaning archaic handmaid or modern quantum-computing ancilla qubit."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "First attested in 1663 (Merriam-Webster; Etymonline: 1660s), ancillary adapts Latin ancillāris ('relating to a female slave or handmaid') with -ary, derived from ancilla (diminutive of ancula, feminine of anculus, 'servant, one who bustles about') < PIE *ambhi- ('around') + *kwol-o- from *kwel- ('revolve, move round'), linking it to Sanskrit cakraṃ (चक्रम्) and carati (चरति). Semantically bleached from domestic servitude to neutral functional, administrative, and technical support. Geographic stress split: UK/RP and Indian English stress the second syllable (/ænˈsɪləri/), whereas US English typically stresses the first (/ˈæn.səˌlɛr.i/).",
+    "hindi": "S1 relies on invariable Sanskritic tatsama adjectives (अविकारी विशेषण): Hindi Shabdsagar (via Hindi Wiktionary) labels सहायक 'वि॰ [सं॰]' (helper/supporting agent), गौण 'वि॰ [सं॰]' (non-principal/secondary), अनुषंगी 'वि॰ [सं॰ अनुषङ्गिन्]' (related, cross-referencing typo 'अनुषगिक'), and आनुषंगिक 'वि॰ [सं॰]' (a vṛddhi -ika derivative of masculine noun अनुषंग [सं॰ अनुषङ्ग], emphasizing incidental or accompanying realization). No Sanskrit root breakdown is provided in those dictionary entries for सहायक or गौण. Register runs neutral official/general (सहायक), formal institutional nomenclature (अनुषंगी), and high formal/regulatory (आनुषंगिक). Aggregator noise (दासी, बांदी, लौंड़ी on Shabdkosh) leaks Latin ancilla's archaic/derogatory servant meaning into the modern adjective entry and is rejected."
+  },
+  "grammatical_metadata": {
+    "status": "Verified across English/Hindi dictionaries and official Hindi publications",
+    "english": {
+      "part_of_speech": "adjective",
+      "adjective_type": "classifying (normally non-gradable in administrative prose)",
+      "syntactic_positions": [
+        "attributive (e.g., ancillary staff, ancillary services)",
+        "predicative with 'to' (e.g., ancillary to the primary mandate)"
+      ],
+      "pronunciation_ipa": {
+        "uk_in": "/ænˈsɪləri/",
+        "us": "/ˈæn.səˌlɛr.i/"
+      },
+      "related_noun_note": "Countable plural 'ancillaries' belongs to HAT-040-S6, not S1"
+    },
+    "hindi": {
+      "part_of_speech": "adjective (विशेषण — अविकारी)",
+      "gender": "invariable (agreement carried by head noun; attested with masculine and feminine nouns)",
+      "number": "invariable (does not inflect for plural)",
+      "case": "invariable (does not inflect for oblique case)",
+      "common_postpositions": [
+        "की",
+        "का",
+        "के",
+        "को",
+        "से",
+        "के लिए"
+      ],
+      "adverbial_forms": [
+        "आनुषंगिक रूप से",
+        "गौण रूप से"
+      ],
+      "homograph_and_nominal_traps": {
+        "सहायक_noun": "masculine noun meaning 'assistant' (e.g., सहायक संपादक)",
+        "अनुषंग": "masculine noun (पुल्लिंग)",
+        "आनुषंगिकता": "feminine noun (स्त्रीलिंग)"
+      }
+    }
+  },
+  "conceptual_analysis": "In general administration and facilities management (S1), ancillary captures a twofold relationship: structural subordination to a primary institutional mandate and active functional enablement of that mandate. Because Hindi distributes these nuances across सहायक (broad enabling aid, colliding with assistant, auxiliary, and subsidiary), अनुषंगी (attached institutional services/works), आनुषंगिक (formal/regulatory attachment tilting toward incidental in Shabdsagar), and गौण (minor rank), disambiguation relies on collocation and contrast. Context markers such as staff, services, administrative tasks, and maintenance lock S1 away from legal powers (S2), feeder manufacturing industries (S3), grid-balancing reserves (S4), medical/mechanical hardware (S5), and bare substantive ancillaries (S6). Retaining सहायक as the preliminary preferred S1 term while recording अनुषंगी as the chief institutional alternative reflects verified CSTT and RBI usage without coining a neologism.",
+  "existing_usage": [
+    {
+      "source": "CSTT Comprehensive Glossary: Vol. XVII Agriculture Science A-Z (1978; 2nd rev. ed. 2018)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "attestation": "ancillary -> सहायक; ancillary industries -> सहायक उ योग (OCR dropped conjunct for उद्योग)",
+      "note": "Indexed PDF snippet verified live; official Devanagari PDF exhibits heavy OCR corruption."
+    },
+    {
+      "source": "CSTT Gyan Garima Sindhu Vol. 57",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/gyan-garima-sindhu-57.pdf",
+      "attestation": "ancillary services -> अनुषंगी सेवा",
+      "note": "Indexed PDF snippet verified live."
+    },
+    {
+      "source": "Reserve Bank of India (RBI) Tender Notice (28 Nov 2016, ID=601)",
+      "url": "https://www.rbi.org.in/hindi/Scripts/Tenders.aspx?ID=601",
+      "attestation": "... अनुषंगी कार्यों के लिए",
+      "note": "Live-verified official civil/works tender phrasing (Hindi only; English parallel not shown in snippet)."
+    },
+    {
+      "source": "Reserve Bank of India (RBI) Notification (4 Dec 2025, Id=8355)",
+      "url": "https://www.rbi.org.in/hindi/scripts/Notifications.aspx?Id=8355",
+      "attestation": "(1) महत्वपूर्ण कारोबार की पहचान, स्वामित्व और सहायक कार्यों के साथ साझा संसाधन",
+      "note": "Live-verified official RBI notification illustrating सहायक कार्यों alongside core business functions."
+    },
+    {
+      "source": "Hindwi Dictionary (beta)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "attestation": "विशेषण: अनुषंगी, सहायक, गौण (displays beta disclaimer: 'सूचनार्थ : औपचारिक आरंभ से पूर्व यह...')",
+      "note": "Omits आनुषंगिक under English headword ancillary."
+    },
+    {
+      "source": "Shabdkosh (English-Hindi)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "attestation": "सहायक, अधीनस्थ, दासी, गौण, आनुषंगिक, बांदी, अनुषंगी, लौंड़ी (-2)",
+      "note": "Contains archaic/derogatory servant-noun noise leaked from Latin ancilla and two off-target synonym example sentences (adjuvant, auxiliary)."
+    },
+    {
+      "source": "Hindi Wiktionary secondary glossary mirrors (Administrative & Parliamentary)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:A_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "attestation": "ancillary — आनुषंगिक/अनुषंगी (also संसदीय शब्दावली mirror: ancillary — आनुषंगिक, सहायक)",
+      "note": "Secondary community mirrors; not primary official CSTT publications."
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Comprehensive Glossary: Vol. XVII Agriculture Science A-Z",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": "2018",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "note": "2nd rev. ed. (1st ed. 1978); indexed excerpt verified live."
+    },
+    {
+      "title": "Gyan Garima Sindhu Vol. 57",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/gyan-garima-sindhu-57.pdf",
+      "note": "Indexed excerpt verified live (ancillary services -> अनुषंगी सेवा)."
+    },
+    {
+      "title": "Tender Notice (ID=601)",
+      "institution": "Reserve Bank of India (RBI)",
+      "year": "2016",
+      "url": "https://www.rbi.org.in/hindi/Scripts/Tenders.aspx?ID=601",
+      "note": "Verified live (अनुषंगी कार्यों के लिए)."
+    },
+    {
+      "title": "Notification (Id=8355)",
+      "institution": "Reserve Bank of India (RBI)",
+      "year": "2025",
+      "url": "https://www.rbi.org.in/hindi/scripts/Notifications.aspx?Id=8355",
+      "note": "Published 4 Dec 2025; verified live (सहायक कार्यों)."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Hindwi Dictionary (beta)",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "note": "Verified live; pre-launch beta disclaimer present."
+    },
+    {
+      "title": "ancillary - Meaning in Hindi",
+      "institution": "Shabdkosh",
+      "year": null,
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "note": "Verified live; aggregator defects documented."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: सहायक",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95",
+      "note": "Secondary mirror of Hindi Shabdsagar; verified live."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: अनुषंगी",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A5%80",
+      "note": "Secondary mirror of Hindi Shabdsagar; verified live."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: आनुषंगिक",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "note": "Secondary mirror of Hindi Shabdsagar; verified live."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: गौण",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%97%E0%A5%8C%E0%A4%A3",
+      "note": "Secondary mirror of Hindi Shabdsagar; verified live."
+    },
+    {
+      "title": "विक्षनरी: A से आरम्भ प्रशासनिक शब्द",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:A_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "note": "Secondary community glossary mirror; verified live."
+    },
+    {
+      "title": "विक्षनरी: संसदीय शब्दावली",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A4%A6%E0%A5%80%E0%A4%AF_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80",
+      "note": "Secondary community glossary mirror; verified live."
+    },
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "note": "Updated 19 Nov 2026; verified live (first known use 1663)."
+    },
+    {
+      "title": "Ancillary - Etymology, Origin & Meaning",
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "year": null,
+      "url": "https://www.etymonline.com/word/ancillary",
+      "note": "Verified live (Latin ancilla < anculus < PIE *ambhi- + *kwel-)."
+    },
+    {
+      "title": "Fundamental Glossary of Economics (English-Hindi-Punjabi)",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-glossary-economics-english-hindi-punjabi.pdf",
+      "note": "Confirms bare 'ancillary' entry with font-corrupted Hindi column."
+    },
+    {
+      "title": "Fundamental Administrative Terminology (English-Punjabi)",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf",
+      "note": "Confirms 'ancillary industry' entry with OCR-corrupted vernacular column."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Interactive CSTT shabd.education.gov.in verification (zero indexed results returned on 2027-01-01)",
+    "Visual inspection of printed p. 19 of CSTT Glossary of Administrative Terms (2016), missing from scanned notebook pages jumping from p. 14 to p. 23; prior chat claim of p. 19 listing could not be independently verified",
+    "Clean print inspection of CSTT Fundamental Glossary of Economics and Fundamental Administrative Terminology (legacy-font/OCR garbled in PDFs)",
+    "Primary Hindi Shabdsagar print/DSAL check for सहायक, अनुषंगी (typo 'अनुषगिक'?), and गौण",
+    "Quantitative academic and administrative corpus frequency comparison of सहायक vs. अनुषंगी vs. आनुषंगिक in S1 contexts",
+    "Expert review by a Hindi linguist and a public-administration Rajbhasha specialist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
