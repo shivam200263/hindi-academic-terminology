@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S2",
+  "english_term": "analogous",
+  "discipline": [
+    "Biology",
+    "Evolutionary Biology",
+    "Comparative Anatomy",
+    "Botany",
+    "Zoology"
+  ],
+  "subdiscipline": [
+    "Convergent Evolution",
+    "Plant Morphology",
+    "Animal Morphology",
+    "Phylogenetics"
+  ],
+  "definition_english": "Of anatomical organs, plant structures, or biological traits in unrelated or distantly related lineages: serving a comparable adaptive function while arising from distinct anatomical plans and independent evolutionary origins through convergent evolution, strictly opposed to homologous.",
+  "definition_hindi": "असंबंधित या दूरस्थ रूप से संबंधित जीवों के अंगों, पादप संरचनाओं अथवा जैविक लक्षणों के संदर्भ में: भिन्न संरचनात्मक ढाँचे और स्वतंत्र विकासवादी उत्पत्ति (अभिसारी विकास) के बावजूद एकसमान अनुकूलनात्मक कार्य करने वाला, जो 'समजात' (homologous) के ठीक विपरीत होता है।",
+  "preferred_hindi_equivalent": "समवृत्ति",
+  "alternative_hindi_equivalents": [
+    "तुल्यरूप",
+    "सदृश"
+  ],
+  "english_lexical_cluster": [
+    "convergent",
+    "homoplastic",
+    "functionally equivalent",
+    "analogical",
+    "homologous",
+    "vestigial"
+  ],
+  "hindi_lexical_cluster": [
+    "समवृत्ति",
+    "तुल्यरूप",
+    "अभिसारी",
+    "समजात",
+    "समजातीय",
+    "अवशेषी"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समवृत्ति",
+      "transliteration": "samavr̥tti",
+      "relationship": "Preferred (standardized national curriculum and university biological equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live across NCERT Biology Kit Index ('Analogous Organs / समवृत्ति अंग'), NCERT Class X & XI Exemplar texts ('समवृत्ति अंग', 'मटर के समवृत्ति होते हैं'), IGNOU eGyanKosh Units 10 & 6, Hindwi Dictionary Beta ('(जीव विज्ञान) समवृत्ति'), and Wiktionary mirrors of CSTT Zoology/Entomology glossaries"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "तुल्यरूप",
+      "transliteration": "tulyarūpa",
+      "relationship": "Secondary alternative (attested in competitive-exam Hindi materials; unconfirmed in official NCERT/IGNOU organismal evolution texts)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Recorded in Hindwi Beta as 'तुल्य रूप' under 'analogous' and cited in secondary NEET Hindi test-prep materials ('तुल्यरूप संरचनाएं'); more accurately anchored in S4 molecular/chemical analogues"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Non-technical descriptive fallback (avoid in fixed evolutionary-anatomy collocations)",
+      "semantic_accuracy": "Low-Moderate",
+      "usage_status": "General comparative equivalent in dictionaries; lacks the convergent-function biological specificity of 'समवृत्ति' and should not replace 'समवृत्ति अंग'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समवृत्ति",
+      "term_b": "समजात",
+      "difference": "'समवृत्ति' ('सम' same + 'वृत्ति' function) denotes analogous organs performing similar functions via convergent evolution despite separate evolutionary origins (wings of birds and butterflies), whereas 'समजात' / 'समजातीय' ('सम' same + 'जात' birth/origin) denotes homologous organs sharing common ancestry despite divergent functions (forelimbs of bats and whales)."
+    },
+    {
+      "term_a": "समवृत्ति",
+      "term_b": "अवशेषी",
+      "difference": "'समवृत्ति' denotes actively functional organs shaped by convergent adaptation in unrelated lineages, whereas 'अवशेषी' (vestigial) denotes reduced or non-functional anatomical remnants inherited from ancestral species (paired alongside 'समजात अंग' and 'समवृत्ति अंग' in IGNOU Unit 10)."
+    },
+    {
+      "term_a": "समवृत्ति",
+      "term_b": "तुल्यरूप",
+      "difference": "'समवृत्ति' is the established NCERT and IGNOU standard for organismal analogous organs and convergent biological function (S2), whereas 'तुल्यरूप' emphasizes structural form equivalence ('तुल्य + रूप') and is chiefly established for biochemical/chemical analogues in S4 (e.g., 'बेस तुल्यरूप')."
+    },
+    {
+      "term_a": "समवृत्ति",
+      "term_b": "अनुरूप",
+      "difference": "'समवृत्ति' encodes biological convergent function exclusively in S2, whereas 'अनुरूप' belongs to general comparative (S1) and administrative (S3) Hindi; substituting 'अनुरूप' for 'समवृत्ति' in evolutionary biology obscures the technical contrast with homology."
+    },
+    {
+      "term_a": "समवृत्ति",
+      "term_b": "समवृत्तिता",
+      "difference": "'समवृत्ति' is the invariable biological adjective ('analogous'), whereas 'समवृत्तिता' (verified on Hindwi Beta) is its derived feminine abstract noun ('analogy'); placing 'समवृत्तिता' in a predicative adjective slot produces a part-of-speech error."
+    },
+    {
+      "term_a": "समवृत्ति (biology adj.)",
+      "term_b": "समवृत्ति (classical fem. noun / prosody)",
+      "difference": "Modern Indian scientific terminology repurposed the Sanskrit adjectival compound 'समवृत्ति' ('having the same function/calling') for biological 'analogous', distinct from the obsolete classical feminine noun meaning 'steadiness of mind / equanimity' ('मनःस्थैर्य, धीरता', Hindi Shabdsagar) and the Sanskrit prosody term for an equal-footed metre."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Biological specialization of 17th-century adjective 'analogous' (< Latin 'analogus' < Greek 'análogos', 'ana-' + 'lógos', 'proportionate'), attested in biological contexts regarding animals and plants from the mid-1600s (OED) and sharpened in 19th-century comparative anatomy (Richard Owen, Charles Darwin) to distinguish convergent functional similarity ('analogous') from shared ancestral structure ('homologous'). Used both attributively ('analogous organs', 'analogous structures') and predicatively with 'to' ('analogous to').",
+    "hindi": "'समवृत्ति' (samavr̥tti) is an invariable Sanskrit tatsama adjective (अविकारी विशेषण) compounded from 'सम' ('same, equal') + 'वृत्ति' ('function, activity, mode of operation, calling', from √वृत् 'to turn/operate'). Classical Hindi Shabdsagar records two entries: a feminine noun meaning 'मनःस्थैर्य, धीरता' (equanimity) and an adjective 'समान वृत्तिवाला' ('of the same calling/disposition'). Modern Indian scientific terminology (reflected in NCERT, IGNOU, and CSTT-derived glossaries) specialized the adjectival sense to translate biological 'analogous' in transparent morphological symmetry with 'समजात' ('same birth/origin', homologous). As an invariable '-इ'-ending tatsama adjective, 'समवृत्ति' does not inflect for gender, number, or case, takes oblique genitive 'के' in predicative complements ('मटर के समवृत्ति होते हैं'), and forms the feminine abstract noun 'समवृत्तिता' ('analogy')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via NCERT (Kit Index & Class X/XI Exemplars), IGNOU eGyanKosh (Units 10 & 6), Hindwi Dictionary Beta, Hindi Wiktionary (Shabdsagar & CSTT glossary mirrors), Collins, and Merriam-Webster",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "usually non-graded in strict binary anatomical taxonomy (analogous vs. homologous), though modifiable in degree of convergence",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "syntactic_patterns": [
+        "analogous + organs/structures/traits/evolution (attributive)",
+        "NP1 + be + analogous to + NP2 (predicative with 'to')",
+        "NP1 and NP2 + be + analogous (predicative reciprocal)"
+      ],
+      "typical_collocations": [
+        "analogous organs",
+        "analogous structures",
+        "analogous traits",
+        "analogous evolution"
+      ],
+      "register": "Scientific, biological, and academic textbook register"
+    },
+    "hindi": {
+      "lemma": "समवृत्ति",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: सम + वृत्ति, √वृत्)",
+      "declension": "अविकारी (invariable; does not inflect for gender, number, or case)",
+      "gender_and_number_agreement": "Carried entirely by the modified head noun ('समवृत्ति अंग' m. sg./pl., 'समवृत्ति संरचनाएँ' f. pl.) and matrix verb",
+      "postpositions": [
+        "के (obligatory predicative frame: X, Y के समवृत्ति होते हैं)",
+        "में (functional limiter: कार्य में समवृत्ति)"
+      ],
+      "derived_abstract_nouns": [
+        "समवृत्तिता (स्त्रीलिंग, analogy)"
+      ],
+      "homonym_caution": "Distinct from obsolete classical feminine noun 'समवृत्ति' ('मनःस्थैर्य / धीरता') and prosodic 'समवृत्ति' (equal-footed metre)"
+    }
+  },
+  "conceptual_analysis": "HAT-039-S2 anchors one half of the foundational dichotomy in evolutionary biology and comparative anatomy: convergent functional similarity arising independently across unrelated lineages ('analogous' -> 'समवृत्ति') versus structural similarity inherited from a common ancestor ('homologous' -> 'समजात / समजातीय'). Because Indian national curricula (NCERT) and university open courseware (IGNOU) standardize tightly on 'समवृत्ति' across both botany and zoology, English–Hindi WSD and translation QA systems must reject generic S1 equivalents ('अनुरूप', 'समरूप') and strictly guard against antonymic substitution with 'समजात' or POS substitution with 'समवृत्तिता'.",
+  "existing_usage": [
+    {
+      "term": "समवृत्ति अंग",
+      "publication": "Secondary Stage Biology Kit without Microscope (Grade 11 & 12), p. 149",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Biology",
+      "context": "Bilingual visual-card listing: 'Visual Card - Analogous Organs (Plants and animal) / समवृत्ति अंग (पौधे एवं जन्तु)'",
+      "usage_type": "National curriculum kit manual",
+      "url": "https://www.ncert.nic.in/division/dek/pdf/SSBK_without_Microscope.pdf"
+    },
+    {
+      "term": "के समवृत्ति होते हैं",
+      "publication": "अध्याय-5: पुष्पी पादपों की आकारिकी — Class XI Biology Exemplar (Hindi)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Botany",
+      "context": "Verbatim item contrasting homology and analogy: 'अंगूर के प्रतान कद्दू के प्रतान के समजात होते हैं परंतु मटर के समवृत्ति होते हैं।'",
+      "usage_type": "National curriculum exemplar textbook",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/biology(hindi)/khep405.pdf"
+    },
+    {
+      "term": "समवृत्ति अंग",
+      "publication": "अध्याय-9: आनुवंशिकता एवं जैव विकास — Class X Science Exemplar (Hindi)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Evolutionary Biology",
+      "context": "Verbatim item: 'मटर के पौधे का प्रतान और नागफनी का पर्णाभ वृंत समवृत्ति अंग हैं।'",
+      "usage_type": "National curriculum exemplar textbook",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science(hindi)/jhep109.pdf"
+    },
+    {
+      "term": "समवृत्ति अंग (analogous organ)",
+      "publication": "इकाई 10: जैव विकास के प्रमाण (Unit 10)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Evolutionary Biology",
+      "context": "Explicit bilingual taxonomy and mechanism: 'ये हैं: समजात अंग (homologous organ), समवृत्ति अंग (analogous organ) और अवशेषी अंग (vestigeal organ)।' and 'समवृत्ति अंग अभिसारी विकास (convergent evolution) का परिणाम हैं।'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17398/1/Unit%2010.pdf"
+    },
+    {
+      "term": "समवृत्ति",
+      "publication": "इकाई 6: अनुवाद एवं पारिभाषिक शब्दावली (Unit 6)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Terminology Studies / Botany",
+      "context": "Metalinguistic terminology citation: 'इस प्रकार हमने वनस्पति विज्ञान में \"analogous\" (ऐनेलोगस) के लिए \"समवृत्ति\"...'",
+      "usage_type": "University terminology courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/14077/1/Unit-6.pdf"
+    },
+    {
+      "term": "समवृत्ति / समवृत्ति अंग",
+      "publication": "हिन्दी विक्षनरी: जन्तुविज्ञान परिभाषा कोश एवं कृषि कीटविज्ञान परिभाषा कोश",
+      "author": "Hindi Wiktionary (mirroring definitional glossaries)",
+      "discipline": "Zoology / Entomology",
+      "context": "Records 'Analogous organs -- समवृत्ति अंग' and 'Analogous -- समवृत्ति. वे सरंचनाएं जिनके कार्य तो समान होते हैं परन्तु विकास के मूल भिन्न...'",
+      "usage_type": "Secondary glossary mirror",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%9C%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8_%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE_%E0%A4%95%E0%A5%8B%E0%A4%B6"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Established",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Secondary Stage Biology Kit without Microscope (Grade 11 & 12), p. 149",
+      "url": "https://www.ncert.nic.in/division/dek/pdf/SSBK_without_Microscope.pdf",
+      "source_type": "Official national curriculum manual",
+      "claim_supported": "Verifies exact bilingual pairing 'Analogous Organs (Plants and animal) / समवृत्ति अंग (पौधे एवं जन्तु)'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "अध्याय-5: पुष्पी पादपों की आकारिकी — Class XI Biology Exemplar (Hindi)",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/biology(hindi)/khep405.pdf",
+      "source_type": "Official national curriculum textbook",
+      "claim_supported": "Verifies predicative syntax 'के समवृत्ति होते हैं' directly contrasted with 'के समजात होते हैं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "अध्याय-9: आनुवंशिकता एवं जैव विकास — Class X Science Exemplar (Hindi)",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classX/science(hindi)/jhep109.pdf",
+      "source_type": "Official national curriculum textbook",
+      "claim_supported": "Verifies attributive botanical usage 'समवृत्ति अंग हैं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 10: जैव विकास के प्रमाण (Unit 10)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17398/1/Unit%2010.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies 'समवृत्ति अंग (analogous organ)' explicitly linked to 'अभिसारी विकास (convergent evolution)' and contrasted with 'समजात अंग' and 'अवशेषी अंग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 6: अनुवाद एवं पारिभाषिक शब्दावली (Unit 6)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/14077/1/Unit-6.pdf",
+      "source_type": "University terminology courseware",
+      "claim_supported": "Verifies botanical terminology standardization mapping 'analogous' to 'समवृत्ति'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "समवृत्ति के हिंदी अर्थ | Samwritti meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-samvritti",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit origin, adjectival POS, English gloss 'analogous', and derived abstract noun 'समवृत्तिता (analogy)'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirroring Hindi Shabdsagar & Definitional Glossaries)",
+      "title": "समवृत्ति, जन्तुविज्ञान परिभाषा कोश, और कृषि कीटविज्ञान परिभाषा कोश",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%AE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF",
+      "source_type": "Historical dictionary & glossary mirror",
+      "claim_supported": "Verifies classical Hindi Shabdsagar entry (fem. noun 'मनःस्थैर्य' vs. adj. 'समान वृत्तिवाला') and scientific definitional mirror for 'समवृत्ति अंग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "ANALOGOUS & HOMOLOGOUS definitions | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/analogous",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies English biological definition of 'analogous' (same function, different evolutionary origin) and contrast with 'homologous'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "HOMOLOGY Definition & Meaning",
+      "url": "https://www.merriam-webster.com/dictionary/homology",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies evolutionary contrast between homologous traits (common ancestry) and analogous organs (wings of birds and insects)",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect clean Unicode/print editions of CSTT's Botany and Zoology Definitional Glossaries directly (Wiktionary mirrors confirm 'समवृत्ति', but official CSTT portal access was blocked)",
+    "NCERT Class XII Hindi Biology (lhbo106.pdf) direct verification: confirm whether the main Class XII Evolution chapter uses 'तुल्यरूप संरचनाएँ' alongside NCERT Exemplar's and Biology Kit's 'समवृत्ति अंग'",
+    "Expert review by an evolutionary biologist and Hindi scientific terminologist on reconciling 'समवृत्ति' vs. 'तुल्यरूप' in secondary NEET/board exam curricula"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
