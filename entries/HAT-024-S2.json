@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-024",
+  "sense_id": "HAT-024-S2",
+  "english_term": "zonal",
+  "discipline": [
+    "Meteorology",
+    "Atmospheric Physics",
+    "Geophysics"
+  ],
+  "subdiscipline": [
+    "Synoptic and Dynamic Meteorology",
+    "Planetary Fluid Dynamics",
+    "Spherical Harmonics and Geodesy"
+  ],
+  "definition_english": "Characterizing motion, averaging, or variation directed along or parallel to circles of latitude (east–west around Earth or a rotating celestial body), or a spherical-harmonic or fluid-dynamical component orthogonal to the north–south (meridional) axis.",
+  "definition_hindi": "पृथ्वी अथवा किसी घूर्णनशील खगोलीय पिंड पर अक्षांश वृत्तों के समानांतर (पूर्व-पश्चिम दिशा में) प्रवाहित, माध्यित या परिवर्तित होने वाला, अथवा उत्तर-दक्षिण (याम्योत्तरीय/देशांतरीय) अक्ष के समकोण पर स्थित संचलन या गोलीय संनादी घटक से संबंधित।",
+  "preferred_hindi_equivalent": "अक्षांशीय",
+  "alternative_hindi_equivalents": [
+    "आंचलिक",
+    "क्षेत्रीय",
+    "ज़ोनल"
+  ],
+  "english_lexical_cluster": [
+    "latitudinal",
+    "east-west",
+    "parallel",
+    "meridional",
+    "zonally",
+    "axisymmetric"
+  ],
+  "hindi_lexical_cluster": [
+    "अक्षांशीय",
+    "आंचलिक",
+    "क्षेत्रीय",
+    "ज़ोनल",
+    "याम्योत्तरीय",
+    "अक्षांश"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "अक्षांशीय",
+      "transliteration": "akṣāṃśīya",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Indian meteorological prose (अक्षांशीय पट्टी, मध्य-अक्षांशीय पश्चिमी जेट); preserves exact latitudinal geometry"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "आंचलिक",
+      "transliteration": "āñcalika",
+      "relationship": "Alternative (inconsistent meteorological calque)",
+      "semantic_accuracy": "Low",
+      "usage_status": "Attested in IMD Mausam abstracts (आंचलिक माध्य आंचलिक पवन) and Shabdkosh (आंचलिक प्रवाह), but risks reading as 'regional'"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "क्षेत्रीय",
+      "transliteration": "kṣetrīya",
+      "relationship": "Alternative (inconsistent meteorological calque)",
+      "semantic_accuracy": "Low",
+      "usage_status": "Attested in IMD Mausam abstracts (क्षेत्रीय-औसत क्षेत्रीय पवन, क्षेत्रीय असममित) and Shabdkosh (क्षेत्रीय हवा, क्षेत्रीय माध्य)"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "ज़ोनल",
+      "transliteration": "zonal",
+      "relationship": "Alternative (borrowed loanword in technical collocations)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh as जोनल (जोनल हारमोनिक्स for zonal harmonics)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "अक्षांशीय",
+      "term_b": "आंचलिक",
+      "difference": "अक्षांशीय precisely encodes east–west orientation parallel to circles of latitude orthogonal to meridional flow, whereas आंचलिक (seen in IMD Mausam 'आंचलिक माध्य आंचलिक पवन') reads as 'regional' and collides with HAT-024-S1 administrative zoning."
+    },
+    {
+      "term_a": "अक्षांशीय",
+      "term_b": "क्षेत्रीय",
+      "difference": "अक्षांशीय specifies latitudinal geometry, whereas क्षेत्रीय (seen in IMD Mausam 'क्षेत्रीय औसत क्षेत्रीय पवन' and Shabdkosh 'क्षेत्रीय हवा') obscures the physics by reading as 'local/regional wind'."
+    },
+    {
+      "term_a": "अक्षांशीय (zonal)",
+      "term_b": "याम्योत्तरीय (meridional)",
+      "difference": "अक्षांशीय denotes motion or variation along east–west circles of latitude, whereas याम्योत्तरीय (meridional) denotes motion or variation along north–south meridians of longitude."
+    },
+    {
+      "term_a": "अक्षांशीय (S2)",
+      "term_b": "कटिबंधीय (S3)",
+      "difference": "अक्षांशीय in S2 characterizes directional east–west kinematics or spherical-harmonic modes, whereas कटिबंधीय in S3 characterizes belt-like climatic, ecological, or pedological stratification."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "In atmospheric physics and geophysics, 'zonal' (from Late Latin zōnālis, Latin zōna 'geographical belt', Greek zōnē 'belt, girdle') is a non-gradable attributive adjective denoting orientation parallel to circles of latitude, yielding the adverb 'zonally' (e.g., zonally asymmetric).",
+    "hindi": "अक्षांशीय (akṣāṃśīya) is a transparent Sanskrit tatsama adjective formed from the masculine noun अक्षांश (akṣāṃśa, 'latitude') + adjectival suffix -ईय (-īya). Like आंचलिक, क्षेत्रीय, and ज़ोनल, it is an invariable (avikārī) adjective showing zero inflection for gender, number, or case; inflection and postpositions attach to the modified head noun (e.g., अक्षांशीय पवन f. sg., अक्षांशीय माध्य m. sg.)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report (IMD Mausam, Shabdkosh, Etymonline)",
+    "english": {
+      "lemma": "zonal",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "non-gradable",
+      "syntactic_position": [
+        "attributive prenominal"
+      ],
+      "related_forms": {
+        "adverb": "zonally (zonally asymmetric)",
+        "antonym_neighbor": "meridional"
+      },
+      "collocations": [
+        "zonal wind",
+        "zonal flow",
+        "zonal mean",
+        "zonal harmonics",
+        "zonally asymmetric"
+      ]
+    },
+    "hindi": {
+      "lemma": "अक्षांशीय",
+      "transliteration": "akṣāṃśīya",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "inflection_class": "invariable (avikārī) -īya adjective (विशेषण)",
+      "gender": "invariant",
+      "number": "invariant",
+      "case": "invariant",
+      "postpositions": [
+        "में (अक्षांशीय पट्टी में)",
+        "से (अक्षांशीय संचलन से)",
+        "के सहारे (अक्षांश वृत्तों के सहारे)",
+        "के माध्यम से (अक्षांशीय माध्यम से)"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-024-S2 isolates the geometric and fluid-dynamical sense of 'zonal' orthogonal to 'meridional' (याम्योत्तरीय). While IMD's Mausam journal has fluctuated between आंचलिक and क्षेत्रीय in bilingual abstracts, अक्षांशीय preserves the exact latitudinal reference frame and avoids collision with administrative S1 (आंचलिक) or climatic-belt S3 (कटिबंधीय).",
+  "existing_usage": [
+    {
+      "term": "अक्षांशीय पट्टी / मध्य-अक्षांशीय पश्चिमी जेट",
+      "publication": "India Meteorological Department (IMD) — Mausam Journal",
+      "domain": "Meteorology",
+      "context": "Uses अक्षांशीय to encode latitudinal orientation in meteorological belt descriptions.",
+      "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/363/282/1150"
+    },
+    {
+      "term": "आंचलिक माध्य आंचलिक पवन / क्षेत्रीय-औसत क्षेत्रीय पवन / क्षेत्रीय असममित",
+      "publication": "India Meteorological Department (IMD) — Mausam Journal",
+      "domain": "Dynamic Meteorology",
+      "context": "Inconsistent bilingual abstracts rendering zonal-mean zonal wind and zonally asymmetric.",
+      "url": "https://metnet.imd.gov.in/docs/mausamdocs/17422_F.pdf"
+    },
+    {
+      "term": "क्षेत्रीय हवा / क्षेत्रीय माध्य / आंचलिक प्रवाह / जोनल हारमोनिक्स",
+      "publication": "Shabdkosh English–Hindi Dictionary",
+      "domain": "Bilingual Lexicography",
+      "context": "Records atmospheric and mathematical collocations under one untagged headword list.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/zonal/zonal-meaning-in-hindi"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "India Meteorological Department (IMD)",
+      "title": "Delayed withdrawal of southwest monsoon 2010 — MAUSAM Journal",
+      "url": "https://mausamjournal.imd.gov.in/index.php/MAUSAM/article/download/363/282/1150"
+    },
+    {
+      "institution": "India Meteorological Department (IMD) — METNET",
+      "title": "MAUSAM bilingual abstract (17422_F.pdf)",
+      "url": "https://metnet.imd.gov.in/docs/mausamdocs/17422_F.pdf"
+    },
+    {
+      "institution": "India Meteorological Department (IMD) — METNET",
+      "title": "MAUSAM meteorological text (176412.pdf)",
+      "url": "https://metnet.imd.gov.in/docs/mausamdocs/176412.pdf"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "zonal meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/zonal/zonal-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "zonal (1839)",
+      "url": "https://www.etymonline.com/word/zonal"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT Physics and Atmospheric Science glossary verification for an official Hindi equivalent of zonal wind / zonal flow",
+    "Whether अक्षांशीय is formally preferred over आंचलिक/क्षेत्रीय in IMD style guides",
+    "Academic corpus frequency across meteorological journals",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
