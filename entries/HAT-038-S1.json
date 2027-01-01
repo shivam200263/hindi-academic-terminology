@@ -1,0 +1,230 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-038",
+  "sense_id": "HAT-038-S1",
+  "english_term": "adjourn",
+  "discipline": [
+    "Law",
+    "Political Science",
+    "Public Administration"
+  ],
+  "subdiscipline": [
+    "Parliamentary Procedure",
+    "Judicial Procedure",
+    "Official Administration"
+  ],
+  "definition_english": "To officially halt an ongoing judicial hearing, legislative sitting, official sale, or formal meeting—or reschedule a convened or notified proceeding—to a specified later time or indefinitely without fixing a resumption date.",
+  "definition_hindi": "किसी चल रही न्यायिक सुनवाई, विधायी बैठक, आधिकारिक विक्रय या औपचारिक सभा को—अथवा आहूत या अधिसूचित कार्यवाही को—आधिकारिक रूप से किसी निर्धारित आगामी समय तक अथवा बिना अगली तिथि तय किए अनिश्चित काल के लिए रोकना या आगे बढ़ाना।",
+  "preferred_hindi_equivalent": "स्थगित करना",
+  "alternative_hindi_equivalents": [
+    "स्थगन करना",
+    "मुल्तवी करना",
+    "अनिश्चित काल के लिए स्थगित करना"
+  ],
+  "english_lexical_cluster": [
+    "suspend",
+    "postpone",
+    "defer",
+    "recess",
+    "hold over",
+    "table"
+  ],
+  "hindi_lexical_cluster": [
+    "स्थगन",
+    "स्थगन करना",
+    "मुल्तवी करना",
+    "स्थगित बैठक",
+    "अनिश्चित काल के लिए स्थगित करना",
+    "बैठक का निलंबन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "स्थगित करना",
+      "transliteration": "sthagit karnā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in CSTT Glossary of Administrative Terms (M/o HRD 2016, p. 9), CTB Saral Prashasnik Shabdavali (p. 13), Vidhi Shabdavali, and Lok Sabha Rule 375"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "स्थगन करना",
+      "transliteration": "sthagan karnā",
+      "relationship": "Statutory alternative",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Legislative Department Vidhi Shabdavali (CrPC s. 309(2), Const. Art. 101(4), CPC Or. 21 r. 69(1)); requires genitive का/की/के on the deferred proceeding"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "मुल्तवी करना",
+      "transliteration": "multavī karnā",
+      "relationship": "Judicial register alternative",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Attested in BNSS s. 346 (formerly CrPC s. 309) and Hindi Shabdsagar (headword मुलतवी); used primarily in judicial and Urdu-inflected legal Hindi"
+    },
+    {
+      "english_term": "adjourn sine die",
+      "hindi_equivalent": "अनिश्चित काल के लिए स्थगित करना",
+      "transliteration": "aniścit kāl ke lie sthagit karnā",
+      "relationship": "Collocational equivalent (sine die)",
+      "semantic_accuracy": "High",
+      "usage_status": "Established in Dept. of Official Language Sansadiya Karya Shabdavali (p. 4) and PIB parliamentary releases"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "adjurn",
+      "term_b": "adjourn",
+      "difference": "adjurn is a non-standard phonetic misspelling and historical pronunciation respelling (Adjurn' in Webster 1828) caused by the silent o in /əˈdʒɜːn/, whereas adjourn is the sole canonical modern orthography."
+    },
+    {
+      "term_a": "स्थगित करना (adjourn)",
+      "term_b": "सत्रावसान करना (prorogue)",
+      "difference": "स्थगित करना halts only a sitting by order of the Presiding Officer while leaving the legislative session alive, whereas सत्रावसान करना terminates an entire parliamentary session solely by Presidential or Gubernatorial order."
+    },
+    {
+      "term_a": "स्थगित करना (adjourn)",
+      "term_b": "विघटित करना / भंग करना (dissolve)",
+      "difference": "स्थगित करना temporarily suspends a sitting or meeting, whereas विघटित करना permanently ends the life of the Lok Sabha or a State Legislative Assembly (and never applies to the continuing Rajya Sabha)."
+    },
+    {
+      "term_a": "स्थगित करना (adjourn)",
+      "term_b": "बैठक को निलंबित करना (suspend a sitting)",
+      "difference": "Lok Sabha Rule 375 explicitly distinguishes the Speaker's power to adjourn the House/proceedings (सभा की कार्यवाही को स्थगित करना) from briefly suspending a sitting (बैठक को निलंबित करना) during grave disorder."
+    },
+    {
+      "term_a": "स्थगित करना",
+      "term_b": "स्थगन करना",
+      "difference": "स्थगित करना takes an unmarked or को-marked direct object (बैठक स्थगित कर दी है), whereas statutory स्थगन करना governs genitive का/की/के before masculine action noun स्थगन (विक्रय का स्थगन करना)."
+    },
+    {
+      "term_a": "स्थगित करना (adjourn)",
+      "term_b": "मुल्तवी करना / टालना (postpone)",
+      "difference": "स्थगित करना is the tatsama statutory and parliamentary default, मुल्तवी करना is an Arabic-origin judicial alternative retained in BNSS s. 346 (स्थगित या मुल्तवी करना), and टालना is everyday general Hindi unsuitable for formal judicial or legislative orders."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Canonical adjourn entered Middle English (ajournen, attested before 1325 in Statutes of Realm; mid-14c. per Etymonline) from Anglo-French and 12th-century Old French ajorner ('to fix a stated day'), formed from à ('to' < Latin ad-) + jorn ('day' < Late Latin diurnum < Latin dies 'day' < PIE *dyeu-). By the early 15th century it broadened to closing a sitting with or without fixing a resumption date, and in the 16th century English inserted an unetymological -d- on mistaken analogy with Latin ad- compounds. Because the digraph ou before r represents /ɜː/ (RP /əˈdʒɜːn/) or /ɝ/ (GA /əˈdʒɝn/) with silent o, adjurn arises as a recurring phonetic misspelling and appeared as Webster's 1828 pronunciation respelling (Adjurn').",
+    "hindi": "The standard tatsama equivalent स्थगित करना pairs the invariant Sanskrit past participial adjective स्थगित (root स्थग् 'to cover, check, halt' + suffix -इत) with the light verb करना, alongside the masculine action-noun derivative स्थगन (स्थग् + -अन). Both Hindi Shabdsagar and Hindwi document a semantic shift from classical Sanskrit meanings of covering, concealing, or closing (ढाँकना, छिपाना, बंद) to the modern institutional sense of temporarily halting a sitting, hearing, or proceeding. The judicial doublet मुल्तवी करना derives from Arabic मुल्तवी (recorded under headword मुलतवी in Hindi Shabdsagar)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "inflection": "regular (adjourn, adjourns, adjourned, adjourning)",
+      "syntactic_frames": [
+        "adjourn + NP",
+        "adjourn + NP + until/to + time/date",
+        "adjourn + NP + for + duration",
+        "adjourn + NP + sine die"
+      ],
+      "register": "formal (law, parliament, public administration)"
+    },
+    "hindi": {
+      "part_of_speech": "transitive conjunct verb (सकर्मक संयुक्त क्रिया: अविकारी विशेषण स्थगित + करना)",
+      "transitivity": "transitive (सकर्मक)",
+      "gender_and_concord": "स्थगित is invariant across gender and number; करना agrees with an unmarked direct object in ergative ने perfective (बैठक स्थगित कर दी है) or defaults to masculine singular with को-marked objects (लोकसभा को स्थगित कर दिया गया). Statutory variant स्थगन करना contains masculine noun स्थगन (पुल्लिंग) and takes masculine singular concord.",
+      "number_and_inflection": "Finite करना inflects regularly for person, number, gender, tense, and voice (करता है, किया, की गई, कर दी, कर देंगे)",
+      "postpositions": [
+        "ने (ergative agent in perfective)",
+        "को (definite/specific direct object with स्थगित करना)",
+        "का / की / के (genitive object marker with स्थगन करना)",
+        "के लिए (duration or sine die endpoint)",
+        "तक (resumption deadline)",
+        "पर (scheduled date/occasion)",
+        "के कारण (reason)"
+      ],
+      "register": "formal institutional (statutory, judicial, parliamentary, administrative)"
+    }
+  },
+  "conceptual_analysis": "Within Indian legal and parliamentary architecture, transitive adjourn (स्थगित करना) occupies the Presiding Officer's and court's procedural suspension tier: it halts an ongoing hearing, auction sale, committee meeting, or legislative sitting without terminating the overarching session or dissolving the chamber. In municipal-meeting jurisprudence, the Supreme Court of India (1968 AIR 5 / 1967 SCR (3) 981) held that adjourn is not legally distinct from postpone and may be exercised in advance before a meeting physically convenes, while criminal procedure retains both in the statutory pair स्थगित या मुल्तवी करना (BNSS s. 346 / former CrPC s. 309). Rigorous term checking must quarantine three attested errors found in public references: IGNOU Unit-14's conflation of Presidential prorogation (सत्रावसान) with स्थगित करता है, Hindwi Dictionary Beta's erroneous gloss equating parliamentary स्थगन प्रस्ताव with a judicial स्टे ऑर्डर, and Shabdkosh's machine-translation corruption rendering adjournment sine die as स्थगन ज्या.",
+  "existing_usage": [
+    "CSTT Glossary of Administrative Terms / प्रशासनिक शब्दावली (M/o HRD, 2016, p. 9, visually verified from uploaded scan): 'adjourn' → 'स्थगित करना'; 'adjournment' → 'स्थगन'; 'adjournment motion' → 'स्थगन प्रस्ताव, काम रोको प्रस्ताव'.",
+    "Lok Sabha Digital Sansad Hindi FAQ (sansad.in/ls/hi/faq, Q. 14, verified live): 'अनु. 375 के अंतर्गत सभा में घोर अव्यवस्था की स्थिति उत्पन्न होने पर अध्यक्ष ... सभा की कार्यवाही को स्थगित अथवा बैठक को निलंबित कर सकता है।'",
+    "Legislative Department Legal Glossary / विधि शब्दावली (legislative.gov.in 2026 PDF, verified live; S3waas PDF, Deep Research report): codifies adjourn ('स्थगित करना ; स्थगन करना'), adjourn hearing ('सुनवाई स्थगित करना'), adjourn sale ('विक्रय को स्थगित करना ; विक्रय का स्थगन करना'), and adjourned sitting ('स्थगित बैठक').",
+    "Central Translation Bureau / Dept. of Official Language सरल प्रशासनिक शब्दावली (p. 13, S. No. 119, Deep Research report): 'adjourn (v) → स्थगित करना' with official sentence 'The meeting has been adjourned for two hours by the chairman' → 'अध्यक्ष ने बैठक दो घंटे के लिए स्थगित कर दी है।'"
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "title": "Commission for Scientific and Technical Terminology (CSTT), Glossary of Administrative Terms / प्रशासनिक शब्दावली (M/o HRD, 2016), p. 9 (uploaded notebook scan)",
+      "url": null,
+      "verification_note": "Visually verified in uploaded notebook scan: adjourn → स्थगित करना; adjournment → स्थगन; adjournment motion → स्थगन प्रस्ताव, काम रोको प्रस्ताव"
+    },
+    {
+      "title": "Lok Sabha Secretariat — लोकसभा की एक झलक (FAQ, Q. 14: Rule 375)",
+      "url": "https://sansad.in/ls/hi/faq",
+      "verification_note": "Verified live: distinguishes सभा की कार्यवाही को स्थगित करना from बैठक को निलंबित करना under Rule 375"
+    },
+    {
+      "title": "Legislative Department, Ministry of Law and Justice — Legal Glossary / विधि शब्दावली (2026 PDF)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "verification_note": "Verified live: attests adjourn hearing, adjourned sitting (स्थगित बैठक), and adjournment"
+    },
+    {
+      "title": "CSTT — Glossary of Political Science (English–Bodo)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/glossary-political-science-eng-bodo.pdf",
+      "verification_note": "Verified live: confirms CSTT maintains English headword cluster (adjourn sine die, adjourned meeting) in regional glossary (Bodo only)"
+    },
+    {
+      "title": "Hindwi Dictionary — स्थगित करना",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sthagit-karna",
+      "verification_note": "Verified live: defines स्थगित करना as किसी कार्य का समय आगे कर देना या स्थगित करना"
+    },
+    {
+      "title": "Hindwi Dictionary — स्थगन (modern procedural senses)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sthagan-1",
+      "verification_note": "Verified live: defines स्थगन as किसी सभा की बैठक, सुनवाई आदि कुछ समय के लिए रोक देना"
+    },
+    {
+      "title": "Hindi Wiktionary (Hindi Shabdsagar reproduction) — स्थगित and मुल्तवी / मुलतवी",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%97%E0%A4%BF%E0%A4%A4",
+      "verification_note": "Verified live: documents classical-to-modern shift of स्थगित and Arabic-origin मुल्तवी / मुलतवी"
+    },
+    {
+      "title": "Online Etymology Dictionary — adjourn",
+      "url": "https://www.etymonline.com/word/adjourn",
+      "verification_note": "Verified live: confirms mid-14c. origin, early 15c. meeting-closure sense, and 16c. unetymological -d-"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct interactive querying of shabd.education.gov.in (currently unreachable) to confirm digital CSTT portal parity with the 2016 print Glossary of Administrative Terms",
+    "Editorial schema sign-off confirming normalization of Entry HAT-038 from queried misspelling adjurn to canonical lemma adjourn",
+    "Bicameral corpus quantification comparing Lok Sabha/PIB अनिश्चित काल के लिए स्थगित करना against Rajya Sabha Chapter 6 variant अनियत तारीख/तिथि के लिए स्थगित",
+    "Paywalled OED verification of historical 16th–17th-century spelling variants for adjurn",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
