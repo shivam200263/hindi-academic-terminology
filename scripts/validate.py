@@ -16,7 +16,31 @@ TERM_V = Draft202012Validator(SCHEMA["term"])
 SENT_V = Draft202012Validator(SCHEMA["sentence"])
 ID_RE = re.compile(r"^HAT-\d{3}-S\d+$")
 
+# Devanagari-safe token splitter: splits on whitespace and common punctuation
+# (including danda '।', double danda '॥', dashes, brackets, and quotes)
+# while keeping Devanagari combining marks attached to their base characters.
+TOKEN_SPLIT_RE = re.compile(r"[\s।॥,.;:!?()\[\]{}\"'‘’“”–—\-/\\|]+")
+
 errors, warnings = [], []
+
+
+def norm(text):
+    return unicodedata.normalize("NFC", text or "")
+
+
+def tokenize_hi(text):
+    return [t for t in TOKEN_SPLIT_RE.split(norm(text)) if t]
+
+
+def contains_forbidden_term(target_hi, forbidden_term):
+    tgt_tokens = tokenize_hi(target_hi)
+    bad_tokens = tokenize_hi(forbidden_term)
+    if not bad_tokens:
+        return False
+    n = len(bad_tokens)
+    if n == 1:
+        return bad_tokens[0] in tgt_tokens
+    return any(tgt_tokens[i : i + n] == bad_tokens for i in range(len(tgt_tokens) - n + 1))
 
 
 def walk(obj, path=""):
@@ -107,8 +131,13 @@ for f in sorted(glob.glob(os.path.join(ROOT, "sentences", "original", "*.jsonl")
                 warnings.append(f"{where}: negative row missing correct_hi")
             if rec.get("correct") is True:
                 tgt = rec.get("target_hi") or ""
+                used = norm(rec.get("term_hi_used") or "")
                 for w in rec.get("forbidden_hi") or []:
-                    if w and w in tgt:
+                    if not w:
+                        continue
+                    if used == norm(w):
+                        errors.append(f"{where}: term_hi_used '{w}' is listed in forbidden_hi")
+                    elif contains_forbidden_term(tgt, w):
                         errors.append(f"{where}: forbidden_hi '{w}' appears in target_hi")
 
 for w in warnings:
