@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S1",
+  "english_term": "outline",
+  "discipline": [
+    "Visual Perception",
+    "Geometry",
+    "Descriptive Geography"
+  ],
+  "subdiscipline": [
+    "Figure-Ground Perception",
+    "Plane Geometry",
+    "Spatial Morphology",
+    "Optics"
+  ],
+  "definition_english": "The continuous outer boundary line or perceptible external contour that delimits the general shape of a physical object, figure, or landmass without showing internal shading or fine detail.",
+  "definition_hindi": "किसी भौतिक वस्तु, आकृति या भू-भाग के सामान्य आकार को आंतरिक छायांकन या सूक्ष्म ब्यौरों के बिना निर्धारित करने वाली सतत बाह्य सीमा-रेखा या दृश्य परिसीमा।",
+  "preferred_hindi_equivalent": "बहिर्रेखा",
+  "alternative_hindi_equivalents": [
+    "परिरेखा",
+    "रूपरेखा",
+    "सीमारेखा"
+  ],
+  "english_lexical_cluster": [
+    "contour",
+    "profile",
+    "silhouette",
+    "boundary",
+    "perimeter",
+    "shape"
+  ],
+  "hindi_lexical_cluster": [
+    "बहिर्रेखा",
+    "परिरेखा",
+    "रूपरेखा",
+    "सीमारेखा",
+    "परिधि",
+    "आकृति"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "बहिर्रेखा",
+      "transliteration": "bahirrekhā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High (morpheme-for-morpheme match for exterior bounding line; avoids discourse/policy overload of 'रूपरेखा')",
+      "usage_status": "Dictionary-attested in Hindwi (feminine noun; EN-HI Beta variant 'बहिरेखा'); CSTT and academic textbook frequency unverified"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "परिरेखा",
+      "transliteration": "parirekhā",
+      "relationship": "Academic / Geometric & Perceptual alternative",
+      "semantic_accuracy": "High in figure-ground perception, optics, and closed plane geometry; narrower than English 'outline' for open horizons or ridges",
+      "usage_status": "Attested live in NCERT Class 11 Psychology Ch. 4 ('दृश्य परिरेखा', 'स्पष्ट परिरेखा'), NCERT Class 11 Physics Exemplar Ch. 2 ('परिधि (परिरेखा)'), IGNOU Optical Communication Unit 12, Hindwi, and Shabdkosh (under 'contour')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा",
+      "transliteration": "rūparekhā",
+      "relationship": "General / Polysemous alternative",
+      "semantic_accuracy": "Moderate-High (captures visible outer shape historically and in art/general prose, but strongly pulls readers toward S3 summary and S4 policy framework)",
+      "usage_status": "Attested in Hindwi (outer boundary of a picture), Hindi Shabdsagar Vol. 8 p. 438 (sub-compound under 'रूप': 'आकार । शकल'), and Shabdkosh"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "सीमारेखा",
+      "transliteration": "sīmārekhā",
+      "relationship": "Spatial / Geographic boundary alternative",
+      "semantic_accuracy": "Moderate (highlights outer spatial or territorial limit of a landmass or object rather than purely visual contour)",
+      "usage_status": "Attested in Hindwi (outer boundary line or enclosure of an area or object)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "outline (S1)",
+      "term_b": "contour",
+      "difference": "'outline' neutrally denotes the outer bounding line marking the external limits of a body or mass, whereas 'contour' foregrounds the qualitative shape of that bounding edge or surface (such as smooth, curving, jagged, or topographic elevation)."
+    },
+    {
+      "term_a": "outline (S1)",
+      "term_b": "silhouette",
+      "difference": "'outline' refers strictly to the exterior boundary line without interior fill, whereas 'silhouette' ('छायाकृति') denotes a dark, uniformly filled shape seen against a lighter background with internal details obscured in shadow."
+    },
+    {
+      "term_a": "बहिर्रेखा",
+      "term_b": "परिरेखा",
+      "difference": "'बहिर्रेखा' ('बहिः + रेखा') denotes any perceptible external bounding line (hills, coastlines, bodies), whereas 'परिरेखा' ('परि- + रेखा') emphasizes a closed surrounding perimeter or figure-ground perceptual contour (attested in NCERT Psychology and Physics)."
+    },
+    {
+      "term_a": "बहिर्रेखा",
+      "term_b": "रूपरेखा",
+      "difference": "'बहिर्रेखा' keeps reference anchored to a physical or visual outer boundary, whereas modern 'रूपरेखा' is heavily dominated by textual synopses (S3) and policy frameworks (S4), creating cross-sense ambiguity in standalone translation."
+    },
+    {
+      "term_a": "बहिर्रेखा",
+      "term_b": "सीमारेखा",
+      "difference": "'बहिर्रेखा' focuses on the visible outer contour that defines an object's shape, whereas 'सीमारेखा' emphasizes a spatial, geographic, or jurisdictional limit separating inside from outside."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Hybrid Germanic-Romance compound formed from native Old English prefix 'out-' ('outward, external, outside') + 'line' (Middle English merger of Old English 'line' 'cable/row' and Old French 'ligne' 'cord/guideline', both descending from Latin 'linea' 'linen thread, plumb-line, limit'; Etymonline records formation from 'out- + line (v.)'). S1/S2 visual boundary is the earliest attested sense (1662 in Merriam-Webster; 1660s in Etymonline), preceding figurative extension to written drafts (1759) and verbal senses (1762 visual tracing; 1847 general summary).",
+    "hindi": "'बहिर्रेखा' (bahirrekhā) is a feminine Sanskritic tatsama compound formed via visarga-sandhi from 'बहिः' ('outside, exterior') + 'रेखा' ('line, streak'), yielding geminate '-rr-' (Hindwi's EN-HI Beta page lists the non-sandhi variant 'बहिरेखा'). Its three primary cluster partners—'परिरेखा' ('परि-' 'around' + 'रेखा'), 'रूपरेखा' ('रूप' 'form' + 'रेखा'), and 'सीमारेखा' ('सीमा' 'limit' + 'रेखा')—are likewise feminine ākārānta tatsama compounds inheriting feminine gender from the head noun 'रेखा'. Historical verification in Hindi Shabdsagar (Vol. 8, pp. 438, 440) confirms that 'रूपरेखा' lacked a standalone headword and appeared only as a physical-form compound ('यौ०—रूपरेखा = आकार । शकल') under 'रूप' and 'रेखा'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified for S1 across English dictionaries, Hindwi, Hindi Shabdsagar, NCERT, and IGNOU",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable (uncountable in 'in outline')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines"
+      ],
+      "syntactic_patterns": [
+        "the outline of NP",
+        "trace/see/distinguish the outline of NP",
+        "faint/sharp/clear/jagged/circular outline",
+        "around/along the outline of NP"
+      ],
+      "register": "Neutral to academic (visual perception, geometry, natural science, descriptive prose)"
+    },
+    "hindi": {
+      "lemma": "बहिर्रेखा",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (countable visual/geometric boundary noun)",
+      "lexical_stratum": "Tatsama (Sanskritic compound via visarga-sandhi)",
+      "gender": "feminine",
+      "gender_note": "'बहिर्रेखा', 'परिरेखा', 'रूपरेखा', and 'सीमारेखा' all take feminine concord via head noun 'रेखा' (Hindwi explicitly tags 'बहिर्रेखा', 'परिरेखा', and 'रूपरेखा' as 'संज्ञा, स्त्रीलिंग'; 'सीमारेखा' is untagged on Hindwi).",
+      "stem_class": "ākārānta strīliṅga (-ā ending feminine)",
+      "inflectional_paradigm": {
+        "direct_singular": "बहिर्रेखा",
+        "direct_plural": "बहिर्रेखाएँ",
+        "oblique_singular": "बहिर्रेखा",
+        "oblique_plural": "बहिर्रेखाओं"
+      },
+      "typical_postpositions": [
+        "की",
+        "को",
+        "पर",
+        "में",
+        "से",
+        "के भीतर",
+        "के बाहर"
+      ],
+      "typical_light_verbs": [
+        "दिखना",
+        "उभरना",
+        "स्पष्ट होना",
+        "खींचना",
+        "पहचानना",
+        "दर्शना"
+      ],
+      "orthography_note": "Standardize geminate 'बहिर्रेखा' (बहिः + रेखा) in Unicode NFC; avoid Hindwi Beta's single-r spelling 'बहिरेखा'."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S1 anchors the concrete spatial and perceptual foundation of English 'outline'—the exterior boundary line that delimits an object's visible shape without interior shading or detail. While English stretches the single stem 'outline' across line-art maps (S2), academic synopses (S3), policy plans (S4), verbs (S5-S6), and vector fonts (S7), Hindi disambiguates S1 through spatial 'रेखा' compounds: 'बहिर्रेखा' mirrors 'out-line' neutrally across visual and natural domains, 'परिरेखा' is actively used in Indian school and university textbooks for figure-ground visual contours and geometric perimeters, 'सीमारेखा' stresses geographic limits, and 'रूपरेखा' carries severe risk of reader drift toward S3/S4 discourse meanings.",
+  "existing_usage": [
+    {
+      "source": "Hindwi Hindi Dictionary — बहिर्रेखा",
+      "observation": "Attests 'बहिर्रेखा' as a feminine noun ('संज्ञा, स्त्रीलिंग'); Hindwi EN-HI Beta lists variant 'बहिरेखा' under 'outline'.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-bahirrekha",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "NCERT Class 11 Psychology (मनोविज्ञान), Chapter 4",
+      "observation": "Uses 'परिरेखा' for visual-perceptual figure outline/contour: 'आकृति की एक स्पष्ट परिरेखा होती है' and 'आकार प्रत्यक्षण का संबंध दृश्य परिरेखा के...'.",
+      "url": "https://ncert.nic.in/textbook/pdf/khpy104.pdf",
+      "source_tier": "Academic (NCERT)"
+    },
+    {
+      "source": "NCERT Class 11 Physics Exemplar (प्रश्न प्रदर्शिका - भौतिकी), Chapter 2, Q.2.33",
+      "observation": "Uses 'परिरेखा' as a geometric perimeter gloss: '1cm± क्षेत्रफल की परिधि (परिरेखा) द्वारा...'.",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/physics(hindi)/khep302.pdf",
+      "source_tier": "Academic (NCERT)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit 12 (प्रकाशिक संचार / Optical Communication)",
+      "observation": "Uses 'परिरेखा' for the outer physical radial boundary of an optical fiber core: 'परिरेखा की ओर क्रोड के अपवर्तनांक में कमी होती जाती है'.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/20096/1/Unit-12.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "Hindwi Hindi Dictionary — परिरेखा, रूपरेखा & सीमारेखा",
+      "observation": "Defines 'परिरेखा' (fem.) as the surrounding line of a polygonal area, 'रूपरेखा' (Sanskrit, fem.) as the outer boundary line enclosing a picture ('आउट लाइन सभी अर्थो में'), and 'सीमारेखा' as the outer limit line of an area or object.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-ruuprekhaa",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Hindi Shabdsagar, Vol. 8, p. 438 (via Wikisource & Hindi Wiktionary)",
+      "observation": "Records 'रूपरेखा' only as a physical-form compound under 'रूप': 'यौ०—रूपरेखा = आकार । शकल'.",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_8.djvu/%E0%A5%AA%E0%A5%A9%E0%A5%AE",
+      "source_tier": "Dictionary (Historical)"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — outline & contour",
+      "observation": "Attests S1 English definition ('the line that appears to bound an object') and maps 'contour' to 'रूपरेखा (fem)' and 'परिरेखा'; flags editorial noise on 'outline' (spurious IPA 'aʊətlaɪn', unidiomatic 'रूप-रेखा लगाना', UI leak 'Subscribe').",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "source_tier": "Dictionary (Aggregator — noise flagged)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "बहिर्रेखा के हिंदी अर्थ (bahirrekha)",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-bahirrekha",
+      "note": "Verified live: feminine noun ('संज्ञा, स्त्रीलिंग')."
+    },
+    {
+      "title": "outline के हिंदी अर्थ (Hindwi Dictionary Beta)",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-outline",
+      "note": "Verified live: lists 'रूप रेखा', 'बहिरेखा, खाका, रेखाचित्र' without POS separation; carries official beta notice."
+    },
+    {
+      "title": "परिरेखा, रूपरेखा & सीमारेखा के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-parirekha",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-ruuprekhaa and https://www.hindwi.org/hindi-dictionary/meaning-of-siimaarekha."
+    },
+    {
+      "title": "मनोविज्ञान (कक्षा 11), अध्याय 4",
+      "publisher": "NCERT",
+      "url": "https://ncert.nic.in/textbook/pdf/khpy104.pdf",
+      "note": "Verified live: attests 'आकृति की एक स्पष्ट परिरेखा होती है' and 'दृश्य परिरेखा' for visual-perceptual contours."
+    },
+    {
+      "title": "प्रश्न प्रदर्शिका - भौतिकी (कक्षा 11), अध्याय 2 (Q.2.33)",
+      "publisher": "NCERT",
+      "url": "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/physics(hindi)/khep302.pdf",
+      "note": "Verified live: attests geometric 'परिधि (परिरेखा) द्वारा'."
+    },
+    {
+      "title": "इकाई 12: प्रकाशिक संचार (Optical Communication)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/20096/1/Unit-12.pdf",
+      "note": "Verified live: attests 'परिरेखा की ओर क्रोड के अपवर्तनांक में कमी होती जाती है'."
+    },
+    {
+      "title": "हिंदी शब्दसागर, भाग 8, पृष्ठ 438 (रूप)",
+      "publisher": "Nagari Pracharini Sabha (via Hindi Wikisource)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_8.djvu/%E0%A5%AA%E0%A5%A9%E0%A5%AE",
+      "note": "Verified live alongside https://hi.wiktionary.org/wiki/%E0%A4%B0%E0%A5%82%E0%A4%AA: attests 'यौ०—रूपरेखा = आकार । शकल'."
+    },
+    {
+      "title": "outline & contour — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "note": "Verified live alongside https://www.shabdkosh.com/dictionary/english-hindi/contour/contour-meaning-in-hindi; editorial noise documented."
+    },
+    {
+      "title": "Outline — Etymology, Origin & Meaning",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/outline",
+      "note": "Verified live: 1660s ('out- + line'), 1759, 1762, 1847 chronology."
+    },
+    {
+      "title": "Contour / Outline Synonym Discussion",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/contour",
+      "note": "Verified live: 1662 dating and semantic contrast among 'outline', 'contour', 'profile', and 'silhouette'."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive query of shabd.education.gov.in and print inspection of CSTT Physics, Geography, and Psychology glossaries to determine whether CSTT officially assigns 'बहिर्रेखा', 'बाह्यरेखा', or 'परिरेखा' to physical/visual 'outline'.",
+    "Academic corpus frequency: quantitative comparison of 'बहिर्रेखा', 'बाह्यरेखा', 'परिरेखा', and 'रूपरेखा' across Hindi-medium NCERT, IGNOU, and university science/geography textbooks to verify whether 'परिरेखा' should overtake 'बहिर्रेखा' as the preferred academic equivalent for S1.",
+    "Orthographic review: confirm standardization of geminate 'बहिर्रेखा' (बहिः + रेखा) over Hindwi Beta's single-r 'बहिरेखा' and evaluate official statutory/technical use of 'बाह्यरेखा'.",
+    "Expert review by a Hindi lexicographer and a visual-perception/geography subject specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
