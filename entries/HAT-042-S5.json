@@ -1,0 +1,289 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S5",
+  "english_term": "outline",
+  "discipline": [
+    "Discourse",
+    "Law",
+    "Administration",
+    "Academia"
+  ],
+  "subdiscipline": [
+    "Statutory Drafting",
+    "Policy Communication",
+    "Research Methodology",
+    "Public Speaking"
+  ],
+  "definition_english": "To state, summarize, or formally delineate the essential points, steps, or scope of a plan, rule, argument, or undertaking without exhaustive detail.",
+  "definition_hindi": "किसी योजना, नियम, तर्क या कार्यक्षेत्र के मुख्य बिंदुओं, चरणों या सीमाओं को विस्तृत ब्यौरे के बिना संक्षेप में अथवा औपचारिक रूप से स्पष्ट करना।",
+  "preferred_hindi_equivalent": "रूपरेखा प्रस्तुत करना",
+  "alternative_hindi_equivalents": [
+    "रूपरेखा तैयार करना",
+    "रेखांकित करना",
+    "रूपरेखा आरेखित करना",
+    "संक्षेप में स्पष्ट करना"
+  ],
+  "english_lexical_cluster": [
+    "delineate",
+    "summarize",
+    "sketch",
+    "set out",
+    "adumbrate",
+    "draft"
+  ],
+  "hindi_lexical_cluster": [
+    "रूपरेखा प्रस्तुत करना",
+    "रूपरेखा तैयार करना",
+    "रेखांकित करना",
+    "रूपरेखा आरेखित करना",
+    "संक्षेप में स्पष्ट करना",
+    "सारांश देना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा प्रस्तुत करना",
+      "transliteration": "rūparekhā prastut karnā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High (unambiguously renders verbal S5 across speeches, policy briefs, reports, and university methodology without triggering emphasis/underline ambiguity)",
+      "usage_status": "Attested live in PIB Ministry of Rural Development (PRID=2351980: 'इस सत्र की रूपरेखा प्रस्तुत...'), IGNOU eGyanKosh Unit 14 ('चरणों की रूपरेखा प्रस्तुत कर सकें') & Unit 1 ('चरणों की रूपरेखा प्रस्तुत करें'), and Hindwi EN-HI Beta ('रूपरेखा प्रस्तुत करना'); CSTT primary entry unconfirmed"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा तैयार करना",
+      "transliteration": "rūparekhā taiyār karnā",
+      "relationship": "Official / Policy-formulation alternative",
+      "semantic_accuracy": "High when 'outline' denotes formulating or mapping out a policy, curriculum, or action strategy rather than orally presenting it",
+      "usage_status": "Attested live in PIB NITI Aayog (PRID=2131290: 'लक्षित युक्तियों की रूपरेखा तैयार की गई है') and PIB Ministry of Education (PRID=1756904)"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखांकित करना",
+      "transliteration": "rekhāṅkit karnā",
+      "relationship": "Statutory boundary-delineation alternative (polysemy caution)",
+      "semantic_accuracy": "Exact in statutory/legal clauses delineating boundaries, limits, or lines of work; risky in general discourse where Indian official Hindi heavily uses it for 'to highlight / underscore'",
+      "usage_status": "Exact live bilingual alignment in Gazette of India Ministry of Railways S.O. 2787(E) (264090.pdf: 'To outline the boundaries and intended lines of work' <-> 'कार्य की सीमाओं और इच्छित रेखाओं को रेखांकित करना'); simultaneously attested as 'highlight' in PIB NITI Aayog (PRID=2131290)"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा आरेखित करना",
+      "transliteration": "rūparekhā ārekhit karnā",
+      "relationship": "High-register academic alternative",
+      "semantic_accuracy": "High in formal scholarly research-methodology prose for laying out a work plan or research sequence",
+      "usage_status": "Attested live in IGNOU eGyanKosh Block 4 (89212/1/Block-4.pdf: 'किसी कार्य योजना की रूपरेखा आरेखित...')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "संक्षेप में स्पष्ट करना",
+      "transliteration": "saṃkṣepa meṃ spaṣṭ karnā",
+      "relationship": "Explanatory discourse alternative",
+      "semantic_accuracy": "Moderate-High for general speech or prose explaining key points briefly without formal nominal packaging",
+      "usage_status": "Standard descriptive Hindi paraphrase aligning with Hindwi's 'सारांश देना' and Cambridge's 'to give the main facts about something'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "रेखांकित करना",
+      "difference": "'रूपरेखा प्रस्तुत करना' unambiguously denotes setting out the main points, stages, or structure of a plan or lecture (PIB, IGNOU), whereas 'रेखांकित करना' translates statutory 'outline boundaries' (Gazette S.O. 2787(E)) but far more commonly renders 'highlight/underscore/underline' (PIB NITI Aayog, Hindwi)."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "रूपरेखा तैयार करना",
+      "difference": "'रूपरेखा प्रस्तुत करना' foregrounds communicating or presenting the key points to an audience or reader (in a talk, report, or chapter), whereas 'रूपरेखा तैयार करना' foregrounds drafting, formulating, or devising the outline of a policy or strategy."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना (HAT-042-S5)",
+      "term_b": "ख़ाका खींचना / बहिर्रेखा खींचना (HAT-042-S6)",
+      "difference": "S5 conjunct verbs ('रूपरेखा प्रस्तुत/तैयार करना', 'रेखांकित करना') express abstract verbal explanation or statutory scope delineation, whereas S6 predicates ('ख़ाका खींचना', 'बहिर्रेखा खींचना', 'रेखांकन करना') denote physically tracing or drawing the exterior contour of a visible figure."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "रूप-रेखा लगाना (Shabdkosh artifact)",
+      "difference": "'रूपरेखा प्रस्तुत करना' is standard idiomatic official and academic Hindi, whereas Shabdkosh's listed verb 'रूप-रेखा लगाना' is unidiomatic aggregator noise and must be rejected in translation and evaluation datasets."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "ख़ाका उड़ाना (false-friend idiom)",
+      "difference": "Although 'ख़ाका' is an attested noun for 'outline/sketch', the verbal idiom 'ख़ाका उड़ाना' (verified in Hindwi and Hindi Shabdsagar Vol. 3 p. 72) means 'to caricature, mock, or ridicule'—never 'to outline'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Zero-derived regular transitive verb ('outlines', 'outlined', 'outlining') formed from the noun 'outline' ('out- + line'). Etymonline dates the concrete visual verb ('to draw in outline') to 1762 (Merriam-Webster: circa 1790) and records the abstract discourse extension ('to describe in general terms', S5) from 1847. Frequently takes nominal objects ('outline a plan/procedure/agenda/boundaries'), wh-clauses ('outline how/what'), and passive participial framing in official prose ('the rules/policies outlined above / in this budget').",
+    "hindi": "Because Hindi lacks a matching zero-derived single-word verb corresponding to 'outline', S5 obligatorily restructures into transitive conjunct predicates (सकर्मक संयुक्त क्रिया). Two distinct valency patterns arise: (1) Noun-incorporated predicates ('X की रूपरेखा प्रस्तुत करना / तैयार करना / आरेखित करना'), where the English direct object maps to a genitive 'की'-marked complement ('चरणों की रूपरेखा प्रस्तुत करना') and feminine 'रूपरेखा' governs ergative past agreement ('रूपरेखा प्रस्तुत की'); and (2) Participle + light verb ('X को रेखांकित करना', from Tatsama past passive participle 'रेखांकित' < 'रेखा + अंकित' + 'करना'), where the English object maps directly to an accusative 'को'-marked object ('सीमाओं और इच्छित रेखाओं को रेखांकित करना') and past ergative concord defaults to masculine singular ('रेखांकित किया')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across Gazette of India, PIB, IGNOU eGyanKosh, Hindwi, Shabdkosh, Etymonline, Merriam-Webster, Cambridge, and Collins",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive (frequent passive 'be outlined in/above/below')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "inflections": [
+        "outlines",
+        "outlined",
+        "outlining"
+      ],
+      "syntactic_patterns": [
+        "outline a plan/proposal/agenda/procedure/strategy",
+        "outline the boundaries/scope/responsibilities of NP",
+        "outline how/what + clause",
+        "the rules/methods/policies outlined in NP / above"
+      ],
+      "register": "Neutral to high-formal (academic lectures, statutory drafting, policy releases, corporate and judicial prose)"
+    },
+    "hindi": {
+      "lemma": "रूपरेखा प्रस्तुत करना",
+      "part_of_speech": [
+        "verb (transitive conjunct predicate / सकर्मक संयुक्त क्रिया)"
+      ],
+      "transitivity": "transitive (सकर्मक)",
+      "lexical_stratum": "Tatsama nominal/participial host ('रूपरेखा प्रस्तुत', 'रेखांकित') + Tadbhava light verb ('करना')",
+      "agreement_behavior": "In ergative perfective constructions, 'रूपरेखा प्रस्तुत करना / तैयार करना' agrees with feminine 'रूपरेखा' ('रूपरेखा प्रस्तुत की'), whereas 'X को रेखांकित करना' defaults to masculine singular ('रेखांकित किया') when the object carries 'को'.",
+      "inflectional_paradigm": {
+        "infinitive": "रूपरेखा प्रस्तुत करना / रेखांकित करना",
+        "present_habitual": "रूपरेखा प्रस्तुत करता है / करती है",
+        "perfective_ergative": "रूपरेखा प्रस्तुत की / रेखांकित किया",
+        "passive": "रूपरेखा प्रस्तुत की गई है / रेखांकित किया गया है"
+      },
+      "typical_postpositions": [
+        "की (with रूपरेखा प्रस्तुत/तैयार/आरेखित करना)",
+        "को (with रेखांकित करना)",
+        "में",
+        "के समक्ष"
+      ],
+      "orthography_note": "Keep 'रूपरेखा' closed (no hyphen) with long ऊ ('रू'); reject Shabdkosh's unidiomatic 'रूप-रेखा लगाना' and nonstandard 'नक्षा तैयार करना'."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S5 covers the transitive communicative and formal-drafting act of stating a work's, policy's, or statute's core points, stages, or limits while deliberately omitting exhaustive detail. Because Hindi has no simple verb matching English zero-derived 'to outline', translators must select between two attested official/academic constructions according to subdomain: 'की रूपरेखा प्रस्तुत/तैयार/आरेखित करना' for speeches, reports, curricula, and research plans (PIB, IGNOU), and 'को रेखांकित करना' strictly for statutory delineation of boundaries or scope (Gazette of India S.O. 2787(E))—while guarding against reader confusion with rhetorical 'रेखांकित करना' ('to highlight/underscore') and dictionary noise ('रूप-रेखा लगाना').",
+  "existing_usage": [
+    {
+      "source": "Gazette of India — Ministry of Railways S.O. 2787(E) (June 23, 2025)",
+      "observation": "Exact bilingual statutory alignment for S5 boundary delineation: '(d) To outline the boundaries and intended lines of work;' <-> '(घ) कार्य की सीमाओं और इच्छित रेखाओं को रेखांकित करना;'.",
+      "url": "https://egazette.gov.in/WriteReadData/2025/264090.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "Press Information Bureau (PIB) — Ministry of Rural Development (PRID 2351980, December 19, 2026)",
+      "observation": "Uses 'रूपरेखा प्रस्तुत करना' for orally outlining a workshop session: 'ग्रामीण विकास विभाग के सचिव श्री रोहित कंसल इस सत्र की रूपरेखा प्रस्तुत...'.",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980",
+      "source_tier": "Official (PIB)"
+    },
+    {
+      "source": "Press Information Bureau (PIB) — NITI Aayog (PRID 2131290, May 26, 2025)",
+      "observation": "Demonstrates both 'रूपरेखा तैयार करना' ('लक्षित युक्तियों की रूपरेखा तैयार की गई है') and the competing rhetorical sense of 'रेखांकित करना' ('निम्न प्रयुक्त भूमिका को रेखांकित किया गया है' = highlighted) within the same sentence.",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131290",
+      "source_tier": "Official (PIB / NITI Aayog)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit 14 (शोध प्रस्ताव तैयार करना), Block 4 (शोध परियोजना विकसित करना) & Unit 1 (विजुअल मर्चेंडाइजिंग)",
+      "observation": "Attests academic verbal S5 across three conjunct predicates: 'निर्धारित चरणों की रूपरेखा प्रस्तुत कर सकें' (Unit 14), 'चरणों की रूपरेखा प्रस्तुत करें' (Unit 1), and 'किसी कार्य योजना की रूपरेखा आरेखित...' (Block 4).",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "Hindwi Dictionary — outline (EN-HI Beta) & रेखांकित",
+      "observation": "EN-HI page lists 'रूपरेखा प्रस्तुत करना' and 'सारांश देना' without POS tags; monolingual 'रेखांकित' entry confirms primary underlining/attention-marking meaning ('जिसके नीचे ध्यानाकर्षण हेतु रेखा खींची गई हो').",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-outline",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — outline / outlining",
+      "observation": "Lists four verbal glosses ('दर्शाना', 'खाका बनाना', 'नक्षा तैयार करना', 'रूप-रेखा लगाना'); exposes editorial noise including unidiomatic 'रूप-रेखा लगाना' and nonstandard 'नक्षा'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "source_tier": "Dictionary (Aggregator — noise flagged)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "रेल मंत्रालय अधिसूचना S.O. 2787(E) (23 June 2025)",
+      "publisher": "Gazette of India (Ministry of Railways)",
+      "url": "https://egazette.gov.in/WriteReadData/2025/264090.pdf",
+      "note": "Verified live: exact bilingual statutory alignment 'To outline the boundaries and intended lines of work;' <-> '(घ) कार्य की सीमाओं और इच्छित रेखाओं को रेखांकित करना;'."
+    },
+    {
+      "title": "ग्रामीण विकास में एआई के उपयोग पर राष्ट्रीय कार्यशाला 2.0 (PRID 2351980)",
+      "publisher": "Press Information Bureau (PIB) / Ministry of Rural Development",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2351980",
+      "note": "Verified live: attests 'इस सत्र की रूपरेखा प्रस्तुत...'."
+    },
+    {
+      "title": "नीति आयोग ने 'मध्यम उद्यमों के लिए नीति की रूपरेखा तैयार करने' पर रिपोर्ट जारी की (PRID 2131290)",
+      "publisher": "Press Information Bureau (PIB) / NITI Aayog",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131290",
+      "note": "Verified live: attests 'लक्षित युक्तियों की रूपरेखा तैयार की गई है' alongside rhetorical 'भूमिका को रेखांकित किया गया है'."
+    },
+    {
+      "title": "इकाई 14: शोध प्रस्ताव तैयार करना",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf",
+      "note": "Verified live alongside Block 4 (https://egyankosh.ac.in/bitstream/123456789/89212/1/Block-4.pdf) and Unit 1 (https://egyankosh.ac.in/bitstream/123456789/125337/1/Unit-1.pdf): attests 'चरणों की रूपरेखा प्रस्तुत' and 'कार्य योजना की रूपरेखा आरेखित'."
+    },
+    {
+      "title": "outline के हिंदी अर्थ (Hindwi Dictionary Beta) & रेखांकित के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-outline",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-rekhaankit."
+    },
+    {
+      "title": "outline — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "note": "Verified live alongside https://www.shabdkosh.com/hi/dictionary/english-hindi/outlining/outlining-meaning-in-hindi; flags unidiomatic 'रूप-रेखा लगाना' and 'नक्षा तैयार करना'."
+    },
+    {
+      "title": "Outline — Etymology, Origin & Meaning",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/outline",
+      "note": "Verified live: verbal 'outline' attested 1762 (visual) and 1847 ('to describe in general terms')."
+    },
+    {
+      "title": "OUTLINE Definition & Meaning (Transitive Verb Sense 2)",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/outline",
+      "note": "Verified live alongside https://dictionary.cambridge.org/dictionary/english/outline and https://www.collinsdictionary.com/dictionary/english/outline."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive query of shabd.education.gov.in and print inspection of CSTT Administrative and Legal glossaries to confirm whether CSTT lists verbal 'outline' under 'रूपरेखा प्रस्तुत करना', 'रूपरेखा तैयार करना', or 'रेखांकित करना'.",
+    "Rajbhasha disambiguation guidance: define clear statutory vs. policy translation guidelines separating 'रेखांकित करना' for 'to outline [boundaries/scope]' from 'रेखांकित करना' for 'to highlight / underscore / underline'.",
+    "Parallel-corpus analysis of passive participial S5 ('rules/methods outlined above / in this Act') to quantify official preference among 'उपर्युक्त', 'ऊपर उल्लिखित', 'रेखांकित', and 'रूपरेखा प्रस्तुत की गई'.",
+    "Expert review by a Rajbhasha legislative translator and an academic Hindi linguist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
