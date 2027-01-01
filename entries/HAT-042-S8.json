@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S8",
+  "english_term": "outline",
+  "discipline": [
+    "Angling",
+    "Stenography"
+  ],
+  "subdiscipline": [
+    "Pitman and Hindi Shorthand Notation",
+    "Court and Parliamentary Reporting",
+    "Inland Fishing Gear"
+  ],
+  "definition_english": "(a) A fishing line set out overnight in water; (b) a shorthand or stenographic combination of strokes representing a word (as in an unvocalized outline).",
+  "definition_hindi": "(क) रात भर जल में बिछाई जाने वाली मत्स्य-डोरी; (ख) आशुलिपि में किसी शब्द को दर्शाने के लिए प्रयुक्त संकेत-रेखा या रेखा शब्द।",
+  "preferred_hindi_equivalent": "रेखा शब्द",
+  "alternative_hindi_equivalents": [
+    "रेखाक्षर",
+    "संकेत-रेखा",
+    "आउटलाइन",
+    "मत्स्य-डोरी"
+  ],
+  "english_lexical_cluster": [
+    "unvocalized outline",
+    "vocalized outline",
+    "shorthand stroke",
+    "grammalogue",
+    "setline",
+    "nightline"
+  ],
+  "hindi_lexical_cluster": [
+    "रेखा शब्द",
+    "रेखाक्षर",
+    "संकेत-रेखा",
+    "शब्दाक्षर",
+    "व्यंजन-रेखा",
+    "मत्स्य-डोरी"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखा शब्द",
+      "transliteration": "rekhā śabda",
+      "relationship": "Preferred (preliminary — stenography sub-sense)",
+      "semantic_accuracy": "High for stenographic word-level stroke forms (directly matches Pitman 'outline' as a complete joined shorthand word form); does not apply to angling",
+      "usage_status": "Live-verified in CBSE Class 12 Hindi Shorthand textbook ('Shorthand Hindi XII.pdf': 'पूरे रेखा शब्द (आउट लाइन) के प्रथम दो या तीन रेखाओं के प्रयोग द्वारा'); CSTT Commerce Glossary Hindi column for 'unvocalized outline' remains unreadable"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखाक्षर",
+      "transliteration": "rekhākṣara",
+      "relationship": "Institutional stenography alternative",
+      "semantic_accuracy": "Moderate-High (covers individual geometric consonant strokes and joined shorthand stroke-characters; slightly broader than word-level 'रेखा शब्द')",
+      "usage_status": "Live-verified in CBSE Class 11 & 12 Hindi Shorthand textbooks and ISRO Space Applications Centre (SAC) official manual 'मानक आशुलिपि'"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "संकेत-रेखा",
+      "transliteration": "saṅketa-rekhā",
+      "relationship": "Descriptive stenography alternative",
+      "semantic_accuracy": "Moderate-High (transparently denotes a stenographic sign-stroke in general academic glosses, though less frequent than 'रेखा शब्द' / 'रेखाक्षर' in CBSE/ISRO manuals)",
+      "usage_status": "Descriptive Hindi equivalent used in terminology definitions; aligns with 'संकेतलिपि' (Hindwi)"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "आउटलाइन",
+      "transliteration": "āuṭalāin",
+      "relationship": "Practitioner / Examination loanword (stenography)",
+      "semantic_accuracy": "High in Indian SSC, High Court, and Pitman/Rishi Pranali Hindi stenography coaching and CBSE textbooks ('आउट लाइन' / 'आउटलाईन')",
+      "usage_status": "Live-verified in CBSE Class 11 ('आउट - लाईन को याद रखना') & Class 12 ('आउटलाईन को सुन्दर ढंग से'), plus Indian stenography training portals"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "मत्स्य-डोरी",
+      "transliteration": "matsya-ḍorī",
+      "relationship": "Descriptive equivalent (angling sub-sense — unestablished in primary sources)",
+      "semantic_accuracy": "Moderate (descriptive rendering of Merriam-Webster sense 5 'a fishing line set out overnight'; captures fishing line generically rather than specifically an overnight setline)",
+      "usage_status": "No primary Hindi dictionary or CSTT entry established for angling 'outline'; Shabdkosh attests 'मछली पकड़ने की डोरी' / 'फिशिंग लाइन' only for generic 'fishing line'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रेखा शब्द (outline)",
+      "term_b": "व्यंजन-रेखा (consonant stroke)",
+      "difference": "In Pitman and CBSE Hindi stenography, 'व्यंजन-रेखा' denotes a single geometric stroke for one consonant sound, whereas 'रेखा शब्द' ('outline') denotes the complete joined shorthand form representing an entire word before or after vowel signs are added."
+    },
+    {
+      "term_a": "रेखा शब्द (outline)",
+      "term_b": "रेखाक्षर / शब्दाक्षर",
+      "difference": "'रेखाक्षर' (CBSE, ISRO SAC) refers broadly to shorthand stroke-characters, and 'शब्दाक्षर' (ISRO SAC) designates fixed contracted stroke-forms for high-frequency words (grammalogues/logograms), whereas 'रेखा शब्द' maps directly to English shorthand 'outline' (CBSE Class 12: 'रेखा शब्द (आउट लाइन)')."
+    },
+    {
+      "term_a": "मत्स्य-डोरी (angling outline)",
+      "term_b": "मछली का जाल (Shabdkosh noise under 'fishing line')",
+      "difference": "Angling 'outline' (Merriam-Webster sense 5) is a baited hook-and-cord fishing line ('मत्स्य-डोरी' / 'मछली पकड़ने की डोरी') left set in water overnight, never a net ('मछली का जाल', which Shabdkosh erroneously mixes under 'fishing line')."
+    },
+    {
+      "term_a": "रेखा शब्द / मत्स्य-डोरी (HAT-042-S8)",
+      "term_b": "रूपरेखा / सारांश (HAT-042-S3/S4)",
+      "difference": "S8 isolates two highly specialized marginal nominal meanings—shorthand stroke notation and an overnight set fishing line—neither of which can be rendered by discourse/policy 'रूपरेखा' or 'सारांश'."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Combines two marginal, domain-bound nominal senses derived from different semantic facets of 'out-' + 'line': (a) in angling (Merriam-Webster sense 5), 'outline' retains the concrete cord/rope lineage of Old English 'line' (< Latin 'linea', 'linen thread/cord'), denoting a fishing line set out overnight in water (functionally akin to 'setline' or 'nightline'); (b) in Pitman and related shorthand systems (indexed as 'unvocalized outline' in CSTT's Commerce Glossary), 'outline' extends the visual contour/stroke sense to the joined consonant-stroke skeleton of a word written without (or before adding) detached vowel dots and dashes.",
+    "hindi": "The two sub-senses split cleanly across completely unrelated lexical domains in Hindi. For stenography (b), official Indian training texts (CBSE Class 11–12, ISRO SAC) employ masculine Sanskritic Tatsama compounds—'रेखा शब्द' ('रेखा' + 'शब्द', masc., explicitly glossed '(आउट लाइन)' in CBSE Class 12) and 'रेखाक्षर' ('रेखा' + 'अक्षर', masc., dīrgha-sandhi)—alongside feminine descriptive 'संकेत-रेखा' ('संकेत' + 'रेखा') and the loanword 'आउटलाइन' (variously spelled 'आउट लाइन', 'आउट - लाईन', 'आउटलाईन' in CBSE textbooks). For angling (a), Hindi lacks a lexicalized single-word equivalent for an overnight setline, falling back on feminine compound 'मत्स्य-डोरी' (Tatsama 'मत्स्य' + Tadbhava 'डोरी', ī-ending feminine: dir. pl. 'मत्स्य-डोरियाँ', obl. pl. 'मत्स्य-डोरियों') or 'मछली पकड़ने की डोरी'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across CBSE Class 11-12 Shorthand textbooks, ISRO SAC Manak Ashulipi, CSTT Commerce Glossary (English headword only), Pitman theory manuals, Merriam-Webster, Hindwi, and Shabdkosh",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines"
+      ],
+      "syntactic_patterns": [
+        "shorthand/stenographic outline",
+        "vocalized / unvocalized outline",
+        "write/form/practice/transcribe an outline",
+        "set/bait/haul in an overnight outline (angling)"
+      ],
+      "register": "Highly specialized technical jargon (stenography/shorthand training and regional angling)"
+    },
+    "hindi": {
+      "lemma": "रेखा शब्द",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "जातिवाचक संज्ञा (countable technical noun; distinct lexicalizations for stenography vs. angling)",
+      "lexical_stratum": "Tatsama ('रेखा शब्द', 'रेखाक्षर', 'संकेत-रेखा'); English loanword ('आउटलाइन'); hybrid Tatsama-Tadbhava ('मत्स्य-डोरी')",
+      "gender": "masculine ('रेखा शब्द' and 'रेखाक्षर' are masculine via heads 'शब्द' and 'अक्षर'; 'संकेत-रेखा' and 'मत्स्य-डोरी' are feminine)",
+      "gender_note": "Gender strictly follows the final head noun: 'रेखा शब्द' and 'रेखाक्षर' take masculine concord ('रेखा शब्द का अभ्यास किया'), whereas 'संकेत-रेखा' and angling 'मत्स्य-डोरी' take feminine concord ('मत्स्य-डोरी बिछाई').",
+      "stem_class": "akārānta pulliṅga ('रेखा शब्द', 'रेखाक्षर'); īkārānta strīliṅga ('मत्स्य-डोरी')",
+      "inflectional_paradigm": {
+        "direct_singular": "रेखा शब्द / मत्स्य-डोरी",
+        "direct_plural": "रेखा शब्द / मत्स्य-डोरियाँ",
+        "oblique_singular": "रेखा शब्द / मत्स्य-डोरी",
+        "oblique_plural": "रेखा शब्दों / मत्स्य-डोरियों"
+      },
+      "typical_postpositions": [
+        "का",
+        "के",
+        "की",
+        "को",
+        "में",
+        "पर"
+      ],
+      "typical_light_verbs": [
+        "बनाना",
+        "लिखना",
+        "अभ्यास करना",
+        "पढ़ना",
+        "बिछाना (angling)",
+        "खींचना (angling)"
+      ],
+      "orthography_note": "Standardize 'रेखा शब्द' (space, matching CBSE Class 12), 'रेखाक्षर', 'मत्स्य-डोरी', and Unicode NFC 'आउटलाइन' (avoiding CBSE's inconsistent variants 'आउट - लाईन' / 'आउटलाईन')."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S8 gathers two low-frequency, domain-bound nominal senses documented in English lexicography and CSTT indexing that lie completely outside the mainstream visual (S1–S2), textual (S3), policy (S4), and typography (S7) senses of 'outline'. While live verification of CBSE Class 11–12 Hindi Shorthand textbooks and ISRO's 'मानक आशुलिपि' confirms 'रेखा शब्द' (explicitly glossed '(आउट लाइन)') and 'रेखाक्षर' as authentic institutional Hindi terms for shorthand outlines, CSTT's own Hindi entry for 'unvocalized outline' remains obscured by legacy PDF encoding, and no primary Hindi equivalent exists for the angling overnight setline sense ('मत्स्य-डोरी' remains purely descriptive).",
+  "existing_usage": [
+    {
+      "source": "CBSE Skill Education — आशुलिपि हिन्दी कक्षा बारहवीं (सैद्धांतिक) (Shorthand Hindi XII)",
+      "observation": "Directly pairs 'रेखा शब्द' with English shorthand 'outline': 'पूरे रेखा शब्द (आउट लाइन) के प्रथम दो या तीन रेखाओं के प्रयोग द्वारा', and uses 'आउटलाईन' and 'शब्द रेखा' in running stenography instruction.",
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Shorthand%20Hindi%20XII.pdf",
+      "source_tier": "Official / Academic (CBSE Textbook)"
+    },
+    {
+      "source": "CBSE Skill Education — आशुलिपि हिन्दी कक्षा ग्यारहवीं (Code 826)",
+      "observation": "Uses 'रेखाक्षर' for geometric shorthand strokes ('आशुलिपि में शब्दों के आधार पर रेखाक्षर लिखे जाते हैं') and 'आउट - लाईन' ('आउट - लाईन को याद रखना').",
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Shorthand%20Hindi%20XI%20%20Code%20826.pdf",
+      "source_tier": "Official / Academic (CBSE Textbook)"
+    },
+    {
+      "source": "ISRO Space Applications Centre (SAC) — मानक आशुलिपि (Standard Hindi Stenography)",
+      "observation": "Official government training manual systematically using 'रेखाक्षर', 'व्यंजन रेखा', 'शब्दाक्षर', and 'शब्द-चिह्न' for Pitman-based Hindi stenography.",
+      "url": "https://www.sac.gov.in/HINDISITE/TRAINING_BOOKS/manak-ashulipiHindiStenography.pdf",
+      "source_tier": "Official (ISRO / Government Training Manual)"
+    },
+    {
+      "source": "CSTT Commerce Glossary (commerce-glossary.pdf)",
+      "observation": "Indexes English stenographic headword 'unvocalized outline' (between 'unwanted product' and 'upper case'), but the corresponding Devanagari column is garbled due to legacy font encoding and cannot be extracted.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "source_tier": "Official (CSTT — Hindi column unreadable)"
+    },
+    {
+      "source": "Merriam-Webster Dictionary — outline (Noun Sense 5)",
+      "observation": "Verifies the specialized angling sense: '5: a fishing line set out overnight.'",
+      "url": "https://www.merriam-webster.com/dictionary/outline",
+      "source_tier": "Dictionary (English Reference)"
+    },
+    {
+      "source": "Long Live Pitman's Shorthand — Theory 3: Forming Outlines",
+      "observation": "Defines stenographic 'OUTLINE' as 'the shorthand form for a word, before the unattached vowel signs are added' and explains vocalized vs. unvocalized outlines.",
+      "url": "https://www.long-live-pitmans-shorthand.org.uk/theory-3-forming-outlines.htm",
+      "source_tier": "Domain Technical Reference"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — fishing line & Hindwi — आशुलिपि / बंसी",
+      "observation": "Confirms no dedicated Hindi headword for overnight angling 'outline'; Shabdkosh renders generic 'fishing line' as 'मछली पकड़ने की डोरी' / 'फिशिंग लाइन' (while erroneously mixing in 'मछली का जाल'), and Hindwi verifies 'आशुलिपि' and 'बंसी'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/fishing%20line/fishing%20line-meaning-in-hindi",
+      "source_tier": "Dictionary (No exact S8 angling entry)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "आशुलिपि हिन्दी कक्षा बारहवीं (सैद्धांतिक) — Shorthand Hindi XII",
+      "publisher": "Central Board of Secondary Education (CBSE)",
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Shorthand%20Hindi%20XII.pdf",
+      "note": "Verified live: explicitly pairs 'रेखा शब्द (आउट लाइन)' alongside 'शब्द रेखा' and 'आउटलाईन'."
+    },
+    {
+      "title": "आशुलिपि हिन्दी कक्षा ग्यारहवीं (Code 826) — Shorthand Hindi XI",
+      "publisher": "Central Board of Secondary Education (CBSE)",
+      "url": "https://www.cbse.gov.in/cbsenew/skill-education/books/Shorthand%20Hindi%20XI%20%20Code%20826.pdf",
+      "note": "Verified live: attests 'रेखाक्षर', 'व्यंजन रेखा', and 'आउट - लाईन'."
+    },
+    {
+      "title": "मानक आशुलिपि (Standard Hindi Stenography Training Manual)",
+      "publisher": "Space Applications Centre (SAC), ISRO",
+      "url": "https://www.sac.gov.in/HINDISITE/TRAINING_BOOKS/manak-ashulipiHindiStenography.pdf",
+      "note": "Verified live: attests 'रेखाक्षर', 'शब्दाक्षर', and 'व्यंजन रेखा' for Pitman-based Hindi stenography."
+    },
+    {
+      "title": "Commerce Glossary (English–Hindi)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Verified live: confirms English entry 'unvocalized outline', while Devanagari column is legacy-encoded and unreadable."
+    },
+    {
+      "title": "OUTLINE Definition & Meaning (Noun Sense 5)",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/outline",
+      "note": "Verified live (updated Dec. 25, 2026): attests angling sense 'a fishing line set out overnight'."
+    },
+    {
+      "title": "Theory 3 – Forming Outlines",
+      "publisher": "Long Live Pitman's Shorthand",
+      "url": "https://www.long-live-pitmans-shorthand.org.uk/theory-3-forming-outlines.htm",
+      "note": "Verified live: defines Pitman stenographic 'outline' and vocalization."
+    },
+    {
+      "title": "आशुलिपि & बंसी के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aashulipi",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-bansii."
+    },
+    {
+      "title": "fishing line — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/fishing%20line/fishing%20line-meaning-in-hindi",
+      "note": "Verified live: attests generic 'मछली पकड़ने की डोरी' / 'फिशिंग लाइन' and flags erroneous 'मछली का जाल'."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT print/Unicode inspection: obtain a clean print scan or Unicode lookup on shabd.education.gov.in for CSTT's Commerce Glossary entry 'unvocalized outline' (currently garbled in commerce-glossary.pdf) to verify the exact official Hindi equivalent.",
+    "Sense-split evaluation: consider in a future schema revision whether the two completely unrelated marginal domains grouped under HAT-042-S8—angling ('overnight fishing line') and stenography ('shorthand word form')—should be separated into distinct sense records once CSTT stenography data is verified.",
+    "Angling / Inland Fisheries terminology: consult ICAR-CIFRI or CSTT Fisheries glossaries to determine whether any attested Hindi term exists specifically for an overnight set fishing line ('outline' / 'nightline' / 'setline') beyond descriptive 'मत्स्य-डोरी'.",
+    "Expert review by a certified parliamentary/court Hindi stenography instructor and a fisheries terminology specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
