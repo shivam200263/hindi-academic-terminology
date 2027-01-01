@@ -1,0 +1,292 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S3",
+  "english_term": "outline",
+  "discipline": [
+    "Academic Writing",
+    "Publishing",
+    "Rhetoric"
+  ],
+  "subdiscipline": [
+    "Curriculum and Course Design",
+    "Scholarly Composition",
+    "Editorial Documentation",
+    "Discourse Structure"
+  ],
+  "definition_english": "A condensed, hierarchically structured presentation stating only the principal themes, sections, or arguments of a written work, lecture, or field of study.",
+  "definition_hindi": "किसी ग्रंथ, व्याख्यान, शोध-पत्र या अध्ययन-विषय के केवल प्रमुख बिंदुओं, खंडों या तर्कों को क्रमबद्ध रूप में प्रस्तुत करने वाला संक्षिप्त संरचनात्मक विवरण।",
+  "preferred_hindi_equivalent": "रूपरेखा",
+  "alternative_hindi_equivalents": [
+    "सारांश",
+    "संक्षेप",
+    "ख़ाका",
+    "संक्षिप्त विवरण"
+  ],
+  "english_lexical_cluster": [
+    "synopsis",
+    "summary",
+    "abstract",
+    "precis",
+    "syllabus",
+    "overview"
+  ],
+  "hindi_lexical_cluster": [
+    "रूपरेखा",
+    "सारांश",
+    "संक्षेप",
+    "ख़ाका",
+    "संक्षिप्त विवरण",
+    "विषय-सूची"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा",
+      "transliteration": "rūparekhā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High (exact academic standard for both prospective structural outlines of essays/units and concise surveys of a subject; avoids retrospective distortion)",
+      "usage_status": "Attested live across IGNOU eGyanKosh self-learning units ('इकाई की रूपरेखा'), Hindwi ('an outline, a synopsis'), Shabdkosh, and scholarly Hindi book titles (e.g., 'भारतीय इतिहास की रूपरेखा' cited in Hindi Shabdsagar Vol. 8 p. 12); CSTT primary entry unconfirmed"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "सारांश",
+      "transliteration": "sārāṃśa",
+      "relationship": "Contextual alternative (retrospective condensation)",
+      "semantic_accuracy": "Moderate (valid only when 'outline' denotes a retrospective gist of an already completed text; inaccurate for prospective essay or course outlines)",
+      "usage_status": "Attested in Hindi Wiktionary (Hindi Shabdsagar excerpt), Hindwi EN-HI Beta, Shabdkosh, and IGNOU Unit 14 (where 'सारांश' contrasts directly with opening 'इकाई की रूपरेखा')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "संक्षेप",
+      "transliteration": "saṃkṣepa",
+      "relationship": "Contextual alternative (brief condensation / 'in outline')",
+      "semantic_accuracy": "Moderate (captures brief condensation and renders adverbial 'in outline' as 'संक्षेप में', but lacks the hierarchical structural nuance of 'रूपरेखा')",
+      "usage_status": "Attested in Hindi Wiktionary (Hindi Shabdsagar excerpt) and Hindwi EN-HI Beta"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ख़ाका",
+      "transliteration": "ḵẖākā",
+      "relationship": "Stylistic / General alternative (rough textual sketch)",
+      "semantic_accuracy": "Moderate-High in general, journalistic, or literary writing for a rough structural plan before drafting; less formal than 'रूपरेखा' in university unit headers",
+      "usage_status": "Attested in Hindwi Dictionary (Persian masculine noun) and Shabdkosh"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "संक्षिप्त विवरण",
+      "transliteration": "saṃkṣipta vivaraṇa",
+      "relationship": "Descriptive periphrastic alternative",
+      "semantic_accuracy": "High for prose descriptions of a book, lecture, or survey overview; less compact than 'रूपरेखा' in headings",
+      "usage_status": "Attested inside Hindwi's monolingual definition of 'रूपरेखा' ('संक्षिप्त विवरण या सारांश के रूप में')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "सारांश",
+      "difference": "'रूपरेखा' (feminine) presents the hierarchical structural skeleton of a work, unit, or subject prospectively or descriptively (e.g., IGNOU's opening 'इकाई की रूपरेखा'), whereas 'सारांश' (masculine) distills the retrospective gist and conclusions of a completed text (e.g., IGNOU's closing 'सारांश')."
+    },
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "संक्षेप",
+      "difference": "'रूपरेखा' emphasizes ordered major headings, chapters, or arguments, whereas 'संक्षेप' (masculine) denotes abridgement or brevity in general and serves primarily in the adverbial phrase 'संक्षेप में' ('in brief' / 'in outline')."
+    },
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "ख़ाका",
+      "difference": "'रूपरेखा' is formal Sanskritic Tatsama standard in university syllabi, monographs, and publishing contracts, whereas Persianate 'ख़ाका' (masculine) connotes a rougher preliminary sketch and carries a separate satirical idiom ('खाका उड़ाना')."
+    },
+    {
+      "term_a": "रूपरेखा (HAT-042-S3)",
+      "term_b": "रूपरेखा (HAT-042-S4)",
+      "difference": "In S3, 'रूपरेखा' denotes a condensed textual, rhetorical, or curricular synopsis of topics or arguments (e.g., 'इकाई की रूपरेखा', 'निबंध की रूपरेखा'), whereas in S4 it denotes an actionable provisional policy plan, agreement framework, or project blueprint (e.g., 'योजना की रूपरेखा')."
+    },
+    {
+      "term_a": "रूपरेखा (HAT-042-S3)",
+      "term_b": "परिरेखा / बहिर्रेखा (HAT-042-S1)",
+      "difference": "In S3, 'रूपरेखा' refers abstractly to the structured main points of a written or spoken work, whereas 'परिरेखा' and 'बहिर्रेखा' are restricted to physical outer contours and geometric perimeters (S1)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Figurative discourse extension of the 1660s visual compound 'out- + line', first attested in 1759 with the meaning 'rough draft in words' (Etymonline). Functions as a countable noun for a structured textual overview or writing plan ('an essay outline', 'an outline of world history', 'broad outlines') and uncountably in the adverbial phrase 'in outline' ('describe in outline').",
+    "hindi": "'रूपरेखा' (rūparekhā) is a feminine Sanskritic Tatsama tatpuruṣa/karmadhāraya compound of 'रूप' ('form, shape') + 'रेखा' ('line'), inheriting feminine gender from head noun 'रेखा' (ākārānta strīliṅga: dir. pl. 'रूपरेखाएँ', obl. pl. 'रूपरेखाओं'). Historical inspection of Hindi Shabdsagar (Vol. 8, pp. 438 and 440) shows that while 'रूपरेखा' lacked an independent headword and was entered only as a sub-compound under 'रूप' with concrete meaning 'आकार । शकल', the exact same volume's bibliography (p. 12) already cites the 20th-century academic title 'भारतीय इतिहास की रूपरेखा', confirming its modern shift to structured scholarly synopses. By contrast, its main discourse neighbours—'सारांश' ('सार + अंश'), 'संक्षेप' ('सम् + क्षेप'), 'संक्षिप्त विवरण', and Persianate 'ख़ाका'—are all masculine (पुल्लिंग)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across IGNOU eGyanKosh, Hindwi, Hindi Shabdsagar, Shabdkosh, Merriam-Webster, Cambridge, Collins, Oxford Learner's, and Etymonline",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun"
+      ],
+      "countability": "countable (uncountable in adverbial 'in outline')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines"
+      ],
+      "syntactic_patterns": [
+        "a brief/broad/detailed/structured outline of NP",
+        "write/prepare/circulate/provide an outline for/of NP",
+        "essay/chapter/course/lecture outline",
+        "describe/give/present NP in outline"
+      ],
+      "register": "Neutral to formal academic (scholarly writing, higher education, publishing, lectures)"
+    },
+    "hindi": {
+      "lemma": "रूपरेखा",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "जातिवाचक एवं भाववाचक संज्ञा (countable structured synopsis)",
+      "lexical_stratum": "Tatsama (Sanskritic compound: रूप + रेखा)",
+      "gender": "feminine",
+      "gender_note": "Strictly feminine (स्त्रीलिंग) via head noun 'रेखा' (verified on Hindwi: 'शब्दभेद : संज्ञा, स्त्रीलिंग'); governs feminine modifiers and verbs ('स्पष्ट रूपरेखा बनाई', 'रूपरेखा प्रकाशित की').",
+      "stem_class": "ākārānta strīliṅga (-ā ending feminine)",
+      "inflectional_paradigm": {
+        "direct_singular": "रूपरेखा",
+        "direct_plural": "रूपरेखाएँ",
+        "oblique_singular": "रूपरेखा",
+        "oblique_plural": "रूपरेखाओं"
+      },
+      "typical_postpositions": [
+        "की",
+        "को",
+        "से",
+        "में",
+        "पर",
+        "के अनुसार"
+      ],
+      "typical_light_verbs": [
+        "बनाना",
+        "तैयार करना",
+        "प्रस्तुत करना",
+        "प्रकाशित करना",
+        "वितरित करना",
+        "देना"
+      ],
+      "orthography_note": "Standardize closed compound 'रूपरेखा' with long ऊ ('रू', U+0930 + U+0942); avoid legacy-font OCR typo 'रुपरेखा' (short उ) and Shabdkosh's hyphenated 'रूप-रेखा' or spaced 'रूप रेखा'."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S3 captures the structural organization of written or spoken knowledge—whether a prospective hierarchical map of headings drafted before writing an essay, unit, or monograph, or a concise published survey laying out the principal themes of a field (such as 'an outline of Indian history'). In Indian university and publishing Hindi, 'रूपरेखा' is the natural anchor for this sense and stands in systematic opposition to retrospective 'सारांश' (summary/abstract), a boundary institutionalized across IGNOU self-learning modules that open with 'इकाई की रूपरेखा' and conclude with 'सारांश'.",
+  "existing_usage": [
+    {
+      "source": "IGNOU eGyanKosh — Unit 14 (शोध प्रस्ताव तैयार करना), Unit 14 (106818) & Block-4 (115359)",
+      "observation": "Uses 'इकाई की रूपरेखा' as the standard opening hierarchical outline heading ('14.0 उद्देश्य', '14.1 प्रस्तावना', etc.) in direct structural contrast with the closing retrospective 'सारांश' section.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "Hindwi Dictionary — रूपरेखा (hindwi.org & hindwidictionary.com)",
+      "observation": "Defines 'रूपरेखा' (Sanskrit, feminine noun) as the main points or brief structural overview of a work without exhaustive detail ('किसी कार्य के मुख्य बिंदु; संक्षिप्त विवरण') and glosses it in English as 'an outline, a synopsis'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-ruuprekhaa",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Hindi Shabdsagar, Vol. 8, pp. 12 & 438 (via Hindi Wikisource)",
+      "observation": "Page 438 lists 'रूपरेखा' only as a physical sub-compound ('यौ०-रूपरेखा=आकार । शकल') under 'रूप', while the bibliography on p. 12 attests early scholarly S3 usage in the monograph title 'भारतीय इतिहास की रूपरेखा' (Jayachandra Vidyalankar, Hindustani Academy, Allahabad).",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_8.djvu/%E0%A5%A7%E0%A5%A8",
+      "source_tier": "Dictionary / Scholarly Bibliography (Historical)"
+    },
+    {
+      "source": "Hindi Wiktionary (Hindi Shabdsagar excerpts) — सारांश & संक्षेप",
+      "observation": "Verifies masculine Sanskrit nouns 'सारांश' ('खुलासा, संक्षेप, सार, निचोड़') and 'संक्षेप' ('लेख आदि का काट-छांटकर छोटा किया हुआ रूप, सार') as retrospective condensation equivalents.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%B6",
+      "source_tier": "Dictionary (Historical)"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — outline",
+      "observation": "Maps S3 definition ('a sketchy summary of the main points of an argument or theory'; synonyms 'abstract, precis, synopsis') to 'सारांश' and 'रूपरेखा(स्त्री∘)', while displaying editorial noise (spurious IPA 'aʊətlaɪn', UI leak 'Subscribe'/'सदस्यता लें', unidiomatic 'रूप-रेखा लगाना').",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "source_tier": "Dictionary (Aggregator — noise flagged)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "इकाई 14: शोध प्रस्ताव तैयार करना (इकाई की रूपरेखा एवं सारांश)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf",
+      "note": "Verified live alongside https://egyankosh.ac.in/bitstream/123456789/106818/1/Unit-14.pdf and https://egyankosh.ac.in/bitstream/123456789/115359/1/Block-4.pdf: demonstrates structural contrast between opening 'इकाई की रूपरेखा' and closing 'सारांश'."
+    },
+    {
+      "title": "रूपरेखा के हिंदी अर्थ (rooprekha / ruuprekhaa)",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwidictionary.com/meaning-of-ruuprekhaa",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-ruuprekhaa, https://www.hindwi.org/hindi-dictionary/meaning-of-ruuparekha, and https://www.hindwidictionary.com/hindi-meaning-of-outline."
+    },
+    {
+      "title": "हिंदी शब्दसागर, भाग 8, पृष्ठ 12 एवं 438",
+      "publisher": "Nagari Pracharini Sabha (via Hindi Wikisource)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_8.djvu/%E0%A5%A7%E0%A5%A8",
+      "note": "Verified live alongside p. 438 (https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_8.djvu/%E0%A5%AA%E0%A5%A9%E0%A5%AE): attests scholarly title 'भारतीय इतिहास की रूपरेखा' and older physical sub-entry under 'रूप'."
+    },
+    {
+      "title": "सारांश एवं संक्षेप (Hindi Shabdsagar excerpts)",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%82%E0%A4%B6",
+      "note": "Verified live alongside https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%87%E0%A4%AA."
+    },
+    {
+      "title": "outline — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "note": "Verified live alongside https://www.shabdkosh.com/hi/dictionary/english-hindi/outlining/outlining-meaning-in-hindi; editorial defects documented."
+    },
+    {
+      "title": "Outline — Definition & Meaning (Senses 3a–3b)",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/outline",
+      "note": "Verified live: condensed treatment of a subject ('an outline of world history') and structured summary/plan of a written work."
+    },
+    {
+      "title": "OUTLINE | English meaning (DESCRIPTION)",
+      "publisher": "Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/outline",
+      "note": "Verified live alongside https://www.collinsdictionary.com/dictionary/english/outline and https://www.oxfordlearnersdictionaries.com/definition/english/outline_2."
+    },
+    {
+      "title": "Outline — Etymology, Origin & Meaning",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/outline",
+      "note": "Verified live: figurative written-draft meaning dated to 1759."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive lookup on shabd.education.gov.in and print inspection of CSTT Humanities, Literature, and Publishing glossaries to confirm whether CSTT officially assigns 'रूपरेखा' to textual/academic 'outline' and how it distinguishes 'outline' from 'synopsis' and 'abstract'.",
+    "Historical lexicography: inspect post-1960s Nagari Pracharini Sabha supplements of Hindi Shabdsagar to date the elevation of 'रूपरेखा' from sub-compound under 'रूप' to an independent headword carrying S3/S4 meanings.",
+    "Academic corpus frequency: measure co-occurrence patterns of 'रूपरेखा', 'सारांश', and 'संक्षिप्त विवरण' across NCERT, IGNOU, and UGC Hindi-medium textbooks and syllabi.",
+    "Expert review by a Hindi lexicographer and an academic publishing / translation studies specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
