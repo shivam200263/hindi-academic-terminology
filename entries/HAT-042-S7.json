@@ -1,0 +1,286 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S7",
+  "english_term": "outline",
+  "discipline": [
+    "Typography",
+    "Printing",
+    "Computing"
+  ],
+  "subdiscipline": [
+    "Display Typefaces",
+    "Desktop Publishing",
+    "Digital Font Engineering",
+    "Page Description Languages"
+  ],
+  "definition_english": "An ornamental printing typeface in which the outer contours of each character appear in black with an unfilled interior, extended in digital publishing to contour-defined vector printer and display fonts.",
+  "definition_hindi": "मुद्रण या डिजिटल टंकण में ऐसा अलंकृत या बाह्यरेखा-आधारित अक्षर-रूप जिसमें प्रत्येक वर्ण की बाहरी सीमा अंकित होती है और भीतरी भाग रिक्त रहता है।",
+  "preferred_hindi_equivalent": "आउटलाइन",
+  "alternative_hindi_equivalents": [
+    "आउटलाइन फ़ॉन्ट",
+    "वेक्टर फ़ॉन्ट",
+    "बाह्यरेखा फ़ॉन्ट"
+  ],
+  "english_lexical_cluster": [
+    "outline font",
+    "vector font",
+    "scalable font",
+    "display type",
+    "typeface",
+    "bitmap font"
+  ],
+  "hindi_lexical_cluster": [
+    "आउटलाइन",
+    "आउटलाइन फ़ॉन्ट",
+    "वेक्टर फ़ॉन्ट",
+    "स्केलेबल फ़ॉन्ट",
+    "बिटमैप फ़ॉन्ट",
+    "अक्षर-रूप"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "आउटलाइन",
+      "transliteration": "āuṭalāin",
+      "relationship": "Preferred (preliminary — technical loanword)",
+      "semantic_accuracy": "High in digital publishing, software interfaces, and typography; avoids misleading native cross-sense drift toward S3/S4 'रूपरेखा' or S1 'परिरेखा'",
+      "usage_status": "Attested live in Shabdkosh ('आउटलाइन फॉर्म', 'शैल आउटलाइन'), IGNOU eGyanKosh software units ('आउटलाइन (outline)', 'आउटलाइन पेन'), and Hindwi ('स्टेप आउटलाइन'); no CSTT standalone entry confirmed"
+    },
+    {
+      "english_term": "outline font",
+      "hindi_equivalent": "आउटलाइन फ़ॉन्ट",
+      "transliteration": "āuṭalāin fŏnṭ",
+      "relationship": "Official IT-exam / Computing compound",
+      "semantic_accuracy": "Exact for scalable contour-defined digital fonts (PostScript, TrueType) and hollow-contour display fonts",
+      "usage_status": "Live-verified in Madhya Pradesh CPCT bilingual examination paper (27 Jan 2024, Shift 2, Q.36: 'Outline font' <-> 'आउटलाइन फ़ॉन्ट'); also attested without nukta ('आउटलाइन फॉन्ट') in non-official Hindi multimedia notes"
+    },
+    {
+      "english_term": "outline font",
+      "hindi_equivalent": "वेक्टर फ़ॉन्ट",
+      "transliteration": "vekṭar fŏnṭ",
+      "relationship": "Functional computing synonym",
+      "semantic_accuracy": "High for digital scalable printer/display fonts defined by mathematical curves; does not cover historical hollow-interior ornamental metal display type",
+      "usage_status": "Attested in Hindi multimedia study notes ('आउटलाइन या वेक्टर फॉन्ट') and digital-design platforms"
+    },
+    {
+      "english_term": "outline font",
+      "hindi_equivalent": "बाह्यरेखा फ़ॉन्ट",
+      "transliteration": "bāhyarekhā fŏnṭ",
+      "relationship": "Descriptive hybrid alternative",
+      "semantic_accuracy": "Moderate-High (transparently conveys 'exterior-line font' in Sanskritic academic Hindi, but unattested in CSTT or official IT examinations)",
+      "usage_status": "Descriptive explanatory hybrid; unverified in official Indian IT glossaries"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "आउटलाइन फ़ॉन्ट",
+      "term_b": "बिटमैप फ़ॉन्ट",
+      "difference": "'आउटलाइन फ़ॉन्ट' (also called 'वेक्टर फ़ॉन्ट') stores each glyph mathematically as scalable outer contour curves that stay sharp at any size, whereas 'बिटमैप फ़ॉन्ट' stores fixed pixel grids that become jagged upon enlargement."
+    },
+    {
+      "term_a": "आउटलाइन / आउटलाइन फ़ॉन्ट (HAT-042-S7)",
+      "term_b": "रूपरेखा (HAT-042-S3/S4)",
+      "difference": "Loanword 'आउटलाइन' is restricted to typography, computing, and DTP software domains (S7), whereas 'रूपरेखा' is standard across textual synopses (S3), policy plans (S4), and cartographic base maps ('रूपरेखा मानचित्र', S2) and sounds unnatural for digital fonts."
+    },
+    {
+      "term_a": "आउटलाइन फ़ॉन्ट",
+      "term_b": "आउट्लाइन (Shabdkosh spelling) / आउटलाइन फॉन्ट (no-nukta variant)",
+      "difference": "Standard Unicode NFC spelling uses full 'ट' ('आउटलाइन', verified in MP CPCT, IGNOU, and Hindwi) and precomposed nukta 'फ़ॉन्ट' (MP CPCT), whereas Shabdkosh's 'आउट्लाइन' inserts an unidiomatic halant and informal blogs omit the nukta ('फॉन्ट')."
+    },
+    {
+      "term_a": "आउटलाइन (ornamental hollow typeface)",
+      "term_b": "आउटलाइन फ़ॉन्ट (digital vector font)",
+      "difference": "In traditional letterpress printing (Collins, Dictionary.com), 'outline' designates a decorative hollow typeface whose black borders leave the interior white; in modern computing (MP CPCT, PostScript/TrueType), 'outline font' extends to any mathematically contour-defined scalable font (whether rendered solid or hollow)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Specialized typographic extension of the 1660s contour noun 'outline' ('out- + line'). Recorded in American English lexicography (Collins / Random House and Dictionary.com under 'Printing') as a countable/uncountable noun for an ornamented display typeface whose exterior contours print in black with an unfilled white interior, and extended in late twentieth-century computing and desktop publishing as an attributive modifier ('outline font', 'outline typeface') contrasting with 'bitmap font' / 'raster font'.",
+    "hindi": "'आउटलाइन' (āuṭalāin) belongs to the English loanword (Videshaj / आगत) stratum, typically occurring in computing Hindi as an invariant modifier preceding masculine loanword 'फ़ॉन्ट' ('आउटलाइन फ़ॉन्ट', verified live in MP CPCT Q.36 with precomposed nukta 'फ़' + candra-o 'ॉ'). Under CSTT's Gender Principle (verified across CSTT's Engineering, Agriculture, Economics, and Medical glossaries), international technical terms adopted into Hindi default to masculine gender ('पुल्लिंग') unless compelling reasons dictate otherwise—matching Hindwi's masculine tag on 'स्टेप आउटलाइन' ('संज्ञा, पुल्लिंग') and masculine head concord in 'आउटलाइन फ़ॉन्ट'—though standalone literary/informal uses of 'आउटलाइन' occasionally show feminine concord by analogy with 'लाइन' / 'रेखा'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across MP CPCT bilingual exam paper, CSTT Gender Principle documents, IGNOU eGyanKosh software units, Hindwi, Shabdkosh, Collins, and Dictionary.com",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun",
+        "attributive modifier"
+      ],
+      "countability": "countable / uncountable (printing typeface); attributive modifier ('outline font')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines",
+        "outline fonts"
+      ],
+      "syntactic_patterns": [
+        "an outline font / outline typeface",
+        "set text in an ornamental/display outline",
+        "PostScript / TrueType outline font",
+        "outline font vs. bitmap/raster font"
+      ],
+      "register": "Technical and specialized (letterpress typography, graphic design, desktop publishing, computing)"
+    },
+    "hindi": {
+      "lemma": "आउटलाइन",
+      "part_of_speech": [
+        "noun",
+        "attributive modifier (in 'आउटलाइन फ़ॉन्ट')"
+      ],
+      "noun_type": "जातिवाचक संज्ञा / आगत तकनीकी पद (borrowed technical noun and compound modifier)",
+      "lexical_stratum": "Videshaj (English loanword: 'outline' -> 'आउटलाइन'; compound head 'फ़ॉन्ट' < 'font')",
+      "gender": "masculine (default under CSTT Gender Principle; 'आउटलाइन फ़ॉन्ट' is strictly masculine via head 'फ़ॉन्ट')",
+      "gender_note": "Masculine default follows CSTT's Gender Principle for adopted international terms and Hindwi's masculine tag on 'स्टेप आउटलाइन'; standalone informal prose occasionally exhibits feminine concord by analogy with 'लाइन'.",
+      "stem_class": "invariant consonant-ending loanword (masculine default)",
+      "inflectional_paradigm": {
+        "direct_singular": "आउटलाइन / आउटलाइन फ़ॉन्ट",
+        "direct_plural": "आउटलाइन / आउटलाइन फ़ॉन्ट",
+        "oblique_singular": "आउटलाइन / आउटलाइन फ़ॉन्ट",
+        "oblique_plural": "आउटलाइनों / आउटलाइन फ़ॉन्टों"
+      },
+      "typical_postpositions": [
+        "का",
+        "के",
+        "को",
+        "में",
+        "पर",
+        "से"
+      ],
+      "typical_light_verbs": [
+        "चुनना",
+        "उपयोग करना",
+        "मुद्रित करना",
+        "विस्तारित करना",
+        "परिभाषित करना"
+      ],
+      "orthography_note": "Use Unicode NFC 'आउटलाइन' (full 'ट', rejecting Shabdkosh's halant 'आउट्लाइन') and precomposed nukta 'फ़ॉन्ट' (U+095E + U+0949 + न् + ट, matching MP CPCT)."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S7 bridges two historically linked typographical technologies: traditional ornamental printing type whose hollow white interior is bounded by dark exterior strokes, and digital vector-based printer/display fonts (such as PostScript and TrueType) whose glyphs are encoded mathematically by outer contour paths rather than fixed pixel grids. In Indian Hindi computing and certification practice (MP CPCT, IGNOU software modules), this domain deliberately retains the English loanword 'आउटलाइन' / 'आउटलाइन फ़ॉन्ट' rather than overloading native 'रूपरेखा', making S7 a clear domain-register boundary against both cross-sense lexical errors and improper loanword leakage into formal humanities or legal prose (S3–S5).",
+  "existing_usage": [
+    {
+      "source": "Madhya Pradesh CPCT Question Paper (27 January 2024, Shift 2, Q.36)",
+      "observation": "Official bilingual government IT certification paper directly pairing English 'Outline font' with Hindi 'आउटलाइन फ़ॉन्ट' alongside 'स्केलेबल फ़ॉन्ट', 'रेज़िडेंट फ़ॉन्ट', and 'कूरियर फ़ॉन्ट'.",
+      "url": "https://www.cpct.mp.gov.in/per/g01/pub/1172/ASM/WebPortal/1/Hindi/PDF/27th_Jan_2024_QP_Shift2.pdf",
+      "source_tier": "Official (State Government IT Assessment)"
+    },
+    {
+      "source": "CSTT Glossaries — Gender Principle for Adopted International Terms",
+      "observation": "Confirms no standalone CSTT Hindi entry for 'outline font' / 'आउटलाइन', while verifying CSTT's general rule that adopted international terms take masculine gender in Hindi unless compelling reasons require otherwise.",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+      "source_tier": "Official (CSTT Policy)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit 9 (वर्ड प्रोसेसिंग के आधार) & Unit 14 (रिपोर्ट लेखन में SPSS का प्रयोग)",
+      "observation": "Attests the loanword 'आउटलाइन' in academic Hindi computing texts for word-processing and software views ('आउटलाइन (outline)', 'आउटलाइन पेन').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/68711/1/Unit-9.pdf",
+      "source_tier": "Academic (IGNOU — computing UI context)"
+    },
+    {
+      "source": "Computer Hindi Notes — Outline font in multimedia (non-official educational blog)",
+      "observation": "Uses 'आउटलाइन या वेक्टर फॉन्ट' in running Hindi technical prose explaining Adobe PostScript and Microsoft TrueType page-description fonts.",
+      "url": "https://computerhindinotes.com/outline-font-in-multimedia/",
+      "source_tier": "Non-Official Technical Study Notes"
+    },
+    {
+      "source": "Shabdkosh English-Hindi Dictionary — outline & shell outline",
+      "observation": "Attests loanword compounds 'outline form -> आउटलाइन फॉर्म' and 'shell outline -> शैल आउटलाइन'; flags nonstandard halant transliteration 'आउट्लाइन' and spurious IPA 'aʊətlaɪn'.",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "source_tier": "Dictionary (Aggregator — noise flagged)"
+    },
+    {
+      "source": "Hindwi Hindi Dictionary — स्टेप आउटलाइन",
+      "observation": "Tags borrowed English compound 'स्टेप आउटलाइन' as 'स्रोत : अंग्रेज़ी; शब्दभेद : संज्ञा, पुल्लिंग' (masculine noun), though literary Hindwi prose occasionally shows feminine concord on standalone 'आउटलाइन'.",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-step-aautlaain",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Collins English Dictionary & Dictionary.com — outline (Printing)",
+      "observation": "Defines Printing sense: 'an ornamented type in which the outside contours of each character appear in black, with the inside left white'.",
+      "url": "https://www.collinsdictionary.com/dictionary/english/outline",
+      "source_tier": "Dictionary (English Reference)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "title": "CPCT Question Paper (27th Jan 2024, Shift 2, Q.36)",
+      "publisher": "Madhya Pradesh Agency for Promotion of Information Technology (MAP_IT / CPCT)",
+      "url": "https://www.cpct.mp.gov.in/per/g01/pub/1172/ASM/WebPortal/1/Hindi/PDF/27th_Jan_2024_QP_Shift2.pdf",
+      "note": "Verified live: exact bilingual alignment 'Outline font' <-> 'आउटलाइन फ़ॉन्ट'."
+    },
+    {
+      "title": "Principles for Evolution of Technical Terminology (Gender Principle)",
+      "publisher": "Commission for Scientific and Technical Terminology (CSTT)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/common-medical-terms-phrases-english-odiya-hindi.pdf",
+      "note": "Verified live alongside https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-engineering-vol-xv.pdf and https://www.cstt.education.gov.in/sites/default/files/programmes-and-guidelines.pdf: confirms masculine gender default for adopted international terms and absence of any standalone CSTT entry for 'outline font'."
+    },
+    {
+      "title": "इकाई 9: वर्ड प्रोसेसिंग के आधार & इकाई 14: रिपोर्ट लेखन में SPSS का प्रयोग",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/68711/1/Unit-9.pdf",
+      "note": "Verified live alongside https://egyankosh.ac.in/bitstream/123456789/127663/1/Unit-14.pdf: attests computing loanword 'आउटलाइन' in software UI documentation."
+    },
+    {
+      "title": "Outline font in multimedia",
+      "publisher": "Computer Hindi Notes (non-official)",
+      "url": "https://computerhindinotes.com/outline-font-in-multimedia/",
+      "note": "Verified live: attests running-prose usage 'आउटलाइन या वेक्टर फॉन्ट का प्रयोग'."
+    },
+    {
+      "title": "outline & shell outline — Meaning in Hindi",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/outline/outline-meaning-in-hindi",
+      "note": "Verified live alongside https://www.shabdkosh.com/hi/dictionary/english-hindi/shell%20outline/shell%20outline-meaning-in-hindi: attests 'आउटलाइन फॉर्म' and flags halant variant 'आउट्लाइन'."
+    },
+    {
+      "title": "स्टेप आउटलाइन के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-step-aautlaain",
+      "note": "Verified live: tags borrowed English 'आउटलाइन' compound as masculine ('संज्ञा, पुल्लिंग')."
+    },
+    {
+      "title": "OUTLINE Definition & Meaning (Printing Sense)",
+      "publisher": "Collins English Dictionary & Dictionary.com",
+      "url": "https://www.collinsdictionary.com/dictionary/english/outline",
+      "note": "Verified live alongside https://www.dictionary.com/browse/outline: attests Printing sense of hollow-interior ornamental type."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: inspect CSTT's Fundamental Glossary of Computer Science / Information Technology and Printing glossaries on shabd.education.gov.in to confirm whether CSTT officially adopts 'आउटलाइन फ़ॉन्ट' or proposes a native hybrid such as 'बाह्यरेखा फ़ॉन्ट'.",
+    "Gender & orthographic standardization: determine consensus in Hindi DTP/computing manuals on masculine vs. feminine concord for standalone 'आउटलाइन' (CSTT masculine default vs. colloquial feminine analogy with 'लाइन') and consistent precomposed nukta spelling 'फ़ॉन्ट' vs. 'फॉन्ट'.",
+    "Web & CSS terminology: verify official or W3C/MDN Hindi localization conventions for CSS 'outline' (border-outside focus ring) alongside vector 'outline font'.",
+    "Expert review by a Hindi typography / computing terminology specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
