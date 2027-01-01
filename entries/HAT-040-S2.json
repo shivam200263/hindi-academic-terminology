@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-040",
+  "sense_id": "HAT-040-S2",
+  "english_term": "ancillary",
+  "discipline": [
+    "Law",
+    "Constitutional Law"
+  ],
+  "subdiscipline": [
+    "Statutory Drafting",
+    "Judicial Powers",
+    "Civil and Regulatory Procedure"
+  ],
+  "definition_english": "Relating to judicial powers, claims, agreements, proceedings, or activities that attach to and facilitate the effective exercise of a primary legal authority or instrument.",
+  "definition_hindi": "ऐसी न्यायिक शक्तियों, दावों, करारों, कार्यवाहियों या क्रियाकलापों से संबंधित जो किसी मुख्य विधिक प्राधिकार या लिखत के प्रभावी प्रयोग में सहायक रूप से जुड़ते हैं।",
+  "preferred_hindi_equivalent": "आनुषंगिक",
+  "alternative_hindi_equivalents": [
+    "अनुषंगी",
+    "सहायक"
+  ],
+  "english_lexical_cluster": [
+    "incidental",
+    "appurtenant",
+    "adjunct",
+    "accessory",
+    "supplementary",
+    "subordinate"
+  ],
+  "hindi_lexical_cluster": [
+    "अनुषंगी",
+    "सहायक",
+    "प्रासंगिक",
+    "अनुपूरक",
+    "संबद्ध",
+    "संलग्न"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "आनुषंगिक",
+      "transliteration": "ānuṣaṅgika",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High for statutory, constitutional, and judicial powers or proceedings; avoids homograph collision with assistant (n.) and corporate subsidiary",
+      "usage_status": "Attested in Legislative Dept. Vidhi Shabdavali (ancillary activity), Tri-Lingual Legal Glossary p. 13 excerpt (OCR-corrupted as आनुषंपगक), Shabdkosh (ancillary jurisdiction), and secondary Hindi Art. 140 texts"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "अनुषंगी",
+      "transliteration": "anuṣaṅgī",
+      "relationship": "Alternative (statutory glossary)",
+      "semantic_accuracy": "High for attached agreements, covenants, and institutional linkages sharing the Sanskrit root अनुषंग",
+      "usage_status": "Listed first in Tri-Lingual Legal Glossary p. 13 indexed excerpt and attested in secondary Wiktionary legal/administrative mirrors"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक",
+      "transliteration": "sahāyaka",
+      "relationship": "Alternative (statutory/regulatory)",
+      "semantic_accuracy": "Moderate-to-high; widely attested alongside आनुषंगिक in legal doublets, but conflates ancillary with assistant, supporting, and subsidiary",
+      "usage_status": "Attested in Vidhi Shabdavali (सहायक क्रियाकलाप), Tri-Lingual Legal Glossary p. 13 excerpt, and eGazette/MoRTH legal doublets"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "प्रासंगिक",
+      "transliteration": "prāsaṅgika",
+      "relationship": "Near-overlap (primarily renders 'incidental')",
+      "semantic_accuracy": "Partial; better reserved for 'incidental' in paired statutory doublets ('incidental or ancillary')",
+      "usage_status": "Cross-listed in Tri-Lingual Legal Glossary p. 13 indexed excerpt (OCR-corrupted as प्रासंपगक)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ancillary",
+      "term_b": "incidental",
+      "difference": "Frequently paired in statutes ('matters ancillary and incidental'; 'incidental or ancillary'). Incidental (प्रासंगिक) emphasizes what arises along the way, whereas ancillary (आनुषंगिक / अनुषंगी / सहायक) emphasizes active functional support of a primary legal power, instrument, or purpose."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "supplemental",
+      "difference": "Secondary Hindi texts of Article 140 render 'Ancillary powers' in the heading as आनुषंगिक शक्तियाँ and 'supplemental powers' in the operative clause as अनुपूरक शक्तियाँ; अनुपूरक stresses gap-filling addition rather than dependent enabling linkage."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "appurtenant",
+      "difference": "Appurtenant generally denotes legal rights or burdens attached to land or real property that pass with title, whereas ancillary spans judicial powers, claims, agreements, proceedings, and regulatory activities supporting a primary authority."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "subsidiary",
+      "difference": "In corporate law, subsidiary signals ownership or governance control (सहायक कंपनी), whereas ancillary signals functional or enabling linkage to a core contract or statutory purpose; Hindi सहायक conflates both."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "अनुषंगी",
+      "difference": "Both derive from अनुषंग: आनुषंगिक leads in secondary Hindi Article 140 headings, Vidhi Shabdavali ('ancillary activity'), and Shabdkosh ('ancillary jurisdiction'), though Shabdsagar tilts it toward 'incidental/by-product'; अनुषंगी leads in Tri-Lingual Legal Glossary p. 13 ordering and institutional labels (अनुषंगी संस्थाएं)."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "सहायक",
+      "difference": "आनुषंगिक preserves sharper legal disambiguation, whereas सहायक collides with the masculine noun 'assistant' (सहायक प्रबंधक), general 'supporting', and corporate 'subsidiary' (सहायक कंपनी)."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "आनुवंशिक",
+      "difference": "Orthographic paronym trap: आनुषंगिक means ancillary or concomitant (from अनुषंग), whereas आनुवंशिक means genetic or hereditary (from अनुवंश)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "First attested in 1663 (OED: Edward Waterhouse; Merriam-Webster: 1663; Etymonline: 1660s; Dictionary.com: 1660–70), ancillary adapts Latin ancillāris ('relating to a female slave or handmaid') with -ary, derived from ancilla (diminutive of ancula, feminine of anculus, 'servant, one who bustles about') < PIE *ambhi- ('around') + *kwol-o- from *kwel- ('revolve, move round; sojourn'), linking it to Greek amphípolos and Sanskrit cakraṃ (चक्रम्) and carati (चरति). In legal English (approx. 2 instances/million words overall per OED), it appears in established collocations including ancillary powers, ancillary jurisdiction, ancillary relief (OED headword from 1822), ancillary agreement, ancillary proceedings, and paired doublets with incidental. UK/RP and Indian English stress the second syllable (/ænˈsɪləri/), while US English typically stresses the first (/ˈæn.səˌlɛr.i/).",
+    "hindi": "S2 uses invariable Sanskritic tatsama adjectives (अविकारी विशेषण). Hindi Shabdsagar (via Hindi Wiktionary, updated 21 May 2017) labels आनुषंगिक 'वि॰ [सं॰]'—a Sanskrit vṛddhi -ika derivative of masculine noun अनुषंग (सं॰ अनुषङ्ग, which carries senses of attachment, ellipsis carryover, Nyāya syllogistic transfer, and inevitable consequence)—and glosses it as 'बड़े काम के घलुए में हो जानेवाला' (achieved incidentally or alongside a main task; accompanying, secondary). अनुषंगी ('वि॰ [सं॰ अनुषङ्गिन्]') is glossed briefly as 'संबंधी' (cross-referencing apparent typo 'अनुषगिक'). Register sits in high formal statutory, constitutional, and judicial prose (आनुषंगिक), formal institutional/legal nomenclature (अनुषंगी), and neutral official drafting (सहायक). OCR artifacts in indexed government legal PDFs (आनुषंपगक, आनुर्ंधर्क, आनुर्ंजगक, अनुगक, प्रासंपगक) and Shabdkosh's leaked archaic/derogatory servant nouns (दासी, बांदी, लौंड़ी from Latin ancilla) are excluded."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report, statutory PDFs, and Hindi/English dictionaries (official Hindi Art. 140 unverified)",
+    "english": {
+      "part_of_speech": "adjective",
+      "adjective_type": "classifying (typically non-gradable in legal drafting)",
+      "syntactic_positions": [
+        "attributive (e.g., ancillary powers, ancillary jurisdiction, ancillary relief, ancillary agreement, ancillary proceedings)",
+        "predicative with 'to' (e.g., ancillary to the powers, ancillary to the principal loan agreement)"
+      ],
+      "pronunciation_ipa": {
+        "uk_in": "/ænˈsɪləri/",
+        "us": "/ˈæn.səˌlɛr.i/"
+      },
+      "legal_doublets": [
+        "incidental or ancillary",
+        "matters ancillary and incidental"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "adjective (विशेषण — अविकारी)",
+      "gender": "invariable (agreement rests on head noun; attested in S2 with fem. pl. शक्तियाँ, fem. sg. अधिकारिता, masc. sg. क्रियाकलाप)",
+      "number": "invariable (does not inflect for plural)",
+      "case": "invariable (does not inflect for oblique case)",
+      "common_postpositions": [
+        "की",
+        "का",
+        "के",
+        "से",
+        "को",
+        "के लिए"
+      ],
+      "adverbial_form": "आनुषंगिक रूप से",
+      "related_nominal_gender": {
+        "अनुषंग": "masculine (पुल्लिंग)",
+        "आनुषंगिकता": "feminine (स्त्रीलिंग)"
+      }
+    }
+  },
+  "conceptual_analysis": "In law, constitutional interpretation, and statutory drafting (S2), ancillary marks a functional-attachment relationship: the subordinate power, claim, covenant, proceeding, or jurisdiction exists to enable and give full effect to a primary legal authority or instrument. This distinguishes S2 cleanly from general facilities support (S1), feeder manufacturing industries (S3), regulated network-balancing services (S4), mechanical/medical hardware (S5), and bare countable ancillaries (S6). Within legal drafting itself, two close contrasts demand care: incidental (प्रासंगिक) marks what arises casually alongside a matter, whereas supplemental (अनुपूरक, used in Article 140's operative clause) marks gap-filling addition rather than dependent linkage. Adopting आनुषंगिक as the preliminary preferred S2 term reflects statutory drafting clarity and attested legal usage without coining a neologism.",
+  "existing_usage": [
+    {
+      "source": "Constitution of India (English), Legislative Department — Article 140",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+      "attestation": "Heading: 'Ancillary powers of the Supreme Court' (operative clause uses 'supplemental powers')",
+      "note": "Indexed excerpt from Deep Research report; official Hindi counterpart on legislative.gov.in remains unverified."
+    },
+    {
+      "source": "Tri-Lingual Legal Glossary (EN-TA-HI), Legislative Department (indexed p. 13 excerpt)",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/06/fe9fbab04f30640ba7ad085a99bd4eae.pdf",
+      "attestation": "Ancillary (citing Art. 140): अनुषंगी ; आनुषंपगक ; सहायक ; अनुगक ; प्रासंपगक",
+      "note": "Opened PDF excerpt in Deep Research skipped pp. 11–15; OCR corrupts आनुषंगिक and प्रासंगिक and leaves अनुगक unverified."
+    },
+    {
+      "source": "Vidhi Shabdavali, Legislative Department",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "attestation": "ancillary activity -> आनुषंगिक क्रियाकलाप ; सहायक क्रियाकलाप",
+      "note": "Indexed excerpt from Deep Research; truncates ancillary equipment."
+    },
+    {
+      "source": "Secondary Hindi reproduction of Article 140 (Pinwas IAS — non-government portal)",
+      "url": "https://pinwas.com/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6-140/",
+      "attestation": "Heading: उच्चतम न्यायालय की आनुषंगिक शक्तियाँ; operative clause: अनुपूरक शक्तियाँ",
+      "note": "Secondary non-government portal corroborating identical phrasing across multiple study portals; official Hindi Constitution PDF still needs direct check."
+    },
+    {
+      "source": "eGazette (TRAI, 2026) and MoRTH Notification",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278019.pdf",
+      "attestation": "Paired doublet 'incidental or ancillary' aligned to OCR-corrupted आनुर्ंजगक या सहायक (MoRTH: आनुर्ंधर्क या सहायक)",
+      "note": "Indexed snippets from Deep Research; paired doublet does not isolate which Hindi word renders ancillary alone."
+    },
+    {
+      "source": "Shabdkosh (English-Hindi)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "attestation": "Compound list: ancillary jurisdiction -> आनुषंगिक अधिकारिता; ancillary relief -> सहायक राहत",
+      "note": "Opened in Deep Research report; also contains archaic servant-noun leakage (दासी, बांदी, लौंड़ी) and two off-target synonym example sentences."
+    },
+    {
+      "source": "Hindi Shabdsagar mirror (आनुषंगिक), Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "attestation": "वि॰ [सं॰]; 'बड़े काम के घलुए में हो जानेवाला', incidental/by-product/accompanying/secondary meanings",
+      "note": "Opened in Deep Research report (page updated 21 May 2017); secondary mirror of Hindi Shabdsagar."
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Constitution of India (English, Article 140)",
+      "institution": "Legislative Department, Ministry of Law and Justice",
+      "year": "2025",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf",
+      "note": "Indexed excerpt recorded in Deep Research report."
+    },
+    {
+      "title": "Tri-Lingual Legal Glossary (EN-TA-HI)",
+      "institution": "Legislative Department, Ministry of Law and Justice",
+      "year": "2025",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/06/fe9fbab04f30640ba7ad085a99bd4eae.pdf",
+      "note": "Opened in Deep Research report (pp. 11–15 skipped); p. 13 entry derived from indexed excerpt with OCR corruption."
+    },
+    {
+      "title": "Vidhi Shabdavali",
+      "institution": "Legislative Department, Ministry of Law and Justice",
+      "year": "2026",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "note": "Indexed excerpt recorded in Deep Research report (ancillary activity -> आनुषंगिक क्रियाकलाप ; सहायक क्रियाकलाप)."
+    },
+    {
+      "title": "Legislative Department 2026 Upload (matters ancillary and incidental)",
+      "institution": "Legislative Department, Ministry of Law and Justice",
+      "year": "2026",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/09/aede78aaa3876455d0227bb2381d2fed.pdf",
+      "note": "Indexed excerpt recorded in Deep Research report (English statutory doublet)."
+    },
+    {
+      "title": "Gazette Notification (TRAI, 2026)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278019.pdf",
+      "note": "Indexed excerpt recorded in Deep Research report (OCR doublet आनुर्ंजगक या सहायक)."
+    },
+    {
+      "title": "MoRTH Notification (incidental or ancillary)",
+      "institution": "Ministry of Road Transport and Highways",
+      "year": null,
+      "url": "http://morth.gov.in/backend/documents/uploaded/1772003143_EiYSg8bgo8.pdf",
+      "note": "Indexed excerpt recorded in Deep Research report (OCR doublet आनुर्ंधर्क या सहायक)."
+    },
+    {
+      "title": "अनुच्छेद 140 / Article 140 (Secondary Hindi reproduction)",
+      "institution": "Pinwas IAS (non-government secondary portal)",
+      "year": null,
+      "url": "https://pinwas.com/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%87%E0%A4%A6-140/",
+      "note": "Secondary source cited in Deep Research report pending official Hindi Constitution check."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Shabdkosh",
+      "year": null,
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "note": "Opened in Deep Research report; compounds include आनुषंगिक अधिकारिता and सहायक राहत."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Hindwi Dictionary",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "note": "Opened in Deep Research report; omits आनुषंगिक under English headword ancillary (beta-notice discrepancy noted between Deep Research and prior S1 check)."
+    },
+    {
+      "title": "आनुषंगिक के हिंदी अर्थ (Hindi->English beta)",
+      "institution": "Hindwi Dictionary (beta)",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/meaning-of-aanushangik",
+      "note": "Indexed excerpt recorded in Deep Research report; carries beta disclaimer."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: आनुषंगिक",
+      "institution": "Hindi Wiktionary",
+      "year": "2017",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "note": "Opened in Deep Research report (updated 21 May 2017)."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: अनुषंग",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97",
+      "note": "Indexed excerpt recorded in Deep Research report."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: अनुषंगी",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A5%80",
+      "note": "Indexed excerpt recorded in Deep Research report."
+    },
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "note": "First known use 1663; recorded in Deep Research report and prior S1 check."
+    },
+    {
+      "title": "Ancillary - Etymology, Origin & Meaning",
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "year": null,
+      "url": "https://www.etymonline.com/word/ancillary",
+      "note": "Latin ancilla < anculus < PIE *ambhi- + *kwel-."
+    },
+    {
+      "title": "ancillary, adj. & n.",
+      "institution": "Oxford English Dictionary (OED)",
+      "year": null,
+      "url": "https://www.oed.com/dictionary/ancillary_adj",
+      "note": "Metadata only (paywalled); notes 1663 Edward Waterhouse, ~2/million words, and ancillary relief (1822)."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Directly verify the official legislative.gov.in Hindi text of Article 140 of the Constitution of India (currently attested via secondary non-government portals)",
+    "Visually inspect clean print or PDF pages of Legislative Department's Tri-Lingual Legal Glossary (pp. 11–15 skipped in opened view, OCR token 'अनुगक' unverified) and Vidhi Shabdavali (truncated ancillary equipment entry)",
+    "Interactively query CSTT's shabd.education.gov.in portal to confirm whether CSTT assigns a single canonical legal equivalent",
+    "Locate primary Indian statutory or judicial Hindi attestations for 'ancillary relief' (currently only Shabdkosh's सहायक राहत) and 'ancillary jurisdiction'",
+    "Inspect printed p. 19 of CSTT Glossary of Administrative Terms (2016), absent from the scanned notebook pages visible in this chat",
+    "Expert review by a constitutional/statutory legal translator and a Hindi linguist, plus quantitative legal-corpus audit of आनुषंगिक vs. अनुषंगी vs. सहायक"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
