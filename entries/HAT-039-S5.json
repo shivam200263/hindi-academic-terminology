@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S5",
+  "english_term": "analogous",
+  "discipline": [
+    "Visual Arts",
+    "Optics",
+    "Design",
+    "Fashion and Textiles"
+  ],
+  "subdiscipline": [
+    "Color Theory",
+    "Painting and Chromatics",
+    "Graphic and Interior Design",
+    "Color Psychology"
+  ],
+  "definition_english": "Of two or more hues: situated directly adjacent to one another on a color wheel, producing low-contrast visual harmony and smooth tonal cohesion, directly contrasted with complementary colors positioned opposite each other.",
+  "definition_hindi": "वर्ण-चक्र पर एक-दूसरे के ठीक बगल में स्थित रंगों के संदर्भ में, जो न्यूनतम विरोध के साथ सामंजस्यपूर्ण वर्ण-संगति उत्पन्न करते हैं और विपरीत छोर पर स्थित 'पूरक/विरोधी रंगों' के ठीक उलट होते हैं।",
+  "preferred_hindi_equivalent": "समीपवर्ती",
+  "alternative_hindi_equivalents": [
+    "सदृश",
+    "समीपस्थ",
+    "निकटवर्ती"
+  ],
+  "english_lexical_cluster": [
+    "analogous colors",
+    "adjacent hues",
+    "harmonious colors",
+    "complementary colors",
+    "monochromatic",
+    "triadic"
+  ],
+  "hindi_lexical_cluster": [
+    "समीपवर्ती",
+    "समीपवर्ती रंग",
+    "समीपस्थ",
+    "सदृश",
+    "पूरक रंग",
+    "विरोधी रंग"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समीपवर्ती",
+      "transliteration": "samīpavartī",
+      "relationship": "Preferred (primary Indian fine-arts and design curriculum equivalent in 'समीपवर्ती रंग' and 'समीपवर्ती रंग योजना')",
+      "semantic_accuracy": "High (explicitly encodes spatial adjacency on the color wheel)",
+      "usage_status": "Verified live in IGNOU eGyanKosh Fine Arts Unit 2 ('समीपवर्ती रंग (Analogous Colour)') and Devi Ahilya Vishwavidyalaya (DAVV) NEP B.Voc. Fashion Technology Syllabus 2025–26 ('समीपवर्ती रंग योजना (Analogous)')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Secondary glossary alternative (encodes generic likeness rather than color-wheel adjacency)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified live in Hindi Wiktionary Technical Glossary mirror ('analogous colours — सदृश वर्ण, समान रंग, सदृश रंग')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समीपस्थ",
+      "transliteration": "samīpastha",
+      "relationship": "Contextual spatial-adjacency alternative",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Verified live in Shabdkosh synonym cluster for 'समीप' / 'आसन्न' alongside 'समीपवर्ती'; less frequent in Indian fine-arts syllabi than 'समीपवर्ती रंग'"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "निकटवर्ती",
+      "transliteration": "nikaṭavartī",
+      "relationship": "Contextual spatial-adjacency alternative",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Verified live in Shabdkosh synonym cluster alongside 'समीपवर्ती'; structurally parallel to 'समीपवर्ती'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "समीपवर्ती रंग",
+      "term_b": "पूरक रंग / विरोधी रंग",
+      "difference": "'समीपवर्ती रंग' (analogous colors) occupy immediately adjacent positions on the color wheel and create low-contrast tonal harmony (e.g., yellow, yellow-orange, orange), whereas 'पूरक रंग / विरोधी रंग' (complementary colors) sit directly opposite one another on the color wheel to maximize vivid visual contrast (verified directly in IGNOU Fine Arts Unit 2 and Britannica)."
+    },
+    {
+      "term_a": "समीपवर्ती रंग",
+      "term_b": "सदृश रंग",
+      "difference": "'समीपवर्ती रंग' explicitly encodes spatial adjacency on a color wheel and is attested in Indian university Fine Arts and Fashion curricula (IGNOU, DAVV), whereas 'सदृश रंग' (Hindi Wiktionary glossary mirror) conveys generic similarity without specifying color-wheel geometry."
+    },
+    {
+      "term_a": "समीपवर्ती रंग",
+      "term_b": "एकाकी रंग",
+      "difference": "'समीपवर्ती रंग' (analogous) combines two or more distinct adjacent hues on the color wheel, whereas 'एकाकी रंग' (monochrome, listed immediately after in IGNOU Unit 2) varies light and dark shades of a single hue."
+    },
+    {
+      "term_a": "समीपवर्ती (adjective: analogous)",
+      "term_b": "सादृश्य (masculine abstract noun: analogy)",
+      "difference": "'समीपवर्ती' is an invariable adjective modifying 'रंग / वर्ण / रंग योजना', whereas 'सादृश्य' is a masculine abstract noun ('analogy'); competitive-exam Hindi materials (e.g., Testbook) occasionally print bare 'सादृश्य' for analogous color schemes, producing a part-of-speech and domain mismatch."
+    },
+    {
+      "term_a": "समीपवर्ती (S5 color theory)",
+      "term_b": "समवृत्ति (S2 evolutionary biology)",
+      "difference": "'समीपवर्ती' is restricted to color-wheel adjacency (and literal spatial proximity), whereas 'समवृत्ति' belongs exclusively to convergent biological organs in evolutionary biology (S2) and produces a severe cross-sense error in art or design."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Chromatic specialization of formal adjective 'analogous' (< Latin 'analogus' < Greek 'análogos', 'proportionate'), used almost exclusively as an attributive modifier in visual-arts and design collocations ('analogous colors / colours', 'analogous color scheme', 'analogous hues', 'analogous palette', 'analogous complementary'). Cambridge Dictionary and Britannica define it strictly by side-by-side placement on the color wheel yielding low-contrast harmony, opposed to 'complementary' and 'non-complementary'. Note that Cambridge Dictionary's corpus examples reflect an occasional informal misspelling 'analagous', whereas standard orthography is strictly 'analogous'.",
+    "hindi": "'समीपवर्ती' (samīpavartī) is an invariable Sanskrit tatsama adjective (अविकारी विशेषण) derived from Sanskrit 'समीपवर्त्तिन्' ('समीप' near/adjacent + 'वर्तिन्' situated/abiding, from √वृत् 'to exist, abide'), attested in Hindi Shabdsagar (via Hindi Wiktionary) and Hindwi as 'समीप का, पास का, नजदीक'. Because it ends in invariable Sanskrit '-ई' (< '-इन्'), it never inflects for gender, number, or case across masculine nouns ('समीपवर्ती रंग', oblique pl. 'समीपवर्ती रंगों') or feminine nouns ('समीपवर्ती रंग योजना', 'समीपवर्ती वर्ण-पट्टिका'). Outside fine arts, 'समीपवर्ती' retains its general spatial sense ('adjacent/neighboring', attested across NCERT math, chemistry, physics, and history textbooks), so S5 disambiguation depends on chromatic head nouns ('रंग', 'वर्ण', 'रंग योजना', 'वर्ण-पट्टिका') and color-wheel context."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live via IGNOU eGyanKosh (Fine Arts, Fashion, Colour Psychology), DAVV NEP Fashion Syllabus, NCERT Home Science (English), Hindi Shabdsagar (Wiktionary), Hindwi, Shabdkosh, Britannica, and Cambridge Dictionary",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "non-gradable in categorical color-wheel schemes (analogous vs. complementary vs. triadic)",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "syntactic_patterns": [
+        "analogous + colors/colours/hues/tones/palette/color scheme (attributive)",
+        "analogous complementary (compound scheme in NCERT Home Science)"
+      ],
+      "typical_collocations": [
+        "analogous colors",
+        "analogous colour scheme",
+        "analogous hues",
+        "analogous palette",
+        "analogous tones"
+      ],
+      "register": "Technical and pedagogical register in fine arts, visual design, fashion, and color theory"
+    },
+    "hindi": {
+      "lemma": "समीपवर्ती",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: समीपवर्त्तिन् = समीप + वर्तिन्, √वृत्)",
+      "declension": "अविकारी (invariable '-ई'-ending Sanskrit adjective; does not inflect for gender, number, or case)",
+      "gender_and_number_agreement": "Carried entirely by the modified head noun ('समीपवर्ती रंग' m. sg./pl., 'समीपवर्ती रंग योजना' f. sg., 'समीपवर्ती वर्ण-पट्टिका' f. sg.) and matrix verb",
+      "postpositions": [
+        "पर (वर्ण-चक्र पर समीपवर्ती रंग)",
+        "के रूप में (समीपवर्ती रंगों के रूप में)"
+      ],
+      "typical_collocations": [
+        "समीपवर्ती रंग",
+        "समीपवर्ती रंग योजना",
+        "समीपवर्ती वर्ण-पट्टिका"
+      ],
+      "orthography_warnings": [
+        "Do not substitute bare masculine abstract noun 'सादृश्य' (observed in secondary Testbook MCQs) for adjective 'समीपवर्ती'",
+        "Do not import S2 biological 'समवृत्ति' or antonym 'पूरक / विरोधी' into S5 analogous-color contexts"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-039-S5 represents a striking lexical divergence between English and Hindi: where English metaphorically extends 'analogous' (proportionate/corresponding) to hues that sit next to one another on a color wheel, Indian academic Fine Arts and Fashion curricula (IGNOU, DAVV) translate the underlying geometric relation directly via spatial 'समीपवर्ती' ('situated adjacent') in 'समीपवर्ती रंग' and 'समीपवर्ती रंग योजना'. Consequently, S5 is a high-value WSD benchmark: literal S1/S2 transfers ('समवृत्ति', bare noun 'सादृश्य') or generic S1 'सदृश' fail to capture color-wheel adjacency, while antonymic 'पूरक / विरोधी' invert the chromatic contrast entirely.",
+  "existing_usage": [
+    {
+      "term": "समीपवर्ती रंग (Analogous Colour)",
+      "publication": "इकाई 2: चित्रकला के तत्व एवं सिद्धांत (Unit-2.pdf, Sec. 2.8.2)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Fine Arts / Painting",
+      "context": "Explicit bilingual taxonomy: '3. समीपवर्ती रंग (Analogous Colour)', directly followed by '4. पूरक रंग या विरोधी रंग (Complementary or Opposing Colour)' and '5. एकाकी रंग (Monochrome)'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/114074/1/Unit-2.pdf"
+    },
+    {
+      "term": "समीपवर्ती रंग योजना (Analogous)",
+      "publication": "NEP B.Voc. Fashion Technology Syllabus (2025–26)",
+      "author": "Devi Ahilya Vishwavidyalaya (DAVV), Indore",
+      "discipline": "Fashion and Textile Design",
+      "context": "Official bilingual syllabus listing under 'रंग चक्र (Colour Wheel)': '• समीपवर्ती रंग योजना (Analogous). स्प्लिट पूरक रंग योजना (Split Complementary).'",
+      "usage_type": "State university curriculum syllabus",
+      "url": "https://www.dauniv.ac.in/public/frontassets/syllabus/NEP-B.Voc-Fasion-Technology-2025-26.pdf"
+    },
+    {
+      "term": "सदृश वर्ण, समान रंग, सदृश रंग",
+      "publication": "हिन्दी विक्षनरी: पारिभाषिक शब्दावली A",
+      "author": "Hindi Wiktionary (secondary glossary mirror)",
+      "discipline": "Lexicography / Technical Glossaries",
+      "context": "Records 'analogous colours — सदृश वर्ण, समान रंग, सदृश रंग'",
+      "usage_type": "Secondary glossary mirror",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_A"
+    },
+    {
+      "term": "Analogous Colour Scheme / Analogous complementary",
+      "publication": "BHC-006 Fashion, Textiles, Product Development and Merchandising (IGNOU); Unit 9 Persuasive Appeals and Colour Psychology (IGNOU); Fabric and Apparel Class XII (NCERT lehe201.pdf)",
+      "author": "IGNOU & NCERT",
+      "discipline": "Design / Home Science / Media Studies",
+      "context": "Defines 'Analogous Colour Scheme' as adjacent colours on the colour wheel that are harmonious and soothing (red and orange, blue and violet) and attests 'Analogous complementary' in NCERT Home Science",
+      "usage_type": "Indian university & national curriculum textbooks (English)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/108105/1/Unit-9.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 2: चित्रकला के तत्व एवं सिद्धांत (Unit-2.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/114074/1/Unit-2.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies bilingual pairing '3. समीपवर्ती रंग (Analogous Colour)' directly contrasted with '4. पूरक रंग या विरोधी रंग (Complementary or Opposing Colour)' and '5. एकाकी रंग (Monochrome)'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Devi Ahilya Vishwavidyalaya (DAVV), Indore",
+      "title": "NEP B.Voc. Fashion Technology Syllabus (2025–26)",
+      "url": "https://www.dauniv.ac.in/public/frontassets/syllabus/NEP-B.Voc-Fasion-Technology-2025-26.pdf",
+      "source_type": "Official state university syllabus",
+      "claim_supported": "Verifies official Hindi design curriculum phrasing 'समीपवर्ती रंग योजना (Analogous)' under 'रंग चक्र (Colour Wheel)'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "Unit 9: Persuasive Appeals and Colour Psychology & BHC-006 Block-1 (Fashion, Textiles)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/108105/1/Unit-9.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies Indian curriculum definitions of 'Analogous colour scheme' as adjacent harmonious colors on the color wheel (corroborated at https://egyankosh.ac.in/bitstream/123456789/92808/1/Block-1.pdf)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Human Ecology and Family Sciences (Fabric and Apparel, Class XII — lehe201.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/lehe201.pdf",
+      "source_type": "National curriculum textbook",
+      "claim_supported": "Verifies English Indian textbook usage of 'analogous' and 'Analogous complementary' in textile/apparel color-scheme pedagogy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirroring Hindi Shabdsagar & Technical Glossaries)",
+      "title": "समीपवर्ती (शब्दसागर) एवं विक्षनरी:पारिभाषिक शब्दावली A",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B8%E0%A4%AE%E0%A5%80%E0%A4%AA%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A5%80",
+      "source_type": "Historical dictionary & glossary mirror",
+      "claim_supported": "Verifies Sanskrit origin 'समीपवर्त्तिन्' and adjectival POS of 'समीपवर्ती'; secondary glossary mirror (https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_A) attests alternative 'सदृश वर्ण / सदृश रंग'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi & Hindwi Dictionary Beta)",
+      "title": "समीपवर्ती के हिंदी अर्थ (samiipavartii)",
+      "url": "https://www.hindwidictionary.com/meaning-of-samiipavartii",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies adjectival POS ('विशेषण') and spatial adjacency meaning ('समीप का, पास का, नजदीक')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "समीप / आसन्न — Synonyms in Hindi",
+      "url": "https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%B8%E0%A4%AE%E0%A5%80%E0%A4%AA/%E0%A4%B8%E0%A4%AE%E0%A5%80%E0%A4%AA-meaning-in-english",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies spatial-adjacency synonym cluster including 'समीपवर्ती', 'समीपस्थ', and 'निकटवर्ती'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Encyclopaedia Britannica",
+      "title": "Color wheel & Complementary color",
+      "url": "https://www.britannica.com/science/color-wheel",
+      "source_type": "Authoritative encyclopedia",
+      "claim_supported": "Verifies side-by-side color-wheel definition of 'analogous colors' directly contrasted with opposite 'complementary colors' (paired with https://www.britannica.com/science/complementary-color)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "ANALOGOUS | English meaning — Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/analogous",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies 'analogous colours' definition (harmonious colors sitting side by side on the color wheel, characterized by lack of contrast vs. 'complementary' / 'non-complementary')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Testbook (Secondary Exam Portal — Error Documentation)",
+      "title": "Solved MCQ on colour scheme combining a primary and adjacent secondary colour",
+      "url": "https://testbook.com/question-answer/hn/the-colour-scheme-created-by-combining-a-primary-a--6a477368b1d70332ce5ed659",
+      "source_type": "Competitive exam portal (error documentation)",
+      "claim_supported": "Documents active translation pitfall using bare masculine abstract noun 'सादृश्य' for analogous color scheme in Hindi MCQs",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect CSTT's Fine Arts, Home Science, and Textile glossaries to determine whether CSTT officially standardizes 'समीपवर्ती रंग' or 'सदृश वर्ण / सदृश रंग'",
+    "NCERT Hindi Home Science verification: inspect the Hindi edition of Class XII Human Ecology and Family Sciences (counterpart of lehe201.pdf) to confirm how NCERT translates 'analogous' and 'analogous complementary' color schemes in Hindi",
+    "Academic corpus frequency: measure usage distribution of 'समीपवर्ती रंग' versus 'सदृश रंग' and 'समीपस्थ रंग' across Indian Fine Arts and Design textbooks",
+    "Expert review by a Fine Arts or Textile Design faculty member teaching in Hindi medium"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
