@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-038",
+  "sense_id": "HAT-038-S3",
+  "english_term": "adjourn",
+  "discipline": [
+    "Public Administration",
+    "General Discourse",
+    "Literature and Humanities"
+  ],
+  "subdiscipline": [
+    "Event and Ceremony Management",
+    "Institutional Administration",
+    "Literary Criticism and Extended Prose"
+  ],
+  "definition_english": "To defer an event, ceremony, administrative task, deliberation, or judgment to a later or unspecified time outside formal courtroom or legislative sitting procedure.",
+  "definition_hindi": "औपचारिक न्यायालयीय या विधायी बैठक-प्रक्रिया से बाहर किसी आयोजन, समारोह, प्रशासनिक कार्य, विचार-विमर्श या निर्णय को किसी आगामी अथवा अनिर्दिष्ट समय के लिए आगे टालना या रोक रखना।",
+  "preferred_hindi_equivalent": "स्थगित करना",
+  "alternative_hindi_equivalents": [
+    "टालना",
+    "मुल्तवी करना",
+    "रोक रखना",
+    "काम रोकना"
+  ],
+  "english_lexical_cluster": [
+    "postpone",
+    "defer",
+    "put off",
+    "hold over",
+    "suspend",
+    "delay"
+  ],
+  "hindi_lexical_cluster": [
+    "टालना",
+    "मुल्तवी करना",
+    "रोक रखना",
+    "काम रोकना",
+    "स्थगन करना",
+    "स्थगित होना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "स्थगित करना",
+      "transliteration": "sthagit karnā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi (meaning-of-sthagit-karna), JNU Convention Centre Hindi guidelines (2017, nominal स्थगन for ceremonies), and Shabdkosh; intransitive parallel यात्रा स्थगित हो गई appears in Hindi Shabdsagar"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "टालना",
+      "transliteration": "ṭālnā",
+      "relationship": "General-register alternative",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Attested in Hindwi (meaning-of-taalnaa) and Shabdkosh; natural native Hindi transitive verb for deferring everyday events, plans, or tasks (though broader in scope, also covering averting or shifting aside)"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "मुल्तवी करना",
+      "transliteration": "multavī karnā",
+      "relationship": "Alternative (traditional / Urdu-inflected)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Attested in Hindi Shabdsagar (Vol. 5, PDF p. 496 under historical headword मुलतवी, with light verbs करना and रखना and example जलसा दो दिन के लिए मुलतवी हो गया) and Hindwi (मुल्तवी)"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "रोक रखना",
+      "transliteration": "rok rakhnā",
+      "relationship": "Contextual alternative (tasks / deliberations)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh under adjourn; best suited to holding a task, action, or judgment in abeyance rather than rescheduling a calendar ceremony"
+    },
+    {
+      "english_term": "adjourn",
+      "hindi_equivalent": "काम रोकना",
+      "transliteration": "kām roknā",
+      "relationship": "Contextual alternative (task pause)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Recorded in HAT-038 Deep Research report as an S3 alternative for pausing ongoing non-parliamentary work"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "स्थगित करना (HAT-038-S3, general/extended)",
+      "term_b": "स्थगित करना (HAT-038-S1, judicial/parliamentary)",
+      "difference": "Both share the transitive lemma स्थगित करना, but S3 defers non-statutory events, ceremonies, trips, tasks, or critical judgments (समारोह, विवाह, यात्रा, मत) where टालना is also acceptable, whereas S1 formally halts a judicial hearing, execution sale, or legislative sitting under Presiding Officer or court authority."
+    },
+    {
+      "term_a": "स्थगित करना (HAT-038-S3, transitive)",
+      "term_b": "स्थगित होना (HAT-038-S2, intransitive)",
+      "difference": "S3 is transitive and casts an organizer, host, authority, or critic as agent postponing a direct object (न्यास ने मेले को स्थगित कर दिया), whereas S2 is an intransitive institutional predicate without a direct object (संसद / न्यायालय स्थगित हो गया)."
+    },
+    {
+      "term_a": "स्थगित करना (adjourn)",
+      "term_b": "रद्द करना (cancel)",
+      "difference": "स्थगित करना temporarily defers an event or ceremony while preserving its planned continuation at a later date, whereas रद्द करना permanently calls off the event (a distinction preserved in JNU's phrasing समारोह के स्थगन / रद्द करने)."
+    },
+    {
+      "term_a": "स्थगित करना (modern deferral)",
+      "term_b": "ढाँकना / छिपाना (classical Sanskrit स्थगित)",
+      "difference": "Both Hindi Shabdsagar and Hindwi document classical Sanskrit senses of स्थगित / स्थगन meaning covering, concealing, or shutting (ढाँकना, छिपाना, बंद), which are obsolete for modern English adjourn and yield cross-sense errors if substituted into contemporary prose."
+    },
+    {
+      "term_a": "स्थगित करना",
+      "term_b": "टालना / मुल्तवी करना",
+      "difference": "स्थगित करना is the neutral-formal tatsama standard across institutional notices and refined prose; टालना is everyday native Hindi (also meaning to avert or put aside); मुल्तवी करना (Arabic-origin) carries a traditional Urdu-inflected or older literary tone (cf. Shabdsagar's जलसा दो दिन के लिए मुलतवी हो गया)."
+    },
+    {
+      "term_a": "स्थगित करना (S3)",
+      "term_b": "स्थगन करना (nominal conjunct)",
+      "difference": "स्थगित करना takes an unmarked or को-marked direct object (पुस्तक मेले को स्थगित कर दिया), whereas nominal स्थगन करना governs genitive का/की/के before masculine स्थगन (e.g., Hindwi's विवाह का स्थगन करना पड़ा)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Canonical adjourn entered Middle English (ajournen, before 1325 in Statutes of Realm per OED preview; mid-14c. per Etymonline; 15c. transitive per Merriam-Webster) from Anglo-French and 12th-century Old French ajorner ('to summon to a stated day', from à < Latin ad- 'to' + jorn < Late Latin diurnum 'daily' < dies 'day' < PIE *dyeu-). After broadening in the early 15th century to suspending formal sittings, transitive adjourn extended into general, ceremonial, and literary prose ('adjourn a wedding, ceremony, trip, or judgment'). English added an unetymological -d- in the 16th century; the silent o in ou before r (/əˈdʒɜːn/ RP, /əˈdʒɝn/ GA) produces the non-standard misspelling adjurn (also printed as Webster 1828's pronunciation respelling Adjurn').",
+    "hindi": "The preferred equivalent स्थगित करना combines the invariant Sanskrit tatsama past participial adjective स्थगित (root स्थग् + -इत) with the inflecting tadbhava light verb करना. Hindi Shabdsagar (Vol. 11, DJVU p. 34) and Hindwi both show a pronounced classical-to-modern semantic shift from covering, concealing, or shutting (ढाँकना / आच्छादन, छिपाना / गोपन, बंद / रुद्ध) to modern deferral (किसी कार्य का समय आगे कर देना या स्थगित करना). S3 draws across three lexical strata: tatsama (स्थगित करना, स्थगन करना), native tadbhava (टालना, रोक रखना, काम रोकना), and Arabic-origin (मुल्तवी करना / रखना; entered as headword मुलतवी in Hindi Shabdsagar Vol. 5, PDF p. 496)."
+  },
+  "grammatical_metadata": {
+    "status": "Attested",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "inflection": "regular (adjourn, adjourns, adjourned, adjourning)",
+      "syntactic_frames": [
+        "Agent + adjourn + NP (event / ceremony / task / judgment)",
+        "Agent + adjourn + NP + until / to + date / time",
+        "Agent + adjourn + NP + for + duration"
+      ],
+      "register": "formal to neutral-formal (general administration, event notices, editorial and literary prose)"
+    },
+    "hindi": {
+      "part_of_speech": "transitive conjunct verb (सकर्मक संयुक्त क्रिया: अविकारी विशेषण स्थगित + करना)",
+      "transitivity": "transitive (सकर्मक)",
+      "gender_and_concord": "स्थगित is invariant across gender and number; in ergative ने perfective clauses, करना agrees with an unmarked direct object (e.g., विवाह समारोह स्थगित कर दिया [m. sg.]) or defaults to masculine singular with को-marked objects (पुस्तक मेले को स्थगित कर दिया; वार्षिक व्याख्यान श्रृंखला को स्थगित किया). Alternative टालना inflects directly as a synthetic transitive verb.",
+      "number_and_inflection": "Finite करना inflects regularly for person, number, gender, tense, and mood (करता है, किया, कर दिया, कर देंगे, करने, करना)",
+      "postpositions": [
+        "ने (ergative agent in perfective aspect)",
+        "को (definite or specific direct object)",
+        "के लिए (duration: दो सप्ताह के लिए, दस दिन के लिए)",
+        "तक (endpoint/resumption date: नवंबर तक, मई तक)",
+        "का / की / के (genitive object marker with nominal variant स्थगन करना: विवाह का स्थगन करना पड़ा)"
+      ],
+      "register": "neutral-formal (स्थगित करना), general/everyday (टालना), traditional/Urdu-inflected (मुल्तवी करना)"
+    }
+  },
+  "conceptual_analysis": "HAT-038-S3 covers transitive postponement of events, ceremonies, journeys, administrative tasks, and reflective judgments outside courtroom procedure and legislative sittings. Separating S3 from S1 prevents over-restricting adjourn to statutes and parliaments while keeping register boundaries sharp: everyday टालना is legitimate in general S3 prose even though it is disfavored in S1 judicial orders. Translators and NLP validators must keep S3 distinct from permanent cancellation (रद्द करना), avoid importing classical Sanskrit meanings of स्थगित (ढँकना, छिपाना), and quarantine Shabdkosh's corrupted reverse rendering (स्थगित करना पड़ा → adjourn prevailed / postpone prevailed) as well as JNU's machine-translated administrative boilerplate (चिंतित कार्यालय for 'concerned office').",
+  "existing_usage": [
+    "Hindwi Dictionary — स्थगित करना (meaning-of-sthagit-karna, Deep Research report): defines the verb generally as 'किसी कार्य का समय आगे कर देना या स्थगित करना'.",
+    "Hindwi Dictionary Beta — स्थगन (meaning-of-sthagan, Deep Research report): attests ceremonial deferral 'विवाह का स्थगन करना पड़ा' (note: the same page carries the quarantined erroneous gloss स्थगन प्रस्ताव → स्टे ऑर्डर).",
+    "Hindi Shabdsagar Vol. 11, DJVU p. 34 (स्थगित / स्थगन, Deep Research report): attests non-statutory travel deferral 'यात्रा स्थगित हो गई' alongside classical senses (ढाँकना, छिपाना, बंद).",
+    "Hindi Shabdsagar Vol. 5, PDF p. 496 (मुलतवी, Deep Research report): attests event deferral 'जलसा दो दिन के लिए मुलतवी हो गया' with light verbs करना, रखना, रहना, होना.",
+    "JNU Convention Centre Booking Guidelines (2017, jnu.ac.in/hindi-convention-booking, Deep Research report): attests general event administration phrasing 'समारोह के स्थगन / रद्द करने' (surrounding text flagged for unedited machine translation such as चिंतित कार्यालय).",
+    "e-PG Pathshala (HND_P14_M29, HND_P6_M3, search-index extract only per Deep Research report): points to figurative literary-criticism usage 'अपने मत को स्थगित रखता है / करके' ('suspends judgment'), though full PDF body text could not be loaded during verification."
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Hindwi Dictionary — स्थगित करना",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-sthagit-karna",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); defines स्थगित करना as किसी कार्य का समय आगे कर देना या स्थगित करना"
+    },
+    {
+      "title": "Hindwi Dictionary Beta — स्थगन",
+      "url": "https://www.hindwidictionary.com/meaning-of-sthagan",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests विवाह का स्थगन करना पड़ा (quarantining erroneous स्टे ऑर्डर gloss)"
+    },
+    {
+      "title": "Hindwi Dictionary — टालना",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-taalnaa",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); verifies native Hindi transitive verb टालना"
+    },
+    {
+      "title": "Hindwi Dictionary — मुल्तवी",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-multavii",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms Arabic origin and invariant adjectival status"
+    },
+    {
+      "title": "Hindi Shabdsagar Vol. 11, DJVU p. 34 (स्थगन, स्थगित — Wikisource scan)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_11.djvu/%E0%A5%A9%E0%A5%AA",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); documents classical-to-modern shift and यात्रा स्थगित हो गई"
+    },
+    {
+      "title": "Hindi Shabdsagar Vol. 5, PDF p. 496 (मुलतवी — Wikisource scan)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%AB.pdf/%E0%A5%AA%E0%A5%AF%E0%A5%AC",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests जलसा दो दिन के लिए मुलतवी हो गया"
+    },
+    {
+      "title": "Shabdkosh — स्थगित करना (Hindi–English) and adjourns / adjourn",
+      "url": "https://www.shabdkosh.com/hi/dictionary/hindi-english/%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%97%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE/%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A4%97%E0%A4%BF%E0%A4%A4%20%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A4%BE-meaning-in-english",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests टालना and रोक रखना alongside flagged MT error adjourn prevailed / postpone prevailed"
+    },
+    {
+      "title": "Jawaharlal Nehru University (JNU) — Convention Centre Booking Page (Hindi)",
+      "url": "https://www.jnu.ac.in/hindi-convention-booking",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); attests समारोह के स्थगन / रद्द करने (surrounding page flagged for unedited MT phrasing)"
+    },
+    {
+      "title": "e-PG Pathshala — HND_P14_M29 (यथार्थवाद) and HND_P6_M3 (उपन्यास का पठन-पाठन)",
+      "url": "https://epgp.inflibnet.ac.in/epgpdata/uploads/epgp_content/S000018HI/P001379/M016559/ET/1515403243HND_P14_M29.pdf",
+      "verification_note": "Metadata loaded in HAT-038 Deep Research report; body sentence अपने मत को स्थगित रखता है / करके appeared in search-index extract only and remains pending full-PDF retrieval"
+    },
+    {
+      "title": "Online Etymology Dictionary — adjourn",
+      "url": "https://www.etymonline.com/word/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); confirms Old French ajorner etymology and 16c. unetymological -d-"
+    },
+    {
+      "title": "Merriam-Webster Dictionary — adjourn",
+      "url": "https://www.merriam-webster.com/dictionary/adjourn",
+      "verification_note": "Opened and verified in the HAT-038 Deep Research report (live search not re-run in this turn); verifies regular verb paradigm and extended transitive senses"
+    },
+    {
+      "title": "CSTT Terminology Search Portal",
+      "url": "https://www.cstt.education.gov.in/terminology-search",
+      "verification_note": "Opened in HAT-038 Deep Research report; confirms no listed English–Hindi entry for adjurn or standalone adjourn"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive querying of shabd.education.gov.in (unreachable during research) and clean Hindi print inspection of CSTT's Glossary of Administrative Terms",
+    "Full-page PDF retrieval of e-PG Pathshala modules HND_P14_M29 and HND_P6_M3 to verify exact literary-criticism body sentences (अपने मत को स्थगित रखता है / करके) indexed in search snippets",
+    "Editorial schema sign-off confirming normalization of Entry HAT-038 from queried misspelling adjurn to canonical lemma adjourn",
+    "Academic corpus frequency comparing स्थगित करना, टालना, मुल्तवी करना, and रोक रखना in non-judicial Hindi administrative and literary prose",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
