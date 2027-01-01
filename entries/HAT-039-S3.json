@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S3",
+  "english_term": "analogous",
+  "discipline": [
+    "Public Administration",
+    "Law",
+    "Service Jurisprudence",
+    "Regulatory Law"
+  ],
+  "subdiscipline": [
+    "Cadre Management and Recruitment Rules",
+    "Deputation and Absorption",
+    "Seniority Determination",
+    "Statutory Schedules"
+  ],
+  "definition_english": "In statutory recruitment rules, cadre administration, and regulatory schedules: designating a public post (or regulated product) that shares substantially comparable group classification, level of responsibility, eligibility qualifications, and relatable pay structure with a target post, qualifying an officer for deputation, absorption, or seniority parity without requiring identical designation or pay scale.",
+  "definition_hindi": "सांविधिक भर्ती नियमों, संवर्ग प्रशासन एवं विनियामक विधि में: ऐसे पद (या विनियमित उत्पाद) का द्योतक जो वर्गीकरण समूह, उत्तरदायित्व-स्तर, अर्हता और संबद्ध वेतनमान की दृष्टि से संदर्भ-पद के पर्याप्त समतुल्य हो तथा प्रतिनियुक्ति, आमेलन या वरिष्ठता-समता हेतु पात्रता स्थापित करता हो।",
+  "preferred_hindi_equivalent": "सदृश",
+  "alternative_hindi_equivalents": [
+    "अनुरूप",
+    "समरूप"
+  ],
+  "english_lexical_cluster": [
+    "analogous post",
+    "analogous products",
+    "comparable post",
+    "equivalent post",
+    "corresponding grade",
+    "parent cadre"
+  ],
+  "hindi_lexical_cluster": [
+    "सदृश",
+    "सदृश पद",
+    "अनुरूप",
+    "अनुरूप पद",
+    "समरूप",
+    "समकक्ष"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Preferred (primary statutory and Gazette equivalent in 'सदृश पद' and 'सदृश उत्पाद')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Legislative Department Vidhi Shabdavali ('analogous post : सदृश पद ; समरूप पद'; 'analogous products : [2nd sch., item 3, Drugs and Cosmetics Act] सदृश...'), Gazette of India MHA Notification (Dec. 30, 2026), MHA Sub-Editor Rules (2010), Arbitration Council of India Rules (2022), and CAG Deputation Circular (2023)"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "अनुरूप",
+      "transliteration": "anurūpa",
+      "relationship": "Official CSTT administrative co-equivalent (in 'अनुरूप पद')",
+      "semantic_accuracy": "High (note secondary administrative meaning 'according to / conformable' outside the fixed phrase 'अनुरूप पद')",
+      "usage_status": "Verified live in CSTT Glossary of Basic Science Vol. 2 (hosted at IIT Bhubaneswar: 'analogous post. Adm. अनुरूप पद'), Hindi Wiktionary Administrative Glossary mirror, CAG Office Order (Aug. 2025), and Sports Authority of India / Khelo India vacancy notifications (2026)"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समरूप",
+      "transliteration": "samarūpa",
+      "relationship": "Statutory secondary alternative (listed second in Vidhi Shabdavali)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Verified live in Legislative Department Vidhi Shabdavali ('analogous post : a post similar in attributes सदृश पद ; समरूप पद'); less frequent in central Gazette recruitment clauses than 'सदृश पद' or 'अनुरूप पद'"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सदृश पद",
+      "term_b": "अनुरूप पद",
+      "difference": "Both are official Indian government equivalents for 'analogous post': 'सदृश पद' predominates in Legislative Department Vidhi Shabdavali and central statutory Gazette Recruitment Rules (MHA, Legal Affairs), whereas 'अनुरूप पद' is CSTT's administrative standard (attested in CSTT Adm. listings, CAG, and SAI circulars). 'सदृश' avoids the secondary administrative ambiguity of 'अनुरूप' ('according to / in conformity with')."
+    },
+    {
+      "term_a": "सदृश पद",
+      "term_b": "समकक्ष पद",
+      "difference": "Under DoPT OM No. 14017/27/75-Estt.(D)(Pt.) (07.03.1984) and S.I. Rooplal v. Lt. Governor ((2000) 1 SCC 644), an 'analogous post' ('सदृश पद') is judged on four comparability factors—same Group, comparable duties/responsibilities, comparable qualifications, and relatable (not necessarily identical) pay scales—whereas 'समकक्ष' (Hindwi: 'समान दरजा का; of equal rank, equivalent') denotes strict status/rank equivalence."
+    },
+    {
+      "term_a": "सदृश पद",
+      "term_b": "सदृश्य पद",
+      "difference": "'सदृश' is the sole grammatically correct Sanskrit tatsama adjective ('analogous'), whereas 'सदृश्य' is a non-standard hypercorrected orthographic blend of adjective 'सदृश' and masculine noun 'सादृश्य' that occasionally leaks into Gazette notifications (e.g., Gazette of India No. 156, Mar. 9, 2026) and must be corrected during translation QA."
+    },
+    {
+      "term_a": "सदृश पद",
+      "term_b": "समरूप पद",
+      "difference": "Legislative Department Vidhi Shabdavali lists 'सदृश पद' first and 'समरूप पद' second; 'समरूप' emphasizes outward uniformity or likeness of form, whereas 'सदृश' is the dominant boilerplate standard in statutory Recruitment Rules under Article 309."
+    },
+    {
+      "term_a": "सदृश (S3 statutory/administrative)",
+      "term_b": "समवृत्ति (S2 evolutionary biology)",
+      "difference": "'समवृत्ति' is strictly restricted to convergent functional anatomy in biology (S2) and produces an unintelligible cross-sense error if imported into S3 recruitment rules or regulatory schedules."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Indian statutory and administrative specialization of the formal adjective 'analogous' (< Latin 'analogus' < Greek 'análogos', 'proportionate'). In Indian service law and subordinate legislation under the proviso to Article 309 of the Constitution, 'analogous' occurs overwhelmingly as an attributive modifier in the boilerplate eligibility clause 'holding analogous post(s) on regular basis in the parent cadre or Department', and in regulatory schedules such as 'analogous products' (Second Schedule, Item 3, Drugs and Cosmetics Act). Judicial interpretation (DoPT OM 07.03.1984; S.I. Rooplal (2000) 1 SCC 644) gives it a precise four-factor legal meaning distinct from mere verbal synonymy.",
+    "hindi": "'सदृश' (sadr̥śa, Sanskrit 'स-' + 'दृश', √दृश्) and CSTT co-equivalent 'अनुरूप' ('अनु-' + 'रूप') function in S3 as invariable Sanskrit tatsama adjectives (अविकारी विशेषण) modifying masculine nouns 'पद' (post) or 'उत्पाद' (product). Neither inflects for gender, number, or case; syntactic concord sits solely on the head noun and verb ('सदृश पद धारण किए हुए हों', 'सदृश पद धारण करते हों', 'अनुरूप पद पर कार्यरत', 'सदृश उत्पादों'). Translators must prevent orthographic drift to non-standard 'सदृश्य' and block POS substitution by feminine noun 'अनुरूपता' or masculine noun 'सादृश्य'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across Vidhi Shabdavali, Gazette of India, MHA, Legal Affairs, CAG, SAI, CSTT (IIT Bhubaneswar mirror), Indian Kanoon judgments, and Hindwi",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "non-gradable in statutory eligibility determinations (a post either satisfies the four DoPT analogous-post criteria or does not)",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "syntactic_patterns": [
+        "holding analogous post(s) on regular basis in the parent cadre/Department (attributive boilerplate)",
+        "analogous products (statutory schedule attributive)",
+        "be analogous to + target post / be treated as analogous (predicative judicial analysis)"
+      ],
+      "typical_collocations": [
+        "analogous post",
+        "analogous posts on regular basis",
+        "analogous products",
+        "analogous grade"
+      ],
+      "register": "Formal statutory, constitutional (Article 309 rules), judicial, and civil-service administrative register"
+    },
+    "hindi": {
+      "lemma": "सदृश",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: स- + दृश)",
+      "declension": "अविकारी (invariable; does not inflect for gender, number, or case)",
+      "gender_and_number_agreement": "Carried by the modified head noun ('सदृश पद' m. sg./pl., 'सदृश उत्पाद / उत्पादों' m. sg./pl.) and matrix verb",
+      "postpositions": [
+        "पर (सदृश पद पर / अनुरूप पद पर कार्यरत)",
+        "में (मूल संवर्ग में सदृश पद)",
+        "के (predicative comparison: संदर्भ-पद के सदृश)"
+      ],
+      "typical_light_verbs": [
+        "धारण करना (सदृश पद धारण किए हुए हों / धारण करते हों)",
+        "कार्यरत होना (अनुरूप पद पर कार्यरत)",
+        "माना जाना (सदृश माने जाते हैं)"
+      ],
+      "orthography_warnings": [
+        "Reject hypercorrected 'सदृश्य पद' (observed in Gazette of India No. 156, Mar. 9, 2026)",
+        "Do not substitute 'समकक्ष पद' where DoPT/Rooplal four-factor comparability governs rather than strict rank equality",
+        "Do not use feminine abstract noun 'अनुरूपता' attributively"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-039-S3 represents a distinctively Indian legal-administrative sense in which 'analogous' is not a vague comparative adjective but a justiciable four-factor statutory test (DoPT OM dated 07.03.1984; S.I. Rooplal v. Lt. Governor, (2000) 1 SCC 644) governing deputation, absorption, and inter-se seniority across central and state cadres, alongside regulatory schedules such as 'analogous products'. Official Hindi usage splits cleanly across two authoritative standards—Legislative Department / Gazette statutory drafting favors 'सदृश पद' (with secondary 'समरूप पद'), while CSTT administrative terminology and several autonomous/departmental circulars adopt 'अनुरूप पद'. WSD and translation QA systems must accept both 'सदृश' and 'अनुरूप' (and Vidhi Shabdavali's 'समरूप') while rejecting S2 biology ('समवृत्ति'), orthographic drift ('सदृश्य'), POS mismatches ('अनुरूपता'), and imprecise rank-equality substitution ('समकक्ष').",
+  "existing_usage": [
+    {
+      "term": "सदृश पद ; समरूप पद / सदृश...",
+      "publication": "विधिक शब्दावली (Vidhi Shabdavali / Legal Glossary, English-Hindi)",
+      "author": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "discipline": "Law / Statutory Drafting",
+      "context": "Live search snippet attests 'analogous post : a post similar in attributes सदृश पद ; समरूप पद' and 'analogous products : [2nd sch., item 3, Drugs and Cosmetics Act] सदृश...'",
+      "usage_type": "Official statutory legal glossary",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf"
+    },
+    {
+      "term": "अनुरूप पद",
+      "publication": "Glossary of Basic Science, Vol. 2 (CSTT / वैज्ञानिक तथा तकनीकी शब्दावली आयोग, hosted by IIT Bhubaneswar)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Public Administration",
+      "context": "Directly attests CSTT administrative entry: 'analogous post. Adm. अनुरूप पद'",
+      "usage_type": "Official CSTT glossary",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Glossary-of-Basic-Science_Vol-2.pdf"
+    },
+    {
+      "term": "सदृश पद धारण किए हुए हों",
+      "publication": "The Gazette of India — Ministry of Home Affairs Notification (30 December 2026)",
+      "author": "Ministry of Home Affairs, Government of India",
+      "discipline": "Public Administration / Service Law",
+      "context": "Bilingual statutory recruitment clause aligning 'सदृश पद धारण किए हुए हों' with '(a)(i) holding analogous post on regular basis'",
+      "usage_type": "Official Gazette notification",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279186.pdf"
+    },
+    {
+      "term": "सदृश पद धारण करते हों",
+      "publication": "Arbitration Council of India (Chief Executive Officer) Rules, 2022 (9 July 2022)",
+      "author": "Department of Legal Affairs, Ministry of Law and Justice",
+      "discipline": "Service Law / Statutory Rules",
+      "context": "Rule 6(a)(i) bilingual alignment: '(क)(i) नियमित आधार पर सदृश पद धारण करते हों' <-> 'holding analogous post on regular basis'",
+      "usage_type": "Official statutory recruitment rules",
+      "url": "https://www.legalaffairs.gov.in/static/uploads/2025/09/10e18764e18c471aaf156190ae60f009.pdf"
+    },
+    {
+      "term": "सदृश पद धारण किए हुए हैं",
+      "publication": "Ministry of Home Affairs, Sub-Editor Recruitment (Amendment) Rules, 2010",
+      "author": "Ministry of Home Affairs, Government of India",
+      "discipline": "Public Administration / Service Law",
+      "context": "Article 309 Recruitment Rules: 'क (i) जो अपने मूल संवर्ग में नियमित आधार पर सदृश पद धारण किए हुए हैं'",
+      "usage_type": "Official statutory recruitment rules",
+      "url": "https://www.mha.gov.in/files/recruitment_rules_documents/Sub_20Editor.pdf"
+    },
+    {
+      "term": "सदृश पद / अनुरूप पद",
+      "publication": "CAG Deputation Circular (Nov. 2023) & Office Order (Aug. 2025); Sports Authority of India Vacancy Circulars (2026)",
+      "author": "Comptroller and Auditor General of India (CAG) & Sports Authority of India (SAI)",
+      "discipline": "Public Administration",
+      "context": "Demonstrates co-existence in live government circulars: CAG 2023 uses 'सदृश पद धारण करना' <-> 'Holding analogous post', whereas CAG Aug. 2025 ('अनुरूप पद पर कार्यरत') and SAI/Khelo India 2026 ('अपने मूल संवर्ग/विभाग में अनुरूप पद') adopt CSTT's 'अनुरूप पद'",
+      "usage_type": "Official departmental deputation circulars",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-068a55ca2cdcbf1-74455873.pdf"
+    },
+    {
+      "term": "analogous post (four DoPT OM 07.03.1984 criteria & S.I. Rooplal ratio)",
+      "publication": "Alok Kumar v. Union of India (CAT Principal Bench Full Bench) & Bhupinder Kumar Malik v. UOI (Delhi HC, 8 Aug. 2025)",
+      "author": "Central Administrative Tribunal & High Court of Delhi (via Indian Kanoon)",
+      "discipline": "Service Jurisprudence",
+      "context": "Reproduces DoPT OM No. 14017/27/75-Estt.(D)(Pt.) dated 07.03.1984 and Supreme Court precedent S.I. Rooplal ((2000) 1 SCC 644), establishing that salary is the last criterion and differing pay scales do not defeat analogous-post status when Group, duties, and qualifications align",
+      "usage_type": "Judicial decisions",
+      "url": "https://indiankanoon.org/doc/173036531/"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ESTABLISHED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Strong",
+  "references": [
+    {
+      "author_or_institution": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "title": "विधिक शब्दावली (Vidhi Shabdavali / Legal Glossary, English-Hindi)",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "source_type": "Official statutory glossary",
+      "claim_supported": "Verifies 'analogous post : a post similar in attributes सदृश पद ; समरूप पद' and 'analogous products : [2nd sch., item 3, Drugs and Cosmetics Act] सदृश...'",
+      "verification_status": "Verified (live search snippet)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), hosted by IIT Bhubaneswar",
+      "title": "Glossary of Basic Science, Vol. 2 (वैज्ञानिक तथा तकनीकी शब्दावली आयोग)",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Glossary-of-Basic-Science_Vol-2.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Verifies CSTT administrative entry 'analogous post. Adm. अनुरूप पद' (while direct shabd.education.gov.in lookup returned zero hits and regional CSTT PDFs on cstt.education.gov.in had font-garbled Hindi columns)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English-Bangla / English-Punjabi / English-Kannada)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Confirms 'analogous post' is an official CSTT administrative headword (non-Unicode regional columns garbled in search text)",
+      "verification_status": "Verified (headword only)"
+    },
+    {
+      "author_or_institution": "Ministry of Home Affairs, Government of India",
+      "title": "The Gazette of India — Notification dated 30 December 2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279186.pdf",
+      "source_type": "Official Gazette notification",
+      "claim_supported": "Verifies active bilingual alignment 'सदृश पद धारण किए हुए हों' <-> 'holding analogous post on regular basis'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Department of Legal Affairs, Ministry of Law and Justice",
+      "title": "Arbitration Council of India (Chief Executive Officer) Rules, 2022",
+      "url": "https://www.legalaffairs.gov.in/static/uploads/2025/09/10e18764e18c471aaf156190ae60f009.pdf",
+      "source_type": "Official statutory rules",
+      "claim_supported": "Verifies bilingual Rule 6(a)(i): 'नियमित आधार पर सदृश पद धारण करते हों' <-> 'holding analogous post on regular basis'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Ministry of Home Affairs, Government of India",
+      "title": "Sub-Editor Recruitment (Amendment) Rules, 2010",
+      "url": "https://www.mha.gov.in/files/recruitment_rules_documents/Sub_20Editor.pdf",
+      "source_type": "Official statutory rules",
+      "claim_supported": "Verifies Article 309 Recruitment Rules boilerplate 'अपने मूल संवर्ग में नियमित आधार पर सदृश पद धारण किए हुए हैं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Ministry of Home Affairs (Department of Official Language)",
+      "title": "The Gazette of India No. 156 (CHTI Rules, 2025, dated 9 March 2026)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/270774.pdf",
+      "source_type": "Official Gazette notification",
+      "claim_supported": "Verifies English clause 'holding analogous posts on regular basis in the parent cadre or Department' (Deep Research report verified legacy-encoded 'सदृश्य पद' spelling drift in this PDF)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Comptroller and Auditor General of India (CAG) & Sports Authority of India (SAI)",
+      "title": "Deputation Circulars & Vacancy Notifications (2023–2026)",
+      "url": "https://cag.gov.in/uploads/ae_circulars_office_orders/CircularsOfficeOrders-068a55ca2cdcbf1-74455873.pdf",
+      "source_type": "Official departmental circulars",
+      "claim_supported": "Verifies official parallel adoption of CSTT 'अनुरूप पद' alongside 'सदृश पद' (also verified at https://cag.gov.in/uploads/media/Deputation-Circular-06544d3eb52d0f3-88123106.pdf and https://sports.yas.gov.in/public-file/vacancies/vacancies_20261027110815_6681d3a80097.pdf)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Central Administrative Tribunal (Principal Bench) & High Court of Delhi (via Indian Kanoon)",
+      "title": "Alok Kumar v. Union of India (Full Bench) & Bhupinder Kumar Malik v. UOI (8 August 2025)",
+      "url": "https://indiankanoon.org/doc/173036531/",
+      "source_type": "Judicial decisions",
+      "claim_supported": "Verifies DoPT OM No. 14017/27/75-Estt.(D)(Pt.) (07.03.1984) four-factor test and S.I. Rooplal ((2000) 1 SCC 644) ratio for 'analogous post' (corroborated at https://indiankanoon.org/doc/152854064/ and https://indiankanoon.org/doc/163682903/)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "समकक्ष के हिंदी अर्थ | samkaksh meaning in Hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-samkaksh",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies 'समकक्ष' ('समान दरजा का; of equal rank, equivalent') for pairwise distinction against four-factor 'सदृश पद'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT portal verification: run an interactive query on shabd.education.gov.in to confirm whether CSTT's latest online database maintains 'अनुरूप पद' or adds 'सदृश पद' to align with Gazette statutory drafting",
+    "Vidhi Shabdavali full-page inspection: inspect the full PDF page of Legislative Department's Vidhi Shabdavali to verify exact page number and the complete Hindi noun phrase after 'सदृश...' for 'analogous products' (Drugs and Cosmetics Act, 2nd Sch., Item 3)",
+    "Academic corpus frequency: measure how Hindi-medium administrative-law and service-jurisprudence textbooks distribute 'सदृश पद' versus 'अनुरूप पद'",
+    "Expert review by an Official Languages Wing legislative draftsman or DoPT service-law specialist on reconciling 'सदृश पद' vs. 'अनुरूप पद' and eliminating 'सदृश्य पद' drift"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
