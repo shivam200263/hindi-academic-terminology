@@ -1,0 +1,288 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S6",
+  "english_term": "outline",
+  "discipline": [
+    "Visual Arts",
+    "Descriptive Prose"
+  ],
+  "subdiscipline": [
+    "Drawing and Painting",
+    "Scientific Laboratory Illustration",
+    "Visual Silhouetting",
+    "Craft and Architectural Drafting"
+  ],
+  "definition_english": "To trace or draw the exterior bounding lines of a figure, or (typically in the passive 'be outlined against') to render an object's silhouette distinctly visible against a contrasting backdrop.",
+  "definition_hindi": "किसी आकृति या वस्तु की बाह्य सीमा-रेखा खींचना, अथवा कर्मवाच्य में किसी विपरीत पृष्ठभूमि के समक्ष किसी वस्तु के बाहरी आकार का स्पष्ट उभरना।",
+  "preferred_hindi_equivalent": "ख़ाका खींचना",
+  "alternative_hindi_equivalents": [
+    "ख़ाका उतारना",
+    "रेखांकन करना",
+    "बहिर्रेखा खींचना",
+    "बहिर्रेखा स्पष्ट उभरना"
+  ],
+  "english_lexical_cluster": [
+    "trace",
+    "sketch",
+    "delineate",
+    "silhouette",
+    "limn",
+    "define"
+  ],
+  "hindi_lexical_cluster": [
+    "ख़ाका खींचना",
+    "ख़ाका उतारना",
+    "रेखांकन करना",
+    "बहिर्रेखा खींचना",
+    "रेखाचित्र बनाना",
+    "बहिर्रेखा स्पष्ट उभरना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ख़ाका खींचना",
+      "transliteration": "ḵẖākā khī̃cnā",
+      "relationship": "Preferred (active visual line-tracing)",
+      "semantic_accuracy": "High for drawing or sketching the preliminary outer lines of a figure, motif, or composition prior to shading or coloring; does not cover passive 'be outlined against'",
+      "usage_status": "Attested live in Hindwi ('meaning-of-khaakaa-khiinchnaa', 'meaning-of-charbaa-utaarnaa', 'synonyms-of-chitran', and EN-HI Beta under 'outline') and Hindi Shabdsagar Vol. 3 p. 72 (verbal collocation 'खींचना' under 'खाका'); CSTT primary entry unconfirmed"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ख़ाका उतारना",
+      "transliteration": "ḵẖākā utārnā",
+      "relationship": "Traditional drawing / tracing alternative",
+      "semantic_accuracy": "High when copying or transferring the exterior shape of an object onto paper or plaster without shading",
+      "usage_status": "Attested live in Hindwi ('meaning-of-khaaka': 'किसी चीज की सूरत का नक्शा कागज पर खींचना। कच्चा नक्शा बनाना।') and Hindi Shabdsagar Vol. 3 p. 72"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रेखांकन करना",
+      "transliteration": "rekhāṅkana karnā",
+      "relationship": "Academic / Fine-Arts Tatsama alternative",
+      "semantic_accuracy": "High in formal art pedagogy and early-childhood or graphic-design instruction for drawing and tracing shapes by lines",
+      "usage_status": "Attested live in IGNOU eGyanKosh Block 4 ('12.4.3 रेखांकन करना तथा ब्लॉकों के साथ खेल', 'मोटे क्रेयॉन से रेखांकन करना') and Hindwi ('meaning-of-ulchhaarbau': 'धुंधले लेख या चित्र पर पुनः रेखांकन करना')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "बहिर्रेखा खींचना",
+      "transliteration": "bahirrekhā khī̃cnā",
+      "relationship": "Scientific / Geometric tracing alternative",
+      "semantic_accuracy": "Exact when tracing the literal exterior boundary of a physical lamina, specimen, or geometric shape onto graph paper or a drawing sheet",
+      "usage_status": "Attested live in NCERT Class 11 Physics Laboratory Manual ('khlm102.pdf': 'नुकीली पेंसिल द्वारा इसकी बहिर्रेखा खींचिए।')"
+    },
+    {
+      "english_term": "be outlined against",
+      "hindi_equivalent": "बहिर्रेखा स्पष्ट उभरना",
+      "transliteration": "bahirrekhā spaṣṭa ubharnā",
+      "relationship": "Periphrastic passive equivalent (silhouetting against a backdrop)",
+      "semantic_accuracy": "High for English passive visual 'be outlined against the sky/lights/horizon', which has no single lexicalized Hindi passive verb (corrects Collins English-Hindi's misspelled 'बर्हिरेखा दिखना')",
+      "usage_status": "Standard descriptive Hindi periphrasis; Collins English-Hindi attests the structural pattern under passive 'outline' with an orthographic error ('बर्हिरेखा दिखना')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ख़ाका खींचना",
+      "term_b": "ख़ाका उड़ाना (false-friend idiom)",
+      "difference": "'ख़ाका खींचना' (and 'ख़ाका उतारना') means to trace or sketch the preliminary outer lines of a figure or object, whereas the superficially similar idiom 'ख़ाका उड़ाना' (verified in Hindwi and Hindi Shabdsagar Vol. 3 p. 72) means 'to caricature, mock, or ridicule' ('उपहास करना, दिल्लगी उड़ाना')."
+    },
+    {
+      "term_a": "ख़ाका खींचना / बहिर्रेखा खींचना (HAT-042-S6)",
+      "term_b": "रूपरेखा प्रस्तुत करना / रेखांकित करना (HAT-042-S5)",
+      "difference": "S6 predicates denote physically drawing exterior boundary lines or appearing in silhouette against a backdrop, whereas S5 conjunct verbs ('रूपरेखा प्रस्तुत करना', 'रेखांकित करना') denote verbally summarizing main points or formally delineating statutory scope."
+    },
+    {
+      "term_a": "ख़ाका खींचना",
+      "term_b": "बहिर्रेखा खींचना",
+      "difference": "'ख़ाका खींचना' (Persianate noun + 'खींचना') is natural in painting, mural craft, and freehand artistic sketching (and also extends literarily to sketching a character), whereas Sanskritic 'बहिर्रेखा खींचना' (attested in NCERT Physics Lab Manual) strictly isolates tracing the literal outer edge of an object."
+    },
+    {
+      "term_a": "ख़ाका खींचना",
+      "term_b": "रेखांकन करना",
+      "difference": "'ख़ाका खींचना' highlights laying down a preliminary unshaded contour sketch, whereas Tatsama 'रेखांकन करना' (IGNOU Block 4, Hindwi) functions more broadly in formal art and educational prose as 'to draw/render in lines' or 'to re-trace faded lines'."
+    },
+    {
+      "term_a": "बहिर्रेखा स्पष्ट उभरना / दिखना",
+      "term_b": "बर्हिरेखा दिखना (Collins EN-HI orthographic error)",
+      "difference": "Standard Sanskritic visarga-sandhi yields geminate 'बहिर्रेखा' ('बहिः + रेखा'); Collins English-Hindi Dictionary's passive gloss 'बर्हिरेखा दिखना' misplaces the reph before 'हि' and must be corrected in standardized datasets."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Earliest verbal extension of the 1660s visual compound 'out- + line' via zero-derivation, attested from 1762 (Etymonline) and circa 1790 (Merriam-Webster, transitive sense 1: 'to draw the outline of'), nearly a century before the 1847 discourse verb (S5). Displays a sharp active-passive split: active transitive 'outline NP (in/with NP)' denotes physically tracing exterior borders, while stative passive '(be) outlined against/by NP' (documented in Oxford Advanced Learner's and Collins) denotes an object's contour standing out sharply against a contrasting light or dark background.",
+    "hindi": "Hindi has no single zero-derived verb matching visual 'to outline' and splits active and passive S6 syntactically. Active tracing uses transitive conjunct predicates: Persianate masculine 'ख़ाका' (< Persian 'ḵẖākah') + 'खींचना / उतारना' ('X का ख़ाका खींचना', masculine concord in ergative perfective: 'ख़ाका खींचा'), Tatsama masculine 'रेखांकन' ('रेखा + अंकन') + 'करना' ('X का रेखांकन करना', masculine concord: 'रेखांकन किया'), or Tatsama feminine 'बहिर्रेखा' ('बहिः + रेखा') + 'खींचना' ('X की बहिर्रेखा खींचना', feminine concord: 'बहिर्रेखा खींची'). Passive visual 'be outlined against' cannot be rendered by passivizing S5 ('रूपरेखा प्रस्तुत की जाना') and instead restructures into an intransitive visual-emergence predicate ('Y के समक्ष X की बहिर्रेखा स्पष्ट उभरना / दिखाई देना')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across NCERT Lab Manual, IGNOU eGyanKosh, Hindwi, Hindi Shabdsagar, Collins English-Hindi, Oxford Advanced Learner's, Merriam-Webster, and Etymonline",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "verb"
+      ],
+      "transitivity": "transitive (active tracing) and frequent stative passive ('be outlined against NP')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "inflections": [
+        "outlines",
+        "outlined",
+        "outlining"
+      ],
+      "syntactic_patterns": [
+        "outline a figure/shape/edge in pencil/ink/charcoal",
+        "be outlined against the sky/horizon/lights/clouds",
+        "stand clearly/starkly/vividly outlined against NP"
+      ],
+      "register": "Neutral to literary/technical (fine arts, craft, laboratory instructions, descriptive prose)"
+    },
+    "hindi": {
+      "lemma": "ख़ाका खींचना",
+      "part_of_speech": [
+        "verb (transitive conjunct predicate / सकर्मक संयुक्त क्रिया)"
+      ],
+      "transitivity": "transitive ('ख़ाका खींचना', 'ख़ाका उतारना', 'रेखांकन करना', 'बहिर्रेखा खींचना'); passive 'be outlined against' maps to intransitive periphrasis ('बहिर्रेखा स्पष्ट उभरना / दिखाई देना')",
+      "lexical_stratum": "Persian Āgat noun ('ख़ाका') + Tadbhava verb ('खींचना / उतारना'); Tatsama alternatives ('रेखांकन करना', 'बहिर्रेखा खींचना')",
+      "agreement_behavior": "In ergative perfective aspect, 'ख़ाका खींचना / उतारना' and 'रेखांकन करना' agree with masculine singular nouns ('ख़ाका खींचा', 'रेखांकन किया'), whereas 'बहिर्रेखा खींचना' agrees with feminine 'बहिर्रेखा' ('बहिर्रेखा खींची'); intransitive passive periphrasis agrees with feminine 'बहिर्रेखा' ('बहिर्रेखा स्पष्ट उभरी थी').",
+      "inflectional_paradigm": {
+        "infinitive": "ख़ाका खींचना / रेखांकन करना / बहिर्रेखा खींचना",
+        "present_habitual": "ख़ाका खींचता है / खींचती है",
+        "perfective_ergative": "ख़ाका खींचा / रेखांकन किया / बहिर्रेखा खींची",
+        "imperative_polite": "ख़ाका खींचिए / बहिर्रेखा खींचिए",
+        "passive_visual_periphrasis": "बहिर्रेखा स्पष्ट उभरी थी / दिखाई दे रही थी"
+      },
+      "typical_postpositions": [
+        "का (with ख़ाका खींचना / रेखांकन करना)",
+        "की (with बहिर्रेखा खींचना / बहिर्रेखा उभरना)",
+        "से (instrument: पेंसिल से, चारकोल से)",
+        "पर (surface: कैनवास पर, ग्राफ़ पेपर पर)",
+        "के समक्ष / के विरुद्ध (backdrop in passive silhouetting)"
+      ],
+      "orthography_note": "Use precomposed nukta 'ख़' (U+0959) in 'ख़ाका' and geminate 'बहिर्रेखा' (बहिः + रेखा); reject Collins English-Hindi's misplaced-reph typo 'बर्हिरेखा'."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S6 unites two concrete visual verbalizations of 'outline': the agentive graphic act of tracing an object's exterior boundaries without filling in tone or color ('ख़ाका खींचना / उतारना', 'रेखांकन करना', 'बहिर्रेखा खींचना'), and the perceptual stative passive 'be outlined against' in which backlighting or contrast makes an object's silhouette stand out clearly against a backdrop. Hindi lacks a single verb bridging both halves, making S6 a high-value disambiguation benchmark against S5 discourse verbs ('रूपरेखा प्रस्तुत करना'), the Persianate false-friend idiom ('ख़ाका उड़ाना' = to mock), and dictionary orthographic noise (Collins's 'बर्हिरेखा दिखना').",
+  "existing_usage": [
+    {
+      "source": "NCERT Class 11 Physics Laboratory Manual (वर्नियर कैलीपर्स का उपयोग)",
+      "observation": "Directly attests active physical contour tracing with 'बहिर्रेखा खींचना': 'अनियमित पटल को mm ग्राफ़ पर रखिए। नुकीली पेंसिल द्वारा इसकी बहिर्रेखा खींचिए।'",
+      "url": "https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/physics(hindi)/khlm102.pdf",
+      "source_tier": "Academic (NCERT)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Block 4, Unit 12 (प्रारंभिक बाल्यावस्था में शारीरिक तथा गत्यात्मक विकास) & Unit 8 (छायाचित्र एवं रेखाचित्र)",
+      "observation": "Block 4 directly attests 'रेखांकन करना' in educational pedagogy ('12.4.3 रेखांकन करना तथा ब्लॉकों के साथ खेल', 'मोटे क्रेयॉन से रेखांकन करना'); Unit 8 documents visual line-drawing 'रेखांकन' and 'रेखाचित्र'.",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/126539/1/Block-4.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "Hindwi Dictionary — खाका, ख़ाका खींचना, चरबा उतारना & उलछारबौ",
+      "observation": "Defines '(किसी चीज का) खाका उतारना = किसी चीज की सूरत का नक्शा कागज पर खींचना', attests 'ख़ाका खींचना' as a standalone entry and synonym of tracing ('चरबा उतारना -> ख़ाका खींचना, नक़्शा उतारना'), attests 'पुनः रेखांकन करना' for re-tracing faded lines, and contrasts the satirical idiom 'खाका उड़ाना' ('उपहास करना').",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-khaaka",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Hindi Shabdsagar, Vol. 3, p. 72 (header 1148, via Hindi Wikisource)",
+      "observation": "Verifies Persian masculine 'खाका' with visual drawing verbs ('उतारना', 'खींचना', 'बनाना') alongside the satirical idiom 'खाका उड़ाना'.",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AD%E0%A5%A8",
+      "source_tier": "Dictionary (Historical)"
+    },
+    {
+      "source": "Collins English-Hindi Dictionary — outline (passive verb)",
+      "observation": "Explicitly maps passive visual 'be outlined' ('The hotel was outlined against the lights') to a visual-appearance periphrasis, but introduces the orthographic typo 'बर्हिरेखा दिखना' (for standard 'बहिर्रेखा दिखना').",
+      "url": "https://www.collinsdictionary.com/dictionary/english-hindi/outline",
+      "source_tier": "Dictionary (Bilingual — typo flagged)"
+    },
+    {
+      "source": "Oxford Advanced Learner's Dictionary & Merriam-Webster — outline (verb)",
+      "observation": "Oxford ('outline_1') verifies '[usually passive] to show or mark the outer edge of something; outlined against something' ('They saw the huge building outlined against the sky'); Merriam-Webster verifies transitive verb sense 1 ('to draw the outline of', circa 1790).",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/outline_1",
+      "source_tier": "Dictionary (English Reference)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "कक्षा 11 भौतिकी प्रयोगशाला पुस्तिका — प्रयोग 2 (वर्नियर कैलीपर्स का उपयोग)",
+      "publisher": "NCERT",
+      "url": "https://ncert.nic.in/pdf/publication/sciencelaboratorymanuals/classXI/physics(hindi)/khlm102.pdf",
+      "note": "Verified live: attests 'नुकीली पेंसिल द्वारा इसकी बहिर्रेखा खींचिए।' for tracing the exterior boundary of an irregular lamina."
+    },
+    {
+      "title": "इकाई 12: प्रारंभिक बाल्यावस्था में शारीरिक तथा गत्यात्मक विकास (Block 4)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/126539/1/Block-4.pdf",
+      "note": "Verified live alongside Unit 8 (https://egyankosh.ac.in/bitstream/123456789/111894/1/Unit-8.pdf): attests 'रेखांकन करना' in pedagogical line-drawing."
+    },
+    {
+      "title": "खाका & ख़ाका खींचना के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-khaaka",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-khaakaa-khiinchnaa, https://www.hindwi.org/hindi-dictionary/meaning-of-charbaa-utaarnaa, and https://www.hindwi.org/hindi-dictionary/meaning-of-ulchhaarbau."
+    },
+    {
+      "title": "हिंदी शब्दसागर, भाग 3, पृष्ठ 72 (खाका)",
+      "publisher": "Nagari Pracharini Sabha (via Hindi Wikisource)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_%E0%A5%A9.pdf/%E0%A5%AD%E0%A5%A8",
+      "note": "Verified in Deep Research report: Persian masculine 'खाका' with verbs 'उतारना, खींचना, बनाना' and satirical idiom 'खाका उड़ाना'."
+    },
+    {
+      "title": "Hindi Translation of 'OUTLINE' (Passive Verb)",
+      "publisher": "Collins English-Hindi Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english-hindi/outline",
+      "note": "Verified live: documents passive visual sense ('The hotel was outlined against the lights') and exposes misspelling 'बर्हिरेखा दिखना' (for 'बहिर्रेखा दिखना')."
+    },
+    {
+      "title": "outline (verb) — Definition & Usage Notes",
+      "publisher": "Oxford Advanced Learner's Dictionary",
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/outline_1",
+      "note": "Verified live alongside https://www.oxfordlearnersdictionaries.com/definition/american_english/outline_1: confirms '[usually passive] outline something (against something)'."
+    },
+    {
+      "title": "OUTLINE Definition & Meaning (Transitive Verb Sense 1)",
+      "publisher": "Merriam-Webster",
+      "url": "https://www.merriam-webster.com/dictionary/outline",
+      "note": "Verified live (updated Dec. 25, 2026): transitive verb sense 1 'to draw the outline of', first known use circa 1790."
+    },
+    {
+      "title": "Outline — Etymology, Origin & Meaning",
+      "publisher": "Online Etymology Dictionary (Etymonline)",
+      "url": "https://www.etymonline.com/word/outline",
+      "note": "Verified in Deep Research report: concrete visual verb 'to draw in outline' dated to 1762."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive query of shabd.education.gov.in and print inspection of CSTT Fine Arts and Engineering Drawing glossaries to check whether CSTT standardizes 'रेखांकन करना', 'बहिर्रेखा खींचना', or 'ख़ाका खींचना' for visual verbal 'outline'.",
+    "Passive visual 'be outlined against': corpus study of literary and journalistic Hindi translations to establish the most idiomatic standard periphrasis ('बहिर्रेखा स्पष्ट उभरना' vs. 'बाह्य आकृति उभरना' vs. 'छवि उभरना').",
+    "Literary polysemy of 'ख़ाका खींचना': Hindwi literary essays also use 'ख़ाका खींचना' figuratively for verbal character sketches ('चरित्रों का ख़ाका खींचना'), requiring contextual disambiguation between S6 graphic sketching and literary portraiture.",
+    "Expert review by a fine-arts / Hindi translation specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
