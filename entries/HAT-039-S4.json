@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S4",
+  "english_term": "analogous",
+  "discipline": [
+    "Chemistry",
+    "Biochemistry",
+    "Pharmacology",
+    "Molecular Biology"
+  ],
+  "subdiscipline": [
+    "Medicinal Chemistry",
+    "Organic Synthesis",
+    "Nucleic Acid Biochemistry",
+    "Enzymology"
+  ],
+  "definition_english": "Of a chemical compound, derivative, or biomolecular substituent: resembling a prototype substance in core molecular architecture or reaction pattern while differing in one or more substituted atoms or functional groups, often yielding distinct chemical or biological properties.",
+  "definition_hindi": "किसी रासायनिक यौगिक, व्युत्पन्न या जैव-अणु घटक के संदर्भ में: मूल यौगिक की आधारभूत आणविक संरचना या अभिक्रिया-प्रवृत्ति से समानता रखते हुए किसी परमाणु या प्रकार्यात्मक समूह के प्रतिस्थापन के कारण आंशिक संरचनात्मक भिन्नता रखने वाला।",
+  "preferred_hindi_equivalent": "तुल्यरूप",
+  "alternative_hindi_equivalents": [
+    "सदृश",
+    "समरूप",
+    "समरूपी",
+    "अनुरूप"
+  ],
+  "english_lexical_cluster": [
+    "structural analogue",
+    "congener",
+    "derivative",
+    "antimetabolite",
+    "isostere",
+    "homologous"
+  ],
+  "hindi_lexical_cluster": [
+    "तुल्यरूप",
+    "सदृश",
+    "समरूप",
+    "समरूपी",
+    "अनुरूप",
+    "समजातीय"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "तुल्यरूप",
+      "transliteration": "tulyarūpa",
+      "relationship": "Preferred (primary chemical and biomolecular equivalent; also serves as nominalized compound head for 'analogue')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in Hindi Wiktionary mirrors of CSTT Comprehensive Glossary (Medicine, Agriculture, Engineering: 'तुल्यरूप — analogous; तुल्यरूप — analogue') and Microbiology Definitional Dictionary ('Analogs -- तुल्यरूप, अनुरूप'), IGNOU eGyanKosh Molecular Biology Units 8 & 16 ('बेस एनालॉग/तुल्यरूप', 'बेस तुल्यरूप'), CSTT Basic Science Vol. 2 (IIT Bhubaneswar), and Hindwi Dictionary Beta"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Primary predicative alternative (for 'analogous to' in molecular comparisons)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in IGNOU eGyanKosh Molecular Biology Unit 8 ('नाइट्रोजन बेसों के काफी सदृश होते हैं') and Hindwi Beta"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समरूप",
+      "transliteration": "samarūpa",
+      "relationship": "Alternative (organic reaction product similarity)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Attested in Hindwi Beta as gloss of 'तुल्यरूप' and cited in secondary Hindi NEET Chemistry references to NCERT's Fittig reaction ('समरूप यौगिक')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समरूपी",
+      "transliteration": "samarūpī",
+      "relationship": "Alternative (enzymology/biochemistry journal usage)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Observed in live search preview of CSTT Vigyan Garima Sindhu Issue 111 ('समरूपी एंजाइम (Analogous enzyme)'); direct PDF verification pending"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "अनुरूप",
+      "transliteration": "anurūpa",
+      "relationship": "Secondary alternative",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified live alongside 'तुल्यरूप' in CSTT Basic Science Vol. 2 and Wiktionary's Microbiology Definitional Dictionary mirror ('Analogs -- तुल्यरूप, अनुरूप')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "तुल्यरूप (analogous — chemistry/pharmacology)",
+      "term_b": "समजातीय (homologous — chemistry)",
+      "difference": "In chemistry and pharmacology, 'analogous' compounds ('तुल्यरूप यौगिक') share a prototype molecular architecture while differing in one or more substituted atoms or functional groups—often reversing or altering biological activity (IUPAC Medicinal Chemistry)—whereas 'homologous' compounds ('समजातीय श्रेणी') belong to a regular series whose successive members differ by a fixed increment such as a CH2 group (e.g., alkanes, haloalkanes)."
+    },
+    {
+      "term_a": "तुल्यरूप (S4 chemistry/molecular biology)",
+      "term_b": "समवृत्ति (S2 evolutionary biology)",
+      "difference": "'तुल्यरूप' ('comparable form') captures chemical and biomolecular structural resemblance in S4 (e.g., 'बेस तुल्यरूप', 'तुल्यरूप यौगिक'), whereas 'समवृत्ति' ('same function') is restricted to convergent anatomical organs in organismal evolutionary biology (S2) and must not be imported into molecular genetics or pharmacology."
+    },
+    {
+      "term_a": "तुल्यरूप (adjective: analogous)",
+      "term_b": "तुल्यरूप (nominalized compound head: analogue)",
+      "difference": "Hindi uses 'तुल्यरूप' both as an invariable attributive adjective ('तुल्यरूप यौगिक', analogous compound) and as a masculine noun head translating English 'analogue' ('बेस तुल्यरूप', oblique plural 'तुल्यरूपों में' in IGNOU Unit 8); translators must track whether the English source carries adjectival 'analogous' or nominal 'analogue / analog'."
+    },
+    {
+      "term_a": "तुल्यरूप",
+      "term_b": "सदृश",
+      "difference": "'तुल्यरूप' is preferred attributively before chemical nouns ('तुल्यरूप यौगिक', 'तुल्यरूप व्युत्पन्न') and in fixed biomolecular terminology, whereas 'सदृश' is preferred predicatively with genitive 'के' ('थाइमीन के सदृश होता है', attested in IGNOU Unit 8)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Chemical, biochemical, and pharmacological specialization of 'analogous' (< Latin 'analogus' < Greek 'análogos'), closely paired with the noun 'analogue / analog', whose organic-chemistry sense ('a compound with a molecular structure closely similar to that of another, esp. differing only by the substitution of one atom or group') entered English in 1837 (OED). Used both attributively ('analogous compounds', 'analogous enzyme', 'analogous drug candidate') and predicatively with 'to' ('structurally analogous to thymine'). In medicinal chemistry, IUPAC explicitly notes that a structural analog may exhibit chemical and biological properties quite different from the parent drug.",
+    "hindi": "'तुल्यरूप' (tulyarūpa) is a Sanskrit tatsama karmadhāraya/bahuvrīhi compound formed from 'तुल्य' ('comparable, equivalent, equal') + 'रूप' ('form, structure'). Hindwi Dictionary Beta categorizes it as an invariable adjective ('विशेषण: समरूप, सदृश, एक जैसा'), which never inflects for gender, number, or case when modifying a chemical noun ('तुल्यरूप यौगिक', 'तुल्यरूप औषधि'). In biochemistry and molecular biology (IGNOU Units 8 & 16), it also undergoes productive nominalization as a masculine akārānta noun rendering 'analogue' ('बेस तुल्यरूप', oblique plural 'तुल्यरूपों में'). Predicative S4 comparisons frequently pair with 'के सदृश' ('नाइट्रोजन बेसों के काफी सदृश होते हैं')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live via IUPAC Medicinal Chemistry Glossary, OED, Collins, NCERT Chemistry (English), IGNOU eGyanKosh (Units 8 & 16), CSTT Basic Science Vol. 2 (IIT Bhubaneswar), Wiktionary CSTT glossary mirrors, and Hindwi Beta",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "gradable in degree of structural resemblance (closely analogous, structurally analogous)",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "syntactic_patterns": [
+        "analogous + compound/derivative/nucleoside/enzyme (attributive)",
+        "NP1 + be + (structurally) analogous to + NP2 (predicative with 'to')"
+      ],
+      "typical_collocations": [
+        "analogous compounds",
+        "analogous derivative",
+        "analogous enzyme",
+        "analogous nucleoside",
+        "structurally analogous to"
+      ],
+      "register": "Scientific, organic-chemistry, biochemical, and pharmacological research and textbook register"
+    },
+    "hindi": {
+      "lemma": "तुल्यरूप",
+      "part_of_speech": [
+        "विशेषण",
+        "संज्ञा (nominalized as 'analogue' in compounds such as बेस तुल्यरूप)"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: तुल्य + रूप)",
+      "declension": "अविकारी as adjective (invariable); masculine akārānta noun when nominalized (oblique plural: तुल्यरूपों, attested in IGNOU Unit 8)",
+      "gender_and_number_agreement": "As adjective, carried entirely by the modified head noun ('तुल्यरूप यौगिक' m. sg./pl., 'तुल्यरूप औषधि' f. sg.) and matrix verb",
+      "postpositions": [
+        "के (predicative comparison: थाइमीन के सदृश / के तुल्यरूप)",
+        "में (nominalized oblique plural: तुल्यरूपों में)"
+      ],
+      "orthography_warnings": [
+        "Do not confuse chemical 'तुल्यरूप' (analogous) with chemical 'समजातीय' (homologous CH2-increment series)",
+        "Do not import S2 evolutionary-biology 'समवृत्ति' into S4 chemical or molecular-biology contexts"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-039-S4 captures structural analogy at the molecular level across organic chemistry, biochemistry, molecular genetics, and pharmacology: compounds or biomolecules sharing a core framework or reaction pattern while differing in substituted atoms or functional groups. Crucially, unlike S1 general similarity or chemical homology ('समजातीय'), a small atomic substitution in an analogous compound can invert or block biological activity (as in antimetabolites and base analogues). Hindi scientific courseware (IGNOU) and CSTT-derived glossary mirrors converge on 'तुल्यरूप' (attributive adjective and nominalized 'analogue') paired with predicative 'सदृश', strictly separating S4 from S2 organismal 'समवृत्ति' and chemical 'समजातीय'.",
+  "existing_usage": [
+    {
+      "term": "तुल्यरूप / के काफी सदृश",
+      "publication": "इकाई 8: उत्परिवर्तन और कैंसर उपचार (Unit-8, Sec. 8.7)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Molecular Biology / Biochemistry",
+      "context": "Attests both nominalized 'तुल्यरूप' ('कुछ रासायनिक यौगिक जो बेस एनालॉग / तुल्यरूप कहलाते हैं'; oblique plural 'एनालॉग/तुल्यरूपों में') and predicative 'सदृश' ('DNA के सामान्य नाइट्रोजन बेसों के काफी सदृश होते हैं')",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/93370/1/Unit-8.pdf"
+    },
+    {
+      "term": "बेस तुल्यरूप",
+      "publication": "इकाई 16: उत्परिवर्तन और उत्परिवर्तजनन (Unit-16, Sec. 16.4.6)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Genetics / Molecular Biology",
+      "context": "Dedicated section heading '16.4.6 बेस तुल्यरूप' for base analogues in mutagenesis",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17227/1/Unit-16.pdf"
+    },
+    {
+      "term": "तुल्यरूप",
+      "publication": "हिन्दी विक्षनरी: बृहत् पारिभाषिक शब्दावली (आयुर्विज्ञान, कृषि, इंजीनियरी) एवं सूक्ष्मजैविकी परिभाषा कोश",
+      "author": "Hindi Wiktionary (mirroring CSTT scientific glossaries)",
+      "discipline": "Medicine / Microbiology / Chemistry",
+      "context": "Records 'तुल्यरूप — analogous; तुल्यरूप — analogue' and 'Analogs -- तुल्यरूप, अनुरूप. ऐसे यौगिक जो रासायनिक संरचना में तो समान होते हैं किंतु जैव...'",
+      "usage_type": "Secondary glossary mirror",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AE%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%80_%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE_%E0%A4%95%E0%A5%8B%E0%A4%B6"
+    },
+    {
+      "term": "समरूपी एंजाइम (Analogous enzyme)",
+      "publication": "विज्ञान गरिमा सिंधु, अंक 111 (Vigyan Garima Sindhu, Issue 111)",
+      "author": "Commission for Scientific and Technical Terminology (CSTT)",
+      "discipline": "Biochemistry / Enzymology",
+      "context": "Search-index preview attests 'ऑक्साइड संश्लेषी एंजाइमों को समरूपी एंजाइम (Analogous enzyme) कहा गया है' (legacy-font preview; direct page verification pending)",
+      "usage_type": "Official CSTT science journal (preview)",
+      "url": "https://cstt.education.gov.in/sites/default/files/vigyan-garima-sindhu111.pdf"
+    },
+    {
+      "term": "analogous compounds (Fittig reaction)",
+      "publication": "Chemistry Part II, Class XII — Haloalkanes and Haloarenes (lech201.pdf)",
+      "author": "National Council of Educational Research and Training (NCERT)",
+      "discipline": "Organic Chemistry",
+      "context": "Verbatim textbook text: 'Aryl halides also give analogous compounds when treated with sodium in dry ether, in which two aryl groups are joined together.'",
+      "usage_type": "National curriculum textbook (English)",
+      "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 8: उत्परिवर्तन और कैंसर उपचार (Unit-8.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/93370/1/Unit-8.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies 'बेस एनालॉग / तुल्यरूप', oblique plural 'तुल्यरूपों में', and predicative 'नाइट्रोजन बेसों के काफी सदृश होते हैं'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 16: उत्परिवर्तन और उत्परिवर्तजनन (Unit-16.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/17227/1/Unit-16.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies section heading '16.4.6 बेस तुल्यरूप' in Hindi molecular-genetics pedagogy",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (mirroring CSTT Glossaries)",
+      "title": "बृहत् पारिभाषिक शब्दावली (आयुर्विज्ञान, कृषि, इंजीनियरी) एवं सूक्ष्मजैविकी परिभाषा कोश",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AC%E0%A5%83%E0%A4%B9%E0%A4%A4%E0%A5%8D_%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_(%E0%A4%86%E0%A4%AF%E0%A5%81%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8,_%E0%A4%95%E0%A5%83%E0%A4%B7%E0%A4%BF,_%E0%A4%87%E0%A4%82%E0%A4%9C%E0%A5%80%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%B0%E0%A5%80)",
+      "source_type": "Secondary glossary mirror",
+      "claim_supported": "Verifies 'तुल्यरूप — analogous; तुल्यरूप — analogue' and chemical/microbiological definition of 'Analogs -- तुल्यरूप, अनुरूप' (paired with https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A5%82%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A5%8D%E0%A4%AE%E0%A4%9C%E0%A5%88%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%80_%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE_%E0%A4%95%E0%A5%8B%E0%A4%B6)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "विज्ञान गरिमा सिंधु, अंक 111 (Vigyan Garima Sindhu, Issue 111)",
+      "url": "https://cstt.education.gov.in/sites/default/files/vigyan-garima-sindhu111.pdf",
+      "source_type": "Official CSTT science journal",
+      "claim_supported": "Search preview attests 'समरूपी एंजाइम (Analogous enzyme)' (direct full-page verification pending; shabd.education.gov.in returned zero hits)",
+      "verification_status": "Verified (search preview only)"
+    },
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT), hosted by IIT Bhubaneswar",
+      "title": "Glossary of Basic Science, Vol. 2",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Glossary-of-Basic-Science_Vol-2.pdf",
+      "source_type": "Official CSTT glossary",
+      "claim_supported": "Verifies CSTT scientific pairing 'तुल्यरूप, अनुरूप' in the analogue/analogous cluster",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "International Union of Pure and Applied Chemistry (IUPAC)",
+      "title": "Glossary of Terms Used in Medicinal Chemistry (A to H)",
+      "url": "https://iupac.qmul.ac.uk/medchem/ah.html",
+      "source_type": "International scientific standard",
+      "claim_supported": "Verifies pharmacological definition of 'Analog' (related structure with potentially quite different chemical/biological properties) and 'Antimetabolite' (structural analog)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "National Council of Educational Research and Training (NCERT)",
+      "title": "Chemistry Part II, Class XII — Haloalkanes and Haloarenes (lech201.pdf)",
+      "url": "https://ncert.nic.in/textbook/pdf/lech201.pdf",
+      "source_type": "Official national curriculum textbook",
+      "claim_supported": "Verifies English organic-chemistry usage 'analogous compounds' in the Fittig reaction",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "तुल्यरूप के हिंदी अर्थ | tulyaroop meaning in hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-tulyaruup",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies adjectival POS ('विशेषण') and core glosses ('समरूप, सदृश, एक जैसा') of 'तुल्यरूप'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press (OED Factsheet)",
+      "title": "analogue, n. & adj. — meanings, etymology and more",
+      "url": "https://www.oed.com/dictionary/analogue_n",
+      "source_type": "Authoritative historical English dictionary",
+      "claim_supported": "Verifies 1837 earliest attestation of the organic-chemistry structural-analogy sense",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "HOMOLOGOUS definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/homologous",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies chemical 'homologous' definition (organic series differing by regular CH2 increments) for pairwise distinction against S4 'analogous'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect clean Unicode editions of CSTT Chemistry, Biochemistry, and Pharmacy glossaries plus Vigyan Garima Sindhu Issue 111 to confirm official CSTT standardization among 'तुल्यरूप', 'समरूपी', and 'अनुरूप'",
+    "NCERT Class XII Hindi Chemistry (lhch201.pdf) direct verification: confirm the exact printed Hindi rendering of 'analogous compounds' in the Fittig reaction (secondary NEET portals disagree between 'समरूप यौगिक' and erroneous 'सजातीय यौगिक')",
+    "Academic corpus frequency: compare adjectival 'तुल्यरूप' vs. 'सदृश' vs. 'समरूपी' in peer-reviewed Hindi chemistry, pharmacology, and biochemistry literature",
+    "Expert review by a medicinal chemist or biochemist working in Hindi scientific translation"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
