@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-042",
+  "sense_id": "HAT-042-S4",
+  "english_term": "outline",
+  "discipline": [
+    "Public Policy",
+    "Administration",
+    "Research Planning"
+  ],
+  "subdiscipline": [
+    "Government Schemes and Governance",
+    "Project Management",
+    "Negotiations and Agreements",
+    "Research Methodology"
+  ],
+  "definition_english": "A provisional schematic plan, guiding framework, or preliminary proposal setting out the core parameters of a project, policy, or agreement before detailed execution.",
+  "definition_hindi": "किसी योजना, नीति, परियोजना या समझौते के विस्तृत क्रियान्वयन से पूर्व उसके मूल मापदंडों और कार्यदिशा को निर्धारित करने वाला प्रारंभिक ढाँचा या कार्य-प्रस्ताव।",
+  "preferred_hindi_equivalent": "रूपरेखा",
+  "alternative_hindi_equivalents": [
+    "ख़ाका",
+    "प्रारूप",
+    "ढाँचा",
+    "प्रारंभिक योजना"
+  ],
+  "english_lexical_cluster": [
+    "framework",
+    "blueprint",
+    "draft",
+    "proposal",
+    "scheme",
+    "plan"
+  ],
+  "hindi_lexical_cluster": [
+    "रूपरेखा",
+    "ख़ाका",
+    "प्रारूप",
+    "ढाँचा",
+    "मसौदा",
+    "कार्ययोजना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "रूपरेखा",
+      "transliteration": "rūparekhā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High (primary official and academic Hindi equivalent for policy, scheme, and project outlines; note official polysemic overlap with 'framework')",
+      "usage_status": "Attested live in Gazette of India MoHUA S.O. 1859(E) ('योजना की रूपरेखा'), PIB NITI Aayog ('नीति की रूपरेखा तैयार करने', 'नीति ढांचे की रूपरेखा'), PIB Ministry of Education ('राष्ट्रीय पाठ्यक्रम की रूपरेखा'), IGNOU eGyanKosh Unit 2, Hindwi, Shabdkosh ('रूपरेखा योजना'), and Hindi Wiktionary administrative list; CSTT primary entry unconfirmed"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ख़ाका",
+      "transliteration": "ḵẖākā",
+      "relationship": "Operational / Blueprint alternative",
+      "semantic_accuracy": "High for actionable work plans and operational blueprints (especially in research planning and general administrative prose); less formal than 'रूपरेखा' in statutory notification headings",
+      "usage_status": "Attested live in IGNOU eGyanKosh Unit 2 ('आँकड़ा संग्रहण की प्रविधियों ... का एक खाका', 'सुचिंतित खाके की आवश्यकता'), Hindwi Dictionary ('हमें पहले अपनी कार्ययोजना का ख़ाका तैयार करना होगा।'), and Hindi Wiktionary administrative list ('outline — ख़ाका, रूपरेखा')"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "प्रारूप",
+      "transliteration": "prārūpa",
+      "relationship": "Contextual alternative (preliminary amendable draft / research design)",
+      "semantic_accuracy": "Moderate (overlaps loosely in early proposal stages, but formally denotes an amendable clause-level 'draft' or structured 'research design', which IGNOU explicitly contrasts with 'रूपरेखा' and 'ख़ाका')",
+      "usage_status": "Attested live in Hindwi ('किसी योजना, प्रस्ताव, विधेयक आदि का वह प्राथमिक रूप जिसमें आगे आवश्यक होने पर संशोधन आदि किया जा सके'), IGNOU Unit 2 ('अनुसंधान प्रारूप'), and Shabdkosh"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "ढाँचा",
+      "transliteration": "ḍhā̃cā",
+      "relationship": "Near-synonym / Complementary structural term",
+      "semantic_accuracy": "Moderate (primarily denotes an underlying institutional 'framework' or skeleton; co-occurs with 'रूपरेखा' in NITI Aayog's 'नीति ढांचे की रूपरेखा')",
+      "usage_status": "Attested live in PIB NITI Aayog PRID 2131290, Hindwi, and Shabdkosh"
+    },
+    {
+      "english_term": "outline",
+      "hindi_equivalent": "प्रारंभिक योजना",
+      "transliteration": "prārambhika yojanā",
+      "relationship": "Explanatory periphrastic alternative",
+      "semantic_accuracy": "Moderate-High for explicitly provisional project or operational plans when disambiguating S4 from S3 textual summaries",
+      "usage_status": "Descriptive academic paraphrase; aligns with IGNOU Unit 2's gloss of preparatory research planning ('पहले से तैयार की गयी योजना')"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "ख़ाका",
+      "difference": "'रूपरेखा' (Sanskritic Tatsama, feminine) is the standard formal term for official scheme headings, policy outlines, and research-execution outlines, whereas 'ख़ाका' (Persianate, masculine) connotes an operational work-plan blueprint (IGNOU Unit 2, Hindwi's 'कार्ययोजना का ख़ाका') and is avoided in Gazette headings."
+    },
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "प्रारूप",
+      "difference": "'रूपरेखा' sets out high-level strategic parameters and guiding objectives before drafting begins, whereas 'प्रारूप' (masculine) denotes an amendable preliminary draft ('मसौदा') of a bill/policy or a formal 'research design' ('अनुसंधान प्रारूप'), which IGNOU defines as containing a 'रूपरेखा' and providing a 'खाका'."
+    },
+    {
+      "term_a": "रूपरेखा",
+      "term_b": "ढाँचा",
+      "difference": "'ढाँचा' (masculine) denotes the underlying institutional or structural skeleton ('framework'), whereas 'रूपरेखा' denotes the schematic outline of that framework—demonstrated by NITI Aayog's attested combination 'नीति ढांचे की रूपरेखा' ('outline of a policy framework')."
+    },
+    {
+      "term_a": "रूपरेखा (HAT-042-S4)",
+      "term_b": "रूपरेखा (HAT-042-S3)",
+      "difference": "In S4, 'रूपरेखा' is actionable and prospective—specifying project costs, policy parameters, or negotiation terms before execution ('योजना की रूपरेखा')—whereas in S3 it is textual or curricular, listing the major sections or themes of a book, lecture, or study unit ('इकाई की रूपरेखा')."
+    },
+    {
+      "term_a": "रूपरेखा (HAT-042-S4)",
+      "term_b": "सारांश (HAT-042-S3 neighbour)",
+      "difference": "S4 'रूपरेखा' outlines prospective parameters for a scheme or negotiation not yet executed, whereas 'सारांश' distills the retrospective essence of an already completed text or event and fails for provisional plans."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Extension of the 1759 figurative draft sense of 'out- + line' into public administration, commerce, and project planning. Functions both as a countable noun ('broad outlines of the budget', 'an outline for reform', 'clear in outline') and as a productive attributive modifier in institutional compounds ('outline agreement', 'outline proposal', 'outline plan', 'outline project', 'outline design').",
+    "hindi": "'रूपरेखा' (rūparekhā, Sanskritic Tatsama compound 'रूप' + 'रेखा', feminine ākārānta noun) anchors official policy and project-planning Hindi, having expanded during the twentieth century beyond its concrete physical sense in Hindi Shabdsagar ('आकार । शकल'). Its key planning competitors are all masculine (पुल्लिंग): Persian-origin marked ā-ending 'ख़ाका' (< Persian 'ḵẖākah'; obl. sg./dir. pl. 'ख़ाके', obl. pl. 'ख़ाकों'), Sanskritic Tatsama 'प्रारूप' ('प्र- + रूप', a-ending masculine), and 'ढाँचा' (marked ā-ending masculine: obl. sg. 'ढाँचे', attested in NITI Aayog's 'नीति ढांचे की रूपरेखा')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live across Gazette of India, PIB, IGNOU eGyanKosh, Hindwi, Hindi Wiktionary, Shabdkosh, Cambridge, and Oxford Learner's",
+    "english": {
+      "lemma": "outline",
+      "part_of_speech": [
+        "noun",
+        "attributive modifier"
+      ],
+      "countability": "countable (uncountable in 'in outline')",
+      "ipa": "/ˈaʊt.laɪn/",
+      "plural_forms": [
+        "outlines"
+      ],
+      "syntactic_patterns": [
+        "outline of a scheme/policy/project/deal",
+        "broad/provisional/preliminary outline for/of NP",
+        "outline agreement / outline proposal / outline plan / outline project",
+        "agree on/approve/finalize the outline of NP"
+      ],
+      "register": "Formal administrative, policy, diplomatic, and research-management prose"
+    },
+    "hindi": {
+      "lemma": "रूपरेखा",
+      "part_of_speech": [
+        "noun"
+      ],
+      "noun_type": "भाववाचक एवं जातिवाचक संज्ञा (countable policy/project framework or schematic plan)",
+      "lexical_stratum": "Tatsama (Sanskritic compound: रूप + रेखा)",
+      "gender": "feminine",
+      "gender_note": "Strictly feminine (स्त्रीलिंग) via head noun 'रेखा'; verified live in PIB and Gazette concord ('रूपरेखा प्रस्तुत की गई है', 'रूपरेखा विकसित करेगी', 'योजना की रूपरेखा').",
+      "stem_class": "ākārānta strīliṅga (-ā ending feminine)",
+      "inflectional_paradigm": {
+        "direct_singular": "रूपरेखा",
+        "direct_plural": "रूपरेखाएँ",
+        "oblique_singular": "रूपरेखा",
+        "oblique_plural": "रूपरेखाओं"
+      },
+      "typical_postpositions": [
+        "की",
+        "को",
+        "पर",
+        "में",
+        "के अनुसार",
+        "के अंतर्गत"
+      ],
+      "typical_light_verbs": [
+        "तैयार करना",
+        "प्रस्तुत करना",
+        "विकसित करना",
+        "अंतिम रूप देना",
+        "जारी करना",
+        "स्वीकृति देना"
+      ],
+      "orthography_note": "Write closed compound 'रूपरेखा' with long ऊ ('रू', U+0930 + U+0942); standardize 'ख़ाका' with precomposed nukta in prose while noting plain 'खाका' in IGNOU Unit 2."
+    }
+  },
+  "conceptual_analysis": "HAT-042-S4 designates an actionable, forward-looking schematic plan—the stage at which ministries, negotiators, or research planners establish overarching scope, objectives, cost ceilings, and operational direction before writing binding statutory clauses or commencing fieldwork. Official Indian Hindi overwhelmingly standardizes on 'रूपरेखा' for this role, creating a documented terminological overlap where 'रूपरेखा' simultaneously translates English 'outline', 'framework' (e.g., 'राष्ट्रीय पाठ्यक्रम की रूपरेखा' for National Curriculum Framework), and 'policy design', whereas university methodology (IGNOU Unit 2) maintains finer divisions among 'प्रारूप' (research design), 'ख़ाका' (operational blueprint), and 'रूपरेखा' (execution outline).",
+  "existing_usage": [
+    {
+      "source": "Gazette of India — Ministry of Housing and Urban Affairs S.O. 1859(E) (April 2026)",
+      "observation": "Uses 'योजना की रूपरेखा' as the official statutory section heading introducing total project cost and scheme parameters.",
+      "url": "https://egazette.gov.in/WriteReadData/2026/271761.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "Gazette of India — Ministry of Defence / Murar Cantonment Board Notification (August 2024)",
+      "observation": "Attests the English attributive modifier form field '(for outline project):' in statutory application paperwork (Hindi counterpart truncated in opened preview).",
+      "url": "https://egazette.gov.in/WriteReadData/2024/256358.pdf",
+      "source_tier": "Official (Gazette of India)"
+    },
+    {
+      "source": "Press Information Bureau (PIB) — NITI Aayog (PRID 2131290, May 26, 2025)",
+      "observation": "Attests official policy-planning phrases 'मध्यम उद्यमों के लिए नीति की रूपरेखा तैयार करने' and 'नीति ढांचे की रूपरेखा प्रस्तुत की गई है', showing complementarity between 'ढाँचा' (framework) and 'रूपरेखा' (outline).",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131290",
+      "source_tier": "Official (PIB / NITI Aayog)"
+    },
+    {
+      "source": "Press Information Bureau (PIB) — Ministry of Education (PRID 1756904, September 21, 2021)",
+      "observation": "Attests 'राष्ट्रीय पाठ्यक्रम की रूपरेखा तैयार करने' and 'चार राष्ट्रीय पाठ्यक्रम की रूपरेखा विकसित करेगी', illustrating official Hindi's stretch of 'रूपरेखा' across both 'outline' and 'framework' (NCF).",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1756904",
+      "source_tier": "Official (PIB / Ministry of Education)"
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit 2 (अनुसंधान प्रारूप)",
+      "observation": "Separates 'अनुसंधान प्रारूप' (research design) from 'खाका' (operational blueprint: 'आँकड़ा संग्रहण की प्रविधियों ... का एक खाका प्रदान करते हैं', 'सुचिंतित खाके की आवश्यकता') and 'रूपरेखा' ('अनुसंधान प्रारूप में इसकी रूपरेखा सम्मिलित होती है कि अनुसंधानकर्ता क्या करेगा').",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89642/3/Unit-2.pdf",
+      "source_tier": "Academic (IGNOU)"
+    },
+    {
+      "source": "Hindwi Dictionary — ख़ाका, प्रारूप & ढाँचा",
+      "observation": "Attests 'ख़ाका' (Persian, masc.) for a preliminary work-plan blueprint ('हमें पहले अपनी कार्ययोजना का ख़ाका तैयार करना होगा।'; EN: 'outline, diagram, plan'), 'प्रारूप' for an amendable draft proposal ('मसौदा'), and 'ढाँचा' for a structural frame.",
+      "url": "https://www.hindwidictionary.com/meaning-of-khaakaa",
+      "source_tier": "Dictionary"
+    },
+    {
+      "source": "Hindi Wiktionary — Administrative Words (N–O)",
+      "observation": "Secondary administrative wordlist records 'outline — ख़ाका, रूपरेखा' without specifying a primary CSTT edition.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:N%E2%80%93O_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "source_tier": "Secondary Wordlist"
+    },
+    {
+      "source": "Shabdkosh Hindi-English Dictionary — रूपरेखा",
+      "observation": "Maps compound 'रूपरेखा योजना' to 'outline plan' alongside overlap with 'blueprint'.",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE-meaning-in-english",
+      "source_tier": "Dictionary (Aggregator)"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "आवासन और शहरी कार्य मंत्रालय अधिसूचना S.O. 1859(E) (योजना की रूपरेखा)",
+      "publisher": "Gazette of India (Ministry of Housing and Urban Affairs)",
+      "url": "https://egazette.gov.in/WriteReadData/2026/271761.pdf",
+      "note": "Verified live: attests statutory section heading 'योजना की रूपरेखा' introducing project cost and scheme parameters."
+    },
+    {
+      "title": "रक्षा मंत्रालय (मुरार छावनी बोर्ड) अधिसूचना (outline project)",
+      "publisher": "Gazette of India (Ministry of Defence)",
+      "url": "https://egazette.gov.in/WriteReadData/2024/256358.pdf",
+      "note": "Verified live: attests English attributive field '(for outline project):'."
+    },
+    {
+      "title": "नीति आयोग ने 'मध्यम उद्यमों के लिए नीति की रूपरेखा तैयार करने' पर रिपोर्ट जारी की (PRID 2131290)",
+      "publisher": "Press Information Bureau (PIB) / NITI Aayog",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2131290",
+      "note": "Verified live: attests 'नीति की रूपरेखा तैयार करने' and 'नीति ढांचे की रूपरेखा प्रस्तुत की गई है'."
+    },
+    {
+      "title": "राष्ट्रीय पाठ्यक्रम की रूपरेखा तैयार करने के लिए शिक्षा मंत्रालय ने एक राष्ट्रीय संचालन समिति बनाई (PRID 1756904)",
+      "publisher": "Press Information Bureau (PIB) / Ministry of Education",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1756904",
+      "note": "Verified live: attests 'राष्ट्रीय पाठ्यक्रम की रूपरेखा' and official overlap with English 'framework'."
+    },
+    {
+      "title": "इकाई 2: अनुसंधान प्रारूप (Research Design)",
+      "publisher": "IGNOU eGyanKosh",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89642/3/Unit-2.pdf",
+      "note": "Verified live: distinguishes 'अनुसंधान प्रारूप', 'खाका', and 'रूपरेखा' in research planning."
+    },
+    {
+      "title": "विधि शब्दावली (Legal Glossary)",
+      "publisher": "Legislative Department, Ministry of Law and Justice, Government of India",
+      "url": "https://www.legislative.gov.in/static/uploads/2026/05/4e2d457cbe2d6f67043cc1fb63799517.pdf",
+      "note": "Verified live: no standalone English headword 'outline' confirmed; appears only in English gloss 'outline of an intended instrument'."
+    },
+    {
+      "title": "ख़ाका, प्रारूप & ढाँचा के हिंदी अर्थ",
+      "publisher": "Hindwi (Rekhta Foundation)",
+      "url": "https://www.hindwidictionary.com/meaning-of-khaakaa",
+      "note": "Verified live alongside https://www.hindwi.org/hindi-dictionary/meaning-of-praaruup and https://www.hindwi.org/hindi-dictionary/meaning-of-dhaanchaa."
+    },
+    {
+      "title": "विक्षनरी:N–O से आरम्भ प्रशासनिक शब्द",
+      "publisher": "Hindi Wiktionary",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:N%E2%80%93O_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "note": "Verified live: secondary administrative list recording 'outline — ख़ाका, रूपरेखा'."
+    },
+    {
+      "title": "रूपरेखा — Meaning in English",
+      "publisher": "Shabdkosh",
+      "url": "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE/%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE-meaning-in-english",
+      "note": "Verified live: attests 'रूपरेखा योजना <-> outline plan'."
+    },
+    {
+      "title": "OUTLINE | Business English & Learner's Definitions",
+      "publisher": "Cambridge Dictionary & Oxford Learner's Dictionaries",
+      "url": "https://dictionary.cambridge.org/dictionary/english/outline",
+      "note": "Verified live alongside https://www.oxfordlearnersdictionaries.com/definition/american_english/outline_2: confirms 'outline agreement/deal/proposal', 'broad outlines', and 'outline design'."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: interactive query of shabd.education.gov.in and clean print inspection of CSTT's Glossary of Administrative Terms (English-Hindi) to confirm whether CSTT officially assigns 'रूपरेखा' and/or 'ख़ाका' to administrative 'outline' (S4).",
+    "Bilingual Gazette full-text alignment: inspect complete untruncated parallel pages of MoHUA S.O. 1859(E) (271761.pdf) and Defence Notification No. 129 (256358.pdf) to confirm the exact English parallel of '5. योजना की रूपरेखा' and the exact Hindi parallel of '(for outline project)'.",
+    "Editorial disambiguation guidelines: establish Rajbhasha translation rules separating 'रूपरेखा' (outline) from 'ढाँचा' / 'संरचना' (framework) and 'प्रारूप' (draft) when both English terms co-occur in the same policy document.",
+    "Expert review by a Rajbhasha translation officer and a public-administration / research-methodology specialist."
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
