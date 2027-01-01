@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S6",
+  "english_term": "analogous",
+  "discipline": [
+    "Linguistics",
+    "Historical Linguistics",
+    "Morphology",
+    "Semantics"
+  ],
+  "subdiscipline": [
+    "Diachronic Morphology",
+    "Analogical Leveling and Extension",
+    "Word Formation",
+    "Language Acquisition"
+  ],
+  "definition_english": "Of a word, inflectional form, or grammatical construction: formed or reshaped on the structural pattern of an existing paradigmatic model in a language rather than through regular historical sound change.",
+  "definition_hindi": "किसी शब्द, रूप-रचना या व्याकरणिक प्रयोग के संदर्भ में: नियमित ध्वनि-परिवर्तन के बजाय भाषा में पूर्व-प्रचलित किसी प्रतिमान या रूप-व्यवस्था के सादृश्य पर नवनिर्मित अथवा नियमित किया गया।",
+  "preferred_hindi_equivalent": "सादृश्यमूलक",
+  "alternative_hindi_equivalents": [
+    "सादृश्य पर आधारित",
+    "सादृश्यात्मक",
+    "सादृश्यवाचक",
+    "सदृश"
+  ],
+  "english_lexical_cluster": [
+    "analogical",
+    "analogical formation",
+    "paradigmatic",
+    "regularized",
+    "folk-etymological",
+    "sound-law-governed"
+  ],
+  "hindi_lexical_cluster": [
+    "सादृश्यमूलक",
+    "सादृश्य पर आधारित",
+    "सादृश्यात्मक",
+    "सादृश्यवाचक",
+    "सादृश्य",
+    "ध्वनि-नियम"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सादृश्यमूलक",
+      "transliteration": "sādr̥śyamūlaka",
+      "relationship": "Preferred (primary single-word academic adjective capturing 'rooted in analogy'; maps directly to English 'analogical' and S6 'analogous')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in IGNOU eGyanKosh Linguistics/Translation/Philosophy units ('सादृश्यमूलक वर्णन', 'सादृश्यमूलक शब्दों के अनुवाद', 'सादृश्यमूलक भाषा'), Hindwi Dictionary Beta ('सादृश्य मूलक: based on likeness, analogical'), Shabdkosh, and Hindi Wiktionary Technical Glossary mirror ('सादृश्यमूलक प्राक्कल्पना')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सादृश्य पर आधारित",
+      "transliteration": "sādr̥śya para ādhārita",
+      "relationship": "Primary periphrastic equivalent (dominant attested phrasing in Indian historical-linguistics courseware)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in IGNOU eGyanKosh Historical Linguistics Unit 7 on Pali genitive leveling ('सादृश्य (analogy) पर आधारित परिवर्तन')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सादृश्यात्मक",
+      "transliteration": "sādr̥śyātmaka",
+      "relationship": "Alternative academic adjective (common in logic and analytical prose)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in IGNOU eGyanKosh Logic Unit 5 ('सादृश्यात्मक तर्क', 'सादृश्यात्मक उपकरण')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सादृश्यवाचक",
+      "transliteration": "sādr̥śyavācaka",
+      "relationship": "Lexicographic alternative (expresses analogical indication/signification)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Verified live alongside 'सादृश्यवाची' in Hindi Wiktionary ('सादृश्यवाचक, सादृश्यवाची -- analogical') and Shabdkosh ('सादृश्यवाची')"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Broader general comparative fallback (lacks explicit derivation-by-analogy nuance)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "General comparative equivalent in Shabdkosh and Hindwi; weakens the diachronic 'formed by analogy' mechanism of S6"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "analogous (S6 linguistics)",
+      "term_b": "analogical (linguistics)",
+      "difference": "In historical and descriptive linguistics, English scholarship generally prefers 'analogical' ('analogical leveling', 'analogical extension') for processes operating by means of analogy, while 'analogous' also occurs for newly formed or reshaped linguistic items ('analogous plural', 'analogous neologisms'). Hindi scholarship routes both adjectival functions through 'सादृश्यमूलक' / 'सादृश्य पर आधारित'."
+    },
+    {
+      "term_a": "सादृश्यमूलक",
+      "term_b": "सादृश्य पर आधारित",
+      "difference": "'सादृश्यमूलक' ('rooted in analogy') provides a compact single-word tatsama adjective ideal for attributive noun phrases ('सादृश्यमूलक रूप', 'सादृश्यमूलक बहुवचन'), whereas 'सादृश्य पर आधारित' is the transparent periphrastic phrase attested directly in IGNOU historical-linguistics expositions of Pali morphological leveling."
+    },
+    {
+      "term_a": "सादृश्यमूलक",
+      "term_b": "सादृश्यात्मक",
+      "difference": "'सादृश्यमूलक' ('based on/originating from analogy') naturally encodes causal formation by analogy in historical linguistics and semantics, whereas 'सादृश्यात्मक' ('having the nature of analogy') predominates in formal logic and epistemology ('सादृश्यात्मक तर्क', IGNOU Logic Unit 5)."
+    },
+    {
+      "term_a": "सादृश्यमूलक (adjective)",
+      "term_b": "सादृश्य (masculine abstract noun)",
+      "difference": "'सादृश्य' is a masculine abstract noun naming the linguistic mechanism ('analogy', verified in IGNOU Unit 7 & Unit 14 and Hindwi Beta), whereas 'सादृश्यमूलक' is the invariable adjective modifying a linguistic form ('analogous/analogical'); placing bare 'सादृश्य' directly as an adjective before a noun produces a part-of-speech mismatch."
+    },
+    {
+      "term_a": "सादृश्यमूलक (S6 linguistics)",
+      "term_b": "समवृत्ति (S2 evolutionary biology)",
+      "difference": "'सादृश्यमूलक' denotes linguistic regularization or formation on an existing grammatical paradigm (S6), whereas 'समवृत्ति' is strictly restricted to convergent anatomical organs in evolutionary biology (S2)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Linguistic specialization of 'analogous' (< Latin 'analogus' < Greek 'análogos', 'proportionate'), tied closely to the technical noun 'analogy' in 19th-century Neogrammarian historical linguistics (contrasted with exceptionless sound laws, German 'Lautgesetz und Analogie', and lexical borrowing). Although technical linguistics more frequently employs 'analogical' (~0.9 occurrences/million vs. ~10/million for 'analogous' overall per OED), 'analogous' is attested attributively and predicatively for linguistic forms created or reshaped by paradigmatic imitation (e.g., 'analogous neologisms', 'analogous plural').",
+    "hindi": "'सादृश्यमूलक' (sādr̥śyamūlaka) is an invariable Sanskrit tatsama adjective (अविकारी विशेषण) compounded from the masculine abstract noun 'सादृश्य' (vr̥ddhi derivative of 'सदृश', 'analogy/likeness', verified in Hindi Shabdsagar & Hindwi) + '-मूलक' ('rooted in, originating from, based on', from 'मूल' root + '-क'). It never inflects for gender, number, or case across masculine nouns ('सादृश्यमूलक बहुवचन', 'सादृश्यमूलक रूप') or feminine nouns ('सादृश्यमूलक रूप-रचना', 'सादृश्यमूलक भाषा'), and forms the feminine abstract noun 'सादृश्यमूलकता' (Hindwi Beta). In Indian university linguistics prose (IGNOU Unit 7 & Unit 14), the mechanism is also frequently expressed analytically via the masculine noun 'सादृश्य' with postpositions 'पर आधारित' or 'के कारण'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified live via IGNOU eGyanKosh (Units 7, 14, 2, 1, 6, 5), Hindwi Dictionary Beta, Shabdkosh, Hindi Wiktionary, Collins English Dictionary, and Encyclopaedia Britannica",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "usually non-gradable in binary morphological classification (analogous/analogical formation vs. regular sound-law inheritance)",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "syntactic_patterns": [
+        "analogous + plural/inflection/form/neologism (attributive)",
+        "NP + be + analogous (predicative)"
+      ],
+      "typical_collocations": [
+        "analogous plural",
+        "analogous inflection",
+        "analogous form",
+        "analogous neologism",
+        "analogous construction"
+      ],
+      "register": "Specialized academic register in historical linguistics, morphology, and diachronic semantics (note: English linguistics often prefers cognate 'analogical')"
+    },
+    "hindi": {
+      "lemma": "सादृश्यमूलक",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: सादृश्य + मूलक)",
+      "declension": "अविकारी (invariable; does not inflect for gender, number, or case)",
+      "gender_and_number_agreement": "Carried entirely by the modified head noun ('सादृश्यमूलक बहुवचन' m., 'सादृश्यमूलक रूप-रचना' f., 'सादृश्यमूलक विभक्ति-रूप' m.) and matrix verb",
+      "postpositions": [
+        "के रूप में (सादृश्यमूलक विभक्ति-रूप के रूप में)",
+        "पर आधारित (periphrastic co-construction: सादृश्य पर आधारित परिवर्तन)"
+      ],
+      "derived_abstract_nouns": [
+        "सादृश्यमूलकता (स्त्रीलिंग, verified in Hindwi Beta)"
+      ],
+      "orthography_warnings": [
+        "Do not use bare masculine abstract noun 'सादृश्य' directly as an attributive adjective before a noun",
+        "Do not confuse 'सादृश्यमूलक' with non-standard orthographic blend 'सदृश्य' or biological 'समवृत्ति'"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-039-S6 isolates the historical and descriptive linguistics sense in which a word, inflection, or syntactic construction is created or leveled by imitating an existing paradigmatic model rather than through regular phonological sound change or borrowing. Because English linguistics more frequently deploys 'analogical' while Hindi historical-linguistics pedagogy (IGNOU) pairs nominal 'सादृश्य' ('सादृश्य पर आधारित परिवर्तन') with adjectival 'सादृश्यमूलक', this sense remains under standardisation in Hindi academic lexicography. For WSD and translation QA, S6 must be separated from S2 biology ('समवृत्ति'), S3 service law ('सदृश पद'), S4 chemistry ('तुल्यरूप'), and S5 color theory ('समीपवर्ती'), while guarding against POS errors that drop '-मूलक' and use bare noun 'सादृश्य' adjectivally.",
+  "existing_usage": [
+    {
+      "term": "सादृश्य (analogy) पर आधारित परिवर्तन",
+      "publication": "इकाई 7: पालि, प्राकृत और अपभ्रंश (Unit-7.pdf)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Historical Linguistics / Middle Indo-Aryan Grammar",
+      "context": "Explicitly illustrates analogical morphological leveling in Pali genitive endings ('देवस्स, अग्गिस्स, गुरुस्स, भिक्खुस्स'): 'एक जैसे रूप के प्रयोग की इस विशेषता को सादृश्य (analogy) पर आधारित परिवर्तन कह सकते हैं। पालि में सादृश्य के कारण संबंध कारक रूप सरल हो गये।'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/28319/1/Unit-7.pdf"
+    },
+    {
+      "term": "सादृश्य के कारण (अर्थपरिवर्तन)",
+      "publication": "इकाई 14: अर्थपरिवर्तन के कारण (Unit-14.pdf, Sec. 14.2)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Diachronic Semantics / Linguistics",
+      "context": "Attests semantic shift through analogy: 'सादृश्य के कारण शब्दों के अर्थों में अन्तर हो जाता है । जैसे- अनुक्रोश (दया) का \"आक्रोश\"...'",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/97577/1/Unit-14.pdf"
+    },
+    {
+      "term": "सादृश्यमूलक वर्णन / सादृश्यमूलक शब्दों",
+      "publication": "इकाई 2: भाषा-विज्ञान के सामान्य अंग : स्वनिम (Unit-2.pdf) & इकाई 1: साहित्य का अनुवाद : एक परिचय (Unit-1.pdf)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Linguistics / Translation Studies",
+      "context": "Attests adjectival 'सादृश्यमूलक' directly in Hindi linguistics and translation coursework ('लाक्षणिक प्रयोग, सादृश्यमूलक वर्णन'; 'सादृश्यमूलक शब्दों के अनुवाद')",
+      "usage_type": "University courseware",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/113365/1/Unit-2.pdf"
+    },
+    {
+      "term": "सादृश्यमूलक भाषा",
+      "publication": "इकाई 6: धार्मिक भाषा (Unit-6.pdf, Sec. 6.3.3)",
+      "author": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "discipline": "Philosophy of Language / Semantics",
+      "context": "Section heading '6.3.3 सादृश्यमूलक भाषा' discussing Thomas Aquinas's distinction among univocal ('एकार्थक'), equivocal ('अनेकार्थक'), and analogical language",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124054/1/Unit-6.pdf"
+    },
+    {
+      "term": "सादृश्यमूलक / सादृश्यवाचक / सादृश्यवाची",
+      "publication": "Hindwi Dictionary Beta, Shabdkosh, and Hindi Wiktionary Technical Glossaries",
+      "author": "Rekhta Foundation / Shabdkosh / Hindi Wiktionary",
+      "discipline": "Lexicography",
+      "context": "Maps 'सादृश्य मूलक' to 'based on likeness, analogical' (with fem. noun 'सादृश्य मूलकता') and 'analogical hypothesis' to 'सादृश्यमूलक प्राक्कल्पना'",
+      "usage_type": "Dictionaries and secondary glossary mirrors",
+      "url": "https://www.hindwidictionary.com/meaning-of-saadrishya-muulak"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 7: पालि, प्राकृत और अपभ्रंश (Unit-7.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/28319/1/Unit-7.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies historical-linguistics usage 'सादृश्य (analogy) पर आधारित परिवर्तन' for Pali genitive inflectional leveling",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 14: अर्थपरिवर्तन के कारण (Unit-14.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/97577/1/Unit-14.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies diachronic semantic change via analogy ('सादृश्य के कारण शब्दों के अर्थों में अन्तर')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 2: भाषा-विज्ञान के सामान्य अंग (Unit-2.pdf) & इकाई 1: साहित्य का अनुवाद (Unit-1.pdf)",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/113365/1/Unit-2.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies adjectival 'सादृश्यमूलक' in Hindi linguistics and translation pedagogy (paired with https://egyankosh.ac.in/bitstream/123456789/40743/1/Unit-1.pdf)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 6: धार्मिक भाषा (Unit-6.pdf) & इकाई 5: सादृश्यात्मक तर्क (Unit-5.pdf)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124054/1/Unit-6.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies 'सादृश्यमूलक भाषा' (Thomas Aquinas, Sec. 6.3.3) and 'सादृश्यात्मक तर्क' (paired with https://egyankosh.ac.in/bitstream/123456789/120807/1/Unit-5.pdf)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "सादृश्य मूलक & सादृश्य के अर्थ",
+      "url": "https://www.hindwidictionary.com/meaning-of-saadrishya-muulak",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies 'सादृश्य मूलक' ('based on likeness, analogical'), feminine noun 'सादृश्य मूलकता', and masculine noun 'सादृश्य' (https://www.hindwidictionary.com/meaning-of-saadrishya)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh & Hindi Wiktionary",
+      "title": "analogical (Word of the Day) & विक्षनरी:पारिभाषिक शब्दावली A",
+      "url": "https://www.shabdkosh.com/word-of-the-day/hindi-english/2011/06/03",
+      "source_type": "Bilingual online dictionary & glossary mirror",
+      "claim_supported": "Verifies 'analogical -> सादृश्यमूलक, सादृश्यवाची' and 'analogical hypothesis -> सादृश्यमूलक प्राक्कल्पना' (paired with https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80_A)",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "ANALOGY definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/analogy",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies the linguistic sense of analogy (imitation of existing models/regular patterns in word and inflection formation, e.g., 'sheeps', 'foots', 'hands', 'shoes')",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Encyclopaedia Britannica",
+      "title": "Historical, Diachronic Linguistics & Lautgesetz und Analogie",
+      "url": "https://www.britannica.com/science/linguistics/Historical-diachronic-linguistics",
+      "source_type": "Authoritative encyclopedia",
+      "claim_supported": "Verifies the foundational diachronic contrast between regular sound laws and grammatical analogy (paired with https://www.britannica.com/topic/Lautgesetz-und-Analogie)",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect CSTT's Linguistics Definitional Glossary (भाषाविज्ञान परिभाषा कोश) to check whether CSTT lists separate Hindi equivalents for linguistic 'analogous' versus 'analogical'",
+    "Academic corpus frequency: measure how Hindi-medium historical-linguistics monographs distribute single-word 'सादृश्यमूलक' vs. 'सादृश्यात्मक' vs. periphrastic 'सादृश्य पर आधारित' for analogical formations",
+    "Expert review by a historical linguist writing in Hindi on whether S6 'analogous' and 'analogical' should share 'सादृश्यमूलक' or be lexically differentiated"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
