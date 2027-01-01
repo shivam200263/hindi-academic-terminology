@@ -1,0 +1,399 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-040",
+  "sense_id": "HAT-040-S3",
+  "english_term": "ancillary",
+  "discipline": [
+    "Economics",
+    "Industrial Policy",
+    "Commerce"
+  ],
+  "subdiscipline": [
+    "Small-Scale Industry",
+    "Supply-Chain Economics",
+    "Revenue Streams"
+  ],
+  "definition_english": "Identifying smaller feeder enterprises, units, product lines, or secondary fee and revenue streams that supply inputs, components, or add-on value linked to a core industry or commercial offering.",
+  "definition_hindi": "किसी प्रमुख उद्योग या मुख्य व्यवसाय से जुड़कर पुर्ज़े, आगत, अतिरिक्त मूल्य या गौण आय प्रदान करने वाले लघु उद्यमों, इकाइयों, उत्पाद-शृंखलाओं या द्वितीयक शुल्क एवं राजस्व-स्रोतों का द्योतक।",
+  "preferred_hindi_equivalent": "सहायक",
+  "alternative_hindi_equivalents": [
+    "आनुषंगिक",
+    "अनुषंगी"
+  ],
+  "english_lexical_cluster": [
+    "auxiliary",
+    "subsidiary",
+    "supplementary",
+    "secondary",
+    "accessory",
+    "feeder"
+  ],
+  "hindi_lexical_cluster": [
+    "आनुषंगिक",
+    "अनुषंगी",
+    "गौण",
+    "अधीनस्थ",
+    "संबद्ध",
+    "अनुपूरक"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "सहायक",
+      "transliteration": "sahāyaka",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High for S3 feeder industries and units in Indian economics; overlaps corporate subsidiary (सहायक कंपनी) and assistant (n.) unless head noun clarifies",
+      "usage_status": "Attested in CSTT Comprehensive Glossary: Vol. XVII Agriculture Science (सहायक उद्योग), IGNOU eGyanKosh Units 1, 3, 6, 12, 17, and 18, and Shabdkosh compounds"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "आनुषंगिक",
+      "transliteration": "ānuṣaṅgika",
+      "relationship": "Alternative (academic/disambiguating)",
+      "semantic_accuracy": "High when explicitly distinguishing ancillary units from corporate subsidiaries (सहायक कंपनी); Shabdsagar tilts it slightly toward incidental/by-product",
+      "usage_status": "Attested as minority academic variant in IGNOU Block-5.pdf (आनुषंगिक उद्योगों) and secondary Wiktionary commerce glossary mirror (आनुषंगिक उद्योग)"
+    },
+    {
+      "english_term": "ancillary",
+      "hindi_equivalent": "अनुषंगी",
+      "transliteration": "anuṣaṅgī",
+      "relationship": "Alternative (administrative/institutional)",
+      "semantic_accuracy": "High for attached supplier units without colliding with corporate subsidiary or assistant",
+      "usage_status": "Attested in secondary Wiktionary administrative glossary mirror (अनुषंगी उद्योग), Hindwi (ancillary), and Shabdkosh"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "ancillary",
+      "term_b": "subsidiary",
+      "difference": "In corporate and commercial usage, subsidiary signals equity ownership or managerial control (सहायक कंपनी, eGazette 2026), whereas ancillary signals functional, component, or supply-chain support linked to a core industry; Hindi सहायक conflates both unless context or आनुषंगिक / अनुषंगी disambiguates."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "auxiliary",
+      "difference": "Near-synonyms in economics (CSTT Agri. Vol. XVII records auxiliary capital -> सहायक पूंजी). Auxiliary stresses reserve or added backup aid, whereas ancillary stresses structural linkage to a parent industry or core commercial offering."
+    },
+    {
+      "term_a": "ancillary",
+      "term_b": "incidental",
+      "difference": "Incidental (प्रासंगिक) denotes casual or unintended side occurrences or gains arising along the way, whereas ancillary denotes intentional feeder units, component lines, or planned secondary fee and revenue streams."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "आनुषंगिक",
+      "difference": "सहायक dominates Indian industrial economics courseware (IGNOU Units 1, 3, 6, 12, 17, 18) and CSTT Agriculture Vol. XVII, whereas आनुषंगिक is a minority academic variant (IGNOU Block-5) useful when avoiding ambiguity with सहायक कंपनी (subsidiary)."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "अनुषंगी",
+      "difference": "सहायक maximizes clarity in Indian SME and economics prose but collides with assistant (masc. noun) and subsidiary company; अनुषंगी avoids both collisions and appears in secondary administrative mirrors (अनुषंगी उद्योग)."
+    },
+    {
+      "term_a": "सहायक",
+      "term_b": "गौण",
+      "difference": "गौण denotes minor or secondary rank and may suit low-share secondary income, but lacks the positive input-supplying and value-adding nuance central to ancillary industries."
+    },
+    {
+      "term_a": "आनुषंगिक",
+      "term_b": "आनुवंशिक",
+      "difference": "Orthographic paronym trap: आनुषंगिक means ancillary/concomitant (from अनुषंग), whereas आनुवंशिक means genetic/hereditary (from अनुवंश)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "First attested in 1663 (OED: Edward Waterhouse; Merriam-Webster: 1663; Etymonline: 1660s; Dictionary.com: 1660–70), ancillary adapts Latin ancillāris ('relating to a female slave or handmaid') with -ary, derived from ancilla (diminutive of ancula, feminine of anculus, 'servant, one who bustles about') < PIE *ambhi- ('around') + *kwol-o- from *kwel- ('revolve, move round; sojourn'), cognate with Greek amphípolos and Sanskrit cakraṃ (चक्रम्) and carati (चरति). Bleached from domestic servitude, it occurs at ~2 instances per million words per OED, extending productively in modern economics and commerce to feeder units (ancillary industry/firm) and add-on monetization (ancillary revenue/fees/products). Geographic stress split: UK/RP and Indian English stress the second syllable (/ænˈsɪləri/), while US English typically stresses the first (/ˈæn.səˌlɛr.i/).",
+    "hindi": "S3 employs invariable Sanskritic tatsama adjectives (अविकारी विशेषण). Hindi Shabdsagar (via Hindi Wiktionary) labels आनुषंगिक 'वि॰ [सं॰]'—a Sanskrit vṛddhi -ika derivative of masculine noun अनुषंग (सं॰ अनुषङ्ग)—and emphasizes incidental or accompanying outcomes ('बड़े काम के घलुए में हो जानेवाला'); अनुषंगी ('वि॰ [सं॰ अनुषङ्गिन्]') is glossed briefly as 'संबंधी' (cross-referencing apparent typo 'अनुषगिक'). The inspected dictionary entries supply no Sanskrit root breakdowns for सहायक or गौण. Register runs neutral official/economics textbook (सहायक), formal institutional/administrative (अनुषंगी), and high formal/disambiguating (आनुषंगिक). Indexed CSTT PDFs suffer severe OCR/legacy-font corruption (e.g., सहायक उ योग for सहायक उद्योग in Agriculture Vol. XVII and garbled columns in Fundamental Glossary of Economics), and Shabdkosh leaks archaic servant nouns (दासी, बांदी, लौंड़ी)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified from Deep Research report, IGNOU eGyanKosh PDFs, CSTT excerpts, and Hindi/English dictionaries",
+    "english": {
+      "part_of_speech": "adjective",
+      "adjective_type": "classifying (normally non-gradable in economics and commerce)",
+      "syntactic_positions": [
+        "attributive (e.g., ancillary industry, ancillary unit, ancillary revenue, ancillary fees, ancillary products)",
+        "predicative with 'to' (e.g., ancillary to a core manufacturing sector)"
+      ],
+      "pronunciation_ipa": {
+        "uk_in": "/ænˈsɪləri/",
+        "us": "/ˈæn.səˌlɛr.i/"
+      },
+      "common_collocations": [
+        "ancillary industry",
+        "ancillary unit",
+        "ancillary firm",
+        "ancillary revenue",
+        "ancillary fees",
+        "ancillary products"
+      ]
+    },
+    "hindi": {
+      "part_of_speech": "adjective (विशेषण — अविकारी)",
+      "gender": "invariable (agreement carried by head noun; attested with masc. sg. उद्योग, masc. obl. pl. उद्योगों, fem. sg. इकाई, fem. pl. इकाइयाँ)",
+      "number": "invariable (does not inflect for plural)",
+      "case": "invariable (does not inflect for oblique case)",
+      "common_postpositions": [
+        "की",
+        "का",
+        "के",
+        "को",
+        "से",
+        "पर",
+        "के लिए"
+      ],
+      "homograph_and_nominal_traps": {
+        "सहायक_कंपनी": "fixed corporate expression for 'subsidiary company' (ownership control, not S3 ancillary)",
+        "सहायक_noun": "masculine noun meaning 'assistant' (e.g., सहायक प्रबंधक)",
+        "अनुषंग": "masculine noun (पुल्लिंग)",
+        "आनुषंगिकता": "feminine noun (स्त्रीलिंग)"
+      }
+    }
+  },
+  "conceptual_analysis": "In industry, economics, and commerce (S3), ancillary designates functional interdependence without implying ownership control: smaller feeder enterprises supply components or inputs to a core industry, or add-on fees and product lines generate secondary revenue alongside a core commercial offering. Indian industrial-policy courseware (IGNOU eGyanKosh Unit-18) illustrates this concretely through plant-and-machinery capital limits for सहायक उद्योग (ancillary industry)—₹10 lakh in 1966 (vs. ₹7.5 lakh for small industry), ₹15 lakh in 1975, ₹25 lakh in 1980, ₹45 lakh in 1985, ₹75 lakh in 1990 (redefined around units selling over 50% of output to one or more units), and a later revision raising ₹75 lakh to ₹3 crore (revision year unstated in excerpt). Keeping S3 separate from administrative support (S1), statutory powers (S2), regulated network-balancing services (S4), mechanical/medical devices (S5), and bare substantive ancillaries (S6) prevents cross-domain distortion. In corporate texts mentioning both subsidiary (सहायक कंपनी) and ancillary in the same clause, switching ancillary to आनुषंगिक or अनुषंगी preserves precision.",
+  "existing_usage": [
+    {
+      "source": "CSTT Comprehensive Glossary: Vol. XVII Agriculture Science A-Z (1978; 2nd rev. ed. 2018)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "attestation": "ancillary -> सहायक; ancillary industries -> सहायक उ योग (OCR dropped conjunct for उद्योग); auxiliary capital -> सहायक पूंजी",
+      "note": "Indexed PDF snippet from Deep Research report (opened excerpt showed letter B, p. 52)."
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit-18: लघु उद्योग क्षेत्र",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22268/1/Unit-18.pdf",
+      "attestation": "Explicitly introduces सहायक उद्योग (ancillary industry) and traces Indian capital limits (₹10 lakh in 1966 to ₹75 lakh in 1990, later ₹3 crore)",
+      "note": "Indexed excerpt recorded in Deep Research report; revision year for ₹3 crore cap unstated in excerpt."
+    },
+    {
+      "source": "IGNOU eGyanKosh — Unit-3: सुविधाओं के स्थान (plus Units 1, 6 p. 161, 12, and 17)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/114920/1/Unit-3.pdf",
+      "attestation": "सहायक उद्योग और सेवाएं (recurring सहायक उद्योग across six IGNOU economics/industry units)",
+      "note": "Indexed excerpt recorded in Deep Research report."
+    },
+    {
+      "source": "IGNOU eGyanKosh — Block-5: भारत में सुशासन की पहल",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/68136/1/Block-5.pdf",
+      "attestation": "आनुषंगिक उद्योगों (Ancillary Industries)",
+      "note": "Minority academic variant recorded in Deep Research report (masculine oblique plural)."
+    },
+    {
+      "source": "eGazette of India (Ministry of Heavy Industries, 2026) — Collision reference",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279057.pdf",
+      "attestation": "सहायक कंपनी (subsidiary company) and सहायक दस्तावेज़ों (supporting documents)",
+      "note": "Hindi-only fragment recorded in Deep Research report illustrating corporate subsidiary collision with सहायक."
+    },
+    {
+      "source": "Shabdkosh (English-Hindi)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "attestation": "Compound list uses सहायक for industries, services, benefits, and works",
+      "note": "Opened in Deep Research report; also contains archaic servant-noun leakage (दासी, बांदी, लौंड़ी) and two off-target synonym example sentences."
+    },
+    {
+      "source": "Hindi Wiktionary secondary glossary mirrors (Administrative & Commerce)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE_%E0%A4%95%E0%A5%8B%E0%A4%B6",
+      "attestation": "Commerce mirror: Ancillary industry — आनुषंगिक उद्योग; Admin mirror: ancillary industrie — अनुषंगी उद्योग",
+      "note": "Secondary community mirrors, not primary official CSTT publications."
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "title": "Comprehensive Glossary: Vol. XVII Agriculture Science A-Z",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": "2018",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "note": "2nd rev. ed. (1st ed. 1978); indexed excerpt in Deep Research report (ancillary industries -> सहायक उ योग)."
+    },
+    {
+      "title": "Fundamental Glossary of Economics (English-Hindi-Punjabi)",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-glossary-economics-english-hindi-punjabi.pdf",
+      "note": "Indexed excerpt in Deep Research report; bare 'ancillary' beside garbled legacy-font glyphs."
+    },
+    {
+      "title": "Fundamental Administrative Terminology (English-Kannada)",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-kannada.pdf",
+      "note": "Indexed excerpt in Deep Research report; English 'ancillary industry' only, no Hindi column."
+    },
+    {
+      "title": "Fundamental Administrative Terminology (English-Bangla)",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf",
+      "note": "Indexed excerpt in Deep Research report; English 'ancillary industry' only, no Hindi column."
+    },
+    {
+      "title": "Commerce Glossary",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://www.cstt.education.gov.in/sites/default/files/commerce-glossary.pdf",
+      "note": "Indexed excerpt returned no ancillary hit (auxiliary/subsidiary compounds only)."
+    },
+    {
+      "title": "Vigyan Garima Sindhu No. 111",
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "year": null,
+      "url": "https://cstt.education.gov.in/sites/default/files/vigyan-garima-sindhu111.pdf",
+      "note": "Indexed excerpt in Deep Research report (Subsidiary cell -> सहायक कोशिका)."
+    },
+    {
+      "title": "इकाई 18 लघु उद्योग क्षेत्र (Unit-18.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/22268/1/Unit-18.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग / ancillary industry and historical capital limits)."
+    },
+    {
+      "title": "इकाई 3 सुविधाओं के स्थान (Unit-3.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/114920/1/Unit-3.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग और सेवाएं)."
+    },
+    {
+      "title": "इकाई 1 उद्यमिताः एक परिचय (Unit-1.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/88722/1/Unit-1.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग)."
+    },
+    {
+      "title": "इकाई 6 औद्योगिक क्षेत्र का महत्व (Unit-6.pdf, p. 161)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/116106/1/Unit-6.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग)."
+    },
+    {
+      "title": "इकाई 12 विकास के प्रतिमान: भारतीय अनुभव (Unit-12.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/73350/1/Unit-12.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग)."
+    },
+    {
+      "title": "इकाई 17 औद्योगीकरण का स्वरूप (Unit-17.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/103705/1/Unit-17.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक उद्योग)."
+    },
+    {
+      "title": "भारत में सुशासन की पहल (Block-5.pdf)",
+      "institution": "IGNOU eGyanKosh",
+      "year": null,
+      "url": "https://egyankosh.ac.in/bitstream/123456789/68136/1/Block-5.pdf",
+      "note": "Indexed excerpt in Deep Research report (आनुषंगिक उद्योगों / Ancillary Industries)."
+    },
+    {
+      "title": "Gazette Notification (Ministry of Heavy Industries, 2026)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/279057.pdf",
+      "note": "Indexed excerpt in Deep Research report (सहायक कंपनी = subsidiary company)."
+    },
+    {
+      "title": "Gazette Notification (2026/278118.pdf)",
+      "institution": "eGazette of India",
+      "year": "2026",
+      "url": "https://egazette.gov.in/WriteReadData/2026/278118.pdf",
+      "note": "Cited in Deep Research report for S3 commercial/industry sense."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Shabdkosh",
+      "year": null,
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/ancillary/ancillary-meaning-in-hindi",
+      "note": "Opened in Deep Research report; defects documented."
+    },
+    {
+      "title": "ancillary meaning in Hindi",
+      "institution": "Hindwi Dictionary",
+      "year": null,
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-ancillary",
+      "note": "Opened in Deep Research report; omits आनुषंगिक under ancillary (beta-disclaimer discrepancy noted vs. earlier S1 check)."
+    },
+    {
+      "title": "विक्षनरी: वाणिज्य परिभाषा कोश",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B5%E0%A4%BE%E0%A4%A3%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE_%E0%A4%95%E0%A5%8B%E0%A4%B6",
+      "note": "Secondary community mirror (Ancillary industry — आनुषंगिक उद्योग)."
+    },
+    {
+      "title": "विक्षनरी: A से आरम्भ प्रशासनिक शब्द",
+      "institution": "Hindi Wiktionary",
+      "year": null,
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:A_%E0%A4%B8%E0%A5%87_%E0%A4%86%E0%A4%B0%E0%A4%AE%E0%A5%8D%E0%A4%AD_%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A4%A8%E0%A4%BF%E0%A4%95_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6",
+      "note": "Secondary community mirror (ancillary industrie — अनुषंगी उद्योग)."
+    },
+    {
+      "title": "Hindi Shabdsagar mirror: आनुषंगिक",
+      "institution": "Hindi Wiktionary",
+      "year": "2017",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%A8%E0%A5%81%E0%A4%B7%E0%A4%82%E0%A4%97%E0%A4%BF%E0%A4%95",
+      "note": "Opened in Deep Research report (updated 21 May 2017)."
+    },
+    {
+      "title": "ANCILLARY Definition & Meaning",
+      "institution": "Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/ancillary",
+      "note": "First known use 1663; recorded in Deep Research report and prior S1 check."
+    },
+    {
+      "title": "Ancillary - Etymology, Origin & Meaning",
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "year": null,
+      "url": "https://www.etymonline.com/word/ancillary",
+      "note": "Latin ancilla < anculus < PIE *ambhi- + *kwel-."
+    },
+    {
+      "title": "ancillary, adj. & n.",
+      "institution": "Oxford English Dictionary (OED)",
+      "year": null,
+      "url": "https://www.oed.com/dictionary/ancillary_adj",
+      "note": "Metadata only (paywalled); notes 1663 Edward Waterhouse and ~2/million words."
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Interactively query CSTT shabd.education.gov.in to verify whether CSTT standardizes सहायक उद्योग, अनुषंगी उद्योग, or आनुषंगिक उद्योग",
+    "Visually inspect clean print/PDF letter-A pages of CSTT Fundamental Glossary of Economics (legacy-font garbled), Commerce Glossary (no hit in excerpt), and Agriculture Science Vol. XVII (OCR dropped conjunct)",
+    "Inspect printed p. 19 of CSTT Glossary of Administrative Terms (2016) to verify or refute the earlier chat claim ('ancillary industry -> अनुषंगी उद्योग'); absent from visible notebook scans (pp. 39 and 107 only)",
+    "Run a quantitative corpus frequency audit comparing सहायक उद्योग vs. आनुषंगिक उद्योग vs. अनुषंगी उद्योग and सहायक राजस्व vs. आनुषंगिक राजस्व across Indian policy, banking, and academic Hindi texts",
+    "Confirm the exact revision year for raising India's ancillary-industry capital limit from ₹75 lakh to ₹3 crore cited without year in IGNOU Unit-18 excerpt",
+    "Expert review by an economics/commerce terminology specialist and a Hindi linguist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
