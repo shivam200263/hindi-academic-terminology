@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-024",
+  "sense_id": "HAT-024-S1",
+  "english_term": "zonal",
+  "discipline": [
+    "Public Administration",
+    "Governance",
+    "Spatial Planning"
+  ],
+  "subdiscipline": [
+    "Institutional Hierarchy and Field Administration",
+    "Official Language (Rajbhasha) Drafting",
+    "Statutory Environmental Zoning",
+    "Railway and Inter-State Council Administration"
+  ],
+  "definition_english": "Pertaining to, exercised within, or organized around a demarcated territorial, operational, statutory, or land-use division established by an authority for governance, public service delivery, institutional coordination, or spatial planning.",
+  "definition_hindi": "शासन, लोक सेवा-प्रदायगी, सांविधिक विनियमन, संस्थागत समन्वय अथवा भू-उपयोग नियोजन के लिए किसी प्राधिकारी द्वारा सीमांकित प्रादेशिक, परिचालनात्मक या प्रशासनिक अंचल (ज़ोन) से संबंधित अथवा उसी के आधार पर संगठित।",
+  "preferred_hindi_equivalent": "आंचलिक",
+  "alternative_hindi_equivalents": [
+    "ज़ोनल",
+    "परिक्षेत्रीय",
+    "क्षेत्रीय"
+  ],
+  "english_lexical_cluster": [
+    "regional",
+    "territorial",
+    "divisional",
+    "district-level",
+    "provincial",
+    "jurisdictional"
+  ],
+  "hindi_lexical_cluster": [
+    "क्षेत्रीय",
+    "ज़ोनल",
+    "परिक्षेत्रीय",
+    "अंचल",
+    "प्रादेशिक",
+    "मंडलीय"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "आंचलिक",
+      "transliteration": "āñcalika",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in EPFO/PIB, Rajbhasha TOLIC (Narakas), MoEFCC Gazette notifications, Hindwi, Shabdkosh, and Wiktionary mirror of Laghu Prashasnik Shabdavali"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "ज़ोनल",
+      "transliteration": "zonal",
+      "relationship": "Alternative (borrowed administrative loanword)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested as जोनल (without nukta) in PIB Railways and UP Police orders, and as ज़ोनल (with nukta) in Shabdkosh and Wiktionary; orthography varies by nukta"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "परिक्षेत्रीय",
+      "transliteration": "parikṣetrīya",
+      "relationship": "Alternative (state-specific tax hierarchy)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested for Zonal in MP GST Gazette notification (20 Feb 2025 mirror), but collides with Range Co-ordinator in UP Police (2015 order)"
+    },
+    {
+      "english_term": "zonal",
+      "hindi_equivalent": "क्षेत्रीय",
+      "transliteration": "kṣetrīya",
+      "relationship": "Near-synonym (broad; collapses zonal vs. regional tiers)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Akashvani and PIB coverage of Zonal Councils and Shabdkosh, but reserved for Regional where Zonal and Regional coexist"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "आंचलिक",
+      "term_b": "क्षेत्रीय",
+      "difference": "Although Hindwi defines आंचलिक via क्षेत्रीय and public broadcasters use क्षेत्रीय परिषद for Zonal Councils, central official drafting (e.g., PIB NSO आंचलिक एवं क्षेत्रीय कार्यालय and EPFO Zonal Office vs. Regional Commissioner) separates आंचलिक (Zonal) from क्षेत्रीय (Regional) as non-interchangeable administrative tiers."
+    },
+    {
+      "term_a": "आंचलिक",
+      "term_b": "ज़ोनल",
+      "difference": "आंचलिक is the formal tatsama equivalent favoured in banking, Rajbhasha, EPFO, and MoEFCC statutory planning (आंचलिक महायोजना), whereas ज़ोनल (frequently written जोनल without nukta) is an English loanword favoured in operational Indian Railways and UP Police orders to preserve institutional clarity."
+    },
+    {
+      "term_a": "परिक्षेत्रीय",
+      "term_b": "ज़ोनल",
+      "difference": "State hierarchies diverge sharply: Madhya Pradesh State Tax (2025 GST Gazette) renders Zonal as परिक्षेत्रीय (परिक्षेत्रीय अपर आयुक्त, राज्य कर), whereas Uttar Pradesh Police (2015 order) uses जोनल for Zone (जोनल कोआर्डिनेटर) and reserves परिक्षेत्रीय for Range (परिक्षेत्रीय कोआर्डिनेटर)."
+    },
+    {
+      "term_a": "आंचलिक",
+      "term_b": "मंडलीय",
+      "difference": "Shabdkosh lists मंडलीय under zonal, but in Indian Railways मंडल denotes Division (मंडल रेल प्रबंधक = Divisional Railway Manager, contrasted with जोनल रेलवे) and in Bihar geography it denotes districts, causing acute false-friend ambiguity in administrative prose."
+    },
+    {
+      "term_a": "आंचलिक (S1)",
+      "term_b": "अक्षांशीय (S2) / कटिबंधीय (S3)",
+      "difference": "आंचलिक in S1 designates an authority-demarcated governance or land-use division, not latitudinal east–west geophysical orientation (अक्षांशीय, HAT-024-S2) or belt-like climatic and pedological stratification (कटिबंधीय, HAT-024-S3)."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "English 'zonal' (attested 1839, 'having the character of a belt or zone') derives from Late Latin zōnālis, from Latin zōna ('geographical belt, celestial zone'), borrowed from Greek zōnē ('a belt, girdle'). The parent noun 'zone' (late 14c.) expanded from classical latitudinal belts to discrete contiguous regions by 1822, while municipal land-use 'zoning' (1912) and the planning verb 'zone' (1916) fed directly into S1. In this sense, 'zonal' operates almost exclusively as a non-gradable attributive adjective preceding institutional or spatial head nouns (e.g., zonal office, zonal master plan, zonal railway).",
+    "hindi": "आंचलिक (āñcalika) is a Sanskrit-origin tatsama adjective formed from the masculine noun अंचल (añcala, attested via Hindi Wiktionary's Shabdsagar mirror for 'a part of a province or place') with the adjectival suffix -इक (-ika) triggering initial vṛddhi (a → ā). क्षेत्रीय (kṣetra + -īya) and परिक्षेत्रीय (parikṣetra + -īya) show transparent tatsama suffixation with -ईय. All single-word Hindi equivalents—आंचलिक, क्षेत्रीय, परिक्षेत्रीय, and the borrowed ज़ोनल (orthographically varying with nukta-less जोनल in official notices)—are invariable (avikārī) adjectives showing zero inflection for gender, number, or case; inflection and postpositions attach to the modified head noun. Note that अंचल also appears directly as an attributive noun in bank/Narakas compounds (अंचल कार्यालय), and that in Hindi literary criticism आंचलिक carries a distinct rural-cultural regionalism register (आंचलिक उपन्यास) absent from English administrative 'zonal'."
+  },
+  "grammatical_metadata": {
+    "status": "Verified across Hindwi, Shabdkosh, Etymonline, and live GoI bilingual texts",
+    "english": {
+      "lemma": "zonal",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "non-gradable (in administrative and statutory usage)",
+      "syntactic_position": [
+        "attributive prenominal"
+      ],
+      "related_forms": {
+        "base_noun": "zone",
+        "verb": "zone (planning sense, 1916)",
+        "verbal_noun": "zoning (1912)",
+        "adverb": "zonally"
+      },
+      "collocations": [
+        "zonal office",
+        "zonal master plan",
+        "zonal railway",
+        "zonal council",
+        "zonal co-ordinator"
+      ],
+      "source_note": "Deep Research report flags an erroneous (n) tag in an unattributed bilingual usage table in the uploaded notebook, contradicted by its own attributive example."
+    },
+    "hindi": {
+      "lemma": "आंचलिक",
+      "transliteration": "āñcalika",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "inflection_class": "invariable (avikārī) consonant-ending adjective (विशेषण)",
+      "gender": "invariant (agrees without morphological change with masculine or feminine head nouns)",
+      "number": "invariant (same form before singular and plural head nouns)",
+      "case": "invariant (oblique marking occurs on the head noun)",
+      "postpositions": [
+        "में (आंचलिक कार्यालय में / आंचलिक कार्यालयों में)",
+        "पर (आंचलिक स्तर पर)",
+        "को (जोनल रेलवे को)",
+        "से (आंचलिक कार्यालय से)",
+        "का/की/के (आंचलिक महायोजना की)",
+        "के लिए (आंचलिक निदेशालयों के लिए)"
+      ],
+      "head_noun_agreement_examples": [
+        "आंचलिक कार्यालय (masculine singular)",
+        "आंचलिक महायोजना (feminine singular)",
+        "ज़ोनल परिषदें (feminine plural)",
+        "आंचलिक कार्यालयों में (masculine oblique plural)"
+      ],
+      "compound_noun_variant": "अंचल कार्यालय (appositional masculine noun अंचल modifying कार्यालय)"
+    }
+  },
+  "conceptual_analysis": "In HAT-024-S1, 'zonal' denotes an institutional, statutory, or land-use partition established by an authority, sitting above or alongside regional, range, divisional, and district tiers depending on the agency. In Indian official Hindi, the core challenge is N:1 and 1:N tier alignment: central banking, EPFO, and MoEFCC reserve आंचलिक strictly for Zonal to avoid collapsing it into क्षेत्रीय (Regional); Indian Railways and UP Police retain the loanword जोनल / ज़ोनल while keeping मंडल for Division and परिक्षेत्रीय for Range; and MP State Tax maps Zonal directly to परिक्षेत्रीय. Literary आंचलिक ('rural regional') and S2/S3 scientific senses (अक्षांशीय, कटिबंधीय) lie outside this concept.",
+  "existing_usage": [
+    {
+      "term": "आंचलिक / क्षेत्रीय",
+      "publication": "Press Information Bureau (EPFO East Zone Official Language Conference 2026, PRID 2345776)",
+      "domain": "Social Security / Rajbhasha Administration",
+      "context": "Separates EPFO Zonal Office (आंचलिक) from Regional Provident Fund Commissioner-I (क्षेत्रीय भविष्य निधि आयुक्त-I).",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345776"
+    },
+    {
+      "term": "आंचलिक एवं क्षेत्रीय कार्यालय",
+      "publication": "Press Information Bureau / National Statistical Office (July 2026 PDF)",
+      "domain": "Statistical / Field Administration",
+      "context": "Co-occurs as distinct parallel administrative tiers: आंचलिक एवं क्षेत्रीय कार्यालय.",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026724931101.pdf"
+    },
+    {
+      "term": "आंचलिक कार्यालय / अंचल कार्यालय",
+      "publication": "Department of Official Language — Narakas (Lucknow 2026; Nagpur)",
+      "domain": "Banking / Official Language (TOLIC)",
+      "context": "Bilingual headers render Zonal Office as आंचलिक कार्यालय (Lucknow) and अंचल कार्यालय (Nagpur).",
+      "url": "https://narakas.rajbhasha.gov.in/pdf/095/0950206.pdf"
+    },
+    {
+      "term": "आंचलिक महायोजना",
+      "publication": "Ministry of Environment, Forest and Climate Change (Gazette S.O. 2384, 31 Aug 2015)",
+      "domain": "Statutory Environmental Zoning",
+      "context": "Bilingual Eco-sensitive Zone notification consistently renders 'Zonal Master Plan' as आंचलिक महायोजना.",
+      "url": "https://www.moef.gov.in/uploads/2019/10/S.O.-2384-31.08.2015-Draft-ESZ-Notification-on-Bir-Mehas-Wildlife-Sanctuary-Punjab.pdf"
+    },
+    {
+      "term": "जोनल रेलवे",
+      "publication": "Press Information Bureau (Ministry of Railways, PRID 1593452)",
+      "domain": "Railways Administration",
+      "context": "Contrasts जोनल रेलवे (Zonal Railways) directly against मंडल रेल प्रबंधकों (Divisional Railway Managers).",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1593452"
+    },
+    {
+      "term": "जोनल कोआर्डिनेटर (Zonal Co-ordinator)",
+      "publication": "Uttar Pradesh Police Technical Services Headquarters (Order dated May 2015)",
+      "domain": "State Police Administration",
+      "context": "Uses जोनल for Zone, explicitly separating it from परिक्षेत्रीय कोआर्डिनेटर (Range Co-ordinator) and जनपदीय कोआर्डिनेटर (District Co-ordinator).",
+      "url": "https://www.uppolice.gov.in/writereaddata/uploaded-content/Web_Page/14_5_2015_14_19_23_ZONE-RANGE-DISTT%20COORDINATOR.pdf"
+    },
+    {
+      "term": "परिक्षेत्रीय अपर आयुक्त, राज्य कर",
+      "publication": "Madhya Pradesh Gazette Extraordinary (20 Feb 2025, mirrored by A2Z Taxcorp LLP)",
+      "domain": "State Tax / GST Administration",
+      "context": "Uses परिक्षेत्रीय in Hindi with parallel English translation referencing Zonal / Zone-01 designations.",
+      "url": "https://a2ztaxcorp.net/wp-content/uploads/2025/02/MP-GST-2025-02-20-Ex-55.pdf"
+    },
+    {
+      "term": "दक्षिणी क्षेत्रीय परिषद / मध्य क्षेत्रीय परिषद",
+      "publication": "Akashvani News (20 Aug 2026) and PIB (24 Jun 2025, PRID 2139319)",
+      "domain": "Inter-State Governance / Public Broadcasting",
+      "context": "Translates Southern/Central Zonal Council as क्षेत्रीय परिषद (PIB PRID 2139319 also writes जोनल कौंसिल्स in the same release).",
+      "url": "https://newsonair.gov.in/hi/hm-amit-shah-to-chair-southern-zonal-council-meeting-at-mahabalipuram-in-tamil-nadu-today/"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "institution": "Commission for Scientific and Technical Terminology (hosted by LPAI / MHA)",
+      "title": "Glossary of Administrative Terms (English–Hindi) — confirms headwords zonal, zonal coordination, zonal office, zone, zoning (Devanagari column obscured by OCR)",
+      "url": "https://lpai.mha.gov.in/media/2024-01/Prashasnik%20Sabdawali%20(English-Hindi).pdf"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Punjabi, 2015, p. 169)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminology-english-punjabi.pdf"
+    },
+    {
+      "institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Fundamental Administrative Terminology (English–Bangla, 2015, p. 168)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/fundamental-administrative-terminologyenglish-bangla.pdf"
+    },
+    {
+      "institution": "Press Information Bureau (Government of India)",
+      "title": "EPFO Organises East Zone Official Language Conference 2026 (PRID 2345776)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345776"
+    },
+    {
+      "institution": "Press Information Bureau / National Statistical Office",
+      "title": "Official Hindi Document featuring आंचलिक एवं क्षेत्रीय कार्यालय (July 2026)",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026724931101.pdf"
+    },
+    {
+      "institution": "Department of Official Language (Narakas Lucknow)",
+      "title": "आंचलिक कार्यालय, लखनऊ / Zonal Office, Lucknow (17 Jun 2026)",
+      "url": "https://narakas.rajbhasha.gov.in/pdf/095/0950206.pdf"
+    },
+    {
+      "institution": "Department of Official Language (Narakas Nagpur)",
+      "title": "अंचल कार्यालय, Zonal Office / बैंक ऑफ इंडिया, आंचलिक कार्यालय",
+      "url": "https://narakas.rajbhasha.gov.in/pdf/279/2790339.pdf"
+    },
+    {
+      "institution": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+      "title": "Gazette of India S.O. 2384 (31 Aug 2015) — Draft ESZ Notification (Bir Mehas Wildlife Sanctuary)",
+      "url": "https://www.moef.gov.in/uploads/2019/10/S.O.-2384-31.08.2015-Draft-ESZ-Notification-on-Bir-Mehas-Wildlife-Sanctuary-Punjab.pdf"
+    },
+    {
+      "institution": "Ministry of Environment, Forest and Climate Change (MoEFCC)",
+      "title": "Gazette of India S.O. 2539 (17 Sep 2015) — Draft ESZ Notification (Daranghati Wildlife Sanctuary)",
+      "url": "https://www.moef.gov.in/uploads/2017/06/S.O.%202539%20%5B17.09.2015%5D%20Draft%20ESZ%20Notification%20on%20Daranghati%20Wildlife%20Sanctuary%2C%20Himachal%20Pradesh.pdf"
+    },
+    {
+      "institution": "Press Information Bureau (Ministry of Railways)",
+      "title": "Railway Minister Review with Zonal Railways and DRMs (PRID 1593452)",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1593452"
+    },
+    {
+      "institution": "Press Information Bureau (Ministry of Home Affairs)",
+      "title": "Central Zonal Council Meeting Press Release (24 Jun 2025, PRID 2139319)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2139319"
+    },
+    {
+      "institution": "Akashvani News (All India Radio)",
+      "title": "31st Southern Zonal Council Meeting (20 Aug 2026)",
+      "url": "https://newsonair.gov.in/hi/hm-amit-shah-to-chair-southern-zonal-council-meeting-at-mahabalipuram-in-tamil-nadu-today/"
+    },
+    {
+      "institution": "Uttar Pradesh Police Technical Services Headquarters",
+      "title": "Order on Zonal / Range / District Co-ordinator (May 2015)",
+      "url": "https://www.uppolice.gov.in/writereaddata/uploaded-content/Web_Page/14_5_2015_14_19_23_ZONE-RANGE-DISTT%20COORDINATOR.pdf"
+    },
+    {
+      "institution": "Madhya Pradesh Gazette Extraordinary (mirrored by A2Z Taxcorp LLP)",
+      "title": "MP GST Notification dated 20 Feb 2025 (परिक्षेत्रीय अपर आयुक्त, राज्य कर)",
+      "url": "https://a2ztaxcorp.net/wp-content/uploads/2025/02/MP-GST-2025-02-20-Ex-55.pdf"
+    },
+    {
+      "institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "आंचलिक (aanchlik & aancalik) and परिक्षेत्र (parikshetr)",
+      "url": "https://www.hindwi.org/hindi-dictionary/meaning-of-aanchlik"
+    },
+    {
+      "institution": "Shabdkosh English–Hindi Dictionary",
+      "title": "zonal and zonal office entries (note: untagged list mixes S1/S2/S3 and maps plural 'zonal offices' to क्षेत्रीय कार्यालय)",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/zonal/zonal-meaning-in-hindi"
+    },
+    {
+      "institution": "Online Etymology Dictionary (Etymonline)",
+      "title": "zonal (1839) and zone (late 14c.)",
+      "url": "https://www.etymonline.com/word/zonal"
+    },
+    {
+      "institution": "Hindi Wiktionary (secondary mirrors)",
+      "title": "प्रशासनिक शब्दावली (लघु) & Hindi Shabdsagar mirror for अंचल (not primary authoritative source)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%85%E0%A4%82%E0%A4%9A%E0%A4%B2"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct visual/non-OCR inspection of the Devanagari column for zonal, zonal coordination, and zonal office in CSTT's Glossary of Administrative Terms (English–Hindi) and inaccessible shabd.education.gov.in Geography lexicon",
+    "Exact provenance of the Kruti Dev fragment labeled 76 (zonal Vkapfyd; zonal railway user vkapfyd jsy mi;ksxdrkZ) in the uploaded notebook relative to CSTT's 2016 प्रशासनिक शब्दावली",
+    "Primary lookup of Hindi Shabdsagar (dsal.uchicago.edu/dictionaries/dasa-hindi) for आंचलिक and अंचल (only secondary Hindi Wiktionary mirror confirmed for अंचल)",
+    "Official Rajbhasha / CHD guidance on nukta consistency between ज़ोनल and जोनल, and reconciliation of state-level परिक्षेत्रीय (Zonal in MP GST vs. Range in UP Police)",
+    "Academic and government corpus frequency analysis",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
