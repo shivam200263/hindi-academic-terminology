@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-043",
+  "sense_id": "HAT-043-S1",
+  "english_term": "adumbrate",
+  "discipline": [
+    "Public Policy",
+    "Academic Discourse",
+    "Administration"
+  ],
+  "subdiscipline": [
+    "Policy Formulation",
+    "Research Methodology",
+    "Formal Exposition"
+  ],
+  "definition_english": "To present only the chief features, structural contours, or preliminary points of a proposal, theory, policy, or argument without supplying full detail.",
+  "definition_hindi": "किसी प्रस्ताव, सिद्धांत, नीति या तर्क का पूर्ण ब्योरा दिए बिना केवल उसके प्रमुख बिंदुओं, संरचनात्मक आकार या प्रारंभिक रूप को संक्षेप में प्रस्तुत करना।",
+  "preferred_hindi_equivalent": "रूपरेखा प्रस्तुत करना",
+  "alternative_hindi_equivalents": [
+    "संक्षिप्त रूपरेखा प्रस्तुत करना",
+    "रेखाचित्र खींचना",
+    "ख़ाका खींचना"
+  ],
+  "english_lexical_cluster": [
+    "outline",
+    "sketch",
+    "delineate",
+    "draft",
+    "summarize",
+    "preview"
+  ],
+  "hindi_lexical_cluster": [
+    "रूपरेखा प्रस्तुत करना",
+    "संक्षिप्त रूपरेखा प्रस्तुत करना",
+    "रेखाचित्र खींचना",
+    "ख़ाका खींचना",
+    "संक्षिप्त विवरण देना",
+    "प्रारूप प्रस्तुत करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "रूपरेखा प्रस्तुत करना",
+      "transliteration": "rūparekhā prastut karnā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in PIB, Rajbhasha, NCERT, IGNOU eGyanKosh, Hindwi, and Shabdkosh; absent from CSTT"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "संक्षिप्त रूपरेखा प्रस्तुत करना",
+      "transliteration": "saṃkṣipt rūparekhā prastut karnā",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in PIB and IGNOU eGyanKosh academic prose"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "रेखाचित्र खींचना",
+      "transliteration": "rekhācitra khīñcnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh and IGNOU philosophy courseware; leans figurative or descriptive"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "ख़ाका खींचना",
+      "transliteration": "xākā khīñcnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindi Shabdsagar (under खाका); less formal than Sanskritic tatsama predicates"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "छायांकन करना",
+      "transliteration": "chāyāṅkan karnā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed first by Hindwi Dictionary, but Hindwi monolingual entry defines छायांकन exclusively as photography (false friend)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "adumbrate",
+      "term_b": "outline",
+      "difference": "Outline is register-neutral and covers routine summaries, whereas adumbrate is elevated and formal, emphasizing preliminary, skeletal, or faintly sketched contours prior to full elaboration."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "पूर्वाभास देना",
+      "difference": "रूपरेखा प्रस्तुत करना captures S1 structural outlining of a policy, roadmap, or argument, whereas पूर्वाभास देना belongs to S2 anticipatory foreshadowing of a coming event or plot turn."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "प्रतिपादित करना",
+      "difference": "रूपरेखा प्रस्तुत करना preserves S1's preliminary, summary scope without exhaustive detail, whereas प्रतिपादित करना expresses authoritative doctrinal exposition used in Indian judicial prose (S4)."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "रेखाचित्र खींचना",
+      "difference": "रूपरेखा प्रस्तुत करना is standard in formal policy, administrative, and academic outlining, whereas रेखाचित्र खींचना leans toward historical-literary portraiture or graphic line sketching."
+    },
+    {
+      "term_a": "रूपरेखा प्रस्तुत करना",
+      "term_b": "छायांकन करना",
+      "difference": "रूपरेखा प्रस्तुत करना is an attested formal Hindi equivalent for S1 outlining, whereas छायांकन करना (Hindwi's first gloss) is a high-risk false friend lexicalized in modern Hindi as photography or cinematography."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "A sixteenth-century learned borrowing from Latin adumbrātus, past participle of adumbrāre ('to cast a shadow over; to represent by light and shade; to sketch in outline'), formed from ad- ('to, toward') + umbrāre ('to shade') from umbra ('shadow'). Verbal adumbrate first appeared in 1537 (vague foreshadowing), with the S1 'outline, sketch' sense attested from the 1580s. It functions strictly as a regular transitive verb with elevated formal register and high frequency in passive and past-participial constructions across academic and parliamentary English.",
+    "hindi": "रूपरेखा प्रस्तुत करना (rūparekhā prastut karnā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) built from the Sanskrit tatsama feminine compound noun रूपरेखा (रूप 'form' + रेखा 'line'), the tatsama past participle प्रस्तुत (प्र- + स्तुत 'presented'), and the tadbhava light verb करना. The English direct object maps to a genitive complement marked by feminine की ([X] की रूपरेखा प्रस्तुत करना), and ergative perfective (ने) clauses trigger feminine singular verb agreement with the host noun रूपरेखा (e.g., समिति ने नीति की रूपरेखा प्रस्तुत की)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "regular": true,
+      "inflections": [
+        "adumbrate",
+        "adumbrates",
+        "adumbrated",
+        "adumbrating"
+      ],
+      "pronunciation_ipa": {
+        "uk": "/ˈæd.əm.breɪt/",
+        "us": "/ˈæd.əm.breɪt/"
+      },
+      "syntactic_frames": [
+        "adumbrate + NP",
+        "be adumbrated in + NP",
+        "as adumbrated in + NP"
+      ],
+      "register": "Formal, academic, policy, and parliamentary"
+    },
+    "hindi": {
+      "part_of_speech": "सकर्मक संयुक्त क्रिया (transitive conjunct verb)",
+      "host_noun": "रूपरेखा",
+      "host_noun_gender": "स्त्रीलिंग (feminine)",
+      "host_noun_number": {
+        "singular": "रूपरेखा",
+        "plural": "रूपरेखाएँ",
+        "oblique_plural": "रूपरेखाओं"
+      },
+      "light_verb": "करना",
+      "postpositions": [
+        "की (governs the outlined object)",
+        "में (locative document or speech medium)",
+        "ने (ergative subject in perfective aspect)"
+      ],
+      "ergative_agreement": "Feminine singular agreement with host noun रूपरेखा in perfective ने-constructions (e.g., रोडमैप की रूपरेखा प्रस्तुत की)",
+      "register": "औपचारिक, अकादमिक एवं नीतिगत (formal, academic, and policy)"
+    }
+  },
+  "conceptual_analysis": "Sense S1 isolates the discourse act of presenting the skeletal structure, chief objectives, or preliminary contours of an abstract intellectual or institutional entity—such as a policy, research proposal, theory, or legislative roadmap—while deliberately deferring exhaustive detail. It must be strictly separated from S2 temporal foreshadowing (पूर्वाभास देना), S3 optical or rhetorical overshadowing (छाया डालना / धुँधला करना), S4 Indian appellate doctrinal exposition (प्रतिपादित करना), and S5 art-historical, heraldic, or Husserlian uses. Translating S1 as रूपरेखा प्रस्तुत करना accurately preserves formal register and structural scope, though English adumbrate's latent Latinate nuance of faintness or sketchiness is neutralized unless reinforced contextually by modifiers such as संक्षिप्त or प्रारंभिक.",
+  "existing_usage": [
+    {
+      "source": "PIB (Lok Sabha Secretariat, PRID=2122304, 2025-04-16)",
+      "quote": "लोकसभा अध्यक्ष ने विकसित भारत 2027 के रोडमैप की रूपरेखा प्रस्तुत की",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2122304"
+    },
+    {
+      "source": "PIB (CSIR-NIScPR, PRID=2010908, 2024-03-01)",
+      "quote": "संक्षिप्त रूपरेखा प्रस्तुत की।",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010908"
+    },
+    {
+      "source": "Department of Official Language / NARAKAS (2026-10-12)",
+      "quote": "राजभाषा प्रभारी द्वारा कार्यशाला की रूपरेखा प्रस्तुत की गयी",
+      "url": "https://narakas.rajbhasha.gov.in/pdf/339/3390086.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Political Science, Unit-7)",
+      "quote": "यह सिद्धांत एक व्यवस्थित और सुचारू शासन प्रणाली की रूपरेखा प्रस्तुत करता है",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/105084/1/Unit-7.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Research Methodology, Unit-14)",
+      "quote": "शोध प्रस्ताव तैयार करने में निर्धारित चरणों की रूपरेखा प्रस्तुत कर सकें।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf"
+    },
+    {
+      "source": "NCERT Business Studies Textbook (नियोजन, lhbs104.pdf)",
+      "quote": "रूपरेखा प्रस्तुत करती है।",
+      "url": "https://ncert.nic.in/textbook/pdf/lhbs104.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (BPYC-102 Ethics, Block-1)",
+      "quote": "यह इकाई नीति-दर्शन या नीतिशास्त्र के विकास का ऐतिहासिक रेखाचित्र खींचती है।",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/110272/1/Block-1.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    "https://www.merriam-webster.com/dictionary/adumbrate",
+    "https://dictionary.cambridge.org/dictionary/english/adumbrate",
+    "https://www.collinsdictionary.com/dictionary/english/adumbrate",
+    "https://www.etymonline.com/word/adumbrate",
+    "https://www.hindwidictionary.com/hindi-meaning-of-adumbrate",
+    "https://www.hindwidictionary.com/meaning-of-ruuprekhaa",
+    "https://www.hindwi.org/hindi-dictionary/meaning-of-chhaayaankan",
+    "https://www.shabdkosh.com/dictionary/english-hindi/adumbrate/adumbrate-meaning-in-hindi",
+    "https://hi.wiktionary.org/wiki/%E0%A4%B0%E0%A5%82%E0%A4%AA",
+    "https://hi.wiktionary.org/wiki/%E0%A4%B0%E0%A5%87%E0%A4%96%E0%A4%BE%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2122304",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2010908",
+    "https://narakas.rajbhasha.gov.in/pdf/339/3390086.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/105084/1/Unit-7.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/89285/1/Unit-14.pdf",
+    "https://www.egyankosh.ac.in/bitstream/123456789/110272/1/Block-1.pdf",
+    "https://ncert.nic.in/textbook/pdf/lhbs104.pdf"
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct interactive query on shabd.education.gov.in and inspection of CSTT print humanities/literature glossaries to confirm whether CSTT has ever standardized verbal adumbrate",
+    "Academic and parallel-corpus frequency comparison between रूपरेखा प्रस्तुत करना and संक्षिप्त रूपरेखा प्रस्तुत करना for English adumbrate (S1)",
+    "Expert review on whether modifiers like प्रारंभिक or संक्षिप्त should be recommended to preserve adumbrate's sketchy nuance relative to neutral outline"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
