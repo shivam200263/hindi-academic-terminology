@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-041",
+  "sense_id": "HAT-041-S1",
+  "english_term": "abstruse",
+  "discipline": [
+    "Philosophy",
+    "Literature",
+    "Law",
+    "Public Policy"
+  ],
+  "subdiscipline": [
+    "Logic and Epistemology",
+    "Literary Criticism",
+    "Statutory and Contractual Prose",
+    "Academic Discourse"
+  ],
+  "definition_english": "Intellectually remote, conceptually dense, or difficult to comprehend for a reader of ordinary background, demanding specialized knowledge or sustained analytical effort and often implying mild disapproval of opacity.",
+  "definition_hindi": "सामान्य पाठक की सहज बोध-सीमा से परे, अवधारणात्मक रूप से अत्यंत जटिल और कठिनाई से समझ में आने वाला, जिसे ग्रहण करने के लिए विशिष्ट विषय-ज्ञान अथवा गहन विश्लेषणात्मक प्रयास अपेक्षित हो और जो प्रायः अस्पष्टता के प्रति हल्का आलोचनात्मक संकेत देता है।",
+  "preferred_hindi_equivalent": "दुर्बोध",
+  "alternative_hindi_equivalents": [
+    "दुरूह",
+    "गूढ़",
+    "दुर्ज्ञेय",
+    "क्लिष्ट"
+  ],
+  "english_lexical_cluster": [
+    "recondite",
+    "esoteric",
+    "arcane",
+    "obscure",
+    "cryptic",
+    "impenetrable"
+  ],
+  "hindi_lexical_cluster": [
+    "दुरूह",
+    "गूढ़",
+    "दुर्ज्ञेय",
+    "क्लिष्ट",
+    "गहन",
+    "अबोधगम्य"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "दुर्बोध",
+      "transliteration": "durbodh",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and IGNOU academic Hindi prose for cognitively difficult analytical discourse"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "दुरूह",
+      "transliteration": "durūh",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi and university literary-criticism prose for convoluted poetic or stylistic density"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "गूढ़",
+      "transliteration": "gūṛh",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in parallel PIB official Hindi for opaque terms of service and in secondary CSTT literary mirrors; carries positive profundity drift outside critical frames"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "दुर्ज्ञेय",
+      "transliteration": "durjñeya",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Secondary CSTT literary mirror equivalent suited to epistemologically hard-to-fathom classical doctrines"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "क्लिष्ट",
+      "transliteration": "kliṣṭ",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Used in official Hindi releases for strained, overly technical, or forbidding philosophical diction"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "दुर्बोध",
+      "term_b": "दुरूह",
+      "difference": "दुर्बोध targets comprehension failure (बोध) in logical definitions, legal explanations, and analytical prose, whereas दुरूह targets convoluted reasoning or symbolic intricacy (ऊहा) favored in literary and stylistic criticism."
+    },
+    {
+      "term_a": "दुर्बोध",
+      "term_b": "गूढ़",
+      "difference": "दुर्बोध preserves the mildly critical scholarly force of English Sense 1, whereas गूढ़ retains a core of concealed depth or reverent profundity (and anchors obsolete Sense 2 concealment), making bare गूढ़ overly deferential in critical prose."
+    },
+    {
+      "term_a": "दुर्बोध",
+      "term_b": "क्लिष्ट",
+      "difference": "दुर्बोध denotes inherent conceptual difficulty to comprehend, whereas क्लिष्ट specifically critiques strained, labored, or excessively jargon-heavy wording."
+    },
+    {
+      "term_a": "दुर्बोध",
+      "term_b": "अमूर्त",
+      "difference": "दुर्बोध denotes a cognitive barrier to understanding (abstruse), whereas अमूर्त neutrally denotes non-concrete theoreticality (abstract); equating the two is a documented machine-translation false-friend error."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Learned Renaissance adjective (Merriam-Webster c. 1549; Etymonline 1590s) borrowed from Latin abstrūsus ('concealed, recondite'), past participle of abstrūdere ('to thrust away, hide', from abs- + trūdere 'to push, thrust', PIE *treud-). Functions attributively and predicatively in formal, often mildly disapproving register; analytical grading ('more abstruse', 'most abstruse') is strongly preferred over synthetic 'abstruser'/'abstrusest', with active derivatives 'abstrusely', 'abstruseness', and 'abstrusity', plus occasional substantival nominalization ('descends into the abstruse').",
+    "hindi": "दुर्बोध (durbodh) is a Sanskrit tatsama invariable qualitative adjective (अविकारी गुणवाचक विशेषण) formed from the pejorative/difficulty prefix दुर्- (dur-) + बोध (bodha, 'comprehension'), attested in Hindwi and analyzed morphologically in IGNOU eGyanKosh (Unit-7). It shows zero inflection for gender, number, or case, yields the attested feminine abstract noun दुर्बोधता (durbodhatā), and must be kept orthographically distinct from unstable variants of its siblings (standard long-vowel दुरूह vs. दुरुह; precomposed nukta गूढ़ vs. गुढ़/गूढ)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "abstruse",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "gradable (analytical 'more abstruse' / 'most abstruse' preferred over synthetic 'abstruser' / 'abstrusest')",
+      "pronunciation_ipa": "/əbˈstruːs/, /æbˈstruːs/",
+      "derivations": [
+        "abstrusely",
+        "abstruseness",
+        "abstrusity"
+      ],
+      "syntactic_patterns": [
+        "abstruse + NP",
+        "NP + be/become/remain + (more/most) abstruse",
+        "find + NP + abstruse"
+      ],
+      "collocations": [
+        "abstruse philosophy",
+        "abstruse calculations",
+        "abstruse theories",
+        "opaque and abstruse terms of service",
+        "the law is not abstruse"
+      ]
+    },
+    "hindi": {
+      "lemma": "दुर्बोध",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "adjective_type": "गुणवाचक विशेषण (अविकारी)",
+      "gender": "invariable",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अविकारी (zero inflection across gender, number, and case; agreement stays on the head noun and verb)",
+      "derived_abstract_noun": "दुर्बोधता (स्त्रीलिंग)",
+      "postpositions": [
+        "के लिए",
+        "के रूप में",
+        "पर",
+        "में",
+        "का/के/की"
+      ],
+      "morphology": {
+        "lexical_stratum": "Tatsama",
+        "prefix": "दुर्-",
+        "root": "बोध"
+      }
+    }
+  },
+  "conceptual_analysis": "Sense 1 narrows Latin abstrūsus from physical concealment (Sense 2) to purely cognitive remoteness across philosophy, logic, mathematics, literary criticism, law, and digital-policy discourse. In English, it contrasts with 'obtuse' (a dull person or blunt angle), 'abstract' (non-concrete yet potentially lucid), 'esoteric' (socially restricted to an initiated circle), and 'recondite' (little-known specialized erudition). In Hindi, functional routing divides equivalents by pragmatic valence: दुर्बोध and दुरूह accurately reproduce English Sense 1's analytical, mildly critical tone in academic prose, whereas official PIB releases deploy गूढ़ for concealed/opaque clauses and क्लिष्ट for overly dense jargon.",
+  "existing_usage": [
+    {
+      "term": "दुर्बोध / दुरूह (abstruse)",
+      "source": "Hindwi Dictionary (Rekhta Foundation)",
+      "year": "2026",
+      "discipline": "Lexicography",
+      "context": "Lists 'दुर्बोध, दुरूह' as the active sense of 'abstruse' (separately from archaic 'गूढ़, छिपा हुआ') and defines 'दुर्बोध' as 'जिसका बोध कठिनता से हो' ('abstruse, obscure, unintelligible').",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-abstruse"
+    },
+    {
+      "term": "दुर्बोध (translation revision prose)",
+      "source": "IGNOU eGyanKosh — अनुवाद पुनरीक्षण (Unit 4)",
+      "discipline": "Translation Studies",
+      "context": "Advises that revised Hindi translation must not become cognitively impenetrable: 'और अनुवाद दुर्बोध ओर [sic] दुर्गम न होने पाए।'",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/101506/1/Unit-4.pdf"
+    },
+    {
+      "term": "दुर्बोध (political philosophy prose)",
+      "source": "IGNOU eGyanKosh — इकाई 16: राजनीतिक दायित्व और क्रांति",
+      "discipline": "Political Philosophy",
+      "context": "Uses 'दुर्बोध' to describe concepts beyond an average intellect: '...दुर्बोध है कि एक औसत बुद्धि वाले व्यक्ति...'",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/24090/1/Unit-16.pdf"
+    },
+    {
+      "term": "गूढ़ (opaque and abstruse terms of service)",
+      "source": "Press Information Bureau (PIB), Vice President's Secretariat, Government of India (PRID=2119213 & PRID=2119081)",
+      "year": "2025",
+      "discipline": "Public Policy / Law",
+      "context": "Parallel official release renders 'Consent cannot be buried in opaque and abstruse terms of [service]' as 'सहमति को सेवा की अपारदर्शी और गूढ़ शर्तों में नहीं छिपाया जा सकता है।'",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119213"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "abstruse meaning in Hindi | abstruse के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-abstruse",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Separates active Sense 1 ('दुर्बोध, दुरूह') from archaic Sense 2 ('गूढ़, छिपा हुआ').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "दुर्बोध के हिंदी अर्थ | durbodh meaning in hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-durbodh",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Verifies Sanskrit origin, adjective POS, English glosses ('abstruse, obscure, unintelligible'), and feminine noun 'दुर्बोधता'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "उपराष्ट्रपति ने प्रश्न किया, क्या हम डिजिटल डायस्टोपिया बनाना चाहते हैं (PRID=2119213)",
+      "year": "2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119213",
+      "source_type": "Official government press release",
+      "claim_supported": "Attests official Hindi 'अपारदर्शी और गूढ़ शर्तों' paralleling English 'opaque and abstruse terms'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Press Information Bureau (PIB), Government of India",
+      "title": "Digital dystopia where humans serve algorithms or a humane... (PRID=2119081)",
+      "year": "2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2119081",
+      "source_type": "Official government press release",
+      "claim_supported": "Verifies English source sentence 'Consent cannot be buried in opaque and abstruse terms of...' matching PRID=2119213.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "अनुवाद पुनरीक्षण (Unit 4)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/101506/1/Unit-4.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests academic Hindi usage of 'दुर्बोध' for cognitively inaccessible translated prose.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 7: रूप रचना — व्युत्पादक प्रत्यय (Unit 7)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/28971/1/Unit-7.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Confirms Sanskrit morphological derivation of 'दुर्बोध' with prefix 'दुर्-'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "Unit 4: Major Thinkers of Western Philosophy",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/35316/1/Unit-4.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Attests Indian university English usage ('Hegel made philosophy abstruse').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Supreme Court of India",
+      "title": "Union of India v. Satish Chandra Sharma (30 November 1979 / 1980 AIR 600)",
+      "year": "1979",
+      "url": "https://api.sci.gov.in/jonew/judis/4655.pdf",
+      "source_type": "Judicial decision",
+      "claim_supported": "Attests judicial English predicative usage ('The facts are few and the law is not abstruse').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster, Inc.",
+      "title": "ABSTRUSE Definition & Meaning - Merriam-Webster",
+      "year": "2026",
+      "url": "https://www.merriam-webster.com/dictionary/abstruse",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms formal Sense 1 ('difficult to comprehend : recondite'), Latin abstrūsus etymology, and c. 1549 earliest date.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "ABSTRUSE | English meaning - Cambridge Dictionary",
+      "year": "2026",
+      "url": "https://dictionary.cambridge.org/dictionary/english/abstruse",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Verifies formal register, /æbˈstruːs/ pronunciation, synonyms, and academic corpus examples.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "abstruse meaning in Hindi - Shabdkosh.com",
+      "year": "2027",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/abstruse/abstruse-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Documents bilingual glosses ('गहन, गूढ़') and synthetic inflections while flagging automated phrase-table corruption for quarantine.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct live verification on shabd.education.gov.in and in the print CSTT Comprehensive Glossary of Technical Terms (Humanities & Social Sciences) for the secondary mirror entries 'abstruse [Lit] — गूढ़, दुर्ज्ञेय', 'abstruse allegory — गूढ़ अन्योक्ति', and 'abstruse poetry — गूढ़ काव्य'",
+    "Reconciliation of earliest English attestation date between Merriam-Webster/OED metadata (c. 1549) and Online Etymology Dictionary (1590s) via full OED inspection",
+    "Quantitative parallel-corpus frequency of दुर्बोध, दुरूह, गूढ़, दुर्ज्ञेय, and क्लिष्ट across aligned English-Hindi philosophy, law, and literature translations",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
