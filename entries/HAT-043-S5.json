@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-043",
+  "sense_id": "HAT-043-S5",
+  "english_term": "adumbrate",
+  "discipline": [
+    "Fine Arts",
+    "Heraldry",
+    "Philosophy"
+  ],
+  "subdiscipline": [
+    "Outline and Shaded Rendering",
+    "Blazonry",
+    "Husserlian Phenomenology"
+  ],
+  "definition_english": "Historically in art, to render a form in shaded outline; in heraldry (adumbrated), to depict a charge solely in outline or a darker tint of the field; and in Husserlian phenomenology (adumbration / Abschattung), a non-spatial perspectival profile through which a spatial object appears in consciousness.",
+  "definition_hindi": "ऐतिहासिक कला में किसी आकृति को हल्की छाया-रेखा में उकेरना; कुलचिह्न-विद्या में किसी प्रतीक को केवल बाह्य रेखा अथवा पृष्ठभूमि के गहरे रंग में दर्शाना; तथा हुसर्ल के संवृतिशास्त्र में किसी स्थानिक वस्तु का चेतना में प्रकट होने वाला अस्थानिक परिप्रेक्ष्य-आभास या प्रतिचित्रण।",
+  "preferred_hindi_equivalent": "प्रतिचित्रण",
+  "alternative_hindi_equivalents": [
+    "रेखाचित्र खींचना",
+    "झलक",
+    "छाया",
+    "आच्छादन"
+  ],
+  "english_lexical_cluster": [
+    "adumbration",
+    "adumbrated",
+    "counter-delineation",
+    "silhouette",
+    "chiaroscuro",
+    "Abschattung"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रतिचित्रण",
+    "रेखाचित्र खींचना",
+    "झलक",
+    "छाया",
+    "आच्छादन",
+    "तमाच्छादन"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adumbration",
+      "hindi_equivalent": "प्रतिचित्रण",
+      "transliteration": "praticitraṇ",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindwi Dictionary ('adumbration, counter-delineation'), Hindi Wiktionary, Shabdkosh, and search-indexed CSTT-imprinted PDF (Lit. extract); collides with NCERT/IGNOU mathematical 'mapping' usage"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "रेखाचित्र खींचना",
+      "transliteration": "rekhācitra khīñcnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh under adumbrate and Hindi Shabdsagar (stem रेखाचित्र); captures archaic art-historical outline drawing"
+    },
+    {
+      "english_term": "adumbration",
+      "hindi_equivalent": "झलक",
+      "transliteration": "jhalak",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in search-indexed CSTT-imprinted PDF (Lit. 1. झलक, छाया), Shabdkosh, and Hindi Shabdsagar; fits faint literary glimpse or partial aspect"
+    },
+    {
+      "english_term": "adumbration",
+      "hindi_equivalent": "छाया",
+      "transliteration": "chāyā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in search-indexed CSTT-imprinted PDF (Lit. 1. झलक, छाया), Shabdkosh, and Hindi Shabdsagar; captures heraldic shadow/tint and chiaroscuro shade"
+    },
+    {
+      "english_term": "adumbration",
+      "hindi_equivalent": "छायांकन",
+      "transliteration": "chāyāṅkan",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed first by Hindwi Dictionary for adumbration, but Hindwi monolingual entry defines छायांकन exclusively as photography or cinematography (false friend)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "adumbrated",
+      "term_b": "entrailed",
+      "difference": "In heraldry, an adumbrated charge is depicted in outline or filled with a darker tint of the shield's field (as though transparent or in shadow), whereas an entrailed bearing is figured strictly by a black outline."
+    },
+    {
+      "term_a": "प्रतिचित्रण (adumbration)",
+      "term_b": "प्रतिचित्रण (mapping)",
+      "difference": "While dictionaries and the CSTT-imprinted Literature extract record प्रतिचित्रण for adumbration and counter-delineation, modern NCERT and IGNOU textbooks heavily standardize प्रतिचित्रण for mathematical function mapping, requiring strong domain disambiguation."
+    },
+    {
+      "term_a": "प्रतिचित्रण",
+      "term_b": "रेखाचित्र खींचना",
+      "difference": "प्रतिचित्रण is a masculine Sanskrit noun serving nominal adumbration across art, heraldry, and philosophy, whereas रेखाचित्र खींचना is a transitive conjunct verb rendering the archaic artistic verb adumbrate ('to sketch in outline')."
+    },
+    {
+      "term_a": "प्रतिचित्रण",
+      "term_b": "छायांकन",
+      "difference": "प्रतिचित्रण is attested for adumbration and counter-delineation, whereas छायांकन (Hindwi's first gloss for adumbration) is lexicalized in modern Hindi exclusively as photography or cinematography and must be quarantined."
+    },
+    {
+      "term_a": "झलक",
+      "term_b": "छाया",
+      "difference": "Paired together in the CSTT-imprinted Literature extract (1. झलक, छाया), tadbhava झलक emphasizes a fleeting partial glimpse, whereas tatsama छाया emphasizes cast shade, darker tint, or faint replica."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Preserves the earliest visual and material stratum of Latin adumbrāre ('to shade, represent by light and shade or outline') and nominal adumbrātiō ('sketch, outline', attested in English as adumbration from 1531 per Merriam-Webster). Across specialized technical domains, S5 splits morphologically across three parts of speech: the archaic transitive verb adumbrate in art history (shading/outline rendering), the participial adjective adumbrated in heraldry (grading analytically as more/most adumbrated, though normally non-gradable in technical blazonry), and the countable/uncountable noun adumbration (pl. adumbrations) in heraldry and English translations of Edmund Husserl's German phenomenological term Abschattung ('off-shading', a non-spatial perspectival profile in lived experience).",
+    "hindi": "प्रतिचित्रण (praticitraṇ) is a Sanskrit tatsama masculine noun (पुल्लिंग संज्ञा) formed from प्रति- ('counter-, back, in likeness of') + चित्रण ('depicting, delineating' < चित्र + -अन). It is an a-ending masculine noun invariant in direct singular/plural (प्रतिचित्रण) with oblique plural प्रतिचित्रणों, taking masculine genitive का ([X] का प्रतिचित्रण). For the archaic artistic verbal sense, Hindi employs the nominal-host transitive conjunct verb रेखाचित्र खींचना (host noun रेखाचित्र m., Sanskrit रेखा + चित्र + light verb खींचना), which governs masculine genitive का and masculine singular ergative concord (रेखाचित्र खींचा). Neither heraldic adumbrated nor Husserlian Abschattung possesses an established single-word Hindi technical standard, so translators rely on प्रतिचित्रण or explanatory compounds (e.g., परिप्रेक्ष्य-आभास, बाह्यरेखा-चित्रण)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb (archaic transitive) / adjective (adumbrated) / noun (adumbration)",
+      "transitivity": "transitive (archaic verbal art sense)",
+      "countability": "countable and uncountable (nominal adumbration, pl. adumbrations)",
+      "gradability": "analytical comparative/superlative attested for adumbrated (more/most adumbrated), non-gradable in strict heraldic blazonry",
+      "pronunciation_ipa": {
+        "adumbrate": "/ˈæd.əm.breɪt/",
+        "adumbration": "/ˌæd.əmˈbreɪ.ʃən/"
+      },
+      "syntactic_frames": [
+        "adumbrate + NP + in [medium/shading] (archaic art)",
+        "[charge] + adumbrated (postpositive heraldic blazonry)",
+        "adumbration of + NP (art, heraldry, phenomenology)"
+      ],
+      "register": "Archaic artistic, technical heraldic, and specialized philosophical (phenomenology)"
+    },
+    "hindi": {
+      "part_of_speech": "संज्ञा (noun: प्रतिचित्रण; alternatives झलक, छाया, आच्छादन) / सकर्मक संयुक्त क्रिया (verbal art: रेखाचित्र खींचना)",
+      "gender": "प्रतिचित्रण = पुल्लिंग (masculine); रेखाचित्र = पुल्लिंग (masculine); आच्छादन = पुल्लिंग (masculine); झलक = स्त्रीलिंग (feminine); छाया = स्त्रीलिंग (feminine)",
+      "number": {
+        "प्रतिचित्रण": {
+          "singular": "प्रतिचित्रण",
+          "plural": "प्रतिचित्रण",
+          "oblique_plural": "प्रतिचित्रणों"
+        },
+        "झलक": {
+          "singular": "झलक",
+          "plural": "झलकें",
+          "oblique_plural": "झलकों"
+        },
+        "छाया": {
+          "singular": "छाया",
+          "plural": "छायाएँ",
+          "oblique_plural": "छायाओं"
+        }
+      },
+      "postpositions": [
+        "का (masculine genitive governing प्रतिचित्रण and रेखाचित्र)",
+        "के माध्यम से / द्वारा (instrumental frame in art and phenomenology)",
+        "में (locative consciousness, shield field, or art medium)"
+      ],
+      "ergative_agreement": "For verbal रेखाचित्र खींचना, masculine singular agreement with host noun रेखाचित्र in perfective ने-clauses (e.g., चित्रकार ने मूर्ति का रेखाचित्र खींचा)",
+      "register": "कला-इतिहास, कुलचिह्न-विद्या एवं दार्शनिक-संवृतिशास्त्रीय (art-historical, heraldic, and phenomenological)"
+    }
+  },
+  "conceptual_analysis": "Sense S5 aggregates three low-frequency, domain-bound technical survivors of Latin adumbrāre's literal shadow-and-outline semantics: archaic fine-art outline shading, European heraldic representation of a charge in transparent outline or a darker field tint, and Edmund Husserl's phenomenological doctrine of Abschattung, wherein spatial objects appear to consciousness only through non-spatial perspectival profiles. Unlike S1–S4, Hindi lacks an institutional CSTT or university consensus term for heraldic adumbrated and Husserlian Abschattung; प्रतिचित्रण serves as the best-attested dictionary anchor for nominal adumbration (alongside रेखाचित्र खींचना for verbal sketching and झलक / छाया for faint aspect or shade), but must be carefully disambiguated from NCERT/IGNOU's dominant mathematical sense of प्रतिचित्रण ('mapping') and strictly isolated from Hindwi's photography false friend छायांकन.",
+  "existing_usage": [
+    {
+      "source": "CSTT / MHRD-Imprinted Glossary PDF via IIT Bhubaneswar (Glossary-of-Basic-Science_Vol-2.pdf — search-indexed extract; internal page not opened)",
+      "quote": "adumbration. Lit. 1. झलक, छाया. 2. प्रनतगचत्रण [legacy-font encoding for प्रतिचित्रण]",
+      "url": "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Glossary-of-Basic-Science_Vol-2.pdf"
+    },
+    {
+      "source": "Hindi Wiktionary Bilingual Index (प)",
+      "quote": "प्रतिचित्रण pratichitraṉ -- (nm) adumbration, counter-delineation.",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6_:_%E0%A4%AA"
+    },
+    {
+      "source": "Hindwi Dictionary (प्रतिचित्रण)",
+      "quote": "Noun, Masculine. adumbration, counter-delineation.",
+      "url": "https://www.hindwidictionary.com/meaning-of-pratichitran"
+    },
+    {
+      "source": "Internet Encyclopedia of Philosophy (Edmund Husserl)",
+      "quote": "We notice now that what is adumbrated is spatial, but the adumbration itself is not spatial. It arises in consciousness. “Abschattung ist Erlebnis” (95)",
+      "url": "https://iep.utm.edu/husserl/"
+    },
+    {
+      "source": "IGNOU eGyanKosh (इकाई 7: हुसर्ल का संवृत्तिशास्त्र — verifying Hindi phenomenological terminology)",
+      "quote": "इससे पहले कि हम हुसर्ल के संवृतिशास्त्र (phenomenology) में प्रवेश करें",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/124508/1/Unit-7.pdf"
+    },
+    {
+      "source": "NCERT Class 11 Mathematics (संबंध एवं फलन, khmh102.pdf — verifying mathematical mapping collision of प्रतिचित्रण)",
+      "quote": "फलन 't' सेल्सियस तापमान का फारेनहाइट तापमान में प्रतिचित्रण करता है",
+      "url": "https://ncert.nic.in/textbook/pdf/khmh102.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Mathematics/Logic, Unit-1 — verifying mathematical mapping collision of प्रतिचित्रण)",
+      "quote": "फलन को 'प्रतिचित्र' तथा 'प्रतिचित्रण' नामों से भी जाना जाता है ।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/77346/1/Unit-1.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    "https://www.merriam-webster.com/dictionary/adumbration",
+    "https://en.wiktionary.org/wiki/adumbrated",
+    "https://en.wiktionary.org/wiki/adumbration",
+    "https://iep.utm.edu/husserl/",
+    "https://www.iitbbs.ac.in/wp-content/uploads/2026/02/Glossary-of-Basic-Science_Vol-2.pdf",
+    "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6_:_%E0%A4%AA",
+    "https://www.hindwidictionary.com/meaning-of-pratichitran",
+    "https://www.shabdkosh.com/dictionary/english-hindi/adumbration/adumbration-meaning-in-hindi",
+    "https://www.shabdkosh.com/dictionary/hindi-english/%E0%A4%86%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%A6%E0%A4%A8/%E0%A4%86%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%A6%E0%A4%A8-meaning-in-english",
+    "https://egyankosh.ac.in/bitstream/123456789/124508/1/Unit-7.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/124055/1/Unit-7.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/128359/1/Unit-17.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/77346/1/Unit-1.pdf",
+    "https://ncert.nic.in/textbook/pdf/khmh102.pdf",
+    "https://ncert.nic.in/pdf/publication/exemplarproblem/classXI/mathematics(hindi)/khep209.pdf"
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct inspection of the exact page containing adumbration in CSTT's Comprehensive Glossary of Humanities / Literature (and IIT Bhubaneswar PDF) and live query on shabd.education.gov.in once accessible",
+    "Survey of Hindi-medium university philosophy curricula (e.g., full text of IGNOU's हुसर्ल का संवृत्तिशास्त्र and CSTT Philosophy Glossary) to verify whether any emerging Hindi technical term exists for Husserlian Abschattung / adumbration",
+    "Direct Nagari Pracharini Sabha Hindi Shabdsagar print verification for standalone entries प्रतिचित्रण and तमाच्छादन",
+    "Expert review on whether heraldic adumbrated and Husserlian adumbration should be standardized via descriptive compounds (e.g., बाह्यरेखा-चित्रित, परिप्रेक्ष्य-आभास) to avoid colliding with mathematical प्रतिचित्रण ('mapping')"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
