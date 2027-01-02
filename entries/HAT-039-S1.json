@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-039",
+  "sense_id": "HAT-039-S1",
+  "english_term": "analogous",
+  "discipline": [
+    "General Discourse",
+    "Philosophy",
+    "Logic",
+    "Social Sciences"
+  ],
+  "subdiscipline": [
+    "Comparative Analysis",
+    "Analogical Reasoning",
+    "Epistemology",
+    "Conceptual Modelling"
+  ],
+  "definition_english": "Exhibiting a systematic functional, structural, or relational correspondence to another entity, situation, or concept—ordinarily belonging to a different category—such that meaningful comparison or analogical inference can be drawn between them.",
+  "definition_hindi": "किसी भिन्न श्रेणी की वस्तु, स्थिति अथवा संकल्पना के साथ प्रकार्यात्मक, संरचनात्मक या संबंधगत समानता प्रदर्शित करने वाला, जिसके आधार पर दोनों के मध्य सार्थक तुलना अथवा सादृश्यात्मक अनुमान स्थापित किया जा सके।",
+  "preferred_hindi_equivalent": "सदृश",
+  "alternative_hindi_equivalents": [
+    "अनुरूप",
+    "समरूप",
+    "तुल्यरूप",
+    "समान"
+  ],
+  "english_lexical_cluster": [
+    "similar",
+    "comparable",
+    "parallel",
+    "corresponding",
+    "akin",
+    "proportionate"
+  ],
+  "hindi_lexical_cluster": [
+    "सदृश",
+    "अनुरूप",
+    "समरूप",
+    "तुल्यरूप",
+    "समान",
+    "तुल्य"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "सदृश",
+      "transliteration": "sadr̥śa",
+      "relationship": "Preferred (primary unambiguous comparative equivalent)",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in GoI/IAS Simple Administrative Glossary, Cambridge English-Hindi Dictionary, Hindwi Dictionary Beta, Shabdkosh, Hindi Shabdsagar (Vol. 10, p. 120), and IGNOU eGyanKosh Logic courseware"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "अनुरूप",
+      "transliteration": "anurūpa",
+      "relationship": "Primary co-equivalent (carries secondary administrative sense 'according to / conformable')",
+      "semantic_accuracy": "High",
+      "usage_status": "Verified live in GoI/IAS Simple Administrative Glossary, Cambridge English-Hindi Dictionary, Hindwi Dictionary Beta, Shabdkosh (+1), Hindi Shabdsagar (headworded 'अनुरुप'), and IGNOU eGyanKosh Logic units"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समरूप",
+      "transliteration": "samarūpa",
+      "relationship": "Alternative (foregrounds external form or structural likeness)",
+      "semantic_accuracy": "Moderate-High",
+      "usage_status": "Verified live in Cambridge English-Hindi Dictionary and IGNOU eGyanKosh Logic Unit 5; receives -1 user rating on Shabdkosh"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "तुल्यरूप",
+      "transliteration": "tulyarūpa",
+      "relationship": "Alternative (structural equivalence)",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified live as 'तुल्य रूप' in Hindwi Dictionary Beta under 'analogous'; more specialized in S4 chemistry/molecular biology"
+    },
+    {
+      "english_term": "analogous",
+      "hindi_equivalent": "समान",
+      "transliteration": "samāna",
+      "relationship": "Broader general equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Verified live in GoI/IAS Simple Administrative Glossary ('analogous (adj) - समान, सदृश, अनुरूप') and Cambridge EN-HI ('के समान'); broader than cross-category analogy"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "सदृश",
+      "term_b": "अनुरूप",
+      "difference": "Both accurately translate S1 'analogous', but 'सदृश' focuses strictly on objective likeness or correspondence ('analogous to'), whereas 'अनुरूप' carries a strong secondary administrative and literary sense of 'conformable, suitable, according to' ('आपके अनुरूप कर्म करना'), which can introduce ambiguity."
+    },
+    {
+      "term_a": "सदृश",
+      "term_b": "समरूप",
+      "difference": "'सदृश' covers functional, relational, and conceptual correspondence across different categories, whereas 'समरूप' ('same form') emphasizes shared outward appearance, geometric uniformity, or surface similarity."
+    },
+    {
+      "term_a": "सदृश",
+      "term_b": "सादृश्य",
+      "difference": "'सदृश' is an invariable adjective ('analogous'), whereas 'सादृश्य' is its vr̥ddhi-derived masculine abstract noun ('analogy', verified in Hindi Shabdsagar Vol. 10, p. 242); using 'सादृश्य' predicatively as an adjective or blending the two into non-standard 'सदृश्य' is erroneous."
+    },
+    {
+      "term_a": "सदृश",
+      "term_b": "अनुरूपता",
+      "difference": "'सदृश' is an adjective, whereas 'अनुरूपता' is a feminine abstract noun ('analogy, conformity'); Shabdkosh mislists 'अनुरूपता' under 'analogous', causing part-of-speech mismatches when used adjectivally."
+    },
+    {
+      "term_a": "analogous",
+      "term_b": "similar",
+      "difference": "Per Merriam-Webster's Synonym Chooser, 'analogous' applies to entities in essentially different categories sharing functional or relational correspondence ('analogous political systems'), whereas 'similar' implies close resemblance within the same category risking confusion ('similar houses')."
+    },
+    {
+      "term_a": "analogous",
+      "term_b": "parallel",
+      "difference": "'Analogous' emphasizes structural or functional correspondence across distinct domains, whereas 'parallel' highlights marked likeness in developmental trajectory or sequence ('parallel careers')."
+    },
+    {
+      "term_a": "analogous",
+      "term_b": "analogical",
+      "difference": "'Analogous' characterizes entities that stand in an analogous relationship ('X is analogous to Y'), whereas 'analogical' ('सादृश्यात्मक / सादृश्यमूलक') characterizes reasoning, arguments, or processes operating by means of analogy."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Gradable formal adjective (CEFR C2; ~10 occurrences per million words in modern written English per OED) first attested in 1644 (OED, Stephen Marshall; Merriam-Webster records 1646; Etymonline 1640s). Formed from Latin 'analogus' + English '-ous', from Classical Greek 'análogos' ('proportionate, according to due proportion'), compounded from 'ana-' ('upon, according to', PIE '*an-') + 'lógos' ('ratio, proportion; reckoning, word', from PIE '*leg-'). Modern formal prose prescribes the preposition 'to' ('analogous to') and avoids archaic 'with' (Collins usage note, though 19th-century usage such as Darwin 1859 admitted 'with').",
+    "hindi": "'सदृश' (sadr̥śa) is an invariable Sanskrit tatsama adjective (अविकारी विशेषण) formed from 'स-' ('same/together') + 'दृश' (√दृश् 'to see/appear'), literally 'appearing alike', attested in Hindi Shabdsagar Vol. 10, p. 120. It never inflects for gender, number, or case; concord rests entirely on the modified head noun or matrix copula, and its predicative complement obligatorily takes oblique masculine genitive 'के' ('X, Y के सदृश होता है'). Its vr̥ddhi derivative 'सादृश्य' is a masculine abstract noun ('analogy', Hindi Shabdsagar Vol. 10, p. 242) and must be kept strictly distinct from both adjective 'सदृश' and the hypercorrected orthographic blend 'सदृश्य'. Co-equivalent 'अनुरूप' ('अनु-' + 'रूप') follows the same invariable syntactic frame ('के अनुरूप') and requires long 'ऊ' (normalizing Shabdsagar's short-u headword 'अनुरुप')."
+  },
+  "grammatical_metadata": {
+    "status": "Verified via OED Factsheet, Merriam-Webster, Collins, Cambridge EN-HI, Etymonline, Hindwi, Shabdkosh, Hindi Shabdsagar, GoI/IAS Simple Administrative Glossary, and IGNOU eGyanKosh",
+    "english": {
+      "lemma": "analogous",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "gradability": "gradable (accepts degree modifiers: somewhat analogous, roughly analogous, strictly analogous)",
+      "ipa_uk": "/əˈnæl.ə.ɡəs/ (OED: /əˈnaləɡəs/)",
+      "ipa_us": "/əˈnæl.ə.ɡəs/",
+      "derivations": [
+        "analogously (adverb)",
+        "analogousness (noun)",
+        "unanalogous (adjective)"
+      ],
+      "syntactic_patterns": [
+        "NP + be + analogous to + NP (predicative; standard preposition 'to', avoid 'with')",
+        "analogous + NP (attributive)",
+        "NP1 and NP2 + be + analogous (in + NP)"
+      ],
+      "register": "Formal analytical, academic, philosophical, and expository prose (CEFR C2)"
+    },
+    "hindi": {
+      "lemma": "सदृश",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "lexical_stratum": "Tatsama (Sanskrit: स- + दृश, √दृश्)",
+      "declension": "अविकारी (invariable; does not inflect for gender, number, or case)",
+      "gender_and_number_agreement": "Carried exclusively by the modified head noun and matrix verb",
+      "postpositions": [
+        "के (obligatory predicative frame: X, Y के सदृश होता है)",
+        "में (domain/respect limiter: कारणों में सदृश)"
+      ],
+      "derived_abstract_nouns": [
+        "सादृश्य (पुल्लिंग, analogy)",
+        "सदृशता (स्त्रीलिंग, likeness)"
+      ],
+      "orthography_warnings": [
+        "Do not write non-standard hypercorrected 'सदृश्य' for adjective 'सदृश'",
+        "Do not use feminine noun 'अनुरूपता' or masculine noun 'सादृश्य' adjectivally",
+        "Preserve long 'ऊ' in co-equivalent 'अनुरूप' (not 'अनुरुप')"
+      ]
+    }
+  },
+  "conceptual_analysis": "HAT-039-S1 captures cross-category relational, structural, or functional correspondence—the foundational general and philosophical sense that underpins analogical comparison and inference. In English-Hindi WSD and terminology checking, S1 must be isolated from five specialized domain senses that require distinct Hindi lexemes: S2 evolutionary biology ('समवृत्ति'), S3 Indian service law ('सदृश पद'), S4 chemistry/molecular biology ('तुल्यरूप'), S5 color theory ('समीपवर्ती रंग'), and S6 historical linguistics ('सादृश्यमूलक'). Within S1 itself, 'सदृश' provides the cleanest unambiguous anchor in formal Hindi, whereas 'अनुरूप' requires care to avoid its 'according to / conformable' reading.",
+  "existing_usage": [
+    {
+      "term": "समान, सदृश, अनुरूप",
+      "publication": "सरल प्रशासनिक शब्दावली (Simple Administrative Glossary)",
+      "author": "Government of India / hosted by Indian Academy of Sciences",
+      "discipline": "Public Administration / General Formal Hindi",
+      "context": "Lists 'analogous (adj) - समान, सदृश, अनुरूप' as core formal Hindi adjectival equivalents",
+      "usage_type": "Official administrative glossary",
+      "url": "https://www.ias.ac.in/public/glossories/Simple_Administrative_Glossary.pdf"
+    },
+    {
+      "term": "सदृश, समरूप, अनुरूप, के समान",
+      "publication": "Cambridge English-Hindi Dictionary (entry: analogous)",
+      "author": "Cambridge University Press",
+      "discipline": "General Discourse / Lexicography",
+      "context": "Attests C2 predicative frames 'नींद या नशे की हालत में होने के सदृश/समरूप होता है' and 'जीवनरक्षक नौका के सदृश होता है'",
+      "usage_type": "Bilingual learner's dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english-hindi/analogous"
+    },
+    {
+      "term": "सदृश; अनुरूप, तुल्य रूप",
+      "publication": "Hindwi Dictionary Beta (entries: analogous, सदृश, अनुरूप)",
+      "author": "Rekhta Foundation (Hindwi)",
+      "discipline": "Lexicography",
+      "context": "Lists 'सदृश' first under 'analogous', defines 'सदृश' as 'आकार, परिमाण, गुण, मूल्य, महत्व आदि के विचार से एक जैसा', and documents 'अनुरूप' with secondary 'according to / fit' senses",
+      "usage_type": "Online Hindi dictionary (beta)",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-analogous"
+    },
+    {
+      "term": "के अनुरूप / सादृश्यात्मक उपकरण",
+      "publication": "IGNOU eGyanKosh Philosophy & Logic Units (Unit-5, Unit-2, Unit-18)",
+      "author": "Indira Gandhi National Open University (IGNOU)",
+      "discipline": "Logic and Philosophy",
+      "context": "Attests comparative logical correspondence ('वैध तर्क के प्रत्येक आकार के अनुरूप एक अवैध आकार होता है', Unit-2; 'तर्क के अनुरूप ही तर्क-सिद्धि की भी बहुत सी तकनीकें होती हैं', Unit-18) alongside analogical reasoning ('उपमान प्रमाण (सादृश्यात्मक उपकरण)', Unit-5)",
+      "usage_type": "University courseware",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/120807/1/Unit-5.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    {
+      "author_or_institution": "Commission for Scientific and Technical Terminology (CSTT)",
+      "title": "Comprehensive Glossary of Agriculture Science, Vol. XVII (PDF)",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/comprehensive-glossary-agriculture-vol-xvii.pdf",
+      "source_type": "Official terminology glossary",
+      "claim_supported": "Checked live: search preview exposes only font-garbled Hindi text ('अनु प, स य, समवृ'); no clean standalone CSTT entry for 'analogous' verified (shabd.education.gov.in returned zero hits)",
+      "verification_status": "Verified (no clean entry retrieved)"
+    },
+    {
+      "author_or_institution": "Indian Academy of Sciences (hosting GoI Simple Administrative Glossary)",
+      "title": "सरल प्रशासनिक शब्दावली (Simple Administrative Glossary)",
+      "url": "https://www.ias.ac.in/public/glossories/Simple_Administrative_Glossary.pdf",
+      "source_type": "Official administrative glossary",
+      "claim_supported": "Verifies official formal glosses 'analogous (adj) - समान, सदृश, अनुरूप'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Cambridge University Press",
+      "title": "ANALOGOUS in Hindi — Cambridge English-Hindi Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english-hindi/analogous",
+      "source_type": "Bilingual dictionary",
+      "claim_supported": "Verifies C2 register, UK/US IPA, Hindi equivalents ('सदृश, समरूप, अनुरूप, के समान'), and predicative 'के सदृश होता है' syntactic frames",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary Beta)",
+      "title": "analogous, सदृश, and अनुरूप entries",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-analogous",
+      "source_type": "Online Hindi dictionary",
+      "claim_supported": "Verifies S1 Hindi equivalents ('सदृश', 'अनुरूप', 'तुल्य रूप'), Sanskrit adjectival status, and secondary 'according to / conformable' sense of 'अनुरूप'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Shabdkosh",
+      "title": "analogous - Meaning in Hindi",
+      "url": "https://www.shabdkosh.com/dictionary/english-hindi/analogous/analogous-meaning-in-hindi",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Documents 'अनुरूप (+1)', 'सदृश', 'समरूप (-1)', and flags POS error misclassifying feminine noun 'अनुरूपता' under adjective 'analogous'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Nagari Pracharini Sabha (via Hindi Wikisource)",
+      "title": "हिन्दी शब्दसागर, भाग 10, पृष्ठ 120 (सदृश/सदृक्ष) & पृष्ठ 242 (सादृश्य)",
+      "url": "https://hi.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0:%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%B8%E0%A4%BE%E0%A4%97%E0%A4%B0_%E0%A4%AD%E0%A4%BE%E0%A4%97_10.djvu/%E0%A5%A7%E0%A5%A8%E0%A5%A6",
+      "source_type": "Historical Hindi dictionary",
+      "claim_supported": "Verifies Sanskrit adjectival status of 'सदृश' and masculine abstract noun status of 'सादृश्य'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Indira Gandhi National Open University (IGNOU eGyanKosh)",
+      "title": "इकाई 5 सादृश्यात्मक तर्क और कारणात्मक तर्क (Unit-5) & इकाई 2 तर्कशास्त्र की आधारभूत अवधारणाएँ (Unit-2)",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/120807/1/Unit-5.pdf",
+      "source_type": "University courseware",
+      "claim_supported": "Verifies academic Hindi usage of comparative correspondence ('के अनुरूप') and analogical reasoning ('सादृश्यात्मक उपकरण') in philosophy and logic",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Oxford University Press (OED Factsheet)",
+      "title": "analogous, adj. — meanings, etymology and more",
+      "url": "https://www.oed.com/dictionary/analogous_adj",
+      "source_type": "Authoritative historical English dictionary (factsheet)",
+      "claim_supported": "Verifies 1644 earliest attestation (Stephen Marshall), ~10 occurrences per million frequency, UK/US IPA, and Latin 'analogus' + '-ous' etymology",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Merriam-Webster",
+      "title": "ANALOGOUS Definition, Meaning & Synonym Chooser",
+      "url": "https://www.merriam-webster.com/dictionary/analogous",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies S1 cross-category definition, 1646 first known use, Darwin 1859 'analogous with' citation, and contrast among 'analogous', 'similar', and 'parallel'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "HarperCollins",
+      "title": "ANALOGOUS definition and meaning | Collins English Dictionary",
+      "url": "https://www.collinsdictionary.com/dictionary/english/analogous",
+      "source_type": "Authoritative English dictionary",
+      "claim_supported": "Verifies '[formal]' register, usage prescription 'analogous to' (not 'with'), and derived forms 'analogously' and 'analogousness'",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Online Etymology Dictionary (Douglas Harper)",
+      "title": "Analogous — Etymology, Origin & Meaning",
+      "url": "https://www.etymonline.com/word/analogous",
+      "source_type": "Etymological reference",
+      "claim_supported": "Verifies 1640s dating, Greek 'ana-' + 'lógos' (PIE '*leg-') etymology, and historical governance by 'to' or 'with'",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "CSTT verification: run an interactive query on shabd.education.gov.in and inspect clean print/Unicode editions of CSTT's Glossary of Administrative Terms and Philosophy/Logic glossaries to confirm CSTT's exact standardized S1 Hindi equivalents",
+    "Academic corpus frequency: measure relative preference between 'सदृश' and 'अनुरूप' in peer-reviewed Hindi philosophy, logic, and social-science journals",
+    "Expert review by a Hindi lexicographer and philosophy/logic subject-matter specialist"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-01",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-01",
+  "verification_status": "Draft"
+}
