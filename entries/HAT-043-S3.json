@@ -1,0 +1,267 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-043",
+  "sense_id": "HAT-043-S3",
+  "english_term": "adumbrate",
+  "discipline": [
+    "Literature",
+    "Rhetoric",
+    "Physical Optics"
+  ],
+  "subdiscipline": [
+    "Figurative Style",
+    "Optical Shadowing",
+    "Critical Discourse"
+  ],
+  "definition_english": "To cast shadow over, dim, darken, or partially obscure an object, quality, or clarity of expression, or to eclipse something by contrast.",
+  "definition_hindi": "किसी वस्तु, गुण या अभिव्यक्ति की स्पष्टता पर छाया डालना, उसे धुँधला या धूमिल करना, अथवा तुलनात्मक रूप से आंशिक रूप से ढककर अस्पष्ट कर देना।",
+  "preferred_hindi_equivalent": "छाया डालना",
+  "alternative_hindi_equivalents": [
+    "धुँधला करना",
+    "धूमिल करना",
+    "अस्पष्ट करना",
+    "आच्छादित करना"
+  ],
+  "english_lexical_cluster": [
+    "overshadow",
+    "obscure",
+    "dim",
+    "eclipse",
+    "darken",
+    "veil"
+  ],
+  "hindi_lexical_cluster": [
+    "छाया डालना",
+    "धुँधला करना",
+    "धूमिल करना",
+    "अस्पष्ट करना",
+    "आच्छादित करना",
+    "फीका करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "छाया डालना",
+      "transliteration": "chāyā ḍālnā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Directly listed under adumbrate in Shabdkosh; attested in ISRO Hindi (optics) and IGNOU eGyanKosh (optical and figurative); absent from CSTT"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "धुँधला करना",
+      "transliteration": "dhuṃdhlā karnā",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi (to dim), Hindi Shabdsagar (stem धुँधला), and IGNOU eGyanKosh (variant spelling धुंधला); best for blurring visual or textual clarity"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "धूमिल करना",
+      "transliteration": "dhūmil karnā",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindi Shabdsagar (stem धूमिल), Hindwi, NCERT, and PIB; high-register literary equivalent for dimming luster, optimism, or reputation"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "अस्पष्ट करना",
+      "transliteration": "aspaṣṭ karnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in IGNOU eGyanKosh; captures conceptual or rhetorical obscuring while losing the literal shadow metaphor"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "आच्छादित करना",
+      "transliteration": "ācchādit karnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Hindi Shabdsagar for literary enveloping/concealing, but carries strong administrative semantic drift in PIB ('scheme/area coverage'); use with caution"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "छायांकन करना",
+      "transliteration": "chāyāṅkan karnā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed first by Hindwi Dictionary for adumbrate, but lexicalized in modern Hindi exclusively as photography or cinematography (false friend)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "छाया डालना",
+      "term_b": "धुँधला करना",
+      "difference": "छाया डालना directly preserves the shadow-casting and eclipsing metaphor across physical optics and figurative overshadowing ([X] पर छाया डालना), whereas धुँधला करना foregrounds dimming, hazing, or blurring visual or expressive clarity ([X] को धुँधला करना)."
+    },
+    {
+      "term_a": "धुँधला करना",
+      "term_b": "धूमिल करना",
+      "difference": "Both convey dimming or obscuring, but tadbhava धुँधला inflects for gender/number and suits visual haze or blurred detail, whereas Sanskrit-derived invariable धूमिल suits formal literary and rhetorical dimming of brilliance, optimism, or reputation."
+    },
+    {
+      "term_a": "छाया डालना",
+      "term_b": "आच्छादित करना",
+      "difference": "छाया डालना unambiguously denotes casting a shadow or overshadowing, whereas आच्छादित करना denotes enveloping or covering and collides in modern Government of India prose with administrative beneficiary or geographical coverage (e.g., से आच्छादित करना)."
+    },
+    {
+      "term_a": "छाया डालना",
+      "term_b": "छायांकन करना",
+      "difference": "छाया डालना is an accurate Hindi equivalent for S3 overshadowing/shadow-casting, whereas छायांकन करना (Hindwi's #1 gloss for adumbrate) is a photography false friend meaning to film or photograph."
+    },
+    {
+      "term_a": "छाया डालना",
+      "term_b": "पूर्वाभास देना",
+      "difference": "छाया डालना translates S3 dimming, obscuring, or eclipsing, whereas पूर्वाभास देना belongs to S2 anticipatory foreshadowing of a coming event."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "S3 ('to overshadow, darken, or partially obscure') emerged in English in the 1660s (Etymonline), reactivating the core literal semantics of Latin adumbrāre ('to cast a shadow over, shade') from ad- ('to, toward') + umbrāre ('to shade') < umbra ('shadow'). Although less frequent in contemporary prose than S1 (outline) or S2 (foreshadow), S3 remains attested in Merriam-Webster and Collins for both optical/literal shading and figurative overshadowing (e.g., optimism adumbrated by difficulties). It functions strictly as a regular transitive verb, often appearing in passive constructions.",
+    "hindi": "छाया डालना (chāyā ḍālnā) is a transitive nominal-host conjunct verb (सकर्मक संयुक्त क्रिया) pairing the Sanskrit tatsama feminine noun छाया (chāyā 'shadow, shade, darkness') with the tadbhava light verb डालना ('to cast, put'). The English direct object maps to a locative complement marked by पर ([X] पर छाया डालना), and perfective ergative (ने) clauses trigger feminine singular agreement with host noun छाया (e.g., विवाद ने उत्सव पर छाया डाली). By contrast, adjectival-host alternatives take a direct object marked by को or unmarked: tadbhava धुँधला (< धुंध + -ला, normalized with chandrabindu over corpus variant धुंधला) inflects when the object is unmarked and defaults to masculine singular with को, whereas Sanskritic धूमिल (< धूमल), अस्पष्ट, and आच्छादित (आ- + छादित) are invariable participles/adjectives."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "regular": true,
+      "inflections": [
+        "adumbrate",
+        "adumbrates",
+        "adumbrated",
+        "adumbrating"
+      ],
+      "pronunciation_ipa": {
+        "uk": "/ˈæd.əm.breɪt/",
+        "us": "/ˈæd.əm.breɪt/"
+      },
+      "syntactic_frames": [
+        "adumbrate + NP (object/clarity/quality)",
+        "be adumbrated by + NP"
+      ],
+      "register": "Formal, literary, rhetorical, and technical optics"
+    },
+    "hindi": {
+      "part_of_speech": "सकर्मक संयुक्त क्रिया (transitive conjunct verb)",
+      "host_noun": "छाया",
+      "host_noun_gender": "स्त्रीलिंग (feminine)",
+      "host_noun_number": {
+        "singular": "छाया",
+        "plural": "छायाएँ",
+        "oblique_plural": "छायाओं"
+      },
+      "light_verb": "डालना",
+      "postpositions": [
+        "पर (locative object receiving shadow in छाया डालना)",
+        "को (direct object marker with धुँधला करना, धूमिल करना, अस्पष्ट करना, आच्छादित करना)",
+        "ने (ergative subject in perfective aspect)"
+      ],
+      "ergative_agreement": "Feminine singular agreement with host noun छाया in perfective ने-constructions (e.g., विवाद ने उत्सव पर छाया डाली); variable adjective धुँधला defaults to masculine singular with को-marked objects",
+      "register": "साहित्यिक, आलंकारिक एवं वैज्ञानिक-प्रकाशिकी (literary, rhetorical, and optical-scientific)"
+    }
+  },
+  "conceptual_analysis": "Sense S3 preserves the etymological shadow-casting core of Latin adumbrāre: a physical body, atmospheric veil, linguistic opacity, or adverse circumstance casts shadow over, dims, obscures, or eclipses another object, emotion, or argument. Unlike S1 (deliberate structural outlining) and S2 (forward-looking foreshadowing), S3 reduces visibility, brilliance, or prominence in the present. In Hindi translation, छाया डालना best anchors literal optical shadowing and figurative overshadowing, while धुँधला करना and धूमिल करना naturally express blurring clarity or dimming prestige; आच्छादित करना should be restricted to poetic enveloping because contemporary Indian government Hindi heavily uses it for administrative scheme or area coverage.",
+  "existing_usage": [
+    {
+      "source": "ISRO Hindi (AstroSat First Light: CZT Imager)",
+      "quote": "डिटेक्टर पर एक छाया डालता है।",
+      "url": "https://www.isro.gov.in/ISRO_HINDI/mission_PSLV_C30_AstroSat_CZTImager.html"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Optical Lighting / Visual Production, Unit-12)",
+      "quote": "परिभाषित छाया डालती है।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/116374/1/Unit-12.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Modern Hindi Poetry, Unit-9)",
+      "quote": "भारतवर्ष पर अपनी छाया डालने के बाद अँग्रेजों ने भी यही किया।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/128274/1/Unit-9.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (English Translation of Indian Literature, Unit-4)",
+      "quote": "धुंधला कर देते हैं",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/127963/3/Unit-4.pdf"
+    },
+    {
+      "source": "NCERT Class 12 Political Science (lhps102.pdf)",
+      "quote": "धूमिल कर दिया।",
+      "url": "https://ncert.nic.in/textbook/pdf/lhps102.pdf"
+    },
+    {
+      "source": "PIB (Rajya Sabha Internship Address, PRID=2054343, 2024-09-12)",
+      "quote": "छवि को धूमिल किया जाए।",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054343"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Research / Historical Analysis, Block-2)",
+      "quote": "के कार्य-कारण संबंधों को अस्पष्ट कर देता है।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/71395/1/Block-2.pdf"
+    },
+    {
+      "source": "PIB (Financial Inclusion Saturation Campaign, PRID=2344363, 2026-12-01 — illustrating coverage drift of आच्छादित करना)",
+      "quote": "से आच्छादित करने के उद्देश्य से",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344363&lang=2&reg=48"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Moderate",
+  "references": [
+    "https://www.merriam-webster.com/dictionary/adumbrate",
+    "https://www.collinsdictionary.com/dictionary/english/adumbrate",
+    "https://www.etymonline.com/word/adumbrate",
+    "https://www.shabdkosh.com/hi/dictionary/english-hindi/adumbrate/adumbrate-meaning-in-hindi",
+    "https://www.hindwidictionary.com/meaning-of-dhundhlaa",
+    "https://www.hindwidictionary.com/meaning-of-dhuumil",
+    "https://hi.wiktionary.org/wiki/%E0%A4%9B%E0%A4%BE%E0%A4%AF%E0%A4%BE",
+    "https://hi.wiktionary.org/wiki/%E0%A4%A7%E0%A5%81%E0%A4%81%E0%A4%A7%E0%A4%B2%E0%A4%BE",
+    "https://hi.wiktionary.org/wiki/%E0%A4%A7%E0%A5%82%E0%A4%AE%E0%A4%BF%E0%A4%B2",
+    "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%A6%E0%A4%BF%E0%A4%A4",
+    "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE%E0%A4%A6%E0%A4%A8",
+    "https://www.isro.gov.in/ISRO_HINDI/mission_PSLV_C30_AstroSat_CZTImager.html",
+    "https://egyankosh.ac.in/bitstream/123456789/116374/1/Unit-12.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/128274/1/Unit-9.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/127963/3/Unit-4.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/71395/1/Block-2.pdf",
+    "https://ncert.nic.in/textbook/pdf/lhps102.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2054343",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344363&lang=2&reg=48",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298726"
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct interactive query on shabd.education.gov.in and CSTT Physics/Optics and Literature glossaries to confirm whether S3 verbal adumbrate or overshadow has a standardized CSTT equivalent",
+    "Corpus frequency study measuring translator preference among छाया डालना, धुँधला करना, and धूमिल करना across optical versus figurative rhetorical contexts",
+    "Verification of IGNOU eGyanKosh Unit-7.pdf (bitstream 91647) once accessible to inspect the exact domain and column alignment of Adumbrated with आच्छादित",
+    "Expert review on standardizing chandrabindu धुँधला versus anusvara धुंधला in academic Hindi style guides"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
