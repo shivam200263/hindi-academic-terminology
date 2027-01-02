@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-041",
+  "sense_id": "HAT-041-S2",
+  "english_term": "abstruse",
+  "discipline": [
+    "Lexicography",
+    "Literature",
+    "History"
+  ],
+  "subdiscipline": [
+    "Historical Lexicography",
+    "Early Modern English Literature",
+    "Etymology and Historical Semantics"
+  ],
+  "definition_english": "Physically stowed away, covered over, or withheld from open sight and public discovery; secret and concealed in obsolete Early Modern English usage (1576–1759).",
+  "definition_hindi": "भौतिक या शाब्दिक रूप से छिपाया हुआ, ढका हुआ अथवा सामान्य दृष्टि और प्रकटीकरण से दूर रखा गया; गुप्त (अप्रचलित एवं ऐतिहासिक अंग्रेज़ी प्रयोग, 1576–1759)।",
+  "preferred_hindi_equivalent": "गूढ़",
+  "alternative_hindi_equivalents": [
+    "छिपा हुआ",
+    "निगूढ़",
+    "गुप्त"
+  ],
+  "english_lexical_cluster": [
+    "concealed",
+    "hidden",
+    "secret",
+    "clandestine",
+    "covert",
+    "abstrused"
+  ],
+  "hindi_lexical_cluster": [
+    "गूढ़",
+    "छिपा हुआ",
+    "निगूढ़",
+    "गुप्त",
+    "अप्रकट",
+    "प्रच्छन्न"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "गूढ़",
+      "transliteration": "gūṛh",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Directly attested with '(arch.)' tag in Hindwi and as Sense 1 ('गुप्त । छिपा हुआ') in Hindi Shabdsagar; mirrors Latin abstrūsus participial core"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "छिपा हुआ",
+      "transliteration": "chipā huā",
+      "relationship": "Direct equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Explicitly paired with 'गूढ़' under Hindwi's archaic '(arch.)' sense of 'abstruse'; unambiguously conveys literal physical concealment"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "निगूढ़",
+      "transliteration": "nigūṛh",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi ('अत्यंत गुप्त, छिपा हुआ' / 'secret, latent, hidden; obscure, abstruse') and Sanskrit-Hindi lexicons (नि + गुह् + क्त)"
+    },
+    {
+      "english_term": "abstruse",
+      "hindi_equivalent": "गुप्त",
+      "transliteration": "gupt",
+      "relationship": "Broader equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Listed as the primary gloss of 'गूढ़' Sense 1 in Hindi Shabdsagar ('गुप्त । छिपा हुआ'); broadly covers secret or confidential objects"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "गूढ़ (HAT-041-S2)",
+      "term_b": "दुर्बोध (HAT-041-S1)",
+      "difference": "गूढ़ preserves the literal Sanskrit root meaning of covered or hidden away ('ढका हुआ, छिपा हुआ, गुप्त') matching obsolete English Sense 2, whereas दुर्बोध denotes strictly cognitive difficulty ('जिसका बोध कठिनता से हो', Sense 1) and must never be applied to physically concealed places or objects."
+    },
+    {
+      "term_a": "गूढ़",
+      "term_b": "छिपा हुआ",
+      "difference": "गूढ़ is an invariable high-register Tatsama adjective that can bridge physical concealment and classical literary secrecy, whereas छिपा हुआ is a gender- and number-inflecting Tadbhava participial phrase (छिपा हुआ / छिपे हुए / छिपी हुई) that unambiguously isolates literal physical hiding."
+    },
+    {
+      "term_a": "गूढ़",
+      "term_b": "निगूढ़",
+      "difference": "निगूढ़ (नि- + गूढ़) intensifies secrecy and latency ('अत्यंत गुप्त, अव्यक्त, अप्रकट'), fitting deeply buried or latent things, whereas base गूढ़ covers both literal concealment and covered/recondite meaning."
+    },
+    {
+      "term_a": "गूढ़",
+      "term_b": "गुप्त",
+      "difference": "गुप्त broadly covers deliberate confidentiality, classified information, or secret institutions ('गुप्तचर', 'गुप्त दान'), whereas गूढ़ specifically foregrounds something covered over, tucked away, or hidden from open perception."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "Obsolete literal sense of Renaissance Latinate adjective 'abstruse', directly preserving Latin abstrūsus ('thrust away, concealed, hidden'), perfect passive participle of abstrūdere (abs- 'away' + trūdere 'to push, thrust', PIE *treud-). Verified in the Oxford English Dictionary Historical Thesaurus for the span 1576–1759 ('Concealed, hidden; secret. Obsolete.'), parallel to obsolete kin 'abstrude' and 'abstrused' (1608–1644), before English usage narrowed exclusively to cognitive impenetrability (Sense 1).",
+    "hindi": "गूढ़ (gūṛh) is a Sanskrit tatsama invariable qualitative adjective (अविकारी गुणवाचक विशेषण) derived from the verbal root √गुह् ('to cover, conceal, hide') + past passive participle suffix -क्त (parallel to निगूढ < नि + गुह् + क्त), thus mirroring Latin abstrūsus both morphologically and semantically. Normalize spelling to long ऊ with precomposed nukta ढ़ (गूढ़, rejecting un-nukta गूढ or short-vowel गुढ़). By contrast, Hindwi's secondary archaic gloss छिपा हुआ (chipā huā) is a variable Tadbhava participial adjective inflecting for gender, number, and case (छिपा हुआ m. sg., छिपे हुए m. pl./obl., छिपी हुई f.)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "lemma": "abstruse",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "temporal_label": "obsolete (1576–1759, OED Historical Thesaurus)",
+      "gradability": "historically gradable (e.g., Milton 1667 'abstrusest thoughts')",
+      "pronunciation_ipa": "/əbˈstruːs/, /æbˈstruːs/",
+      "related_obsolete_forms": [
+        "abstrude",
+        "abstrused"
+      ],
+      "syntactic_patterns": [
+        "abstruse + concrete/secret NP (chamber, vault, passage, relics)",
+        "NP + be/remain + abstruse + locative PP"
+      ]
+    },
+    "hindi": {
+      "lemma": "गूढ़",
+      "part_of_speech": [
+        "विशेषण"
+      ],
+      "adjective_type": "गुणवाचक विशेषण (अविकारी); homonymous पुल्लिंग संज्ञा in rare classical senses ('एकांत स्थान', 'रहस्य')",
+      "gender": "invariable",
+      "number": [
+        "एकवचन",
+        "बहुवचन"
+      ],
+      "declension": "अविकारी (zero inflection as adjective; note that alternative 'छिपा हुआ' inflects as छिपा हुआ / छिपे हुए / छिपी हुई)",
+      "derived_abstract_noun": "गूढ़ता (स्त्रीलिंग); cf. attested निगूढ़ता (स्त्रीलिंग)",
+      "postpositions": [
+        "में",
+        "के भीतर",
+        "के नीचे",
+        "के पीछे",
+        "से"
+      ],
+      "morphology": {
+        "lexical_stratum": "Tatsama",
+        "root": "गुह् (Sanskrit √guh 'to hide/cover')",
+        "suffix": "-क्त (past passive participle)"
+      }
+    }
+  },
+  "conceptual_analysis": "Sense 2 represents the historical etymological substrate of 'abstruse' prior to its semantic narrowing into purely intellectual difficulty (Sense 1). Between 1576 and 1759, Early Modern English writers applied 'abstruse' to physically hidden places, stowed objects, or secret thoughts—directly paralleling Sanskrit-derived Hindi 'गूढ़' (Sense 1: 'ढका हुआ, छिपा हुआ, गुप्त') and 'निगूढ़'. Distinguishing Sense 2 from Sense 1 prevents cross-sense contamination in historical translation, Early Modern literary annotation, and WSD evaluation benchmarks.",
+  "existing_usage": [
+    {
+      "term": "(arch.) गूढ़, छिपा हुआ (abstruse)",
+      "source": "Hindwi Dictionary (Rekhta Foundation)",
+      "year": "2026",
+      "discipline": "Lexicography",
+      "context": "Explicitly marks '(arch.) गूढ़, छिपा हुआ' as a separate archaic concealment sense of 'abstruse' distinct from active 'दुर्बोध, दुरूह'.",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-abstruse"
+    },
+    {
+      "term": "गूढ़ (Sense 1: गुप्त । छिपा हुआ)",
+      "source": "Hindi Shabdsagar (via Hindi Wiktionary)",
+      "discipline": "Historical Lexicography",
+      "context": "Defines primary Sense 1 of Sanskrit-origin adjective 'गूढ़' as 'गुप्त । छिपा हुआ ।' (with classical compounds 'गूढ़जत्रु', 'गूढ़पाद').",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%97%E0%A5%82%E0%A4%A2%E0%A4%BC"
+    },
+    {
+      "term": "निगूढ़ (अत्यंत गुप्त / छिपा हुआ / secret, latent, hidden)",
+      "source": "Hindwi Dictionary (Rekhta Foundation)",
+      "year": "2026",
+      "discipline": "Lexicography",
+      "context": "Defines 'निगूढ़' as 'अत्यंत गुप्त, रहस्यपूर्ण', 'छिपा हुआ', and 'अव्यक्त, अप्रकट' with English glosses 'secret, latent, hidden; obscure, abstruse' and feminine abstract noun 'निगूढ़ता'.",
+      "url": "https://www.hindwidictionary.com/meaning-of-niguudh"
+    },
+    {
+      "term": "abstruse (1576–1759: Concealed, hidden; secret. Obsolete.)",
+      "source": "Oxford English Dictionary (Historical Thesaurus entry for concealed, adj.)",
+      "discipline": "Historical Lexicography",
+      "context": "Documents the exact Early Modern span 'abstruse 1576–1759: Concealed, hidden; secret. Obsolete.' alongside obsolete 'abstrused 1608–44'.",
+      "url": "https://www.oed.com/dictionary/concealed_adj"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Unverified",
+  "evidence_strength": "Limited",
+  "references": [
+    {
+      "author_or_institution": "Oxford University Press (Oxford English Dictionary)",
+      "title": "concealed, adj. — Historical Thesaurus (citing abstruse 1576–1759 & abstrused 1608–44)",
+      "url": "https://www.oed.com/dictionary/concealed_adj",
+      "source_type": "Historical English dictionary",
+      "claim_supported": "Verifies exact chronological span (1576–1759) and obsolete status of English Sense 2 ('Concealed, hidden; secret').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "English Wiktionary",
+      "title": "abstruse - Wiktionary, the free dictionary",
+      "url": "https://en.wiktionary.org/wiki/abstruse",
+      "source_type": "Open collaborative dictionary",
+      "claim_supported": "Records obsolete Sense 2 ('Concealed or hidden; secret. [late 16th – mid 18th c.]'), pronunciation, and obsolete kin 'abstrude'/'abstrused'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Dictionary.com",
+      "title": "ABSTRUSE Definition & Meaning - Dictionary.com",
+      "url": "https://www.dictionary.com/browse/abstruse",
+      "source_type": "Monolingual English dictionary",
+      "claim_supported": "Confirms obsolete Sense 2 ('Obsolete. secret; hidden.').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "abstruse meaning in Hindi | abstruse के हिंदी अर्थ",
+      "url": "https://www.hindwidictionary.com/hindi-meaning-of-abstruse",
+      "source_type": "Bilingual online dictionary",
+      "claim_supported": "Directly attests archaic Hindi equivalents '(arch.) गूढ़, छिपा हुआ' separately from active Sense 1.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "गूढ़ के हिंदी अर्थ | gooDh meaning in hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-guudh",
+      "source_type": "Hindi definitional dictionary",
+      "claim_supported": "Verifies Sanskrit origin, adjective POS, and Sense 1 literal concealment ('ढका हुआ, छिपा हुआ, गुप्त').",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Rekhta Foundation (Hindwi Dictionary)",
+      "title": "निगूढ़ के हिंदी अर्थ | nigooDh meaning in hindi",
+      "url": "https://www.hindwidictionary.com/meaning-of-niguudh",
+      "source_type": "Hindi definitional dictionary",
+      "claim_supported": "Verifies 'निगूढ़' ('अत्यंत गुप्त, छिपा हुआ' / 'secret, latent, hidden; abstruse') and derived feminine noun 'निगूढ़ता'.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (digitized Hindi Shabdsagar)",
+      "title": "गूढ़ - विक्षनरी",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%97%E0%A5%82%E0%A4%A2%E0%A4%BC",
+      "source_type": "Monolingual Hindi dictionary",
+      "claim_supported": "Verifies classical Hindi Shabdsagar Sense 1 ('गुप्त । छिपा हुआ') and homonymous masculine noun senses.",
+      "verification_status": "Verified"
+    },
+    {
+      "author_or_institution": "Hindi Wiktionary (Sanskrit–Hindi Shabdkosh)",
+      "title": "विक्षनरी:संस्कृत-हिन्दी शब्दकोश/न-पण्य (निगूढ)",
+      "url": "https://hi.wiktionary.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A8%E0%A4%B0%E0%A5%80:%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4-%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80_%E0%A4%B6%E0%A4%AC%E0%A5%8D%E0%A4%A6%E0%A4%95%E0%A5%8B%E0%A4%B6/%E0%A4%A8-%E0%A4%AA%E0%A4%A3%E0%A5%8D%E0%A4%AF",
+      "source_type": "Sanskrit–Hindi etymological lexicon",
+      "claim_supported": "Verifies Sanskrit participial derivation 'नि + गुह् + क्त' ('छिपाया हुआ, गुप्त') underlying 'गूढ़' and 'निगूढ़'.",
+      "verification_status": "Verified"
+    }
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct paywalled inspection of OED 'abstruse, adj.' sense 2 quotations (1576–1759) to confirm exact Early Modern English collocational boundaries between physical hiding and mental secrecy",
+    "Verification of whether any published Hindi translation of Early Modern English literature (e.g., Milton's Paradise Lost) renders archaic 'abstruse' / 'abstrusest' with 'गूढ़', 'निगूढ़', or 'छिपा हुआ'",
+    "CSTT verification on shabd.education.gov.in (confirming whether CSTT excludes obsolete Sense 2 completely)",
+    "Expert review"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
