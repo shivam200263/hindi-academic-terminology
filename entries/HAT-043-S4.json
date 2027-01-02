@@ -1,0 +1,253 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-043",
+  "sense_id": "HAT-043-S4",
+  "english_term": "adumbrate",
+  "discipline": [
+    "Law",
+    "Constitutional Jurisprudence",
+    "Legal Policy"
+  ],
+  "subdiscipline": [
+    "Indian Appellate Law",
+    "Statutory Interpretation",
+    "Judicial Writing"
+  ],
+  "definition_english": "In Indian judicial and legal-policy writing, to formally expound, articulate, or lay down substantive law, constitutional norms, or legal rules—typically shedding the Anglo-American nuance of vagueness.",
+  "definition_hindi": "भारतीय न्यायिक एवं विधिक-नीतिगत लेखन में मौलिक विधि, संवैधानिक मानदंडों या विधिक नियमों को औपचारिक एवं प्रामाणिक रूप से प्रतिपादित, निरूपित अथवा स्थापित करना।",
+  "preferred_hindi_equivalent": "प्रतिपादित करना",
+  "alternative_hindi_equivalents": [
+    "निरूपित करना",
+    "रूपरेखा प्रस्तुत करना",
+    "स्पष्ट रूप से प्रतिपादित करना"
+  ],
+  "english_lexical_cluster": [
+    "enunciate",
+    "expound",
+    "articulate",
+    "lay down",
+    "formulate",
+    "pronounce"
+  ],
+  "hindi_lexical_cluster": [
+    "प्रतिपादित करना",
+    "निरूपित करना",
+    "रूपरेखा प्रस्तुत करना",
+    "स्पष्ट रूप से प्रतिपादित करना",
+    "सिद्धांत स्थापित करना",
+    "व्याख्या करना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "प्रतिपादित करना",
+      "transliteration": "pratipādit karnā",
+      "relationship": "Preferred (preliminary)",
+      "semantic_accuracy": "High",
+      "usage_status": "Standard judicial Hindi predicate for laying down doctrine (High Courts, PIB, CSTT prose, IGNOU, Hindi Shabdsagar, Hindwi: 'enunciated, set forth'); not explicitly mapped under adumbrate in CSTT or bilingual dictionaries"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "निरूपित करना",
+      "transliteration": "nirūpit karnā",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindi Shabdsagar (synonym of प्रतिपादित), Hindwi, CSTT political-science prose, and IGNOU philosophy/law; note mathematical 'represent/denote' sense in NCERT"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "रूपरेखा प्रस्तुत करना",
+      "transliteration": "rūparekhā prastut karnā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Use only when a judgment outlines the general contours or ambit of a legal area rather than definitively laying down binding substantive doctrine"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "अभिकथित करना",
+      "transliteration": "abhikathit karnā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Attested in Supreme Court vernacular Hindi strictly for litigants averring or alleging facts in pleadings—not judicial expounding of law"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "छायांकन करना",
+      "transliteration": "chāyāṅkan karnā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed first by Hindwi Dictionary for adumbrate, but lexicalized in modern Hindi exclusively as photography or cinematography (false friend)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "adumbrate",
+      "term_b": "enunciate",
+      "difference": "In standard Anglo-American dictionaries, adumbrate (sketch faintly) contrasts with enunciate (state definitively), whereas Indian Supreme Court and Ministry of Law & Justice prose frequently pairs them ('clearly enunciated and adroitly adumbrated') as elevated near-synonyms for formally expounding law."
+    },
+    {
+      "term_a": "प्रतिपादित करना",
+      "term_b": "रूपरेखा प्रस्तुत करना",
+      "difference": "प्रतिपादित करना conveys authoritative doctrinal exposition and establishment of legal rules (S4), whereas रूपरेखा प्रस्तुत करना preserves S1's preliminary, skeletal outlining scope."
+    },
+    {
+      "term_a": "प्रतिपादित करना",
+      "term_b": "निरूपित करना",
+      "difference": "Both are Sanskritic tatsama predicates attested for theoretical and legal exposition, but प्रतिपादित करना is the dominant Indian judicial collocation for binding precedent (उच्चतम न्यायालय द्वारा प्रतिपादित विधि), whereas निरूपित करना also carries strong mathematical and analytical senses ('to represent/characterize')."
+    },
+    {
+      "term_a": "प्रतिपादित करना",
+      "term_b": "अभिकथित करना",
+      "difference": "प्रतिपादित करना denotes a court or jurist authoritatively expounding legal doctrine, whereas अभिकथित करना denotes a complainant, appellant, or party averring or alleging facts in pleadings."
+    },
+    {
+      "term_a": "प्रतिपादित करना",
+      "term_b": "छायांकन करना",
+      "difference": "प्रतिपादित करना renders Indian legal S4 adumbrate accurately, whereas छायांकन करना (Hindwi's #1 gloss for adumbrate) means to photograph or film and must be quarantined."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "While retaining the Latin etymology adumbrātus < adumbrāre ('to shade; outline') and strictly formal transitive syntax (occasionally extended in Indian judgments to prepositional 'adumbrate on'), Indian appellate English exhibits a distinct semantic shift: courts and legal draftsmen use adumbrate alongside enunciate and lay down to denote authoritative exposition of substantive law, constitutional norms, and statutory tests, largely shedding the Anglo-American implication of faintness or vagueness.",
+    "hindi": "प्रतिपादित करना (pratipādit karnā) is a transitive participial-host conjunct verb (सकर्मक संयुक्त क्रिया) combining the invariable Sanskrit tatsama past participle प्रतिपादित (प्रति- + पादित, from √पद् causative 'established, expounded, enunciated') with the tadbhava light verb करना. Because प्रतिपादित is an invariable adjective/participle (अविकारी विशेषण) rather than a nominal host, ergative perfective (ने) agreement follows the direct object when unmarked (e.g., संविधान पीठ ने मौलिक विधि प्रतिपादित की [f. sg.]) and defaults to masculine singular when the direct object is marked with को (e.g., पूर्ण पीठ ने सिद्धांतों को प्रतिपादित किया)."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "regular": true,
+      "inflections": [
+        "adumbrate",
+        "adumbrates",
+        "adumbrated",
+        "adumbrating"
+      ],
+      "pronunciation_ipa": {
+        "uk": "/ˈæd.əm.breɪt/",
+        "us": "/ˈæd.əm.breɪt/"
+      },
+      "syntactic_frames": [
+        "adumbrate + NP (substantive law / legal principles / ambit)",
+        "be clearly enunciated and adumbrated in + NP",
+        "adumbrate on + NP (rare Indian judicial prepositional extension)"
+      ],
+      "register": "High judicial, appellate, and statutory-policy register (Indian legal English)"
+    },
+    "hindi": {
+      "part_of_speech": "सकर्मक संयुक्त क्रिया (transitive conjunct verb)",
+      "host_element": "प्रतिपादित (invariable tatsama past participle / अविकारी विशेषण)",
+      "host_gender_number": "Invariable; never inflects for gender or number",
+      "light_verb": "करना",
+      "postpositions": [
+        "को (optional definite/specific direct object marker)",
+        "में (locative judgment, statute, or treatise)",
+        "द्वारा (passive judicial agent, e.g., उच्चतम न्यायालय द्वारा प्रतिपादित)",
+        "ने (ergative subject in perfective aspect)"
+      ],
+      "ergative_agreement": "Agrees in gender and number with an unmarked direct object (e.g., मौलिक विधि प्रतिपादित की [f. sg.]), or defaults to masculine singular when the direct object takes को (e.g., सिद्धांतों को प्रतिपादित किया)",
+      "register": "उच्च न्यायिक, विधिक एवं संवैधानिक (high judicial, legal, and constitutional)"
+    }
+  },
+  "conceptual_analysis": "Sense S4 captures a well-documented dialectal and register divergence in Indian appellate law: whereas British and American general dictionaries define adumbrate as faintly sketching or foreshadowing, Supreme Court and High Court benches in India routinely deploy it for authoritative, structured exposition of substantive law, constitutional doctrine, and legal tests. Translating S4 mechanically via S1 (रूपरेखा प्रस्तुत करना) can understate binding doctrinal force, while S2 (पूर्वाभास देना) or S3 (छाया डालना) produces severe semantic distortion. Routing authoritative doctrinal instances to प्रतिपादित करना (or निरूपित करना where theoretical characterization predominates) aligns English Indian judicial usage with authentic Hindi judicial idiom, while reserving रूपरेखा प्रस्तुत करना only for passages where a court explicitly gives a preliminary overview.",
+  "existing_usage": [
+    {
+      "source": "Supreme Court of India (Kumud Lall v. Suresh Chandra Roy, 2026 INSC 443, 2026-05-04)",
+      "quote": "in cases of medical negligence, we need to adumbrate the substantive law as it exists in India and its legal history.",
+      "url": "https://api.sci.gov.in/supremecourt/2018/38299/38299_2018_3_1501_70747_Judgement_04-May-2026.pdf"
+    },
+    {
+      "source": "Supreme Court of India (JUDIS 15462)",
+      "quote": "the aforesaid propositions and the principles they adumbrate apply a fortiori to a case such as the present one.",
+      "url": "https://api.sci.gov.in/jonew/judis/15462.pdf"
+    },
+    {
+      "source": "PIB (Ministry of Law & Justice, relid=40810, 2008-07-30)",
+      "quote": "The above view of the Supreme Court has also been clearly enunciated and adroitly adumbrated in a long course of decisions of the Supreme Court",
+      "url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=40810"
+    },
+    {
+      "source": "High Court of Chhattisgarh (State of Chhattisgarh v. Pranjal Gupta, 2026-08-18, via Indian Kanoon)",
+      "quote": "अतः उपर्युक्त न्यायदृष्टांतों में माननीय उच्चतम न्यायालय द्वारा प्रतिपादित विधि के",
+      "url": "https://indiankanoon.org/doc/112997484/"
+    },
+    {
+      "source": "Allahabad High Court (Pankaj Verma v. State of U.P., 2020-11-26, via Indian Kanoon)",
+      "quote": "के प्रकरण में माननीय उच्चतम न्यायालय द्वारा प्रतिपादित किया गया",
+      "url": "https://indiankanoon.org/doc/49967897/"
+    },
+    {
+      "source": "PIB (Vice President's Secretariat, PRID=1861947, 2022-09-24)",
+      "quote": "महात्मा गांधी द्वारा प्रतिपादित सिद्धांतों से मानवता को अधिक लाभ",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1861947"
+    },
+    {
+      "source": "CSTT Journal (Gyan Garima Sindhu, Issue 68: Indian Foreign Policy Special)",
+      "quote": "जो मण्डल सिद्धान्त, कौटिल्य के द्वारा निरूपित किया गया है",
+      "url": "https://www.cstt.education.gov.in/sites/default/files/ggs-68.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Political Science: राजनीतिक दायित्व और क्रांति, Unit-16)",
+      "quote": "राजनीतिक दायित्व विषयक अनेक सिद्धांत प्रतिपादित किए गए हैं।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/24090/1/Unit-16.pdf"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "UNDER STANDARDISATION",
+  "linguistic_validity": "Moderate",
+  "academic_acceptance": "Limited",
+  "evidence_strength": "Limited",
+  "references": [
+    "https://api.sci.gov.in/supremecourt/2018/38299/38299_2018_3_1501_70747_Judgement_04-May-2026.pdf",
+    "https://api.sci.gov.in/jonew/judis/15462.pdf",
+    "https://api.sci.gov.in/supremecourt/2017/31367/31367_2017_35_1503_24560_Judgement_03-Nov-2020.pdf",
+    "https://api.sci.gov.in/supremecourt/2021/19244/19244_2021_1_1503_37695_Judgement_25-Aug-2022.pdf",
+    "https://api.sci.gov.in/supremecourt_vernacular/2019/2047/2047_2019_8_28_13668_Judgement_08-Apr-2019_HIN.pdf",
+    "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=40810",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1861947",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1649475",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2330945&reg=1&lang=1",
+    "https://www.cstt.education.gov.in/sites/default/files/ggs-68.pdf",
+    "https://www.cstt.education.gov.in/sites/default/files/glossary-ayurvedasanskrit-english-ped-943.pdf",
+    "https://indiankanoon.org/doc/112997484/",
+    "https://indiankanoon.org/doc/49967897/",
+    "https://egyankosh.ac.in/bitstream/123456789/24090/1/Unit-16.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/103838/1/block%203.pdf",
+    "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%BF%E0%A4%A4",
+    "https://hi.wiktionary.org/wiki/%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%82%E0%A4%AA%E0%A4%BF%E0%A4%A4",
+    "https://www.hindwidictionary.com/meaning-of-pratipaadit",
+    "https://www.hindwidictionary.com/meaning-of-niruupit"
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct audit of the Legislative Department's Vidhi Shabdavali (Legal Glossary) and CSTT Law/SHABD portal to verify whether adumbrate is listed or formally mapped",
+    "Parallel-corpus inspection of official Hindi e-SCR / SUVAS translations of Supreme Court judgments containing S4 adumbrate to quantify empirical preference among प्रतिपादित करना, निरूपित करना, and रूपरेखा प्रस्तुत करना",
+    "Expert legal-linguistics review on disambiguation boundaries between S4 (doctrinal exposition) and S1 (preliminary outline) within Indian judicial opinions"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
