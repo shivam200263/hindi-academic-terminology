@@ -1,0 +1,252 @@
+{
+  "schema_version": "1.2",
+  "record_type": "term",
+  "lang_pair": "en-hi",
+  "entry_id": "HAT-043",
+  "sense_id": "HAT-043-S2",
+  "english_term": "adumbrate",
+  "discipline": [
+    "Literature",
+    "History",
+    "Analytical Discourse"
+  ],
+  "subdiscipline": [
+    "Narrative Technique",
+    "Historical Analysis",
+    "Rhetorical Criticism"
+  ],
+  "definition_english": "To portend, prefigure, or suggest a coming event, trend, or veiled meaning faintly, symbolically, or indirectly in advance.",
+  "definition_hindi": "किसी आने वाली घटना, प्रवृत्ति या गूढ़ आशय का पहले से ही हल्के, प्रतीकात्मक या परोक्ष रूप में संकेत अथवा पूर्वाभास देना।",
+  "preferred_hindi_equivalent": "पूर्वाभास देना",
+  "alternative_hindi_equivalents": [
+    "आभास देना",
+    "अस्पष्ट रूप से समझाना",
+    "पूर्वसंकेत देना"
+  ],
+  "english_lexical_cluster": [
+    "foreshadow",
+    "prefigure",
+    "portend",
+    "intimate",
+    "herald",
+    "anticipate"
+  ],
+  "hindi_lexical_cluster": [
+    "पूर्वाभास देना",
+    "आभास देना",
+    "अस्पष्ट रूप से समझाना",
+    "पूर्वसंकेत देना",
+    "संकेत देना",
+    "झलक दिखाना"
+  ],
+  "equivalence_mapping": [
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "पूर्वाभास देना",
+      "transliteration": "pūrvābhās denā",
+      "relationship": "Preferred",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi, Shabdkosh, Hindi Shabdsagar (stem पूर्वाभास), MoE/IITK SATHEE, IGNOU eGyanKosh, and literary criticism; absent from CSTT"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "आभास देना",
+      "transliteration": "ābhās denā",
+      "relationship": "Near equivalent",
+      "semantic_accuracy": "High",
+      "usage_status": "Attested in Hindwi, Hindi Shabdsagar (आभास + क्रि॰ प्र॰ देना), PIB Culture/NGMA, and IGNOU eGyanKosh; suits non-temporal subtle intimation"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "अस्पष्ट रूप से समझाना",
+      "transliteration": "aspaṣṭ rūp se samjhānā",
+      "relationship": "Contextual equivalent",
+      "semantic_accuracy": "Moderate",
+      "usage_status": "Attested in Shabdkosh (under verb on /hi/ page, mislabeled noun on English-UI and inflected pages); emphasizes vague intimation over temporal foreshadowing"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "पूर्वसूचना देना",
+      "transliteration": "pūrvasūcnā denā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed as पूर्व सूचना देना by Shabdkosh, but denotes explicit advance notification or formal warning and erases adumbrate's faint/veiled nuance"
+    },
+    {
+      "english_term": "adumbrate",
+      "hindi_equivalent": "छायांकन करना",
+      "transliteration": "chāyāṅkan karnā",
+      "relationship": "Incorrect or misleading equivalent",
+      "semantic_accuracy": "Low",
+      "usage_status": "Listed first by Hindwi Dictionary, but Hindwi monolingual entry defines छायांकन exclusively as photography (false friend)"
+    }
+  ],
+  "pairwise_comparison": [
+    {
+      "term_a": "adumbrate",
+      "term_b": "foreshadow",
+      "difference": "Foreshadow is strictly forward-looking in time, whereas adumbrate spans S1 structural outlining, S3 optical or rhetorical overshadowing, and S4 Indian judicial exposition, and in S2 also covers non-temporal veiled intimation."
+    },
+    {
+      "term_a": "adumbrate",
+      "term_b": "insinuate",
+      "difference": "Although WordNet-derived dictionaries link them under indirect suggestion, insinuate carries a sly or derogatory interpersonal nuance absent from neutral literary and historical adumbrate."
+    },
+    {
+      "term_a": "पूर्वाभास देना",
+      "term_b": "आभास देना",
+      "difference": "पूर्वाभास (पूर्व + आभास) explicitly signals advance intimation of an event or development yet to come, whereas आभास देना conveys a subtle present impression or veiled intent without requiring futurity."
+    },
+    {
+      "term_a": "पूर्वाभास देना",
+      "term_b": "पूर्वसूचना देना",
+      "difference": "पूर्वाभास देना preserves the faint, symbolic, or indirect nuance of S2 adumbrate, whereas पूर्वसूचना देना denotes an explicit official forecast, advance notice, or prior warning."
+    },
+    {
+      "term_a": "पूर्वाभास देना",
+      "term_b": "रूपरेखा प्रस्तुत करना",
+      "difference": "पूर्वाभास देना translates S2 anticipatory foreshadowing of a coming event, trend, or plot turn, whereas रूपरेखा प्रस्तुत करना translates S1 structural outlining of a policy, proposal, or theoretical framework."
+    }
+  ],
+  "linguistic_analysis": {
+    "english": "S2 ('to foreshadow vaguely; intimate') is the earliest attested verbal sense of English adumbrate, first documented in 1537 (Merriam-Webster). Borrowed from Latin adumbrātus, past participle of adumbrāre ('to cast a shadow over; sketch by light and shade'), from ad- ('to, toward') + umbrāre ('to shade') < umbra ('shadow'). Casting a faint preliminary shadow metaphorically extended to prefiguring future events or intimating veiled meanings. Functions strictly as a regular transitive verb in formal literary, historical, and analytical discourse.",
+    "hindi": "पूर्वाभास देना (pūrvābhās denā) is a transitive conjunct verb (सकर्मक संयुक्त क्रिया) pairing the Sanskrit tatsama masculine compound noun पूर्वाभास (पूर्व 'prior, before' + आभास < आ- + भास 'faint gleam, reflection, intimation') with the tadbhava light verb देना. The English direct object maps to a masculine genitive complement marked by का ([X] का पूर्वाभास देना), or oblique के बारे में in extended sociological prose. In perfective ergative (ने) clauses, the light verb agrees masculine singular with the host noun पूर्वाभास (e.g., विवादों ने संकट का पूर्वाभास दिया). Hindi Shabdsagar explicitly records the same light-verb collocation (क्रि॰ प्र॰ देना) under base masculine noun आभास."
+  },
+  "grammatical_metadata": {
+    "status": "Verified",
+    "english": {
+      "part_of_speech": "verb",
+      "transitivity": "transitive",
+      "regular": true,
+      "inflections": [
+        "adumbrate",
+        "adumbrates",
+        "adumbrated",
+        "adumbrating"
+      ],
+      "pronunciation_ipa": {
+        "uk": "/ˈæd.əm.breɪt/",
+        "us": "/ˈæd.əm.breɪt/"
+      },
+      "syntactic_frames": [
+        "adumbrate + NP (event/crisis/theme)",
+        "NP + that + adumbrate + NP",
+        "be adumbrated in/by + NP"
+      ],
+      "register": "Formal, literary, historical, and analytical"
+    },
+    "hindi": {
+      "part_of_speech": "सकर्मक संयुक्त क्रिया (transitive conjunct verb)",
+      "host_noun": "पूर्वाभास",
+      "host_noun_gender": "पुल्लिंग (masculine)",
+      "host_noun_number": {
+        "singular": "पूर्वाभास",
+        "plural": "पूर्वाभास",
+        "oblique_plural": "पूर्वाभासों"
+      },
+      "light_verb": "देना",
+      "postpositions": [
+        "का (governs the foreshadowed event or trend)",
+        "के बारे में (extended analytical complement in sociology prose)",
+        "ने (ergative subject in perfective aspect)"
+      ],
+      "ergative_agreement": "Masculine singular agreement with host noun पूर्वाभास in perfective ने-constructions (e.g., विवादों ने संकट का पूर्वाभास दिया)",
+      "register": "औपचारिक, साहित्यिक एवं विश्लेषणात्मक (formal, literary, and analytical)"
+    }
+  },
+  "conceptual_analysis": "Sense S2 captures the anticipatory and semiotic dimension of adumbrate: an early event, artistic motif, historical trend, or subtle utterance faintly prefigures a subsequent outcome or indirectly conveys a veiled meaning without stating it explicitly. It must be kept strictly distinct from S1 structural outlining of a deliberate plan or policy (रूपरेखा प्रस्तुत करना), S3 optical or rhetorical obscuring (छाया डालना / धुँधला करना), and S4 authoritative Indian judicial exposition (प्रतिपादित करना). Within S2 itself, translators should route forward-looking foreshadowing to पूर्वाभास देना while reserving आभास देना for non-temporal subtle impressions and avoiding पूर्वसूचना देना, which replaces veiled suggestion with explicit official notification.",
+  "existing_usage": [
+    {
+      "source": "MoE / IIT Kanpur SATHEE (Class 10 Hindi Literature Notes on Maupassant's The Necklace)",
+      "quote": "पूर्वाभास: हार की झूठी पहचान (नकली हीरे के रूप में) कहानी के विडंबनापूर्ण मोड़ का पूर्वाभास देती है",
+      "url": "https://sathee.iitk.ac.in/hi/sathee-jee/notes-class-10/footprints/the-necklace-guy-de-maupassant/"
+    },
+    {
+      "source": "Hindwi Literary Criticism (Padumlal Punnalal Bakshi on Sumitranandan Pant)",
+      "quote": "उनकी रचनाओं में वह अशांति अवश्य है, जो क्रांति का पूर्वाभास देती है",
+      "url": "https://www.hindwi.org/aalochna/sumitranandan-pant-adhunik-kavita-ka-vikas-padumlal-punnalal-bakshi-aalochna"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Sociology: सामाजिक तथ्य, Unit-5)",
+      "quote": "सम्भावित प्रकार्यो के बारे में कुछ पूर्वाभास दे देती है।",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/65493/3/Unit-5.pdf"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Sociology: समाजशास्त्र विज्ञान के रूप में, Unit-10)",
+      "quote": "बारे में कुछ पूर्वाभास दे देती है।",
+      "url": "https://www.egyankosh.ac.in/bitstream/123456789/24327/1/Unit-10.pdf"
+    },
+    {
+      "source": "PIB (Ministry of Culture / NGMA, PRID=1620449, 2020-05-02)",
+      "quote": "एक मूर्तिकला गुणवत्ता का आभास देती है।",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1620449"
+    },
+    {
+      "source": "IGNOU eGyanKosh (Hindi Prose: ये हैं प्रोफेसर शशांक, Unit-11)",
+      "quote": "रेखाचित्र का आभास देती है।",
+      "url": "https://egyankosh.ac.in/bitstream/123456789/89831/1/Unit-11.pdf"
+    },
+    {
+      "source": "Hindwi Dictionary (आभास देना headword example)",
+      "quote": "उन्होंने तो पहले मिलन में ही अपने व्यक्तित्व का आभास दिया था।",
+      "url": "https://www.hindwidictionary.com/meaning-of-aabhaas-denaa"
+    }
+  ],
+  "proposed_terminology": {
+    "term": null,
+    "proposal_status": "No new equivalent proposed"
+  },
+  "terminology_status": "ATTESTED",
+  "linguistic_validity": "Strong",
+  "academic_acceptance": "Attested",
+  "evidence_strength": "Moderate",
+  "references": [
+    "https://www.merriam-webster.com/dictionary/adumbrate",
+    "https://www.merriam-webster.com/thesaurus/adumbrate",
+    "https://www.collinsdictionary.com/dictionary/english/adumbrate",
+    "https://www.etymonline.com/word/adumbrate",
+    "https://en.wiktionary.org/wiki/adumbrate",
+    "https://www.hindwidictionary.com/hindi-meaning-of-adumbrate",
+    "https://www.hindwidictionary.com/meaning-of-puurvaabhaas",
+    "https://www.hindwidictionary.com/meaning-of-aabhaas-denaa",
+    "https://www.hindwidictionary.com/meaning-of-puurvasuuchnaa",
+    "https://www.shabdkosh.com/dictionary/english-hindi/adumbrate/adumbrate-meaning-in-hindi",
+    "https://www.shabdkosh.com/hi/dictionary/english-hindi/adumbrate/adumbrate-meaning-in-hindi",
+    "https://hi.wiktionary.org/wiki/%E0%A4%AA%E0%A5%82%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AD%E0%A4%BE%E0%A4%B8",
+    "https://hi.wiktionary.org/wiki/%E0%A4%86%E0%A4%AD%E0%A4%BE%E0%A4%B8",
+    "https://sathee.iitk.ac.in/hi/sathee-jee/notes-class-10/footprints/the-necklace-guy-de-maupassant/",
+    "https://www.hindwi.org/aalochna/sumitranandan-pant-adhunik-kavita-ka-vikas-padumlal-punnalal-bakshi-aalochna",
+    "https://www.egyankosh.ac.in/bitstream/123456789/65493/3/Unit-5.pdf",
+    "https://www.egyankosh.ac.in/bitstream/123456789/24327/1/Unit-10.pdf",
+    "https://egyankosh.ac.in/bitstream/123456789/89831/1/Unit-11.pdf",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1620449"
+  ],
+  "licensing_information": {
+    "content_licence": "CC BY 4.0",
+    "status": "Original text by project author"
+  },
+  "translation_memory_metadata": {
+    "status": null
+  },
+  "nlp_metadata": {
+    "status": null
+  },
+  "educational_metadata": {
+    "status": null
+  },
+  "unresolved_questions": [
+    "Direct interactive query on shabd.education.gov.in and inspection of CSTT Literature/Humanities print glossaries to verify whether verbal adumbrate (or foreshadow) carries a standardized CSTT Hindi equivalent",
+    "Parallel-corpus frequency study measuring translator choice between पूर्वाभास देना (temporal foreshadowing) and आभास देना (non-temporal intimation) for English S2 adumbrate",
+    "Expert review on whether पूर्वसंकेत देना should be formally endorsed alongside पूर्वाभास देना in historical and political analysis"
+  ],
+  "reviewer_feedback": [],
+  "revision_history": [
+    {
+      "version": "0.1.0",
+      "date": "2027-01-02",
+      "change": "Initial research record"
+    }
+  ],
+  "last_research_date": "2027-01-02",
+  "verification_status": "Draft"
+}
